@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies and extracts the denominator definition for the Northstar note in section 2A as 'Fully Diluted Capitalization': 'outstanding + pool + shares issuable on conversion of all notes at their caps' and notes it is 'Circular'. This matches the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Northstar conversion denominator definition extracted",
+  "elapsed_seconds": 4.261649333988316,
+  "completed_at": "2026-12-03T08:48:14.310105+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 94,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 94
+          }
+        ],
+        "prompt_token_count": 20989,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20989
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21083,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

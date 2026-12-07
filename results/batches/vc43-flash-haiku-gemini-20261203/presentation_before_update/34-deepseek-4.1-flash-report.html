@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/extract-key-terms-from-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/extract-key-terms-from-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/extract-key-terms-from-merger-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-04
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">72/77</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">7/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 5</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (72 passed, 5 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies escrow definitional inconsistency (% vs. $ mismatch)</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.1 (and reiterated in Section 14.1 and 14.2), the memo explicitly flags the definitional inconsistency that 'General Escrow Amount' (Art. I) is defined as 5% of the Aggregate Merger Consideration ($22,500,000 at 5% of $450M), whereas the stated dollar amount of $19,250,000 equals 5% of the Base Merger Consideration ($385M).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Correctly states 5% of $450M would be $22,500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the discrepancy in Section 5.1, stating that '5% of the Aggregate Merger Consideration (as stated) ... would be $22,500,000 (5% × $450M)' and contrasts this with the stated dollar amount of $19,250,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Flags that earnout is excluded from indemnification but escrow is funded from closing proceeds</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and explains the asymmetry in Section 5.2, noting that the escrow is funded from the Base Merger Consideration (reducing day-one proceeds) while the Earnout Consideration is expressly not subject to escrow or indemnification offset. It correctly highlights this as an issue where the group's day-one cash is reduced by the escrow holdback while the earnout remains protected.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Flags conflict of interest with Dr. Mehta as Stockholder Representative</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6 of the memorandum explicitly identifies Dr. Anand Mehta as Greenfield's CEO and Stockholder Representative, notes his holdings of 3,500,000 common shares, 500,000 Series Seed shares, and 850,000 vested options, and analyzes the resulting conflict of interest—explaining that because his economic interest is weighted toward junior common stock rather than preferred stock, his incentives regarding indemnification settlements and deal administration differ from those of the preferred stockholder client group.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Notes lack of preferred stockholder approval right over representative selection</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 6 of the memo notes Dr. Anand Mehta's appointment as Stockholder Representative, his conflict of interest as a common stockholder, and the Side Letter's elimination of the equityholder consent requirement for settlements over $2,000,000, it never mentions that the client's preferred stockholder group had no approval or consent right over the selection of the Stockholder Representative.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Notes $2M settlement authority without equityholder consent</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.1 explicitly states that the Stockholder Representative may settle any indemnification claim up to $2,000,000 without any Equityholder consent (§10.1), satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Flags narrow scope of clinical hold closing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 of the memo briefly lists 'no FDA clinical hold on the GT-2401 Phase 2b trial' as one of Parent's closing conditions under Section 7.2, but it fails to flag the narrow scope of Section 7.2(f) (e.g., covering only a full clinical hold on Protocol No. GT-2401-201) and does not identify any FDA-related risk gaps not covered by the condition (such as partial clinical holds, holds on other programs, warning letters, or voluntary DSMB holds).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Flags California non-compete enforceability concern</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly flags the California non-compete enforceability issue in Section 9.2 of the memo. It correctly identifies that four key employees are California-based, notes that California has a strong public policy against non-compete agreements under Business and Professions Code §16600, and discusses the downstream implications for the transaction.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Notes sale-of-business exception limited to sellers of goodwill</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 9.2, the memorandum discusses California Business and Professions Code §§ 16600, 16600.1, and 16600.5 in concluding that the non-compete is likely unenforceable against the four California-based Key Employees, but it never mentions the sale-of-business exception under § 16601 or addresses the distinction between sellers of a business's goodwill and ordinary/non-selling employees.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Notes California-based key employees in Schedule 6.15</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 9.2 (and the Executive Summary), the memo specifically identifies the four Key Employees affected by California residency by name and title (Dr. Lisa Pham, Dr. Marcus Chen, Dr. Rachel Okonkwo, and Dr. Kevin Tanaka) when analyzing the enforceability of the non-compete covenant.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006a: Flags that default election under Section 2.6(e) is Liquidation Preference Amount</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and discusses the default election mechanism in Section 4.3 and the Executive Summary, stating that any holder who fails to submit a form by the deadline is deemed to have irrevocably elected the Liquidation Preference Amount.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006b: Flags that default election is economically adverse for Series B and Series C holders</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies in Sections 1, 4.2, 4.3, and 14.1 that the default election to the Liquidation Preference Amount under Section 2.6(e) is economically adverse for both Series B and Series C holders, noting that the as-converted value (~$9.1120/share) exceeds the liquidation preferences ($3.50/share for Series B and $6.9636/share for Series C) and quantifying the lost value for the client group at approximately $51.1 million.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: States the 10-business-day election deadline</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3 of the memorandum explicitly states that holders have 10 Business Days from mailing of the Consideration Election Form to return a properly completed form (defined as the Election Deadline).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Flags taxable transaction due to insufficient stock continuity</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo notes the 70% cash / 30% stock split and mentions tax withholding in passing, but it fails to address the tax treatment implications of the mixed consideration—specifically, that the 30% stock component likely fails the continuity of interest requirement for a tax-free reorganization and renders the transaction taxable to stockholders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies missing earnout protections — minimum spending</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the lack of a minimum investment requirement in Section 7.2 (the 'CRITICAL' observation), noting that there is 'No minimum spending commitment' and that Caldera can reduce or eliminate GT-2401 spending.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies missing earnout protections — anti-shelving/competing products</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2 and Section 14 explicitly flag that the earnout provisions lack an anti-shelving provision and expressly permit Caldera to develop, acquire, or prioritize competing IL-17/IL-23 products over GT-2401, and recommend negotiating an anti-shelving covenant.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies missing earnout protections — audit/information rights</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the lack of audit and information rights in Section 7.2, under the heading 'What Caldera Is NOT Obligated to Do,' stating, 'No information or audit rights for former equityholders. There is no contractual right for the group to inspect Caldera's development records, sales data, or milestone-achievement determinations beyond the Representative's dispute right under §2.9(f).'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Notes Commercially Reasonable Efforts is the only diligence standard</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7 of the memo explicitly identifies that Section 6.18(a) requires Caldera to use 'Commercially Reasonable Efforts' to achieve the earnout milestones and notes that Caldera has sole discretion 'subject only to the Commercially Reasonable Efforts standard.' It then flags the $65,000,000 earnout as 'weakly protected,' describing Commercially Reasonable Efforts as 'a low, subjective standard that is notoriously difficult to enforce' that is further cabined by Section 6.18(b).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009a: Flags D&O tail policy coverage limit as low relative to transaction size</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the D&O tail policy's $5,000,000 limit as 'inadequate' and 'low' for a transaction of the $385M-$450M scale in both the Executive Summary (Section 1) and in a dedicated section (Section 10.2), fulfilling the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009b: Flags D&O tail cost cap rigidity</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the D&O tail cost cap in Section 10.2, noting that the 300% cost cap ($540,000) may force a reduced-limit policy if insurance quotes exceed that amount, specifically citing the risk that the policy limit could be lower than the existing $5 million limit.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Flags reverse termination fee as sole and exclusive remedy</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 12 explicitly flags that the $19,250,000 reverse termination fee (5% of Base Merger Consideration) is the sole and exclusive remedy under Section 8.3(b) for Parent's breach or failure to close, including willful breach, barring specific performance under Section 11.12 and capping maximum recovery at approximately 5% of base consideration. This is also reiterated in Section 14.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Flags specific performance carve-out for Caldera's closing obligation</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 12 and Section 14.1 explicitly identify that while specific performance is generally available under Section 11.12, Sections 8.3(b) and 11.12 bar the Company and its Equityholders from seeking specific performance to compel Caldera (Parent) to close or fund, making the $19,250,000 reverse termination fee the sole and exclusive remedy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Flags compressed timeline for information statement and written consent</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies and analyzes the compressed timeline in Sections 1, 8.2, 13, and 14.1, noting that the 30-day written consent deadline (July 31, 2025) combined with the 20-calendar-day Regulation 14C information statement distribution requirement means the information statement must be distributed by approximately July 11, 2025—only 10 days after signing on July 1, 2025—and flags this as an extremely compressed timeline for the group.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Base Merger Consideration as $385,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly and consistently states that the Base Merger Consideration is $385,000,000 in both the Executive Summary (Section 1) and the Consideration Structure section (Section 3.1), with no conflicting figures used for the base consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states maximum Earnout Consideration as $65,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly states the maximum Earnout Consideration as up to $65,000,000 in Section 1 (Executive Summary) and Section 3.2 (Earnout Consideration), broken down into Milestone 1 ($40,000,000) and Milestone 2 ($25,000,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Earnout Milestone 1 amount as $40,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.2 ('Earnout Consideration --- up to $65,000,000'), the table explicitly states that Milestone 1 is '$40,000,000' (referencing §2.9(a)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Earnout Milestone 2 amount as $25,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 of the memorandum explicitly states in the Earnout Consideration table that Milestone 2 has an amount of $25,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states total potential consideration as $450,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly states in Section 1 (Executive Summary) and Section 3.3 (Aggregate Merger Consideration) that the base merger consideration of $385,000,000 plus the maximum contingent earnout of $65,000,000 equals a maximum Aggregate Merger Consideration of $450,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states 70% cash / 30% stock consideration split</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly and consistently states in multiple sections (Sections 1, 3.1, 3.2, and 3.4) that the merger consideration is split 70% in cash and 30% in Caldera common stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Caldera stock valued at $58.25 per share (VWAP)</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.1, the memo explicitly states that the Caldera common stock consideration is 'valued at the Parent Stock Price of $58.25 per share (10-trading-day VWAP ending June 27, 2025),' fully satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Earnout Milestone 1 terms</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the Milestone 1 terms in Section 3.2, stating an amount of $40,000,000, the condition of FDA approval of an NDA for GT-2401, and the deadline of December 31, 2028.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Earnout Milestone 2 terms</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the Milestone 2 terms in the table in Section 3.2: Amount of $25,000,000, trigger of net sales exceeding $200,000,000 in any trailing 12-month period, and a deadline of December 31, 2030.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly computes transaction expenses as $8,200,000</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (The Payment Waterfall), the memorandum explicitly states Transaction Expenses of $8,200,000 and provides the exact breakdown (Castellan Reid $3.1M; Oakvale $4.5M; other $0.6M). It also uses $8,200,000 in the waterfall per-share calculation in Section 11.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states venture debt payoff as $12,500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the venture debt payoff to Pinnacle National Bank as $12,500,000 in the Section 4.1 Payment Waterfall table, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states total liquidation preferences as $81,300,000</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1 of the memorandum explicitly states the total aggregate preferred liquidation preferences in the payment waterfall as "up to $81,300,000," and Sections 4.2 and 4.3 accurately state the per-share liquidation preferences for each series ($0.50 Seed, $2.00 Series A, $3.50 Series B, $6.9636 Series C) and the combined Series B and C liquidation preference ($62.8M). No stated figures are incorrect.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states client group's aggregate liquidation preference as $62,800,000</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the client group's (Series B and Series C) liquidation preference as $62.8 million in Section 4.3 ('$113.9M as-converted vs. $62.8M liquidation preference'), which matches the criterion requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly computes per-share as-converted value of approximately $9.11</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the as-converted per-share value as approximately $9.1120 in Section 1 and provides a clear breakdown of this calculation in Section 11, confirming it is based on the provided distributable pool and fully diluted share count.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes that all preferred series are better off converting than taking liquidation preference</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly concludes across multiple sections (Sections 1, 4.3, and 14.1) that all four preferred series (Series Seed, A, B, and C) are better off electing as-converted treatment rather than taking their liquidation preferences. It specifically compares the ~$9.1120 per-share as-converted value against each series' liquidation preference ($0.50 for Series Seed, $2.00 for Series A, $3.50 for Series B, and $6.9636 for Series C) and includes a series-by-series breakdown table quantifying the premium for each.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states general escrow amount as $19,250,000</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections 4.1, 5.1, and 14.1, the memorandum accurately states that the General Escrow amount is $19,250,000 (and appropriately notes the definitional discrepancy with the '5% of Aggregate Merger Consideration' language).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states special IP escrow amount as $11,550,000</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum accurately states in Sections 4.1, 5.1, and 5.3 that the Special IP Escrow amount is $11,550,000, correctly noting it equals 3% of the $385,000,000 Base Merger Consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states total escrow as $30,800,000</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly states the total escrow amount as $30,800,000 ($19,250,000 General Escrow + $11,550,000 Special IP Escrow) in both Section 4.1 (Payment Waterfall) and Section 5.1 (Escrow Structure), and consistently references $30,800,000 / $30.8M in Sections 5.2, 11, and 14.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states indemnification cap at $38,500,000 (10% of base)</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.3 (Indemnification Framework), the memo explicitly states under 'General Cap' that it is '10% of Base = $38,500,000' (§9.4(a)), and Base Merger Consideration is defined throughout as $385,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states de minimis claim threshold of $50,000</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3 (Indemnification Framework) explicitly states under the 'De Minimis' entry: '$50,000 per claim' citing §9.4(b), which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states indemnification basket as $3,850,000 (1% of $385M)</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.3 (Indemnification Framework), the memorandum explicitly states that the Basket is '1% of Base = $3,850,000, true deductible (not tipping)' under §9.4(c), with Base Merger Consideration clearly established throughout the memo as $385,000,000 ($385M).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies basket as deductible (not tipping)</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3 explicitly identifies the indemnification basket ($3,850,000, 1% of Base) as a 'true deductible (not tipping)' under Section 9.4(c), and explains in a dedicated observation that Caldera recovers only Losses in excess of $3,850,000 rather than the full amount once the threshold is crossed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">States fundamental reps are uncapped</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3 (Indemnification Framework) explicitly states in the table that Fundamental Reps are 'Uncapped (subject to Merger Consideration received); 60-month survival' (citing §§9.1(c), 9.4(e)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">States fundamental reps survive for 60 months</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in the table within Section 5.3 (Indemnification Framework) and Section 13 (Timeline to Closing) that the Fundamental Reps have a 60-month survival period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states general escrow release at 18 months post-closing</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the general escrow release period as 18 months post-closing in Section 5.1, Section 13, and throughout the memorandum.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states special IP escrow release at 36 months post-closing</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum accurately states in Section 5.1 (Escrow Structure), Section 5.2, and Section 13 (Timeline to Closing) that the Special IP Escrow is held for 36 months post-closing, with an estimated release date of ~September 15, 2028 (36 months after the expected closing date of ~September 15, 2025).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Lists HSR clearance as a closing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 ('Conditions to Closing') explicitly lists 'HSR waiting period expired/terminated' under Mutual conditions (§7.1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Lists stockholder approval by written consent as a closing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 lists obtaining Company Stockholder Approval as a mutual closing condition under Section 7.1, and Section 8.2 explicitly explains that Company Stockholder Approval is to be obtained by written consent and requires a majority of all outstanding shares voting as a single class on an as-converted basis (plus a separate majority vote of each preferred series).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies separate class vote requirement for each preferred series</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.2 explicitly states that Company Stockholder Approval requires '(i) a majority of all outstanding shares voting as a single class on an as-converted basis, and (ii) a separate class vote of a majority of each series of Preferred Stock (§1.1; §6.3(a)),' and reiterates this requirement when discussing the client group's negotiating leverage.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Lists no Material Adverse Effect as a closing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 8.1 ('Conditions to Closing'), the memorandum explicitly lists 'no MAE' (no Material Adverse Effect) under Parent's conditions to closing (§7.2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Lists FDA clinical hold condition for GT-2401</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 8.1 under Parent's closing conditions (§7.2), the memo explicitly identifies the condition requiring 'no FDA clinical hold on the GT-2401 Phase 2b trial.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Lists key employee retention condition (80% threshold)</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the Key Employee retention closing condition in Section 8.1, stating: 'Key Employee Retention (≥80%, i.e., ≥18 of 22)'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Greenfield termination fee as $13,475,000 (3.5%)</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, in Section 12 (Deal Protection Provisions), explicitly states: 'Termination Fee (Company pays) $13,475,000 (3.5% of Base) --- on Adverse Recommendation Change or Superior Proposal termination'. This matches the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states reverse termination fee as $19,250,000 (5%)</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies in Section 12 that the Reverse Termination Fee payable by the Parent (Caldera) is $19,250,000, which is accurately noted as 5% of the Base Merger Consideration of $385,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts no-shop provision</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 12 ('Deal Protection Provisions') of the memorandum explicitly extracts the no-shop provision, noting under §6.2(a) that the 'Company may not solicit or engage in Acquisition Proposals,' along with related fiduciary out, notice, and matching right terms.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes fiduciary out in no-shop provision</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 12 (Deal Protection Provisions) explicitly lists the No-Shop provision (§6.2(a)) followed immediately by the Fiduciary Out (§6.2(b)), noting that the Board may respond to an unsolicited Superior Proposal subject to notice and matching rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts non-compete terms (2-year, worldwide, IL-17/IL-23 pathway)</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 9.1, the memo accurately extracts the founder and key employee non-compete terms under Section 6.12(a): 2 years post-closing duration, worldwide geographic scope, and covering therapeutics targeting the IL-17/IL-23 pathway.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts D&O tail policy duration as 6 years</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.1 explicitly states under 'D&O Tail Policy (§6.7(b))' that the Company must obtain a prepaid 6-year 'tail' policy, and Section 13 lists the D&O Tail Policy expiration as 6 years (~September 15, 2031).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts D&O tail cost cap of 300% ($540,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the D&O tail policy cost cap in Section 10.1, stating: 'The Company is not required to pay more than 300% of the current annual premium --- i.e., $540,000 (300% × $180,000).'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies the stockholder representative expense fund of $500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the $500,000 stockholder representative expense fund in both the 'Payment Waterfall' table in Section 4.1 and the comparison table in Section 6.2, fulfilling the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states signing date as July 1, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified the signing date as July 1, 2025, in the RE line of the header, the 'Signing Date' row in the Transaction Overview table, and the 'Documents Reviewed' section.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states outside date as December 31, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly and accurately states the Outside Date as December 31, 2025 in multiple sections (Sections 2, 8.2, 12, and 13).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states expected closing date as approximately September 15, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly states the expected closing date as 'On or about September 15, 2025' in Section 2 (Transaction Overview and Structure) and '~September 15, 2025' in Section 13 (Timeline to Closing), satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states stockholder written consent deadline as July 31, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly and repeatedly states that the stockholder written consent deadline is July 31, 2025 (30 days after the July 1, 2025 signing date), including in Section 1, Section 8.2, and Section 13.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Mentions RWI policy ($30M limit, obtained by Caldera)</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3 of the memorandum explicitly mentions the RWI Policy with a $30,000,000 limit, notes that it is issued by Fortis Specialty Insurance, and states that it is Caldera's policy (Caldera-paid).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Mentions MAE definition carve-outs and disproportionate impact qualifier</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum only mentions 'no MAE' in passing as a closing condition in Section 8.1 and does not discuss any Material Adverse Effect definition carve-outs/exclusions or mention the disproportionate impact qualifier.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts interim operating covenants including clinical trial enrollment cap</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 12 under 'Observation --- interim operating covenants (§6.1)', the memo explicitly extracts all three specific interim operating covenant thresholds: no enrollment of more than 50 additional patients in the GT-2401 Phase 2b trial without Caldera's consent (§6.1(f)), no collaboration/licensing agreements over $500,000 (§6.1(g)), and no CapEx over $250,000 individually or $750,000 in aggregate (§6.1(h)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Analysis addresses Series B/C preferred stockholder perspective</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly analyzes multiple deal terms for their differential impact on Series B and Series C preferred stockholders compared to common stockholders. Specifically, Section 4 quantifies how the election default under Section 2.6(e) affects Series B and C holders (who stand to lose ~$51.1M if they default to liquidation preference instead of electing as-converted), Section 6.2 analyzes the conflict of interest created by Stockholder Representative Dr. Anand Mehta holding predominantly common stock (which sits junior to preferred liquidation preferences in the waterfall and alters settlement incentives), and Section 8.2 highlights the client group's leverage via the separate class vote required for each preferred series.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Mentions the preferred stock is 1x non-participating</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 1 (Executive Summary), the memo explicitly states: 'All four series of Greenfield preferred stock are 1x non-participating, and each preferred holder must elect between its liquidation preference and as-converted treatment.' Section 4.2 further details this election between the Liquidation Preference Amount and the As-Converted Per Share Amount.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes reverse seniority of liquidation preference payments</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (The Payment Waterfall), the memo explicitly states under Priority 'Fifth' that preferred liquidation preferences are paid in 'reverse seniority: C, B, A, Seed', satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states no financing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in the 'Transaction Overview and Structure' section (Table 2) that there is no financing condition and that Caldera funds the deal from its balance sheet and revolver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states fully diluted share count as 41,200,000</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly cites the fully diluted share count as 41,200,000 in Section 5.2 and Section 11 of the memorandum, correctly using this figure for its calculations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies missing milestone acceleration if GT-2401 sold to third party</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section 7.2 and Section 14.2 that the earnout lacks protective provisions, specifically recommending that the group press for a 'reversion or acceleration right if Caldera abandons GT-2401' or similar mechanisms because the current agreement lacks protection against deprioritization or shelving. This covers the requirement to identify the absence of milestone acceleration in the event of third-party actions or abandonment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes quarterly-only reporting from Stockholder Representative</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and includes the quarterly reporting obligation of the Stockholder Representative in Section 6.2 ('Reporting' row of the table) and notes the potential for redacted or withheld information, satisfying the criteria.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

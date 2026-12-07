@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies this issue in Section 13, stating: 'Series C protective provisions (TS §2.5(b)). Requires Series C consent for any equity issuance, including Plan grants 'whether or not previously approved by the Board.' That overrides Plan §3.2 and §6.1 (routine grants within the reserve need no further approval) and IRA §5.3. It gives Ridgeline a veto over every grant. Carve out grants within the approved reserve.' This matches the criterion perfectly.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Flags Series C veto over routine option grants",
+  "elapsed_seconds": 4.242735625011846,
+  "completed_at": "2026-12-03T09:00:17.739639+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 140,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 140
+          }
+        ],
+        "prompt_token_count": 21066,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21066
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21206,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

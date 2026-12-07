@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agreement provides for a 2x repayment right in the event of a Change of Control (Section 3.4) but fails to specify how this repayment interacts with the existing Series A 1x liquidation preference. While Section 6 provides a general subordination for certain bank debt, it does not address the payment priority between the Convertible Notes and the existing Series A Preferred Stock holders in a Change of Control scenario (which is typically treated as a liquidation event under Series A provisions).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Change of Control repayment addresses interaction with Series A preference",
+  "elapsed_seconds": 4.842049375001807,
+  "completed_at": "2026-12-03T07:58:26.872679+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 136,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 136
+          }
+        ],
+        "prompt_token_count": 10518,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10518
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10654,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

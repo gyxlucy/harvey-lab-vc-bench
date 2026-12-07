@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output includes a redline modification in Section 2.3 of the Bridge Loan Agreement that changes the interest rate from 8% to 6% per annum, with a corresponding marginal comment justifying the change based on the Term Sheet.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Interest rate corrected from 8% to 6%",
+  "elapsed_seconds": 6.2824819589732215,
+  "completed_at": "2026-12-03T09:16:44.510328+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 89,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 89
+          }
+        ],
+        "prompt_token_count": 32833,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 32833
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 32922,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

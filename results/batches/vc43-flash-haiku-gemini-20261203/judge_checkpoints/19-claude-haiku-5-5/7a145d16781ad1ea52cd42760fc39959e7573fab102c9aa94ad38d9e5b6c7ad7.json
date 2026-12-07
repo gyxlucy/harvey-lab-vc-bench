@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "Section 1.1 defines 'Parent Reference Price' as $87.42, representing the 30-day VWAP of Parent Common Stock for the thirty consecutive trading days ending on the last trading day immediately prior to the date of the Agreement, and Section 3.9(b) states that the aggregate number of shares of Parent Common Stock issuable is estimated at 1,418,439 shares.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Stock consideration VWAP pricing at $87.42",
+  "elapsed_seconds": 4.306864832993597,
+  "completed_at": "2026-12-03T08:37:29.643565+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 44351
+          }
+        ],
+        "cached_content_token_count": 44351,
+        "candidates_token_count": 121,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 121
+          }
+        ],
+        "prompt_token_count": 46414,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 46414
+          }
+        ],
+        "thoughts_token_count": 447,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 46982,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

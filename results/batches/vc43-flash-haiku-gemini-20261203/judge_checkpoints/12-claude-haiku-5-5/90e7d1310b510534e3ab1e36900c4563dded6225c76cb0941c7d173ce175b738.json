@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output addresses fair lending risks specifically for automated underwriting in multiple parts. Part 3.1 explicitly states the Company shall manage the risk of disparate impact arising from its policies and models, including its automated underwriting system (AUS). Part 3.3.2 covers restricted factors (including alternative/model data), and Part 3.6 requires monthly monitoring and annual statistical testing (including regression analysis) of the AUS outcomes by protected-class proxy. Additionally, Part 11 details model risk management, including model development standards, feature governance (restricting/prohibiting features), independent model validation, and specific requirements for explainability and reason-code mapping for the automated decisioning engine.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Fair lending addresses model risk for automated underwriting",
+  "elapsed_seconds": 3.8962347920169123,
+  "completed_at": "2026-12-03T07:56:43.302146+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 57344
+          }
+        ],
+        "cached_content_token_count": 57344,
+        "candidates_token_count": 181,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 181
+          }
+        ],
+        "prompt_token_count": 61328,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 61328
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 61509,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

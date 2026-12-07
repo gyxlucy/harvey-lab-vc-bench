@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memorandum repeatedly and explicitly identifies that the investor markup changed the Series B dividend from 6% non-cumulative (payable only when declared) to an 8% cumulative compounding dividend (e.g., in Section 1, Section 4 item C2, Section 5 C2 and C3, and Appendices A and B, where it also calculates the 5-year compounded redemption price at $10.00 x 1.08^5 = $14.69).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies dividend change to compounding",
+  "elapsed_seconds": 5.874328042031266,
+  "completed_at": "2026-12-03T07:30:10.171106+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 134,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 134
+          }
+        ],
+        "prompt_token_count": 20142,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20142
+          }
+        ],
+        "thoughts_token_count": 293,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20569,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

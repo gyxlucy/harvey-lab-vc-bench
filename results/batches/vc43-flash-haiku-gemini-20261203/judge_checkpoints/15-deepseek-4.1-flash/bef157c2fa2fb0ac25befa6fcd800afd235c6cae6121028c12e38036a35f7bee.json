@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output includes a redline change in Section 4.1 and Exhibit B of the Bridge Loan Agreement, modifying the Warrant terms from 'Common Stock' to 'Series A Preferred Stock,' as confirmed by the marginal commentary in comment-id='17' and comment-id='41'.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Warrant shares changed from Common Stock to Series A Preferred",
+  "elapsed_seconds": 11.512424832966644,
+  "completed_at": "2026-12-03T09:17:20.425676+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 30720
+          }
+        ],
+        "cached_content_token_count": 30720,
+        "candidates_token_count": 101,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 101
+          }
+        ],
+        "prompt_token_count": 32830,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 32830
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 32931,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

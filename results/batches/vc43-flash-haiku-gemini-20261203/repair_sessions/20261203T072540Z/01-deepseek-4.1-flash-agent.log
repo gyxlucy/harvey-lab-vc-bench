@@ -1,0 +1,91 @@
+Loading task: emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement
+Sandbox: podman (documents=/Users/gyxlucy/harvey-labs/tasks/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/documents)
+Creating adapter for: baseten/deepseek-4.1-flash
+Starting agent loop (max 200 turns)...
+Tools: 7 (bash, read, write, edit, glob, grep, finish)
+Skills: docx, pptx, xlsx
+Documents: /Users/gyxlucy/harvey-labs/tasks/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/documents
+Output: /Users/gyxlucy/harvey-labs/results/emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203/output
+
+Traceback (most recent call last):
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 250, in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/http_proxy.py", line 343, in handle_request
+    return self._connection.handle_request(request)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpcore/_sync/http11.py", line 231, in _receive_event
+    raise RemoteProtocolError(msg)
+httpcore.RemoteProtocolError: Server disconnected without sending a response.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1005, in request
+    response = self._client.send(
+               ^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_client.py", line 914, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_client.py", line 942, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_client.py", line 979, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_client.py", line 1014, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 249, in handle_request
+    with map_httpcore_exceptions():
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/httpx/_transports/default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.RemoteProtocolError: Server disconnected without sending a response.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gyxlucy/harvey-labs/results/batches/vc43-flash-haiku-gemini-20261203/run_experiment.py", line 42, in <module>
+    runpy.run_module('lab_core.harness.run',run_name='__main__')
+  File "<frozen runpy>", line 229, in run_module
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/gyxlucy/harvey-labs/lab_core/harness/run.py", line 439, in <module>
+    main(parser.parse_args())
+  File "/Users/gyxlucy/harvey-labs/lab_core/harness/run.py", line 390, in main
+    result = run_agent(
+             ^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/lab_core/harness/agent_loop.py", line 73, in run_agent
+    response = adapter.chat(messages, tools)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/lab_core/harness/adapters/baseten.py", line 74, in chat
+    response = self.client.chat.completions.create(**kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/openai/resources/chat/completions/completions.py", line 1211, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1297, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gyxlucy/harvey-labs/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1037, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.

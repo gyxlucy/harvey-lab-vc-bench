@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output includes 'Exhibit A --- Vesting Schedule', which explicitly states the vesting commencement date, the cliff date (March 1, 2026), the monthly vesting amounts (83,333 shares with a final adjustment), the total share count (4,000,000), and a detailed table showing cumulative vesting progress over time.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "FSPA includes vesting schedule exhibit",
+  "elapsed_seconds": 2.6754340000334196,
+  "completed_at": "2026-12-03T08:38:20.807131+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 114,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 114
+          }
+        ],
+        "prompt_token_count": 17068,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17068
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17182,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

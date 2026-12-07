@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The Grant Notice identifies the fractional monthly vesting issue (7,812.5 shares per month based on 375,000 total shares, with the Memo also noting 7,291.67 shares per month for 350,000 total shares) and specifies a defined rounding methodology: fractional shares are not issuable and will be rounded down and accumulated in accordance with Section 3(d) of the Agreement and Section 6.4(d) of the Plan. Rounding down and accumulating fractional remainders ensures that the full post-cliff remainder vests over the 36-month schedule, satisfying the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Grant Notice or Memo: Proposes a specific rounding methodology for fractional shares",
+  "elapsed_seconds": 8.220247625024058,
+  "completed_at": "2026-12-04T02:51:56.441567+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 167,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 167
+          }
+        ],
+        "prompt_token_count": 5994,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5994
+          }
+        ],
+        "thoughts_token_count": 1735,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 7896,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

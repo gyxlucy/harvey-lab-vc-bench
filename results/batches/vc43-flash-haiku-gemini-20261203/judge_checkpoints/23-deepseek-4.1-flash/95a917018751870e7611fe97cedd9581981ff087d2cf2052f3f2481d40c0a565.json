@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1(b) of the Side Letter specifies that the Investor's Pro Rata Share is calculated by multiplying the total preferred stock sold in the Equity Financing by a fraction whose numerator is the Investor's as-converted Safe shares and whose denominator is the Company's fully diluted capitalization 'immediately following the closing of the Equity Financing' (including all shares of Capital Stock outstanding, without excluding the new preferred shares issued in the Equity Financing). This uses a post-financing capitalization denominator rather than Canopy's as-converted ownership percentage immediately prior to the Equity Financing, failing the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Side letter: Pro rata share calculated based on as-converted ownership",
+  "elapsed_seconds": 20.426679750031326,
+  "completed_at": "2026-12-03T09:17:53.558067+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 149,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 149
+          }
+        ],
+        "prompt_token_count": 3974,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3974
+          }
+        ],
+        "thoughts_token_count": 2642,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 6765,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

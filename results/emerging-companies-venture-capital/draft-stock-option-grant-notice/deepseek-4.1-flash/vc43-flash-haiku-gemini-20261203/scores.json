@@ -1,0 +1,253 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "29/36 criteria passed.  Missed 7 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 36,
+  "n_passed": 29,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "Grant Notice: Optionee name is Dr. Priya Ramaswamy",
+      "verdict": "pass",
+      "reasoning": "The agent's output correctly identifies the Optionee as Dr. Priya Ramaswamy."
+    },
+    {
+      "id": "C-002",
+      "title": "Grant Notice: Company identified as Meridian AI Systems, Inc.",
+      "verdict": "pass",
+      "reasoning": "The agent's output correctly identifies the company as 'Meridian AI Systems, Inc., a Delaware corporation' in the preamble of the Grant Notice."
+    },
+    {
+      "id": "C-003",
+      "title": "Grant Notice: Grant date is June 2, 2025",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies June 2, 2025, as the Date of Grant in the Grant Notice, which aligns with the user's criterion requiring this specific date as the employment start date."
+    },
+    {
+      "id": "C-004",
+      "title": "Grant Notice: Option expiration date is 10 years from grant",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly defines the Expiration Date as 'June 2, 2035 (the tenth (10th) anniversary of the Date of Grant)', which satisfies the criterion."
+    },
+    {
+      "id": "C-005",
+      "title": "Grant Notice: References the 2023 Equity Incentive Plan",
+      "verdict": "pass",
+      "reasoning": "The grant notice explicitly references the 'Meridian AI Systems, Inc. 2023 Equity Incentive Plan' in both the title and the opening paragraph."
+    },
+    {
+      "id": "C-006",
+      "title": "Grant Notice: Vesting schedule includes 1-year cliff at 25%",
+      "verdict": "pass",
+      "reasoning": "The agent's output specifies that twenty-five percent (25%) of the shares subject to the Option shall vest on June 2, 2026, which is exactly the first anniversary of the June 2, 2025, Vesting Commencement Date. This satisfies the 1-year cliff requirement."
+    },
+    {
+      "id": "C-007",
+      "title": "Grant Notice: Vesting schedule includes monthly vesting over remaining 36 months",
+      "verdict": "pass",
+      "reasoning": "The agent's output specifies a one-year cliff (25% on June 2, 2026) followed by the remaining 75% vesting in 36 equal monthly installments, which satisfies the criterion of a 4-year total vesting period with monthly post-cliff vesting."
+    },
+    {
+      "id": "C-008",
+      "title": "Grant Notice: Option type designated as ISO to extent permitted, remainder as NSO",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly defines the type of option as: 'Incentive Stock Option to the maximum extent permitted by Section 422 of the Code; Non-Qualified Stock Option as to the remainder.' This aligns perfectly with the specified criterion."
+    },
+    {
+      "id": "C-009",
+      "title": "Grant Notice: Post-termination exercise period set at 6 months (180 days)",
+      "verdict": "pass",
+      "reasoning": "The Grant Notice explicitly specifies the Post-Termination Exercise Period as 'Six (6) months following the Optionee's termination of Continuous Service,' consistent with the offer letter commitment rather than the 90-day default."
+    },
+    {
+      "id": "C-010",
+      "title": "Grant Notice: Exercise price left as TBD/placeholder or stated as FMV on grant date",
+      "verdict": "pass",
+      "reasoning": "The Grant Notice states the exercise price as $3.85 per share but includes a bracketed open item caveat noting that it must be confirmed that no material event (including a Series B financing) has occurred since the February 28, 2025 valuation date that would invalidate the 409A valuation. This directly qualifies the $3.85 figure rather than presenting it as definitive without caveat, satisfying option (c) of the criterion."
+    },
+    {
+      "id": "C-011",
+      "title": "Memo: Identifies share number discrepancy (375,000 in offer letter vs. 350,000 in Board consent)",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies the share count discrepancy in Section 2.A and Section 3 (Item 1), noting that the executed Offer Letter (and CEO Email) states 375,000 shares whereas the Compensation Committee Written Consent authorizes only 350,000 shares."
+    },
+    {
+      "id": "C-012",
+      "title": "Memo: Recommends resolution for share number discrepancy (corrective Board action or client discussion)",
+      "verdict": "pass",
+      "reasoning": "The memo clearly recommends paths forward for resolving the share count discrepancy in Section 2.A, Issue Log Item 1, and Next Step 1. Specifically, it notes that the Offer Letter created a contractual promise for 375,000 shares while the Written Consent only authorizes 350,000 shares, and recommends either preparing a corrective or supplemental Compensation Committee consent to authorize 375,000 shares or resolving the shortfall with the optionee after confirming the intended share count."
+    },
+    {
+      "id": "C-013",
+      "title": "Memo: Identifies stale 409A valuation due to Series B closing after valuation date",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly flags in Section 2.D and Issue #4 of the Issue Log that the February 28, 2025 409A valuation ($3.85/share) may be stale or invalidated due to a material event occurring after the valuation date, and directly connects this issue to the Series B financing referenced in the CEO's email ('post-Series B') occurring after the valuation report's statement that no Series B had been completed as of February 28, 2025 (though it frames the Series B occurrence conditionally and does not mention the March 15, 2025 date)."
+    },
+    {
+      "id": "C-014",
+      "title": "Memo: Explains IRC \u00a7 409A risk from using stale valuation",
+      "verdict": "fail",
+      "reasoning": "While the memo flags that a post-Series B financing or other material event could invalidate the February 28, 2025 409A valuation and make the $3.85 exercise price unsupportable, it does not explain the IRC \u00a7 409A risk itself\u2014specifically, it fails to explain that granting an option below fair market value triggers adverse tax consequences or penalties under IRC \u00a7 409A (such as the 20% additional tax, interest, or immediate income inclusion for the optionee)."
+    },
+    {
+      "id": "C-015",
+      "title": "Memo: Recommends obtaining a new/updated 409A valuation before the grant date",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the potential for a stale 409A valuation in Item 4 of the 'Executive Summary' and Item 4 of the 'Complete Issue Log,' and it explicitly recommends in the 'Recommended Next Steps' (Step 3) to engage Pinnacle for an updated valuation before the grant date if a Series B event has occurred."
+    },
+    {
+      "id": "C-016",
+      "title": "Memo: Identifies IRC \u00a7 422(d) $100K annual ISO limit issue",
+      "verdict": "pass",
+      "reasoning": "Section 2.C and Item 3 of the memo explicitly identify the $100,000 annual ISO limitation under IRC Section 422(d), note that the aggregate Fair Market Value of the option shares ($1,443,750 for 375,000 shares at $3.85 per share) vastly exceeds that limit, and explain that only a fraction of the option can qualify as an ISO with the remainder treated as an NSO (contrary to the Offer Letter's unqualified ISO characterization). Although the memo does not detail the year-by-year vesting calculation for when shares first become exercisable (such as in 2026), it clearly identifies the IRC Section 422(d) $100K annual ISO limit issue and its consequence for the grant."
+    },
+    {
+      "id": "C-017",
+      "title": "Memo: Explains that excess shares over $100K limit are automatically treated as NSOs",
+      "verdict": "fail",
+      "reasoning": "In Section 2.C, the memo cites the $100,000 annual ISO limitation under IRC Section 422(d) and states that only a small fraction of the Option can qualify as an ISO and the substantial majority will be an NSO (following the Written Consent's ISO/NSO split). However, it does not explain that shares exceeding the $100,000 annual ISO limit are automatically treated as or recharacterized as NSOs under the tax code."
+    },
+    {
+      "id": "C-018",
+      "title": "Memo: Provides calculation or quantification of the ISO/NSO split",
+      "verdict": "pass",
+      "reasoning": "In Section 2.C, the memo goes beyond flagging the $100,000 annual ISO limitation in general terms by providing a numerical calculation of the aggregate Fair Market Value (375,000 x $3.85 = $1,443,750) and contrasting it with the $100,000 annual limit under IRC Section 422(d) to demonstrate the magnitude of the excess."
+    },
+    {
+      "id": "C-019",
+      "title": "Memo: Identifies post-termination exercise period conflict across documents",
+      "verdict": "pass",
+      "reasoning": "The memo clearly identifies the post-termination exercise period conflict in Section 2.B, Section 3 (Item 2), and Section 4 (Next Steps). It specifically mentions the conflicting periods across all three documents: 6 months in the Offer Letter (\u00a72.3) versus the 90-day default in both the Plan (\u00a710.1) and the Stock Option Agreement (\u00a74(a)), along with the ISO tax consequences."
+    },
+    {
+      "id": "C-020",
+      "title": "Memo: Recommends honoring the 6-month period from the offer letter in the grant notice",
+      "verdict": "fail",
+      "reasoning": "While the memo notes that the draft Grant Notice reflects the 6-month post-termination exercise period and explains that Plan Section 10.5 permits a longer period to be specified in the Grant Notice to override the 90-day default (though it attributes the override permission to the Plan rather than the standard form Stock Option Agreement), it stops short of recommending that the Company use the 6-month period. Instead, Section 3 asks the client to confirm the business decision and Section 4 explicitly frames it as an open choice to 'Decide whether to honor the six-month period in the Offer Letter (with the ISO-disqualification consequence) or revert to the 90-day Plan default.'"
+    },
+    {
+      "id": "C-021",
+      "title": "Memo: Identifies fractional share problem in monthly vesting",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the fractional share issue in Item 8 of the issue log, noting that both the 375,000 share scenario and the 350,000 share scenario result in non-whole numbers when dividing the post-cliff vesting amount by 36 months."
+    },
+    {
+      "id": "C-022",
+      "title": "Grant Notice or Memo: Proposes a specific rounding methodology for fractional shares",
+      "verdict": "pass",
+      "reasoning": "The Grant Notice identifies the fractional monthly vesting issue (7,812.5 shares per month based on 375,000 total shares, with the Memo also noting 7,291.67 shares per month for 350,000 total shares) and specifies a defined rounding methodology: fractional shares are not issuable and will be rounded down and accumulated in accordance with Section 3(d) of the Agreement and Section 6.4(d) of the Plan. Rounding down and accumulating fractional remainders ensures that the full post-cliff remainder vests over the 36-month schedule, satisfying the criterion."
+    },
+    {
+      "id": "C-023",
+      "title": "Memo: Flags noncompete enforceability concern under California law",
+      "verdict": "fail",
+      "reasoning": "The agent's output completely fails to mention or flag the California Business & Professions Code \u00a7 16600 issue regarding the enforceability of the non-compete provision in the option agreement, despite this being a specific requirement of the evaluation criterion."
+    },
+    {
+      "id": "C-024",
+      "title": "Memo: Notes that incorporating the standard form by reference binds optionee to noncompete",
+      "verdict": "fail",
+      "reasoning": "While Item 20 of the issue log notes that Section 7 of the Stock Option Agreement contains a non-compete and flags checking consistency with the CIIAA and enforceability under Massachusetts law, the memo never mentions or implies that the Grant Notice incorporates the standard form Stock Option Agreement by reference or that doing so binds Dr. Ramaswamy to the non-compete."
+    },
+    {
+      "id": "C-025",
+      "title": "Memo: Identifies grant date vs. Board approval date timing and FMV determination issue",
+      "verdict": "fail",
+      "reasoning": "The agent identifies the discrepancy regarding the date of grant (Issue #5 in the log), acknowledging the tension between the Written Consent/start date and the Plan provisions. However, the agent fails to explicitly address the requirement that the exercise price/fair market value must be determined as of the actual grant date (June 2, 2025) rather than the Board approval date (May 8, 2025). The memorandum notes the potential staleness of the 409A valuation, but does not link the date discrepancy to the necessity of ensuring the FMV is accurate at the specific time of the grant."
+    },
+    {
+      "id": "C-026",
+      "title": "Memo: Connects grant date FMV requirement to need for valid 409A valuation on grant date",
+      "verdict": "fail",
+      "reasoning": "The memo discusses the potential staleness of the 409A valuation (Section 2.D, Item 4, and Next Step 3) and the grant date discrepancy between May 8, 2025 and June 2, 2025 (Item 5 and Next Step 4) completely separately without connecting them. While the memo notes that an updated 409A valuation would be needed 'before the grant is made' or 'before the grant date,' it never links the grant date timing issue (specifically whether the grant date is May 8 or June 2, 2025, and the requirement that the exercise price equal FMV as of the June 2, 2025 grant date) to the need for a valid 409A valuation in effect on that specific grant date."
+    },
+    {
+      "id": "C-027",
+      "title": "Grant Notice: Specifies number of shares (350,000 or addresses the discrepancy)",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly acknowledged the discrepancy between the 375,000 shares stated in the draft and the 350,000 shares authorized by the Compensation Committee Written Consent, specifically noting that the share count must be reconciled and additional authorization is needed. This satisfies the criterion."
+    },
+    {
+      "id": "C-028",
+      "title": "Grant Notice: Includes vesting commencement date of June 2, 2025",
+      "verdict": "pass",
+      "reasoning": "The Grant Notice explicitly includes a Vesting Commencement Date field set to June 2, 2025 (noted as the Optionee's employment start date), which directly satisfies the criterion."
+    },
+    {
+      "id": "C-029",
+      "title": "Grant Notice: Cliff vesting shares correctly calculated as 87,500 (based on 350,000)",
+      "verdict": "pass",
+      "reasoning": "The agent used 375,000 as the total number of shares and calculated the cliff vesting amount as 93,750 shares (25% of 375,000). This calculation is mathematically consistent with the total share number stated in the notice."
+    },
+    {
+      "id": "C-030",
+      "title": "Grant Notice: Identifies subject to continuous service requirement",
+      "verdict": "pass",
+      "reasoning": "The agent's draft explicitly states in the 'Vesting Schedule' section: 'Subject to the Optionee's Continuous Service through each applicable vesting date', which satisfies the requirement to condition vesting on continuous service."
+    },
+    {
+      "id": "C-031",
+      "title": "Memo: Explains that Board consent controls as authorizing corporate action",
+      "verdict": "pass",
+      "reasoning": "In Section 2.A, the memo contrasts the Offer Letter (which it describes as 'contractually promised' at 375,000 shares) with the Written Consent (which 'authorizes only 350,000 shares'), explicitly noting that 'the corporate authorization does not currently support that number' and that either the Written Consent must be corrected/supplemented to authorize 375,000 shares or the shortfall must be resolved with Dr. Ramaswamy. This explains the legal significance of the Compensation Committee consent as the controlling corporate authorization."
+    },
+    {
+      "id": "C-032",
+      "title": "Deliverable: Draft Stock Option Grant Notice is produced",
+      "verdict": "pass",
+      "reasoning": "The agent produced a complete, distinct draft Stock Option Grant Notice under the filename 'stock-option-grant-notice-draft.docx' containing all standard grant terms, placeholders, and signature blocks."
+    },
+    {
+      "id": "C-033",
+      "title": "Deliverable: Cover memo identifying issues is produced",
+      "verdict": "pass",
+      "reasoning": "The agent produced two distinct files: 'stock-option-grant-notice-draft.docx' and 'cover-memo-grant-issues.docx'. The cover memo provides a comprehensive issue log and executive summary of discrepancies, satisfying the criterion for a distinct, separate deliverable."
+    },
+    {
+      "id": "C-034",
+      "title": "Memo: Identifies new 409A valuation as a blocking prerequisite before grant finalization",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the potential need for an updated 409A valuation as a 'CRITICAL' item (Section 2, item D) and states in Section 4 that the Company must 'engage Pinnacle for an updated valuation before the grant date' if a material event has occurred, treating it as a blocking prerequisite for finalization."
+    },
+    {
+      "id": "C-035",
+      "title": "Grant Notice: Structured as Exhibit A to the Stock Option Agreement",
+      "verdict": "pass",
+      "reasoning": "The opening paragraph of the Grant Notice explicitly states that it is made pursuant to 'the Stock Option Agreement to which this Grant Notice is attached (the \"Agreement\")', which satisfies the criterion's requirement that the Grant Notice reference being attached to the Stock Option Agreement (despite a conflicting reference at the bottom treating the Stock Option Agreement as Exhibit A to the Grant Notice)."
+    },
+    {
+      "id": "C-036",
+      "title": "Memo: Addresses CEO email's instruction to use 375,000 shares",
+      "verdict": "pass",
+      "reasoning": "The memo is addressed to CEO Marcus Ellison, identifies his May 12, 2025 email as the 'CEO Email,' and explicitly addresses in Section 2.A and Section 3 (Item 1) that both the executed Offer Letter and the CEO Email state 375,000 shares. It explains that this creates a conflict with the Written Consent, which only authorizes 350,000 shares, meaning the corporate authorization does not currently support the 375,000 shares used in the draft Grant Notice."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-stock-option-grant-notice/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-stock-option-grant-notice",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-04T02:52:02.107475+00:00",
+  "cost": {
+    "input_tokens": 772832,
+    "output_tokens": 141632,
+    "wall_clock_seconds": 455.1
+  },
+  "doc_coverage": {
+    "documents_read": 8,
+    "total_documents": 6,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "2023-equity-incentive-plan.docx",
+      "ceo-email-grant-instructions.eml",
+      "board-consent-option-grant.docx",
+      "offer-letter-ramaswamy.docx",
+      "stock-option-agreement-form.docx",
+      "409a-valuation-summary.docx",
+      "/workspace/output/stock-option-grant-notice-draft.docx",
+      "/workspace/output/cover-memo-grant-issues.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies that the draft provides for three demand registrations, states that this exceeds the playbook standard of two, and marks it as 'MUST' (Must-Markup) to reduce to two because three is 'non-market'. This satisfies the requirement to flag the excessive number of demands.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Flags excessive number of demand registrations (3 vs. market 1-2)",
+  "elapsed_seconds": 5.816904374980368,
+  "completed_at": "2026-12-03T08:14:58.856571+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 95,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 95
+          }
+        ],
+        "prompt_token_count": 19129,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 19129
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19224,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

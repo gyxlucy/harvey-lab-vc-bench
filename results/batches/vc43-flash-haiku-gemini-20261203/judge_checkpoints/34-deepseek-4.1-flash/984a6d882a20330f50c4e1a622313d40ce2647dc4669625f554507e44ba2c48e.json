@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the signing date as July 1, 2025, in the RE line of the header, the 'Signing Date' row in the Transaction Overview table, and the 'Documents Reviewed' section.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correctly states signing date as July 1, 2025",
+  "elapsed_seconds": 2.486841292004101,
+  "completed_at": "2026-12-04T02:33:49.926082+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 81,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 81
+          }
+        ],
+        "prompt_token_count": 13205,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13205
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13286,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

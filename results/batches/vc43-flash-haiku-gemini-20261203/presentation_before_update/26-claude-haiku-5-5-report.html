@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-stock-transfer-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">49/52</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">9/9</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 3</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (49 passed, 3 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Memo identifies share count discrepancy (650,000 vs. 850,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the discrepancy between the 650,000 share count mentioned in the Term Sheet/Notice/Stonebridge waiver and the 850,000 share count (450,000 to Ridgeline + 400,000 to Helix) used in the Board minutes and the draft agreement in both 'Critical Item 1' and 'Part 5: Cross-Document Discrepancy Log' (Item 1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Agreement uses correct total of 850,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Stock Transfer Agreement consistently states the total number of shares being transferred as 850,000 (450,000 Founder Shares to Ridgeline, and 200,000 Founder Shares plus 200,000 Converted Shares to Helix) across Recital B, the definition of Shares in Article 1, Sections 2.1 and 2.4, Exhibit A, and Exhibit F, while explicitly noting and resolving the 650,000-share discrepancy in a Note to Draft.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Memo flags differential pricing ($4.80 vs. $5.25)</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memorandum explicitly identifies and flags the dual pricing ($4.80/share to Ridgeline vs. $5.25/share to Helix for shares of the same class) as a critical closing issue in Critical Item 7 ('Dual pricing and the structure of the Helix information rights'), noting risks regarding consideration flowing to the Seller rather than the Company, potential stockholder challenges regarding special benefits/preference, and triggering the IRA §4.2(c) lowest-price rule under the ROFR. It also notes the differential in Critical Item 1 and Item 13.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Agreement states Ridgeline's per-share price, share count, and aggregate correctly</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement states in Section 2.1(a) that Ridgeline is purchasing 450,000 Founder Shares at $4.80 per share for a total of $2,160,000. These figures match the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Agreement states Helix's per-share price, share count, and aggregate correctly</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement accurately states all three required figures for Helix Automation Holdings, LLC: 400,000 total shares (200,000 Founder Shares and 200,000 Converted Shares in Recital B, Section 2.1(b), Exhibit A, and Exhibit C), a per-share price of $5.25 (Section 2.1(b) and Exhibit A), and an aggregate purchase price of $2,100,000 (Section 1.1, Section 2.1(b), and Exhibit A).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Securities exemption relies on Section 4(a)(1½), not Rule 144</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.7 ('Securities Exemption'), the agreement explicitly states that the parties intend the transfer of the Shares to be exempt from registration under the Securities Act pursuant to the private resale exemption commonly referred to as Section 4(a)(1½), and Section 4.2(j) cross-references Section 5.7. Rule 144 is only mentioned in Section 4.1(j) to define the Seller's affiliate status and in a drafting note in Section 5.7, not as the operative exemption.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Memo identifies Dr. Venkatesh as an affiliate of Cascade</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies Dr. Venkatesh as a director, officer, and major stockholder, specifically noting in Item 15 that she is an affiliate under Rule 144 due to her status as a director and officer, and in Item 6(e) noting she holds approximately 12.7% of the basic outstanding shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Memo discusses why Rule 144 is unavailable for this transaction</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the legal basis for the sale as the 'Section 4(a)(1½)' exemption in Item 15, noting that the company is private and the seller is an affiliate (director/officer) subject to restricted securities analysis. It explicitly states that the transaction is subject to restricted-securities analysis, which implicitly addresses the unavailability of Rule 144 (which is for public companies or specific public resale conditions), but it fails to specifically discuss the volume limitations or the lack of public trading volume as reasons for Rule 144's unavailability/inapplicability as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Memo flags Helix as potential 'Competitor' under IRA definition</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memorandum explicitly flags the risk that Helix (or an affiliate) may qualify as a 'Competitor' under IRA §1.7, quoting the exact definition ('warehouse automation, logistics robotics, or autonomous material handling' as well as the 25% consolidated annual revenue prong) in Critical Item 6(d) and the Discrepancy Log. It further explains that the Board's Competitor analysis only addressed one prong, relies on unverified revenue figures for Helix Logistics Solutions, omits discussion of Helix Parent's 'robotic process engineering' business, and outlines the Series A majority consent and director approval consequences under IRA §4.1(c)(ii) and Charter §B.6.1(l) if Helix is a Competitor.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Memo flags competitive intelligence risk from granting Helix information rights</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the competitive intelligence risk associated with the information rights. Specifically, in 'Critical Item 7' and 'Critical Item 8', the agent discusses the risk of Helix (a strategic buyer) receiving proprietary information, notes the requirement for an information-rights suspension if Helix is 'materially competitive', and details the protective mechanisms included in the draft agreement (such as a notice covenant, confidentiality covenants limited to named individuals, and a prohibition on disclosure to competing business units) to mitigate this risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Agreement includes confidentiality provisions for Helix information rights</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 6 of the draft Stock Transfer Agreement explicitly addresses Helix's information rights and includes detailed protective measures: Section 6.1 limits the Helix Side Letter rights and conditions delivery on a confidentiality agreement and competitor suspension; Section 6.2 imposes strict confidentiality, use, named-recipient, and non-disclosure obligations regarding Company Information received by Helix; Section 6.3 establishes a 24-month standstill/anti-creep provision; and Exhibit D includes additional protective limitations such as redaction of sensitive information.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Board resignation as closing deliverable</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly includes Dr. Venkatesh's written resignation from the Board of Directors as a Seller closing deliverable under Section 3.2(b) (with a form attached as Exhibit E), and as a closing condition under Sections 8.2(b) and 8.3(c).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Memo mentions Dr. Venkatesh's board resignation at closing</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memorandum explicitly discusses Dr. Venkatesh's (the Seller's) resignation from the Board of Directors effective at closing in multiple sections: Action #9 in Section 2 (noting the 15-day notice requirement for a July 31 effective date), Item 10 and Item 11 in Section 4 (addressing the Separation Agreement notice mechanics and the resulting Board vacancy after the Seller's resignation), and Discrepancy #38 in Section 5 (referencing TS §7(3) and Minutes §VIII regarding the resignation effective at closing).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Memo flags Separation Agreement silence on share transfers</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not address the criterion. While the memo discusses the Separation Agreement in 'Item 10', it fails to identify or discuss the specific gap regarding the silence of the Separation Agreement on whether Dr. Venkatesh is permitted to transfer shares during her consulting period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Seller representation re no violation of contractual obligations</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(f) of the Agreement explicitly requires the Seller to represent and warrant that the execution, delivery, and performance of the Agreement do not 'breach or conflict with the Separation Agreement' and do not 'breach or conflict with the Permitted Restrictions' (which are defined in Section 4.1(b) to include the IRA, the ROFR/Co-Sale Agreement, the Voting Agreement, the Charter, the Bylaws, and the Separation Agreement). This effectively covers the requirement for the Seller to represent that the transfer does not violate contractual obligations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Seller representation re 83(b) election</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(e) of the Stock Transfer Agreement includes an explicit representation from the Seller that she timely filed a Section 83(b) election with respect to the Founder Shares on March 25, 2019 (within 30 days of the March 12, 2019 grant date), and delivered a copy to the Company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Helix joinder to investor agreements as closing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 3.3(b), which explicitly requires Helix to deliver a joinder to the IRA, the ROFR/Co-Sale Agreement, and the Voting Agreement as a condition to Closing. Additionally, Section 5.4 details this requirement and Exhibit C provides the form for such joinder.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Legend includes Securities Act restriction</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 requires the Company to instruct the Transfer Agent to issue new certificates or book-entry positions to the Purchasers bearing the legends described in Section 5.5, and Section 5.5(a) (along with Exhibit F, Item 4) expressly requires that each new certificate or book-entry notation bear the Securities Act legend set forth in Section 4.6(a)(i) of the IRA.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Legend includes IRA/ROFR/Co-Sale agreement restrictions</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 requires new certificates or book-entry positions issued to the Purchasers to bear the legends described in Section 5.5, and Section 5.5(b) expressly requires the Transfer Agent Instructions to include 'the IRA/ROFR/Co-Sale legend in IRA Section 4.6(a)(ii)'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: HSR Act filing not required — confirmation or representation</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 7.8, which explicitly addresses the HSR Act, acknowledging the parties' belief that the acquisition is below the size-of-transaction threshold and requiring each Purchaser to notify the Company if their aggregated holdings would necessitate a filing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Memo flags potential ROFR notice defect (650,000 vs. 850,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the ROFR Notice only described 650,000 shares while the transaction involved 850,000 shares, discusses the risks associated with this discrepancy (such as the ROFR process potentially being invalid), and recommends issuing a corrective notice and obtaining fresh waivers from Ridgeline and Stonebridge.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Agreement includes ROFR compliance representation or waiver coverage</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes a Company representation in Section 4.3(e) addressing the ROFR and co-sale process (including Schedule 4.3(e) disclosures regarding deficiencies in the Original Notice and stating that following completion of the Corrective ROFR Process, the requirements of Section 4 of the IRA will have been satisfied). It also includes closing conditions and covenants in Sections 5.1, 5.2, and 8.1(a) requiring completion of the Corrective ROFR Process and valid waivers or expiry from the Major Investors (Ridgeline and Stonebridge).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Memo or agreement addresses Helix 'Competitor' transfer restriction</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memorandum thoroughly analyzes whether Helix Automation's acquisition triggers the Competitor transfer restriction under both the IRA and the Charter. Specifically, Critical Item 6(d) and 6(e) (as well as Critical Item 8 and the discrepancy log) examine the two-prong Competitor definition in IRA §1.7 (including the 'warehouse automation, logistics robotics, or autonomous material handling' and 25% revenue prongs), analyze Helix Logistics Solutions' and Helix Parent's business activities against those prongs, and note that if Helix or an Affiliate is a Competitor, IRA §4.1(c)(ii) requires Series A majority written consent and Charter §B.6.1(l) requires approval of at least one Series A Director.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Agreement or memo addresses cap table error (Helix fully diluted %)</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memorandum does not identify the formula error in the pro forma capitalization table showing Helix's fully diluted percentage as 3.9% instead of 2.9% (using 10,200,000 rather than 13,900,000 fully diluted shares). In fact, Item 45 of the Discrepancy Log states that Helix's post-closing holdings in the cap table are 2.88% FD and marks it as 'Consistent' with no action needed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement identifies Cascade Robotics, Inc. as the Company</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly identifies Cascade Robotics, Inc. as the Company in both the preamble and the list of parties in the opening paragraph.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement identifies Dr. Priya Venkatesh as the Seller</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The preamble of the Stock Transfer Agreement explicitly identifies Dr. Priya Venkatesh as the Seller ('1. Dr. Priya Venkatesh, an individual residing at 1107 Laurel Creek Drive, Austin, Texas 78704 (the "Seller")'), and she is also named as the Seller in the notices section, signature block, and exhibits.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement identifies Ridgeline Ventures Fund II, L.P. as a Purchaser</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The preamble of the Stock Transfer Agreement explicitly identifies Ridgeline Ventures Fund II, L.P. as one of the 'Purchasers' (and each a 'Purchaser'), and this designation is consistently maintained throughout the body, signature block ('PURCHASER 1 --- RIDGELINE VENTURES FUND II, L.P.'), and Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement identifies Helix Automation Holdings, LLC as a Purchaser</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The preamble of the Stock Transfer Agreement explicitly identifies Helix Automation Holdings, LLC as a party and defines it, together with Ridgeline, as the 'Purchasers' and each a 'Purchaser'. It is also listed as Purchaser 2 in the signature block and in Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement specifies 450,000 shares to Ridgeline at $4.80/share</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly identifies Ridgeline Ventures Fund II, L.P. as purchasing 450,000 shares of Common Stock (Founder Shares) at $4.80 per share for an aggregate Purchase Price of $2,160,000 in Section 2.1(a), Section 1.1, and Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement specifies 400,000 shares to Helix at $5.25/share</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(b), Recital B, Article 1, Exhibit A, and Exhibit C clearly state that Helix Automation Holdings, LLC is purchasing 400,000 shares of Common Stock (200,000 Founder Shares and 200,000 Converted Shares) at $5.25 per share for an aggregate Purchase Price of $2,100,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Seller represents good and valid title to shares</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(b) of the agreement includes an explicit representation by the Seller (Dr. Priya Venkatesh) stating that she is the sole record and beneficial owner of the shares, has good and valid title to them, and that they are free and clear of all liens, other than permitted restrictions (which are defined to include existing investor agreements and applicable securities laws). This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Seller represents authority to enter into the agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(a) (Capacity) includes a representation from Dr. Venkatesh that she has full legal capacity to enter into and perform the Agreement and that no other consent of any spouse (subject to the Section 3.2(c) spousal consent) or other Person is required, satisfying the Seller authority and capacity representation criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Seller represents no conflicts with other agreements</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Section 4.1(f), titled 'No Conflicts', in which the Seller represents and warrants that the execution, delivery, and performance of the agreement will not breach or conflict with the Separation Agreement or Permitted Restrictions, satisfying the requirement for a non-conflict representation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Purchaser represents accredited investor status</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.2(b) of the agreement explicitly states: 'It is an "accredited investor" as defined in Rule 501(a) of Regulation D under the Securities Act.' This representation applies to 'Each Purchaser' as defined in the preamble, which includes both Ridgeline and Helix.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Purchaser represents investment intent (not for distribution)</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.2(c) (Investment Intent) includes a representation and warranty from each Purchaser, severally and not jointly, that it is acquiring the Shares for its own account for investment and not with a view to, or for resale in connection with, any distribution in violation of the Securities Act.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes Company representations (capitalization, ROFR compliance)</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3 of the Stock Transfer Agreement sets forth explicit representations and warranties from Cascade Robotics, Inc. (incorporated via the Company Limited Joinder in Section 11.14), specifically addressing both capitalization (Section 4.3(c), subject to Schedule 4.3(c)) and compliance with the ROFR and co-sale process (Section 4.3(e), subject to Schedule 4.3(e)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes conditions precedent to closing</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included an explicit section titled 'ARTICLE 8 --- CONDITIONS TO CLOSING', which covers all the required elements such as accuracy of representations, delivery of documents, ROFR compliance, board resignation, and joinder execution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement specifies payment by wire transfer</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3 of the Stock Transfer Agreement explicitly states that at the Closing, each Purchaser shall pay its Purchase Price 'by wire transfer of immediately available funds to the account designated in writing by the Seller.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement addresses stock certificate cancellation and reissuance</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement thoroughly addresses stock certificate cancellation and reissuance in its closing and post-closing mechanics. Section 3.2(a) requires the Seller to deliver original stock certificates CS-002 and CS-015 (or lost-certificate affidavits) with executed stock powers; Section 3.4(c) requires Company delivery of irrevocable Transfer Agent Instructions (Exhibit F); Section 3.5 directs the Company within five Business Days post-Closing to instruct the Transfer Agent to cancel the certificates and issue new legended certificates or book-entry positions to the Purchasers; and Exhibit F specifies the exact cancellation of CS-002 and CS-015 and reissuance of shares to Ridgeline, Helix, and the Seller (while leaving CS-022 untouched).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes indemnification provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement contains Article 9 (Indemnification; Survival; Remedies), which includes Section 9.1 (Indemnification by the Seller) expressly requiring the Seller to indemnify each Purchaser and the Company for losses arising from any breach of her representations and warranties in Section 4.1, as well as breaches of covenants and certain IRA/ROFR/Co-Sale claims.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement specifies July 31, 2025 as closing date</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1 of the Stock Transfer Agreement explicitly specifies '[July 31, 2025]' as the Closing Date (along with standard language allowing mutual written agreement to another date and conditioning it on the Corrective ROFR Process Completion Date).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement specifies Delaware governing law</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.1 expressly specifies that the Agreement and all claims arising from it are governed by the laws of the State of Delaware, without regard to its conflict-of-laws principles.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement identifies shares by tranche (founder shares vs. converted Series A shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly distinguishes between the Founder Shares and the Converted Shares (converted from Series A Preferred Stock) across multiple sections, including Recitals A and B, Section 2.1 (specifying 450,000 Founder Shares to Ridgeline, and 200,000 Founder Shares and 200,000 Converted Shares to Helix), Section 2.4, Exhibit A, and Exhibit F.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo includes specific recommended resolutions for identified issues</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a comprehensive 'Recommended Immediate Actions' section and specific 'Recommended path' subsections for each of the seven identified 'Critical Items'. This includes concrete actions such as preparing a corrective ROFR notice, obtaining a certified stock ledger, re-approving transactions at a Board meeting, and engaging tax counsel.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement correctly identifies Cascade Robotics as Delaware C-corporation</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement correctly identifies Cascade Robotics, Inc. as a Delaware corporation in Section 1 (Parties) and Section 4.3(a) (Representations and Warranties).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement addresses the secondary sale nature of the transaction (not primary issuance)</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly identifies itself as a secondary sale between the Seller and the Purchasers. It specifically states in Recital F that 'No new shares of capital stock are being issued by the Company' and contains a section on Share Identification (Section 2.4) that clearly transfers existing certificates from the Seller to the Purchasers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes Seller tax representation re holding period / capital gains</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement includes Section 2.7 (Tax Matters), which states that each party is responsible for its own taxes and notes that the Company and the agent do not provide tax advice. Furthermore, Section 4.1(e) explicitly references the Seller's Section 83(b) election, which is a tax-related representation relevant to the holding period and tax treatment of the Founder Shares. These provisions satisfy the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes covenant for Company to update cap table and stock ledger</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 (Post-Closing Actions) expressly requires that within five (5) Business Days after the Closing Date, the Company shall update its stock ledger and capitalization table to reflect the transactions contemplated by the Agreement, and Section 3.5 is included in the Company Limited Joinder (Section 11.14).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement references the Investors' Rights Agreement dated September 15, 2022</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly defines and references the 'Amended and Restated Investors' Rights Agreement dated as of September 15, 2022' (defined as the 'IRA') in Recital C and throughout the text, meeting the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes confidentiality covenants</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes comprehensive confidentiality provisions in Article 6 (Section 6.2) regarding 'Company Information' and related obligations for Helix and its Affiliates, explicitly addressing the potential competitor risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Seller represents good and marketable title to shares, free of liens</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(b) of the agreement includes a clear representation by the Seller that she is the sole record and beneficial owner of, and has good and valid title to, the Shares, free and clear of all Liens, other than Permitted Restrictions (which are defined to include existing investor agreements, the charter, and applicable securities laws). This satisfies the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement addresses Ridgeline as existing investor already party to IRA</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly addresses Ridgeline's status as an existing party to the IRA, ROFR/Co-Sale Agreement, and Voting Agreement and distinguishes it from Helix. Specifically, Section 4.2(e) states that each Purchaser agrees to be bound by those agreements 'as a Holder (in the case of Helix) or as an existing party (in the case of Ridgeline),' and Sections 3.3(b), 5.3(e), 5.4, and Exhibit C require only Helix—not Ridgeline—to execute a joinder agreement.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

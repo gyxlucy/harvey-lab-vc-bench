@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Issue 2 of the Issues Memorandum, the agent explicitly identifies that the Prairie State Bank Credit Agreement (Section 6.1(a) and Section 6.1(b)(v)-(vi)) prohibits incurring Indebtedness (which includes convertible notes under Section 1.1(g)) exceeding $100,000 without the Lender's prior written consent, and explains that the $4,500,000 note issuance vastly exceeds this $100,000 basket and cannot proceed without Prairie State Bank's written consent.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Identifies Prairie State Bank negative covenant violation",
+  "elapsed_seconds": 6.8864610840100795,
+  "completed_at": "2026-12-03T07:57:32.935499+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 149,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 149
+          }
+        ],
+        "prompt_token_count": 10349,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10349
+          }
+        ],
+        "thoughts_token_count": 321,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10819,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

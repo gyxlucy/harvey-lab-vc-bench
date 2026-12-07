@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the output separately lists the August 15, 2026 Founder lock-up expiration date and the individual ROFR (30 days Company, 15 days Investor) and Co-Sale (15 days) periods in Section 4.3, it never connects them to identify the sequential timing issue or note that the ROFR/Co-Sale process creates a practical delay preventing a Founder sale from completing until late September or October 2026 at the earliest.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Temporal gap between lock-up expiry and ROFR/Co-Sale process completion",
+  "elapsed_seconds": 3.840452208009083,
+  "completed_at": "2026-12-03T08:54:04.067678+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 125,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 125
+          }
+        ],
+        "prompt_token_count": 15737,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15737
+          }
+        ],
+        "thoughts_token_count": 471,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16333,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

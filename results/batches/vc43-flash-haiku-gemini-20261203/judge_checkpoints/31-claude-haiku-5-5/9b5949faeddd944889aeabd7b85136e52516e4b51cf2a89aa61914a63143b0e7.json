@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent provided a detailed table in Section 3.1 and Section 7.2 that explicitly lists the conversion share counts for each of the four notes at a $2.50 Series A share price. The agent correctly identified that at a $2.50 price, the valuation cap is the governing price for all notes (as it is lower than the discounted prices of $2.00 or $2.125), and it calculated the share counts accordingly.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Conversion share estimates at hypothetical $2.50 Series A price",
+  "elapsed_seconds": 3.813269499980379,
+  "completed_at": "2026-12-03T08:48:36.012598+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 134,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 134
+          }
+        ],
+        "prompt_token_count": 21102,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21102
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21236,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

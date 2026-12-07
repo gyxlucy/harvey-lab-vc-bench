@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output satisfies the criterion. Section 4.2 lists the Series C protective provisions under SHA §3.2 requiring 60% Series C approval and specifies the Series C 3.0x DLE test threshold of $209,999,973.75 (§3.2(a)), Section 3 verifies that $209,999,973.75 equals 3 × $69,999,991.25 (the aggregate Series C issue price), and Section 4.4 explicitly notes that below 3.0x, 60% Series C consent is required (§5.1(c) / TS §3.4(a)).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Series C Protective Provision — DLE below 3.0x threshold",
+  "elapsed_seconds": 5.258798457973171,
+  "completed_at": "2026-12-03T08:53:57.065235+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 190,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 190
+          }
+        ],
+        "prompt_token_count": 15666,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15666
+          }
+        ],
+        "thoughts_token_count": 819,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16675,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

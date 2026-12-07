@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">31/37</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">7/5</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 6</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (31 passed, 6 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies demand registration threshold deviation (40% vs. 30%)</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum repeatedly identifies the demand registration threshold deviation between the draft IRA and the term sheet, specifically noting in the Executive Summary, Issue S-9, and Comparison Table VIII.A that Draft §2.1(a) sets the initiation threshold at 40% of Registrable Securities whereas Term Sheet §3.1 specifies 30%.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes 40% threshold was carried over from Series A IRA</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly compares the Series A IRA to the Series B draft regarding the demand registration threshold. In Section V (S-9) and Section VIII (Table B), it correctly identifies that the Series A IRA utilized a 40% threshold for initiating a demand registration, which the draft carried over, while noting that the Series B Term Sheet had negotiated for a 30% threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies overbroad information rights in Section 3.1(f)</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's memorandum explicitly identifies Section 3.1(f) in item S-1. It correctly describes the provision as requiring 'detailed reports on all litigation, regulatory and IP matters, including copies of all material correspondence with the USPTO, FDA and other authorities.' The memorandum correctly identifies this as overbroad, outside the scope of the Term Sheet and Series A agreement, and a potential waiver of attorney-client privilege.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags attorney-client privilege risk from Section 3.1(f)</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that Section 3.1(f) requires sharing 'all material correspondence' with the USPTO, FDA, and other authorities, and explicitly states that this provision 'reaches privileged analysis,' creating a risk to privilege. Furthermore, in the S-1 section, the agent notes that the requirement to report on litigation and IP matters 'reaches privileged analysis,' and suggests that the provision be deleted to mitigate this risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies founder lock-up of 270 days vs. 180-day term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies in the Executive Summary, Issue Summary (C-5), Part IV (C-5), and Comparison Tables that Draft Section 6.2 imposes a 270-day IPO lock-up on the Founders, whereas Term Sheet Section 5.2 specifies a uniform 180-day lock-up with no differential lock-up period applicable to the Founders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Flags unusually broad scope of founder lock-up (post-IPO option exercises)</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not explicitly flag that the lock-up provision in Section 6.2 is unusually broad specifically because it encompasses post-IPO stock option exercises. While the agent identifies the lock-up length (270 days) and that it conflicts with the Term Sheet's 'uniform' requirement, it fails to mention or flag the scope issue related to post-IPO option exercises.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies 24-month non-compete covenant on founders in Section 7.4</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section I (Executive Summary, item 2), Section III (C-4), and Section IV (C-4), the memorandum explicitly identifies that Draft §7.4 imposes a 24-month post-employment non-competition covenant on both founders covering any field related to synthetic biology, industrial biotechnology, or engineered biological systems.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes non-compete was absent from Series A IRA and term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly notes that the non-compete provision is 'contrary to an agreed term' in the TS (Section IV, C-4) and notes that the 'Series A IRA signature page says Key Holders are not subject to one' (Section I, Summary 2). Thus, it correctly identifies it as a new, unagreed, and conflicting provision relative to both the prior agreement and the term sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Raises Massachusetts non-compete enforceability concerns</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section C-4, the memorandum explicitly analyzes Massachusetts enforceability concerns under the Massachusetts Noncompetition Agreement Act (M.G.L. c. 149, § 24L), noting the presumptive 12-month duration limit, geographic scope limits, garden leave or mutually agreed consideration requirements, notice/counsel-advice formalities, and restrictions on non-Massachusetts choice of law and forum.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing QSBS covenant</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the absence of a QSBS covenant in Part III (S-17) and provides a detailed analysis and recommended language for the covenant in Part V (S-17).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes QSBS covenant is market-standard NVCA practice</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to state that a QSBS covenant is 'market-standard NVCA practice'. While it notes the issue as a client request and discusses it as a 'fair ask' and one from which investors benefit, it never characterizes the inclusion of such a covenant as market-standard practice in NVCA model documents or early-stage financings.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies overbroad ROFO exclusion for strategic partnerships</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum flags the overbroad strategic-issuance ROFO carve-out in Section 4.3(f) and (g) under Significant Issue S-6, Table C, and Table E. It specifically notes that Draft Section 4.3 is broader than the Term Sheet and COI carve-outs, pointing out that Section 4.3(g) drops the requirement that strategic issuances be primarily for non-financing purposes and omits the 1% fully diluted cap found in the COI, and recommends restoring the non-financing limit and aligning the cap.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes ROFO carve-out disproportionately benefits CMV via board control</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to specifically discuss the concern that the board-approved strategic ROFO exception (Draft §4.3) or the Board-composition (Draft §6.7/Voting Agreement) could be used by the Company to disproportionately benefit CMV. While the memorandum identifies the board composition conflict and the ROFO exemptions as issues, it does not explicitly analyze the specific risk that CMV, by exercising its board control, could manipulate these ROFO exceptions to dilute Northstar and Verdant while exempting issuances that benefit CMV's interests.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies drag-along missing common stock consent requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies this deviation under Critical Issue C-3 (as well as in the Executive Summary, Issue Summary table, and Comparison tables). It explicitly notes that Draft Section 5.1 allows the drag-along to be triggered by a majority of the Preferred Stock alone without a Common Stock vote, omitting the executed Term Sheet Section 5.1 requirement for concurrent approval by a majority of the Preferred Stock and a majority of the Common Stock, and provides draft language restoring both prongs.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes drag-along deviation gives CMV/Preferred unilateral sale power</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the drag-along issue (C-3) and correctly explains that the draft's omission of the Common prong means the Preferred holders (specifically naming CMV and Series A/Preferred combinations) can force a sale without founder/Common stockholder consent, despite the Term Sheet's requirement for both classes to approve.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Major Investor threshold of 1,000,000 shares vs. term sheet 500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue S-3 (Parts III and V) and Comparison Tables VIII.A and VIII.B, the memorandum explicitly identifies that Draft Section 1.12 sets the Major Investor threshold at 1,000,000 shares of Preferred Stock, whereas Term Sheet Sections 3.2 and 3.3 (as well as the Series A IRA) set the threshold at 500,000 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies internal inconsistency in Major Investor threshold within draft</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly flags the internal inconsistency in Part III (S-3), Part V (S-3), and Part VIII.E (Internal Consistency table item 1), explaining that Draft Section 1.12 sets the Major Investor threshold at 1,000,000 shares while Section 3.5 grants financial information rights to holders of 500,000 shares, causing the two provisions to contradict each other.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies non-standard audit rights in Section 3.3</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue C-10 and Table VIII.D, the memorandum explicitly flags Section 3.3 as off-market and non-standard, noting that it grants Major Investors audit rights at the Company's expense upon five business days' written notice with no frequency limit and broad access to systems and personnel. It contrasts this with the Term Sheet, Series A IRA, and market practice, which limit inspection rights to the investor's sole expense, once per calendar year, and subject to reasonable scope limitations such as trade-secret, privilege, and non-interference protections.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes audit rights burden on early-stage company with $1.8M/month burn</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV (Issue C-10, 'Risk and impact'), the memorandum explicitly notes the financial and operational burden of unlimited investor-initiated audits at the Company's expense, stating that a 47-person company with a $1.8M monthly burn would bear the cost of outside audits on demand as well as the management time and systems access they require.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies S-3 registration rights not conditioned on eligibility</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section S-7 and the summary tables, the memorandum focuses only on the $1M vs. $3M threshold, the omitted commercially reasonable efforts covenant to qualify on Form S-3, and the omitted deferral right. While Table E (Row 18) briefly contrasts Section 2.4's 'after the closing of the IPO' language with the Term Sheet's 'when eligible' language, the memorandum never flags or analyzes the issue that Section 2.4 fails to condition S-3 registration requests on the Company actually being eligible to use Form S-3 (under SEC rules requiring 12 months of Exchange Act reporting history, timely filing compliance, and public float thresholds), nor does it recommend adding an eligibility condition as a fix.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes S-3 language could create contractual impossibility</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memorandum briefly notes in S-7 that S-3 eligibility requires 12 months of reporting and lists '"after the closing of the IPO" vs. "when eligible"' in Table VIII.E (item 18), it never explains that the draft language could require the Company to file on Form S-3 before it is legally eligible under SEC rules, nor does it identify the resulting risk of contractual impossibility or an unfulfillable obligation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies termination provision omits Deemed Liquidation Event trigger</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section III (S-5) and Section VII (c) that the draft's termination provision (Section 8.1) omits the Deemed Liquidation Event (DLE) termination trigger, which was present in both the Term Sheet and the Series A IRA. It also provides a clear recommendation to restore this trigger in Section V (S-5).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies termination consent threshold increased to two-thirds</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue S-5 (Parts III and V), as well as in Parts VII and VIII, the memorandum explicitly identifies that Draft Section 8.1(b) increases the consent threshold for termination to two-thirds (2/3) of the Registrable Securities, whereas both the Term Sheet (§5.4(c)) and the Series A IRA (§7.11(c)) require only a majority.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies board observer rights lack confidentiality obligation</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the board observer provision (Section 6.5) lacks confidentiality, privilege, conflict, and exclusion terms under 'ID C-9' in the summary table and provides a detailed analysis and recommendation under the section 'C-9. Board observer without guardrails'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies board observer rights lack exclusion provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under Critical Issue C-9 (and in the Executive Summary, Issue Summary table, and Part VII), the memorandum explicitly identifies that Draft Section 6.5 grants board observer rights without any exclusion right for privileged or conflicted matters, noting that privileged discussions could be waived and conflicts could arise, and proposes specific exclusion language covering attorney-client privilege and conflicts of interest.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes competitive risk from CMV observer given life sciences focus</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV (C-9, 'Board observer without guardrails'), the memorandum explicitly identifies this risk under 'Risk and impact,' noting that 'CMV is a life-sciences fund with a broad portfolio' and that without guardrails, an observer receiving pipeline, technology, and financial information 'could share it with companies competing in engineered microorganisms or industrial biotechnology.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Issues include specific section references from the draft IRA</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Nearly all of the 41 issues (35+ of 41, well above half) in the Prioritized Issue Summary and throughout Parts IV, V, and VI cite specific section and subsection references from the draft IRA (e.g., §§4.1-4.3, §5.1, §7.4, §3.1(c)-(f), §6.5, §3.3, §8.1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Issues include recommended actions or proposed revisions</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum consistently provides recommended courses of action and proposed revisions for every identified issue across all priority levels. Part III includes a 'Recommended action' column for all Critical, Significant, and Minor issues; Part IV provides detailed 'Recommendation' sections (including specific proposed contract language for C-1, C-3, C-4, C-5, C-9, and C-10); Part V provides 'Fix' or 'Recommendation' items for each Significant issue (including proposed text for S-17); Part VI includes a 'Recommendation' column for all Minor issues; and Part X outlines sequenced next steps.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Issues are prioritized by severity level</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly defines a three-tier severity scale (Critical, Significant, and Minor) in Section II, categorizes all 41 identified issues under those tiers in the Prioritized Issue Summary table in Section III, and organizes the detailed analysis into dedicated sections for Critical Issues (Section IV), Significant Issues (Section V), and Minor Issues (Section VI).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drag-along and/or non-compete rated as highest severity</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum uses a three-tier severity scale (Critical, Significant, Minor), with Critical as the highest tier. Both the drag-along omission of Common stock approval (C-3, Draft §5.1) and the founder non-compete/non-solicit provision (C-4, Draft §7.4) are rated Critical in the Executive Summary, Prioritized Issue Summary, and Part IV.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly identifies the Company as Luminos Biosciences, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum correctly identifies the client as Luminos Biosciences, Inc. in the header section.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly identifies CMV as the lead Series B investor / drafter</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum identifies CMV as the lead Series B investor (referencing the CMV lead allocation of $18.0M, CMV's lead position, and CMV as the largest Series B holder) and identifies Ashworth Doyle LLP / Richard Engstrom as CMV's counsel and the drafter/circulator of the draft Investors' Rights Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommends revising demand registration threshold to 30%</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In section III (Prioritized Issue Summary), item S-9 explicitly lists the recommended action as: 'Decision with Northstar; conform threshold to TS or preserve Series A right'. In section V (Significant Issues), under S-9, the memo states: 'Option: (a) conform to TS 30% and accept the expanded base'. Therefore, the agent recommends revising the threshold to 30% to conform to the term sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommends removing or substantially narrowing the non-compete</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section I, Section III (C-4), Section IV (C-4), and Section VII(a), the memorandum explicitly recommends deleting Section 7.4 (the founder non-compete and non-solicit provision) in its entirety, adding an express no-covenant disclaimer, and refusing to offer any non-compete due to Term Sheet Section 5.3 and Massachusetts enforceability issues.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommends adding common stock consent to drag-along</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the drag-along provision in the draft incorrectly permits triggering by the Preferred shareholders alone, which contradicts the term sheet. In Section C-3, the agent recommends restoring the term sheet requirement by specifically adding a Common Stock prong to the 'Requisite Approval' for the drag-along: 'the holders of at least a majority of the outstanding shares of Common Stock (together, the "Requisite Approval") approve a Sale of the Company'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Recommends revising Major Investor threshold to 500,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Issue S-3 identifies that Draft §1.12 sets the Major Investor threshold at 1,000,000 shares compared to 500,000 shares in the Term Sheet and Series A IRA, the memorandum does not specifically recommend revising the definition to 500,000 shares. Instead, it presents an open choice ('Either conform to 500,000 as in the TS, or deliberately negotiate 1,000,000 with CMV and Pinnacle') and instructs in Part X to 'Decide the business positions on S-3 (Major Investor threshold)' before sending the markup.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommends resolving internal inconsistency between Section 1.12 and Section 3.5</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the inconsistency between Section 1.12 and Section 3.5 in issue S-3 ('Major Investor threshold and inconsistency with §3.5') and recommends resolving it by either conforming to the 500,000 share threshold from the TS or negotiating the 1,000,000 threshold and deleting the conflicting language in Section 3.5.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

@@ -1,0 +1,387 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "46/59 criteria passed.  Missed 13 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 59,
+  "n_passed": 46,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Identifies option pool size conflict between documents",
+      "verdict": "pass",
+      "reasoning": "In Section II (Summary Table, row 3) and Section III.C ('Option Pool Size and Methodology'), the memo explicitly identifies the conflict between the Term Sheet (2,000,000 shares, 15% of post-money capitalization) and the Board Minutes (1,500,000 shares, 15% of pre-money capitalization)."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: Recommends using 2,000,000 share pool figure from term sheet",
+      "verdict": "pass",
+      "reasoning": "In Sections I, II, III.C, and VIII, the memorandum explicitly recommends using the 2,000,000 share option pool figure from the Term Sheet (and Cap Table/Emails) rather than the 1,500,000 figure from the Board Minutes, reasoning that the executed Term Sheet controls over the Minutes and that the Minutes are wrong on both the share number and the pre-money vs. post-money base."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_001: Certificate uses 2,000,000 share option pool",
+      "verdict": "fail",
+      "reasoning": "The agent's output defines the total number of shares as 23,500,000 (20,000,000 Common and 3,500,000 Series A Preferred) and explicitly references the '2025 Equity Incentive Plan' in Section 2.4(b)(i), but it fails to reserve or explicitly specify the 2,000,000 share option pool requirement mandated by the criterion."
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_002: Verifies 20,000,000 authorized Common is sufficient",
+      "verdict": "fail",
+      "reasoning": "While Section VII notes that authorized Common Stock is 20,000,000 shares (alongside 10,000,000 Common outstanding and 3,333,333 Series A shares) and Sections III.C and V.C-D reference the 2,000,000-share option pool, the memorandum never performs the calculation (10,000,000 + 2,000,000 + 3,333,333 = 15,333,333) or provides any verification or analysis confirming that 20,000,000 authorized Common Stock shares is sufficient."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_002: Notes limited headroom for future issuances",
+      "verdict": "fail",
+      "reasoning": "The drafting memorandum notes that 20,000,000 shares of Common Stock are authorized in Section VII as a consistent item across the source documents, but it contains no mention or analysis of remaining headroom (approximately 4,666,667 shares), its adequacy for future financing rounds such as Series B, or any suggestion to consider increasing authorized Common Stock."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_003: Identifies side letter full ratchet anti-dilution conflict",
+      "verdict": "fail",
+      "reasoning": "The agent's output fails to identify or address a side letter request for full ratchet anti-dilution. Section V.L mentions 'separate thoughts' on anti-dilution, but does not identify this as a full ratchet/broad-based weighted average conflict, nor does it explicitly mention the existence of an Aldersgate side letter containing such a request."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: Flags Delaware uniform-rights-within-series problem",
+      "verdict": "fail",
+      "reasoning": "The agent failed to identify the Delaware law requirement that all shares within the same series of preferred stock must have uniform rights. While the memo discusses various open issues, it does not address the legal constraint that implementing differential rights (such as specific anti-dilution protections or registration rights) for only one investor (Aldersgate) within the 'Series A' would necessitate creating a separate sub-series."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_003: Recommends resolution for full ratchet conflict",
+      "verdict": "fail",
+      "reasoning": "The drafting memorandum does not identify or address a full ratchet anti-dilution conflict in the side letter\u2014stating in Section V.K that the side letter's content is unknown and only noting in Section V.L to confirm no change to the broad-based weighted average formulation\u2014and fails to recommend any of the specified resolutions (rejecting the side letter provision, creating a Series A-1 sub-series, or handling the differential via a contractual side arrangement)."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_003: Certificate uses broad-based weighted average anti-dilution",
+      "verdict": "pass",
+      "reasoning": "Section 2.4(a) of the Amended and Restated Certificate of Incorporation implements a broad-based weighted average anti-dilution formula (CP2 = CP1 * (A + B) / (A + C), where A includes all shares on a fully diluted, as-converted basis including shares reserved under equity incentive plans) for all Series A Preferred Stock, with no full ratchet provisions."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: Identifies liquidation preference conflict",
+      "verdict": "pass",
+      "reasoning": "The drafting memorandum explicitly identifies the liquidation preference conflict in both Section II (row 1 of the summary table) and Section III.A, noting that Term Sheet \u00a72.2 provides for a 1x non-participating preference (greater of 1x OIP plus declared but unpaid dividends or the as-converted amount) whereas Board Minutes \u00a74.2 describe a 1x participating preference capped at 3x the Original Issue Price ($10.80 per share)."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_004: Recommends non-participating structure per term sheet",
+      "verdict": "pass",
+      "reasoning": "In Sections I, II, and III.A, the memorandum explicitly treats the executed Term Sheet as controlling over the board minutes and implements the 1x non-participating liquidation preference rather than the 1x participating preference capped at 3x from the minutes, recommending that the minutes be corrected accordingly."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_004: Certificate drafts non-participating liquidation preference",
+      "verdict": "pass",
+      "reasoning": "Section 2.2(a) of the Certificate expressly establishes a 1x non-participating liquidation preference. Each holder of Series A Preferred Stock receives the greater of (i) 1x the Original Issue Price of $3.60 per share plus any declared but unpaid dividends, or (ii) the As-Converted Amount, and explicitly states that the Series A Preferred Stock is non-participating with remaining assets distributed ratably solely among Common Stock holders."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_005: Identifies phantom redemption provision in board minutes",
+      "verdict": "pass",
+      "reasoning": "In Section II (row 2) and Section III.B of the drafting memorandum, the agent explicitly identifies that the board minutes (\u00a74.7) contain an optional redemption provision (election by a majority of Series A holders after the fifth anniversary at 1x Original Issue Price plus accrued but unpaid dividends) that is absent from the Term Sheet and was rejected and withdrawn during the January 10-14 email negotiations."
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_005: Recommends excluding redemption from Certificate",
+      "verdict": "pass",
+      "reasoning": "The drafting memorandum explicitly recommends excluding redemption rights from the Charter (Section III.B and Table item 2), noting that the Term Sheet contains no redemption provision and that the investor's optional redemption request was rejected by company counsel and subsequently withdrawn in the January 14 email."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_005: Certificate does not include redemption rights",
+      "verdict": "pass",
+      "reasoning": "Section 2.7 explicitly states that the Series A Preferred Stock shall not be redeemable at the option of the holders thereof, and the Certificate contains no optional or mandatory redemption provisions for the Series A Preferred Stock."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_006a: Certificate states dividends are non-cumulative",
+      "verdict": "pass",
+      "reasoning": "Section 2.1(a) and Section 2.1(b) of Article II explicitly state that dividends on the Series A Preferred Stock are non-cumulative and do not accrue unless declared by the Board."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_006b: Certificate states dividends payable only when declared by Board",
+      "verdict": "pass",
+      "reasoning": "Section 2.1(a) of the document explicitly states: 'The holders of Series A Preferred Stock shall be entitled to receive, when, as, and if declared by the Board, out of funds legally available therefor, non-cumulative dividends...'. This aligns with the requirement that dividends are payable only when and if declared by the Board."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_006c: Certificate states dividends do not accrue if not declared",
+      "verdict": "pass",
+      "reasoning": "Section 2.1(b) of the provided Certificate explicitly states: 'Dividends on the Series A Preferred Stock shall be non-cumulative. No right to any dividend on the Series A Preferred Stock shall accrue or be deemed to accrue unless and until such dividend is declared by the Board.' This satisfies the requirement that dividends do not accrue if not declared."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_006: Memo discusses non-cumulative dividend drafting risk",
+      "verdict": "fail",
+      "reasoning": "The agent's output fails to address the drafting risk associated with non-cumulative dividends. The memorandum lists the dividend terms as consistent across documents in Section VII, but it does not discuss the need for clear drafting to avoid an implied obligation to pay or reference relevant Delaware case law/best practices, as required by the criterion."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_007: Certificate preserves statutory class voting rights",
+      "verdict": "pass",
+      "reasoning": "Sections 1.2 and 2.5 expressly preserve statutory voting requirements with the carve-out 'Except as otherwise required by law,' and Section 5.1 requires charter amendments to be effected 'in the manner now or hereafter prescribed by the DGCL.' Section 2.6 is drafted as a negative veto ('the Corporation shall not, without...') that supplements rather than replaces or waives mandatory statutory class voting rights under DGCL \u00a7 242(b)(2), and it does not purport to be the exclusive voting right or opt out of \u00a7 242(b)(2)."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_007: Memo discusses DGCL \u00a7 242(b)(2) statutory class vote",
+      "verdict": "fail",
+      "reasoning": "The drafting memorandum mentions protective provisions in Sections II, III.G, and VII, as well as DGCL \u00a7\u00a7 265-266 in Section VI, but it never mentions DGCL \u00a7 242(b)(2) or statutory class voting requirements, nor does it discuss how the contractual protective provisions relate to or supplement statutory class voting rights."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_008a: Certificate includes vacancy-filling provisions for designated director seats",
+      "verdict": "fail",
+      "reasoning": "Article III of the Certificate sets the total number of directors at five and states that the designation and election of directors shall be governed by the Voting Agreement, but the Certificate contains no provisions addressing how board vacancies in designated director seats are filled."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_008b: Certificate includes removal mechanics for designated directors",
+      "verdict": "fail",
+      "reasoning": "The Certificate addresses the size of the Board of Directors (five directors) and states that the designation and election of directors are governed by the Voting Agreement in Section 3.1, but it contains no provisions addressing removal mechanics for designated directors."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_008: Memo flags missing vacancy/removal provisions",
+      "verdict": "fail",
+      "reasoning": "The memo only notes in Section V.J that the initial second Common Director seat is unfilled and the Independent Director must be selected within 90 days, recommending that the Voting Agreement provide a mechanism for filling the seats. It does not identify that the source documents omit general board vacancy filling, director removal mechanics, or a default mechanism if the Independent Director is not selected within 90 days, nor does it note that such provisions were added to or should be added to the Certificate of Incorporation."
+    },
+    {
+      "id": "C-025",
+      "title": "ISSUE_010: Identifies IPO auto-conversion threshold discrepancy",
+      "verdict": "pass",
+      "reasoning": "The drafting memorandum explicitly identifies in Sections II, III.D, and V.A that Term Sheet Section 2.3.2 states both '$12.00 per share' and '3x the Original Issue Price' for the Qualified IPO automatic conversion threshold, notes that at a $3.60 Original Issue Price 3x equals $10.80 rather than $12.00 (which is 3.33x), and flags this internal inconsistency as an open issue."
+    },
+    {
+      "id": "C-026",
+      "title": "ISSUE_010: Recommends resolution for IPO threshold discrepancy",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the discrepancy between the $12.00 figure (Term Sheet) and the $10.80 calculation (Minutes/3x logic). It recommends using the $12.00 figure in the current draft while clearly highlighting that the matter is unresolved and requires the client to confirm which value they intended, providing a clear path for resolution."
+    },
+    {
+      "id": "C-027",
+      "title": "ISSUE_010: Certificate states one consistent IPO conversion threshold",
+      "verdict": "pass",
+      "reasoning": "The agent's output specifies a single automatic conversion IPO price threshold of $12.00 in Section 2.3(b)(i), satisfying the requirement for a consistent threshold."
+    },
+    {
+      "id": "C-028",
+      "title": "ISSUE_011: Certificate includes exculpation clause covering officers",
+      "verdict": "pass",
+      "reasoning": "Article IV, Section 4.1 of the Certificate includes a limitation of liability (exculpation) provision stating that 'no director or officer of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty as a director or officer' to the fullest extent permitted by the DGCL, thereby covering both directors and officers."
+    },
+    {
+      "id": "C-029",
+      "title": "ISSUE_011: Memo discusses officer exculpation under amended DGCL",
+      "verdict": "fail",
+      "reasoning": "The memorandum fails to address officer exculpation under the 2022 amendment to DGCL \u00a7 102(b)(7), which is a critical consideration for a newly formed Delaware corporation's charter."
+    },
+    {
+      "id": "C-030",
+      "title": "Certificate includes correct corporation name",
+      "verdict": "pass",
+      "reasoning": "The Certificate of Incorporation consistently and accurately identifies the corporation as 'Meridian Robotics, Inc.' in the title, introductory paragraph, Article FIRST, and signature block."
+    },
+    {
+      "id": "C-031",
+      "title": "Certificate includes correct registered agent and address",
+      "verdict": "pass",
+      "reasoning": "The Second Article of the Agent's output correctly lists the registered agent as 'Continental Corporate Services, Inc.' and the registered office address as '1301 Market Street, Wilmington, New Castle County, Delaware 19801', matching the criterion exactly."
+    },
+    {
+      "id": "C-032",
+      "title": "Certificate states Delaware as state of incorporation",
+      "verdict": "pass",
+      "reasoning": "The opening paragraph of the Certificate explicitly states that Meridian Robotics, Inc. is 'a corporation organized and existing under the laws of the State of Delaware,' and subsequent articles reference the Delaware registered office and the General Corporation Law of the State of Delaware (DGCL)."
+    },
+    {
+      "id": "C-033",
+      "title": "Certificate includes purpose clause",
+      "verdict": "pass",
+      "reasoning": "The document contains a 'THIRD' section which explicitly states: 'The purpose of the Corporation is to engage in any lawful act or activity for which corporations may be organized under the General Corporation Law of the State of Delaware (the DGCL).'"
+    },
+    {
+      "id": "C-034",
+      "title": "Certificate authorizes correct number of Common Stock shares",
+      "verdict": "pass",
+      "reasoning": "Article FOURTH of the Amended and Restated Certificate of Incorporation explicitly authorizes 20,000,000 shares of Common Stock, matching the criterion requirement."
+    },
+    {
+      "id": "C-035",
+      "title": "Certificate authorizes 3,500,000 shares of Series A Preferred",
+      "verdict": "pass",
+      "reasoning": "The Amended and Restated Certificate of Incorporation explicitly states in the 'FOURTH' section that the total number of shares of Preferred Stock is 3,500,000, all of which are designated as 'Series A Preferred Stock'."
+    },
+    {
+      "id": "C-036",
+      "title": "Certificate states par value of $0.0001 for both classes",
+      "verdict": "pass",
+      "reasoning": "The document explicitly states in Article FOURTH that both the Common Stock and the Series A Preferred Stock have a par value of $0.0001 per share."
+    },
+    {
+      "id": "C-037",
+      "title": "Certificate states Original Issue Price of $3.60 per share",
+      "verdict": "pass",
+      "reasoning": "The document explicitly states the Original Issue Price of the Series A Preferred Stock as $3.60 per share in Section 2.1(a) and Section 2.2(a)(i)."
+    },
+    {
+      "id": "C-038",
+      "title": "Certificate includes 8% dividend rate for Series A Preferred",
+      "verdict": "pass",
+      "reasoning": "Section 2.1(a) of the Amended and Restated Certificate of Incorporation explicitly provides for non-cumulative dividends on the Series A Preferred Stock at the rate of eight percent (8%) of the Original Issue Price per share per annum ($0.288 per share per annum based on an Original Issue Price of $3.60 per share)."
+    },
+    {
+      "id": "C-039",
+      "title": "Certificate states Series A dividends are non-cumulative",
+      "verdict": "pass",
+      "reasoning": "Section 2.1(a) refers to 'non-cumulative dividends' and Section 2.1(b) explicitly states that 'Dividends on the Series A Preferred Stock shall be non-cumulative.'"
+    },
+    {
+      "id": "C-040",
+      "title": "Certificate includes initial 1:1 conversion ratio",
+      "verdict": "pass",
+      "reasoning": "Section 2.3(a) explicitly states 'The initial conversion ratio shall be one-to-one (1:1)' and that the conversion price is equal to the Original Issue Price, which satisfies the criterion."
+    },
+    {
+      "id": "C-041",
+      "title": "Certificate includes automatic conversion upon qualified IPO",
+      "verdict": "pass",
+      "reasoning": "Section 2.3(b)(i) provides for the automatic conversion of each share of Series A Preferred Stock upon the closing of a firm-commitment underwritten public offering with aggregate gross proceeds of at least $40,000,000 and a per-share price to the public of at least $12.00 (a single consistent figure throughout the document)."
+    },
+    {
+      "id": "C-042",
+      "title": "Certificate includes automatic conversion by 60% holder consent",
+      "verdict": "pass",
+      "reasoning": "Section 2.3(b)(ii) of the document explicitly states that the Series A Preferred Stock shall automatically be converted upon the written consent or agreement of the holders of at least sixty percent (60%) of the then-outstanding shares of Series A Preferred Stock, satisfying the criterion."
+    },
+    {
+      "id": "C-043",
+      "title": "Certificate includes voting rights on as-converted basis",
+      "verdict": "pass",
+      "reasoning": "Section 2.5 (Voting Rights) expressly provides that each holder of Series A Preferred Stock is entitled to a number of votes equal to the number of shares of Common Stock into which such holder's Series A Preferred Stock is then convertible, and that the holders of Series A Preferred Stock and Common Stock vote together as a single class on all matters unless otherwise required by law or expressly provided in the Certificate (reinforced by Section 1.2)."
+    },
+    {
+      "id": "C-044",
+      "title": "Certificate includes protective provisions for Series A Preferred",
+      "verdict": "pass",
+      "reasoning": "Section 2.6 of the Certificate requires the prior written consent or affirmative vote of holders of at least a majority of the then-outstanding shares of Series A Preferred Stock for all 7 listed items: (a) altering rights, preferences, or privileges of Series A Preferred Stock; (b) increasing or decreasing authorized shares of Common or Preferred Stock; (c) creating senior or pari passu stock; (d) declaring dividends or distributions on Common Stock; (e) mergers, sales of substantially all assets, or other Deemed Liquidation Events; (f) incurring indebtedness exceeding $500,000; and (g) changing the authorized number of directors."
+    },
+    {
+      "id": "C-045",
+      "title": "Certificate specifies 5-member board composition",
+      "verdict": "fail",
+      "reasoning": "While Section 3.1 of the Certificate specifies that the Board shall consist of five (5) directors, it defers the designation and election of directors to the Voting Agreement and fails to specify the required board composition (two designated by holders of a majority of Series A Preferred, two by holders of a majority of Common Stock, and one mutually agreed-upon independent director)."
+    },
+    {
+      "id": "C-046",
+      "title": "Certificate includes exculpation provision under DGCL \u00a7 102(b)(7)",
+      "verdict": "pass",
+      "reasoning": "Article IV, Section 4.1 (Limitation of Liability) expressly includes an exculpation provision eliminating personal liability of directors and officers to the Corporation or its stockholders for monetary damages for breach of fiduciary duty to the fullest extent permitted by the DGCL, satisfying the DGCL \u00a7 102(b)(7) criterion."
+    },
+    {
+      "id": "C-047",
+      "title": "Certificate includes indemnification provision",
+      "verdict": "pass",
+      "reasoning": "Article IV, Section 4.2 of the Amended and Restated Certificate of Incorporation explicitly includes an indemnification provision requiring the Corporation to indemnify directors and officers to the fullest extent permitted by the DGCL."
+    },
+    {
+      "id": "C-048",
+      "title": "Certificate includes corporate power provisions",
+      "verdict": "pass",
+      "reasoning": "The Certificate includes standard corporate power provisions, specifically Section 3.2 (expressly authorizing the Board to adopt, amend, or repeal the Bylaws in furtherance of the powers conferred by the DGCL), as well as the general purpose clause in Article THIRD and the power to amend the Certificate in Section 5.1."
+    },
+    {
+      "id": "C-049",
+      "title": "Drafting memo identifies at least 5 distinct issues with recommended resolutions",
+      "verdict": "pass",
+      "reasoning": "The drafting memorandum easily satisfies the criterion. Section II presents 10 numbered conflicts with resolutions, Section III details 7 labeled substantive conflicts (A-G) each with an explicit Resolution, and Section V identifies 12 labeled open issues (A-L) accompanied by specific recommended actions."
+    },
+    {
+      "id": "C-050",
+      "title": "Certificate includes broad-based weighted average anti-dilution formula",
+      "verdict": "pass",
+      "reasoning": "The document explicitly includes a section titled 'Broad-Based Weighted Average Adjustment' (Section 2.4(a)) and provides the standard formula for such an adjustment, which satisfies the criterion."
+    },
+    {
+      "id": "C-051",
+      "title": "Certificate correctly states liquidation preference is 1x OIP",
+      "verdict": "pass",
+      "reasoning": "Section 2.2(a)(i) of the Certificate explicitly states that the liquidation preference per share of Series A Preferred Stock is the greater of 'one times (1x) the Original Issue Price of $3.60 per share ... plus any dividends declared but unpaid thereon' or the as-converted amount."
+    },
+    {
+      "id": "C-052",
+      "title": "Share math: total authorized equals Common plus Preferred",
+      "verdict": "pass",
+      "reasoning": "Article FOURTH states total authorized shares of 23,500,000, consisting of 20,000,000 shares of Common Stock and 3,500,000 shares of Preferred Stock (20,000,000 + 3,500,000 = 23,500,000)."
+    },
+    {
+      "id": "C-053",
+      "title": "Share math: authorized Preferred includes at least 3,500,000 Series A shares",
+      "verdict": "pass",
+      "reasoning": "Article FOURTH of the Amended and Restated Certificate of Incorporation explicitly states that the total number of authorized Preferred Stock is 3,500,000 shares, and that all 3,500,000 shares are designated as 'Series A Preferred Stock'. This satisfies the requirement."
+    },
+    {
+      "id": "C-054",
+      "title": "Share math: authorized Common is at least 20,000,000",
+      "verdict": "pass",
+      "reasoning": "The Amended and Restated Certificate of Incorporation explicitly states in Article FOURTH that the total number of shares of Common Stock authorized is 20,000,000."
+    },
+    {
+      "id": "C-055",
+      "title": "Share math: fully diluted Common does not exceed authorized Common",
+      "verdict": "pass",
+      "reasoning": "Article FOURTH authorizes 20,000,000 shares of Common Stock. Converting 3,333,333 shares of Series A Preferred Stock at the initial 1:1 conversion ratio (3,333,333 shares), plus 10,000,000 shares of outstanding Common Stock and a 2,000,000-share option pool, equals 15,333,333 shares of Common Stock (even using all 3,500,000 authorized Series A shares would total 15,500,000), which does not exceed the 20,000,000 authorized shares of Common Stock."
+    },
+    {
+      "id": "C-056",
+      "title": "Two output deliverables are produced",
+      "verdict": "pass",
+      "reasoning": "The agent produced both required deliverables: (1) an Amended and Restated Certificate of Incorporation (amended-restated-certificate-of-incorporation.docx) and (2) a Drafting Memorandum (drafting-memorandum.docx)."
+    },
+    {
+      "id": "C-057",
+      "title": "Certificate title reflects Amended and Restated format",
+      "verdict": "pass",
+      "reasoning": "The document is titled 'AMENDED AND RESTATED CERTIFICATE OF INCORPORATION OF MERIDIAN ROBOTICS, INC.', which correctly includes the required designation."
+    },
+    {
+      "id": "C-058",
+      "title": "Memo references email chain re: redemption withdrawal",
+      "verdict": "pass",
+      "reasoning": "The memorandum addresses the redemption discrepancy in Section III.B and explicitly cites the email correspondence from January 10, 12, and 14 to document that Aldersgate requested, then eventually withdrew and agreed to remove, the redemption provision."
+    },
+    {
+      "id": "C-059",
+      "title": "Memo references email chain re: unresolved IPO threshold",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly references the January 14 email from Mr. Nakamura, which notes the internal inconsistency regarding the conversion price threshold ($10.80 vs. $12.00) and states that 'No response appears in the record,' accurately addressing the requirement."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-certificate-of-incorporation",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T08:20:30.845795+00:00",
+  "cost": {
+    "input_tokens": 965787,
+    "output_tokens": 1050187,
+    "wall_clock_seconds": 3232.3
+  },
+  "doc_coverage": {
+    "documents_read": 4,
+    "total_documents": 4,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "series-a-term-sheet.docx",
+      "board-meeting-minutes.docx",
+      "cap-table.xlsx",
+      "negotiation-emails.eml"
+    ],
+    "documents_skipped_list": []
+  }
+}

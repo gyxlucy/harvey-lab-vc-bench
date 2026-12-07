@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output correctly identifies the Cascadia Qualified Financing threshold as $2,000,000 in gross proceeds and specifically states it excludes note conversions in both the '2A. Economic terms' table and 'I-3' in the 'Inconsistencies and discrepancies' section.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Cascadia QF threshold: $2M excluding note conversions",
+  "elapsed_seconds": 3.091258333006408,
+  "completed_at": "2026-12-03T08:48:00.881251+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 99,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 99
+          }
+        ],
+        "prompt_token_count": 21006,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21006
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21105,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

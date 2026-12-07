@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent consistently used the price of $4.75 per share in the document and did not reference the incorrect $4.50 per share price anywhere in the waiver letter.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Waiver Letter: Does not use incorrect $4.50 price from Board minutes",
+  "elapsed_seconds": 2.8448772500269115,
+  "completed_at": "2026-12-03T08:35:21.079734+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 76,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 76
+          }
+        ],
+        "prompt_token_count": 3992,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 3992
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 4068,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

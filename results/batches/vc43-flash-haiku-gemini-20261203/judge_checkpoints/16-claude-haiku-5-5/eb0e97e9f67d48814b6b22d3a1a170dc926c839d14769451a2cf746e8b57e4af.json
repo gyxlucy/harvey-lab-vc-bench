@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The commentary memo classifies proposed changes in Section 3 and Section 4 by playbook status and negotiability (MUST = playbook must-markup, NEG = negotiable, CONF = conforming or clean-up, NEW = not in playbook/partner decision) rather than assigning a risk-level tiering system such as Critical, Significant, or Moderate (or substantially similar risk categories like High/Medium/Low) to each issue.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo assigns risk levels (Critical/Significant/Moderate) to each issue",
+  "elapsed_seconds": 8.64950337499613,
+  "completed_at": "2026-12-03T08:15:33.861192+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 115,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 115
+          }
+        ],
+        "prompt_token_count": 18745,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18745
+          }
+        ],
+        "thoughts_token_count": 1091,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19951,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

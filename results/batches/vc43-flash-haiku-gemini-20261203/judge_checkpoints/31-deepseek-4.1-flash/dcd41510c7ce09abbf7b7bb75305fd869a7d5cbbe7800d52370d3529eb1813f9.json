@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Sections 3.2, 4.4, and 5.7, the agent thoroughly explains the economic impact of Apex's ambiguous denominator ('Company Capitalization' vs. 'Fully Diluted Capitalization'). It explicitly contrasts the 7,200,000 denominator excluding the option pool ($1.3889 cap price, ~191,875 shares) against the 8,200,000 denominator including the option pool ($1.2195 cap price, ~218,524 shares), quantifies the ~26,650-share swing, notes the downstream impact on MFN and dilution calculations, and recommends resolving the ambiguity in writing prior to Series A.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Explains economic impact of ambiguous denominator",
+  "elapsed_seconds": 4.033847542013973,
+  "completed_at": "2026-12-04T02:51:59.193731+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 187,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 187
+          }
+        ],
+        "prompt_token_count": 9906,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9906
+          }
+        ],
+        "thoughts_token_count": 663,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10756,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

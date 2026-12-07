@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent drafted Section 2.6, which provides substantive contractual language: 'The Company may, at its option, prepay all or any portion of the outstanding principal and accrued and unpaid interest under the Notes, in whole or in part, without premium or penalty, upon not less than fifteen (15) days' prior written notice to the Lender(s). Any partial prepayment shall be applied first to accrued and unpaid interest and then to outstanding principal.' This fulfills the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Prepayment provision includes substantive drafted language",
+  "elapsed_seconds": 4.014528125000652,
+  "completed_at": "2026-12-03T08:11:12.860002+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 38912
+          }
+        ],
+        "cached_content_token_count": 38912,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 42587,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 42587
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 42720,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

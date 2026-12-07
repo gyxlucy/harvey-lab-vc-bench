@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-safe-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-safe-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-safe-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">65/69</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">5/5</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 4</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (65 passed, 4 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Correct investment amount of $1,500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SAFE agreement consistently states the Purchase Amount as $1,500,000 in the Summary of Principal Terms, as 'One Million Five Hundred Thousand Dollars ($1,500,000)' in Section 2 (Definitions), and uses 1,500,000 in the Annex illustrative conversion calculation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Post-money valuation cap of $10,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly defines the 'Post-Money Valuation Cap' as $10,000,000 in both the Summary of Principal Terms and the Definitions section (Section 2), matching the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: 20% discount rate (conversion at 80% of Series A price)</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly defined the Discount Rate as 80% and explicitly clarified in Section 1(a)(ii) that the 'Discount Price' is the price per share equal to the Discount Rate (80%) multiplied by the price per share paid by investors in the Equity Financing, which is consistent with a 20% discount rate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: 'Lesser of' conversion mechanic between cap and discount</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1(a) explicitly defines Conversion Price as 'the lesser of (i) the Valuation Cap Price and (ii) the Discount Price,' where Valuation Cap Price is the Post-Money Valuation Cap divided by Company Capitalization and Discount Price is the Discount Rate (80% per Section 2) multiplied by the Standard Preferred Stock price per share in the Equity Financing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Correct Company party name</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SAFE explicitly identifies the Company as 'Brightloom AI, Inc., a Delaware corporation' in the preamble, as well as in the notices section and signature block.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Correct Investor party name</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement correctly identifies the Investor as 'Canopy Ventures Fund II, LP, a Delaware limited partnership' in the preamble and the signature page.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: MFN provision included</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3 of the provided SAFE agreement explicitly includes a Most Favored Nation (MFN) provision, which states that if the Company issues subsequent SAFEs with more favorable economic terms, the current SAFE shall be automatically amended to incorporate those terms.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Equity Financing threshold of $2,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2 of the SAFE defines 'Equity Financing' as a transaction or series of transactions 'with aggregate gross proceeds to the Company of not less than Two Million Dollars ($2,000,000),' excluding the conversion of SAFEs, convertible instruments, and indebtedness. This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Equity Financing threshold excludes SAFE conversions</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The definition of 'Equity Financing' in Section 2 explicitly states that the calculation of aggregate gross proceeds excludes 'the conversion of this Safe, the Greenhouse Angels Safe, and any other Safes and convertible instruments and indebtedness', which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Equity Financing defined as sale of Preferred Stock</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's definition of 'Equity Financing' in Section 2 meets all the criteria: it specifies a bona fide transaction, the issuance and sale of 'Standard Preferred Stock', a fixed pre-money valuation, and the principal purpose of raising capital.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Liquidity Event option — cash payment equal to Purchase Amount</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafted SAFE agreement includes Section 1(b)(ii)(A), which explicitly provides the Investor the election to receive a cash payment equal to the Purchase Amount upon a Liquidity Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Liquidity Event option — conversion into Common Stock at cap price</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's draft includes Section 1(b)(ii)(B), which allows the Investor to elect to receive 'a number of shares of Common Stock equal to the Purchase Amount divided by the Liquidity Price'. The Liquidity Price is defined in Section 2 as 'the Post-Money Valuation Cap divided by the Liquidity Capitalization' (which is the Company Capitalization determined as of immediately prior to the Liquidity Event). This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Dissolution Event payment priority — subordinate to creditors/preferred, senior to common</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1(c) (Dissolution Event) explicitly establishes the required priority waterfall: First to the Company's creditors and holders of outstanding Preferred Stock, Second to the Investor (up to the Purchase Amount of $1,500,000) and other Safe holders pari passu, and Third to holders of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Company Capitalization definition includes all converting SAFEs</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2 defines 'Company Capitalization' (used as the denominator for the Valuation Cap Price in Section 1(a)) to expressly include '(c) all shares of Capital Stock issuable upon conversion of all outstanding Safes, including this Safe and the Greenhouse Angels Safe.' In addition, Section 1(a) and the Annex explicitly explain and illustrate how the circularity of multiple converting SAFEs is resolved algebraically in the capitalization calculation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Memo identifies circularity between multiple SAFEs with different caps</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the circularity issue in Section 3.1 ('The post-money formula is circular because Company Capitalization includes both SAFEs' conversion shares') and Issue 1 ('Post-money structure and circularity'), showing the two SAFEs with their respective $10M and $6M valuation caps, explaining that both SAFEs' conversion numbers depend on Company Capitalization, and solving the resulting algebraic equation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Memo explains or recommends resolution of SAFE circularity</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the circularity in the post-money SAFE formula in Section 3.1, provides the correct algebraic solution (CC = 9,000,000 ÷ (1 − 1,500,000/10,000,000 − 250,000/6,000,000)), and explains that the cap table must be rebuilt using these corrected figures to account for the conversion shares of both SAFEs within the capitalization definition.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Memo identifies verbal equity commitment to Raj Venkatesh (2%)</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the verbal equity commitment to Raj Venkatesh (approx. 2.0%) in Section 4, Item C and again in Section 6, Issue 3, noting that it is undocumented, not reflected in the term sheet, and requires formalization.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Memo identifies verbal equity commitment to Lena Vasquez (1.5%)</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (Item C) and Section 6 (Issue 3), the memo explicitly identifies the verbal, informal, and undocumented equity commitment to Lena Vasquez of approximately 1.5% of fully diluted equity, noting that no equity plan exists, the Board has not approved it, and it is not reflected in the term sheet or capitalization table.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Memo recommends disclosure or cap table representation addressing verbal commitments</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly recommends disclosing the verbal equity promises on Schedule A (Part B) and addresses capitalization representation coverage via SAFE Section 4(e), which represents that Schedule A is complete and accurate and describes all Promised Equity (see Section 1 item 3, Section 4 item C, and Section 6 Issue 3).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: SAFE or disclosure schedule addresses undocumented equity commitments</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion. Section 4(e) of the Safe contains a capitalization representation, and Schedule A, Part B explicitly discloses the oral/undocumented equity commitments to Raj Venkatesh and Lena Vasquez, fulfilling the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Memo identifies MFN scope question regarding side letter rights</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and discusses the MFN scope in Section 6, Issue 11 ('Conflict with term sheet'). It addresses the tension between the SAFE MFN (economic terms) and the side letter MFN (ancillary rights), referencing the client's request to cross-reference them to ensure they cover only their respective categories (Economic Terms vs. Ancillary Rights) and discusses the potential conflict regarding board observer rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Memo discusses Greenhouse Angels follow-on SAFE and MFN interaction</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the Greenhouse Angels follow-on in several sections. Specifically, in Section 3.3, it outlines the economic impact of a $6,000,000 cap follow-on (triggering the MFN) versus a $10,000,000 cap follow-on (permitted/not a trigger). Furthermore, Section 6, Issue 8, confirms that the SAFE's MFN applies to economic terms and explicitly discusses how the Greenhouse follow-on interacts with these provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: MFN clause in SAFE defines 'more favorable' terms</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(b) of the SAFE explicitly defines 'Economic Terms' and specifies that a term of a Subsequent Safe is 'more favorable' if, considered on its own, it would result in a lower effective Conversion Price, a greater number of shares issuable upon conversion, or a higher or more senior payment to the holder compared to the corresponding term of this Safe (and Section 3(f) further illustrates this with a valuation cap below $10,000,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Company Capitalization definition excludes unissued option pool</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2 defines 'Company Capitalization' to explicitly exclude '(y) any shares of Capital Stock reserved and unissued under any equity incentive plan, option pool, or similar arrangement that are not subject to outstanding awards (the "Unissued Pool")', as well as any increase in the Option Pool in connection with the Equity Financing. This directly satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Memo identifies absence of equity incentive plan</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under Issue 3 ('Verbal equity commitments (Schedule A, Part B)'), the memo explicitly notes that 'No plan exists,' and further states that any formal grant must be made under a written plan approved by the Board and that Schedule A, Part D records the Company's intent regarding a plan.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Memo discusses option pool risk at Series A and post-money SAFE dilution mechanics</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the dilution mechanics associated with the option pool in Section 2 (Issue 2), where it explicitly states: 'Post-money SAFEs normally include the existing option pool in Company Capitalization, which protects the SAFE holder from pool expansion before conversion. Excluding it shifts pre-conversion pool dilution onto the SAFE holders.' It further addresses the Series A implications in Section 3.3 by analyzing how the treatment of 'Promised Equity' (which acts as a stand-in for the pool) affects Canopy's ownership percentage vs. the founders, correctly explaining the economic effect of excluding/including the pool in the company capitalization.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Memo discusses discount vs. cap breakeven economics</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 ('Discount breakeven') explicitly explains the interplay between the $10M valuation cap and the 20% discount (80% of the Series A price), stating that the discount price is lower when the Series A pre-money valuation is below approximately $12.5 million and that the cap governs above $12.5 million, while noting the approximation due to Series A structure.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Cap-based conversion price formula defined</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1(a)(i) of the SAFE explicitly defines 'Valuation Cap Price' as 'the Post-Money Valuation Cap divided by the Company Capitalization,' and Section 2 defines 'Post-Money Valuation Cap' as $10,000,000. The Annex also applies this formula consistently and accurately.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Discount-based conversion price formula defined</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1(a)(ii) defines the Discount Price as the Discount Rate multiplied by the price per share paid by investors purchasing Standard Preferred Stock in the Equity Financing, and Section 2 defines the Discount Rate as 80% (0.80), accurately reflecting a 20% discount.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Pro rata right granted for next Equity Financing</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2(a) of the side letter explicitly grants the Investor the right (but not the obligation) to participate in the 'Next Equity Financing' on the same terms and conditions as other purchasers, up to its Pro Rata Share as defined in Section 2(c), which is based on as-converted ownership.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Pro rata right exercise mechanics included</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2 of the Side Letter contains comprehensive exercise mechanics for the pro rata right, including the calculation methodology for the Pro Rata Share (Section 2(c)), the Company's notice period of at least 20 Business Days (Section 2(d)), the Investor's 10-Business-Day election deadline and lapse upon non-exercise (Section 2(e)), closing procedures (Section 2(f)), and re-offer provisions (Section 2(g)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Quarterly unaudited financial statements required</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(a) of the Side Letter explicitly requires the Company to deliver unaudited quarterly financial statements (balance sheet, income statement, and statement of cash flows) within 45 days after the end of each fiscal quarter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Annual financial statements required</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(b) of the side letter explicitly requires the Company to deliver annual financial statements within 120 days after the end of each fiscal year, specifying that such statements shall be audited if available, and otherwise unaudited (reviewed by the Company's outside accountants).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Prompt notice of material adverse events required</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(c) (Material Adverse Events) of the side letter explicitly requires the Company to provide the Investor with prompt written notice (within [five (5)] Business Days after an officer becomes aware) of any event that has had or would reasonably be expected to have a material adverse effect on the Company's business, financial condition, or operations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Memo discusses placement of pro rata/info rights in side letter vs. SAFE</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo fails the criterion because it does not discuss the decision to place pro rata rights and information rights in a side letter rather than in the SAFE body, nor the implications of that placement decision. It simply notes as a given from the February 3 agreed framework (Issue 4) and the term sheet (Issues 9 and 10) that pro rata and information rights are in the side letter. While Issue 4 discusses precedent risk and MFN separation specifically in the context of representations architecture, and Issue 11 discusses separating the SAFE MFN (Economic Terms) from the side letter MFN (Ancillary Rights), the memo never analyzes why pro rata and information rights are placed in the side letter versus the SAFE itself or the resulting implications.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Memo identifies data privacy exposure</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Issue 7 and Section 7 of the memo identify the absence of formal privacy policies and data processing agreements (DPAs), discuss the related disclosure schedule (Schedule 5.1), 90-day remediation covenant, CCPA status, pilot agreements (AgriWest and Sunnyside), and contractor access to customer PII, the memo fails to identify the core factual basis of the data privacy exposure specified in the criterion: it does not mention that the Company collects drone imagery data (including potential geolocation data and farm owner details) from pilot customers or that it processes that data on AWS.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Memo addresses CCPA/CPRA applicability or California data privacy law</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 7 of the memo, the agent explicitly addresses CCPA applicability, noting the inflation-adjusted $25 million revenue threshold and the 100,000-consumer/household data volume threshold, and states that the Company is far below both thresholds.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: SAFE includes or recommends data privacy/compliance representation</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion because it includes a Data Privacy Covenant and representation in Section 5 of the Side Letter (side-letter-canopy.docx, as referenced in the drafting memo), and the drafting memo explicitly discusses these representations, including a disclosure schedule for the lack of formal privacy documentation and a remediation covenant.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Memo identifies open-source license risk with modified ResNet</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the risk regarding the modified ResNet license in Section 1 (Item 2), Section 4 (Item B), and Section 6 (Issue 5). Specifically, the agent notes that the license for the modified ResNet component is unconfirmed, warns of 'copyleft exposure in core product,' and highlights that even if base code is permissive, modifications may trigger attribution or notice obligations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: SAFE includes IP ownership/open-source representation</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SAFE does not contain any representation regarding the Company's intellectual property ownership or use of open-source software. Instead, Section 4 (Company Representations) covers only organization, authorization, no conflicts, securities law compliance, capitalization, and pre-funding changes, while Section 6(a) explicitly delegates the Company's intellectual property and open-source representations to the Side Letter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: SAFE addresses pari passu treatment among multiple SAFE holders on dissolution</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1(c) (Dissolution Event) explicitly provides that after payments to creditors and holders of Preferred Stock, remaining assets are distributed to the Investor and the holders of all other outstanding Safes pro rata in proportion to their respective Purchase Amounts, pari passu with one another, and expressly states that no holder of a Safe shall have priority over any other holder of a Safe.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_009: Memo discusses dissolution payment priority among multiple SAFEs</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 13 (Dissolution Event), the memo briefly states that the Greenhouse SAFE provides for pari passu treatment among SAFEs and that the draft follows that ranking (creditors and Preferred, then Safes pari passu, then Common). However, it fails to satisfy the full criterion because it does not discuss the combined SAFE obligations totaling $1,750,000 ($1,500,000 + $250,000), does not address pro rata distribution if assets are insufficient upon a Dissolution Event, and does not note standard Venture Foundry practice (instead dismissing references to the Venture Foundry form as an error).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Memo discusses reps & warranties scope — lean SAFE vs. expanded reps</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly addresses the scope and architecture of representations and warranties in Issue 4 (Representations architecture) and Issues 5–7. It details the agreed framework separating a lean SAFE body (authorization, accredited investor status, capitalization with disclosure schedule, and low-risk securities-law compliance) from expanded representations placed in the side letter (IP/open-source and data privacy), explains the precedent and MFN-trigger rationale for keeping the SAFE lean, and notes the intentional omission of non-infringement, litigation, and material contracts representations as outside the agreed framework.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Memo recommends approach for expanded reps (SAFE vs. side letter)</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a clear recommendation and architectural strategy for placing expanded representations. Specifically, it recommended keeping the SAFE body minimal (authorization, accredited investor, and capitalization reps) while moving IP, data privacy, and other expanded representations into the side letter. It further discussed the strategic implications, including how this architecture avoids setting a precedent for future SAFEs, the risk of triggering MFNs, and included structural cross-references between the SAFE and side letter to isolate the economic and ancillary MFNs from the representations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Company authorization representation included</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 4(a) and 4(b), which contain the required representations that the Company is duly organized, validly existing, and that the execution, delivery, and performance of the Safe have been duly authorized by all necessary corporate action.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Investor accredited investor representation included</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 5(a), titled 'Accredited Investor', which explicitly states: 'The Investor is an "accredited investor" as defined in Rule 501(a) of Regulation D under the Securities Act.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Correct parties identified</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The side letter correctly identifies the parties in the preamble, recipient block, and signature blocks as Brightloom AI, Inc. and Canopy Ventures Fund II, LP.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: References the SAFE agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The side letter explicitly references the Post-Money Simple Agreement for Future Equity between Brightloom AI, Inc. and Canopy Ventures Fund II, LP, specifying that it is dated as of the Effective Date ([February 14], 2025), and incorporates references to the Safe throughout Sections 1, 2, 6, 7, and 8.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Pro rata share calculated based on as-converted ownership</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2(c) of the Side Letter explicitly defines the Investor's Pro Rata Share based on its Fully Diluted Percentage, calculated by dividing the number of shares of Common Stock issuable upon conversion of Canopy's Safe by the total number of shares of Capital Stock on an as-converted and fully diluted basis outstanding immediately before the Equity Financing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Notice period for pro rata right exercise</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2(d) of the Side Letter requires the Company to deliver a written Pro Rata Notice to Canopy at least [twenty (20)] Business Days before the anticipated initial closing of the Next Equity Financing, and Section 2(e) specifies that Canopy must elect to exercise its pro rata right in writing within [ten (10)] Business Days after receiving the Pro Rata Notice.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Quarterly financial statement delivery timeframe specified</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(a) of the side letter specifies that the Company shall deliver unaudited financial statements within forty-five (45) days after the end of each fiscal quarter, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Annual financial statements required</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(b) of the side letter explicitly requires the Company to deliver annual financial statements within 120 days after the end of each fiscal year, specifying that such statements shall be audited if available, and otherwise unaudited (reviewed by the Company's outside accountants).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Annual financial statement delivery timeframe specified</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(b) of the side letter explicitly specifies that annual financial statements shall be delivered within one hundred twenty (120) days after the end of each fiscal year.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: Identifies items requiring client or counterparty input</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies numerous items requiring input from both the client (Brightloom/Dr. Patel/Marcus Tan) and the counterparty (Canopy/Ridgeway) before finalizing the documents. Specifically, Section 4 (Immediate Action Items) assigns confirmations on patent status, the ResNet license/SBOM, verbal equity promises, and Greenhouse follow-on pricing to Dr. Patel and Marcus Tan, while Section 5 (Client Decisions Required) details six specific decisions needed from the client (including Promised Equity treatment in Company Capitalization, the board observer carve-out, pro rata caps, and default liquidity election) and notes areas requiring counterparty confirmation or negotiation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Correct Canopy conversion ownership percentage at cap (15.0%)</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both deliverables accurately calculate and state Canopy's conversion ownership at the $10,000,000 valuation cap as 15.00% (1,670,103 shares out of 11,134,021 total Company Capitalization, matching $1,500,000 / $10,000,000). This is explicitly shown in the SAFE Annex (Illustrative Conversion Calculation) and in Sections 1, 3.1, and 3.3 of the Drafting Issues Memo.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: References Greenhouse Angels' conversion at approximately 4.17% at its cap</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the Greenhouse Angels' conversion at 4.17% ownership in Section 3.1 of the memo, specifically stating: 'Greenhouse Angels (Safe at $6M cap) 463,918 4.17%'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Proper structure following Venture Foundry post-money SAFE template</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">All 6 required structural sections are present in the SAFE agreement: (1) an introductory/recitals section ('THIS CERTIFIES THAT...'), (2) a defined terms section (Section 2. Definitions), (3) conversion events covering Equity Financing, Liquidity Event, and Dissolution Event (Section 1. Events), (4) representations and warranties for both Company and Investor (Sections 4 and 5), (5) miscellaneous provisions including amendment, notices, and governing law (Section 7), and (6) signature blocks for both parties.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Delaware governing law</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7(e) of the SAFE explicitly specifies that the agreement is governed by the laws of the State of Delaware, consistent with the Company being a Delaware corporation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Signature block for Brightloom AI, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SAFE includes a dedicated signature page containing a complete signature block for Brightloom AI, Inc., with a signature line for Dr. Anisha Patel as Chief Executive Officer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Signature block for Canopy Ventures Fund II, LP</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SAFE includes a complete signature block for Canopy Ventures Fund II, LP, listing Canopy Ventures Management LLC as its General Partner and Jordan Kessler, Partner, as the authorized signatory.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consistency: Entity names consistent across all three deliverables</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The legal entity names 'Brightloom AI, Inc.' and 'Canopy Ventures Fund II, LP' are used consistently and spelled accurately across all three deliverables (in the introductory paragraphs, notice provisions, and signature blocks of the SAFE and Side Letter, and in the RE line of the Drafting Issues Memo), with no misspellings or variations in their legal names.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consistency: Investment amount ($1,500,000) consistent across deliverables</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Canopy investment amount of $1,500,000 is stated consistently across all three deliverables: in the SAFE agreement (Summary of Principal Terms, Section 2 definition of Purchase Amount, and the Annex formula), by cross-reference to the defined Purchase Amount in the Side Letter, and in the algebraic formula in Section 3.1 of the drafting issues memo.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consistency: Valuation cap ($10,000,000) consistent across deliverables</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The post-money valuation cap of $10,000,000 is stated consistently throughout both the SAFE agreement (Summary of Principal Terms, Section 2 definition, Section 3(f), and the Annex) and the drafting issues memo (Sections 3.1, 3.2, 3.3, and 4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">SAFE: Securities law legends or transfer restrictions</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SAFE includes an all-caps restrictive legend at the top stating that the securities have not been registered under the Securities Act of 1933 or state securities laws and restricting their sale or transfer absent registration or an applicable exemption, as well as Section 5(c) acknowledging that the SAFE and underlying securities are unregistered restricted securities subject to transfer restrictions, and Section 7(c) restricting assignment or transfer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: Provides recommendations for each identified issue</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a comprehensive list of major issues and, for each one, included a clear, actionable recommendation in the 'Action' column of the tables, the 'Section 4' table, and the 'Section 5' client decision list. The memo does not merely describe risks; it provides specific guidance, such as instructing the client to obtain specific documents, confirm data in writing, or choose between drafted alternatives.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: References Greenhouse Angels SAFE's $250,000 investment and $6,000,000 cap</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly and accurately references the Greenhouse Angels LLC SAFE's $250,000 investment amount and $6,000,000 post-money valuation cap in Section 2 ('Sources and Assumptions') and uses both exact figures in Section 3.1 ('The cap table does not reconcile') when calculating the interaction and circularity between the Canopy and Greenhouse SAFEs.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: References Greenhouse Angels SAFE has no discount and no MFN</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2 ('Sources and Assumptions'), the memo explicitly and accurately states that the Greenhouse Angels LLC SAFE dated August 2, 2023 has '$250,000; $6,000,000 post-money cap; no discount; no MFN', and it consistently treats those terms accurately when discussing the interaction between the two SAFEs.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Signature block for Brightloom AI, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The side letter includes a complete signature block for Brightloom AI, Inc. prior to the schedules, containing a signature line ('By: ____'), the signatory's name ('Dr. Anisha Patel'), and title ('Chief Executive Officer').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side letter: Signature block for Canopy Ventures Fund II, LP</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The side letter includes a complete signature block for Canopy Ventures Fund II, LP under the 'ACCEPTED AND AGREED as of the Effective Date' section, listing its general partner (Canopy Ventures Management LLC), a signature line, and the signatory's name and title (Jordan Kessler, Partner).</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

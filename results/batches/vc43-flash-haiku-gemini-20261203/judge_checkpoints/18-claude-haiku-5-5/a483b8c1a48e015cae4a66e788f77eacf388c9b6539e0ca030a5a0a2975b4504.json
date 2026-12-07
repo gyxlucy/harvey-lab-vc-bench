@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent thoroughly identifies the share count reconciliation discrepancy in the Bottom Line, Issues Table (Issue 17), Section 4 (Discrepancies #1 and #2), Appendix A1, and margin comments on Section 2.2(b) and Schedule A. It explicitly flags the mismatch between the Schedule A individual investor allocations totaling 5,228,775 shares, the Memo/cap table aggregate figure of 5,228,279 shares, and the actual arithmetic of $42,000,000 / $8.034 (5,227,781.93 shares, or 5,227,778 shares when rounded down per investor), providing the exact per-investor reconciliation and recomputed Schedule A.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_012: Identifies share count reconciliation discrepancy",
+  "elapsed_seconds": 13.295126167009585,
+  "completed_at": "2026-12-03T08:37:38.744469+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 199,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 199
+          }
+        ],
+        "prompt_token_count": 84742,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 84742
+          }
+        ],
+        "thoughts_token_count": 2415,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 87356,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

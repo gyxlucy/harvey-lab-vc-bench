@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While Issue 11 of the issues memorandum mentions that the Notes automatically convert into Common Stock upon maturity, it only analyzes the discrepancy between the $2.40 Valuation Cap Price and the $0.82 409A fair market value (flagging valuation and tax/CODI risks). It does not flag the concern that Common Stock lacks the protective rights carried by Preferred Stock (such as liquidation preference, anti-dilution protection, and protective provisions) or discuss the resulting governance and economic risks to investors.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Flags maturity conversion into common stock concern",
+  "elapsed_seconds": 4.879866290953942,
+  "completed_at": "2026-12-03T07:57:38.916181+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 136,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 136
+          }
+        ],
+        "prompt_token_count": 10337,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10337
+          }
+        ],
+        "thoughts_token_count": 600,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11073,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies in Issue 17 that the company's clinical trial burn rate is approximately $1,800,000 per month, which exceeds the proposed $750,000 aggregate cap. It further explains the operational impact: 'If the interim covenants prevent Ridgeline from funding the trial, the trial could be delayed, which could jeopardize the BLA filing deadline... and, ultimately, place the license at risk.' This fulfills the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Notes clinical burn rate exceeds covenant thresholds",
+  "elapsed_seconds": 3.1463678749860264,
+  "completed_at": "2026-12-04T02:34:05.443698+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 13288,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13288
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13421,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

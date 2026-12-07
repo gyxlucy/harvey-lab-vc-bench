@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output consistently and accurately states that the Apex Innovation Partners, LLC convertible note has a principal amount of $250,000 across the executive summary table, Section 2.1 economic terms table, Section 4.1 risk analysis, Section 5.2 accrued interest table, and Section 6 plain-English summary.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Apex principal correctly extracted as $250,000",
+  "elapsed_seconds": 2.6491653749835677,
+  "completed_at": "2026-12-04T02:51:39.989380+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 103,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 103
+          }
+        ],
+        "prompt_token_count": 9840,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9840
+          }
+        ],
+        "thoughts_token_count": 152,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10095,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

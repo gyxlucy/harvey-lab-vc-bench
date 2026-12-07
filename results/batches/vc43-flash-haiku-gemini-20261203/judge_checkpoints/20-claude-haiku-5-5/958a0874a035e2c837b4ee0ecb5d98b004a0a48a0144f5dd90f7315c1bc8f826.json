@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly states, 'The SPA's MAE definition also excludes missed projections alone, though not their underlying causes.' This acknowledges the presence of that carve-out in the SPA. The criterion requires the agent to note that the definition does NOT include a carve-out for failure to meet projections. Since the agent correctly identifies that such a carve-out does exist in the document, it fails the criterion by stating the opposite of what the criterion expects the agent to find.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Notes MAE definition lacks projection/revenue decline carve-out",
+  "elapsed_seconds": 4.995149875001516,
+  "completed_at": "2026-12-03T08:32:04.249478+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 11436,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11436
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11568,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identifies in Section 2.1 ('Conversion at maturity?') and Section 2.2 ('Maturity conversion price') that the Cascadia note includes an optional maturity conversion for the holder at the cap price.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Cascadia maturity conversion option extracted",
+  "elapsed_seconds": 2.235004124988336,
+  "completed_at": "2026-12-04T02:51:54.776480+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 85,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 85
+          }
+        ],
+        "prompt_token_count": 10065,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10065
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10150,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

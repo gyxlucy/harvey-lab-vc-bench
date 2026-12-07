@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies and explains the asymmetry in Section 5.2, noting that the escrow is funded from the Base Merger Consideration (reducing day-one proceeds) while the Earnout Consideration is expressly not subject to escrow or indemnification offset. It correctly highlights this as an issue where the group's day-one cash is reduced by the escrow holdback while the earnout remains protected.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Flags that earnout is excluded from indemnification but escrow is funded from closing proceeds",
+  "elapsed_seconds": 2.932280916022137,
+  "completed_at": "2026-12-04T02:33:25.002817+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 117,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 117
+          }
+        ],
+        "prompt_token_count": 13254,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13254
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13371,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

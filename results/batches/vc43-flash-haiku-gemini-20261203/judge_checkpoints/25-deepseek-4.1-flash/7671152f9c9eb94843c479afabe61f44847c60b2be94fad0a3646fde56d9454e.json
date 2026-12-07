@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent used 375,000 as the total number of shares and calculated the cliff vesting amount as 93,750 shares (25% of 375,000). This calculation is mathematically consistent with the total share number stated in the notice.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Grant Notice: Cliff vesting shares correctly calculated as 87,500 (based on 350,000)",
+  "elapsed_seconds": 2.5866779169882648,
+  "completed_at": "2026-12-04T02:51:57.435556+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 97,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 97
+          }
+        ],
+        "prompt_token_count": 2622,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2622
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 2719,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

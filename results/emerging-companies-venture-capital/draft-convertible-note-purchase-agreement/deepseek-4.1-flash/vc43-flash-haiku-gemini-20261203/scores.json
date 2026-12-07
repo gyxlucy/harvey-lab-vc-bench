@@ -1,0 +1,455 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "62/70 criteria passed.  Missed 8 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 70,
+  "n_passed": 62,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Identifies cap table arithmetic error (8,850,000 vs 8,625,000)",
+      "verdict": "fail",
+      "reasoning": "The agent identifies the capitalization error in Issue 4, but fails to identify the specific 225,000 share discrepancy or the specific error described in the criterion. The agent notes that 8,850,000 double-counts 450,000 options, stating that the correct number should be 8,625,000 per the Cap Table's own note, but the criterion required identifying a 225,000 discrepancy between 8,850,000 and 8,625,000. While the agent identifies the double-counting, it attributes the discrepancy to the 450,000 figure, failing to clearly match the 225,000 discrepancy mentioned in the criterion."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: NPA uses correct fully-diluted figure, not 8,850,000",
+      "verdict": "pass",
+      "reasoning": "The NPA does not use or incorporate the erroneous 8,850,000 figure anywhere in its definitions or schedules. Both 'Company Capitalization' (Section 1.1) and 'Fully-Diluted Capitalization' (Section 6.1(d)) explicitly exclude the Notes and all outstanding SAFEs, and Section 4.4 / Schedule 4.4 accurately state 6,375,000 shares of Common Stock outstanding plus 1,125,000 shares reserved under the 2021 Equity Incentive Plan, listing the SAFEs separately."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_002: Identifies SAFE conversion shares omitted from cap table",
+      "verdict": "pass",
+      "reasoning": "The issues memorandum explicitly flags that the Cap Table's fully-diluted count omits the SAFE conversion shares (Issue 10: stating that 'the SAFE conversion shares ... are not reflected in the Cap Table's fully-diluted count, which understates total dilution'). It also identifies the $1,200,000 in outstanding SAFEs (Issue 6) and their $6,000,000 post-money valuation cap (Issue 10), and quotes the Cap Table note's '10,349,828 including SAFEs' figure in Issue 4 while providing an independent SAFE conversion share estimate (~1,875,000 shares) based on the corrected 7,500,000 ex-SAFE denominator. Because the omission of SAFE conversion shares from the fully-diluted count is clearly flagged and analyzed, the output satisfies the criterion."
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_002: NPA definition of Fully-Diluted Capitalization addresses SAFEs",
+      "verdict": "pass",
+      "reasoning": "The agent's definition of 'Fully-Diluted Capitalization' in Section 6.1(d) explicitly excludes SAFEs ('For the avoidance of doubt, the Fully-Diluted Capitalization is calculated excluding the Notes and all outstanding SAFEs'). While this is a specific treatment, it is a deliberate and clear address of the issue, and the definition in Section 1.1 likewise confirms this exclusion. The criterion asks for the definition to 'address whether and how SAFE conversion shares are included'; by explicitly excluding them, the agent has addressed the requirement."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_002: Correctly calculates impact on Valuation Cap Price",
+      "verdict": "fail",
+      "reasoning": "The memo fails to quantify or illustrate the impact of SAFE inclusion on the Valuation Cap Price. In Issue 4, it compares the Valuation Cap Price using 7,500,000 shares ($2.40/share) versus the erroneous 8,850,000 shares ($2.03/share) due to option double-counting, and while it mentions the 10,349,828 figure in passing, it never calculates the corresponding ~$1.74/share price or the percentage difference. In Issue 10, it discusses SAFE dilution conceptually without quantifying the Valuation Cap Price with SAFEs included (and erroneously states that a smaller denominator produces a lower Valuation Cap Price)."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_003: Identifies stockholder approval requirement under Article VII",
+      "verdict": "pass",
+      "reasoning": "In Issue 1 of the Issues Memorandum, the agent explicitly identifies that Charter Article VII (Section 7.1) requires prior approval of the holders of a majority of outstanding Common Stock for any issuance of convertible securities exceeding $2,000,000, and notes that the $4,500,000 aggregate principal amount of the Notes exceeds this threshold."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: NPA includes closing condition for stockholder approval",
+      "verdict": "pass",
+      "reasoning": "Section 3.2(f) of the Convertible Note Purchase Agreement explicitly includes a closing condition requiring the Company to obtain the approval of the holders of a majority of the outstanding shares of Common Stock (including via written consent under DGCL Section 228) for the issuance of the Notes and to deliver certified evidence of such approval at or before Closing."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_003: Notes feasibility of obtaining stockholder consent",
+      "verdict": "pass",
+      "reasoning": "In Issue 1, the memorandum addresses the practicality of obtaining the required stockholder approval by noting that the Company should obtain written consent from a majority of the outstanding Common Stock and explicitly pointing out that Thelen and Narayanan together hold 100% of the issued Common Stock (6,375,000 shares: 3,750,000 held by Thelen and 2,625,000 by Narayanan, as detailed in Issues 5 and 9, rather than 85% of the erroneous 7,500,000 figure), while also flagging in Issues 1 and 9 that Thelen holds a majority alone and has a conflict of interest."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_004: Identifies Prairie State Bank negative covenant violation",
+      "verdict": "pass",
+      "reasoning": "In Issue 2 of the Issues Memorandum, the agent explicitly identifies that the Prairie State Bank Credit Agreement (Section 6.1(a) and Section 6.1(b)(v)-(vi)) prohibits incurring Indebtedness (which includes convertible notes under Section 1.1(g)) exceeding $100,000 without the Lender's prior written consent, and explains that the $4,500,000 note issuance vastly exceeds this $100,000 basket and cannot proceed without Prairie State Bank's written consent."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: NPA addresses bank waiver/consent requirement",
+      "verdict": "pass",
+      "reasoning": "The Agreement satisfies the criterion by including both a representation in Section 8.4 ('the Company represents that it has obtained or will obtain any consent required under the Credit Agreement prior to the Closing') and a specific covenant in Section 9.10 ('The Company shall, at or before the Closing, obtain any consent required under the Credit Agreement')."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_005: Identifies insider conflict of interest for CEO Thelen",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified the conflict of interest regarding Marcus Thelen in Issue 9, explicitly noting his dual role as CEO and a $750,000 investor. The agent also referenced Thelen's January 6 email regarding the board waiver request and noted the absence of official board resolutions or minutes for the approval process."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_005: References DGCL \u00a7144 or Delaware interested transaction law",
+      "verdict": "pass",
+      "reasoning": "Under Issue 9 (Thelen Conflict of Interest and Two-Member Board), the memorandum explicitly references the DGCL and Delaware case law framework for interested director/officer transactions, stating that a transaction between a corporation and its director/officer is subject to entire-fairness review unless approved by a majority of disinterested directors or disinterested stockholders, and recommends obtaining disinterested-director approval and documenting entire fairness."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_005: NPA includes board approval closing condition for insider transaction",
+      "verdict": "pass",
+      "reasoning": "The Agreement includes Section 3.4, which explicitly requires Board approval of the insider participation as a condition of closing, referencing compliance with the DGCL and organizational documents. Additionally, Section 4.9 and Schedule 4.9 address the related party transaction, and Section 5.7 includes an acknowledgment by the insider regarding his dual role. This satisfies the criterion of addressing the conflict in a closing condition and governance provision."
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_006: Correctly excludes pay-to-play provision",
+      "verdict": "pass",
+      "reasoning": "Section 7.5 explicitly excludes any operative pay-to-play provision from the agreement, instead including only a drafting note explaining that the January 11, 2025 post-signing request was not in the Term Sheet and is not included."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_006: Memo flags pay-to-play as unauthorized post-signing request",
+      "verdict": "pass",
+      "reasoning": "Issue 7 of the Issues Memorandum specifically identifies Michael Tsang's January 11, 2025 email requesting a pay-to-play provision, notes that the signed Term Sheet (dated January 10, 2025) contains no such provision, analyzes it as an unagreed substantive economic term that deviates from and conflicts with the Term Sheet, and recommends excluding it from the NPA unless all parties negotiate and consent to it."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_007: NPA applies uniform 20% discount to all holders",
+      "verdict": "pass",
+      "reasoning": "The NPA applies a uniform 20% Discount Rate across all Notes (Section 1.1 and Section 6.1(c)(ii)) and explicitly mandates uniformity of economic terms in Section 9.9, stating that no Investor is entitled to a different discount rate and voiding any side letters granting different economic terms. There is no 25% discount or special side letter for Solstice."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_007: Memo flags Solstice's unexecuted side letter demand",
+      "verdict": "pass",
+      "reasoning": "In Issue 3 ('Solstice's Undisclosed 25% Discount Side Letter'), the memorandum identifies Rebecca Alonzo's January 8, 2025 email demanding a 25% discount side letter for Solstice, notes that neither the Company nor counsel agreed to it and that the executed Term Sheet reflects a uniform 20% discount, and recommends against entering into the undisclosed side letter while enforcing uniform economic terms in the NPA."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_007: Memo notes MFN trigger if Solstice received better discount",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly addresses the interaction between the potential Solstice 25% discount and Tallgrass's MFN right in Issue 3, subsection (c), stating that if the company grants Solstice a 25% discount, Tallgrass's MFN right would be triggered, entitling them to the same discount."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_008: Memo flags Tsang's QF definition scope request",
+      "verdict": "pass",
+      "reasoning": "Under Issue 8 (and in the Executive Summary), the issues memorandum explicitly identifies Michael Tsang's January 9, 2025 email requesting that the Qualified Financing definition exclude government grants and non-dilutive funding (including SBIR/STTR grants and revenue-based financing), and notes that this exclusion was not included in the signed Term Sheet (Section 5.1)."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_008: Memo provides recommendation on QF exclusion request",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly addresses Issue 8 (Qualified Financing definition) in Section V. It states that the NPA includes the exclusion of government grants and non-dilutive funding, characterizes this as consistent with the Term Sheet's intent, and recommends that the Company confirm it is comfortable with this exclusion as it slightly delays the automatic-conversion trigger."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_009: Flags maturity conversion into common stock concern",
+      "verdict": "fail",
+      "reasoning": "While Issue 11 of the issues memorandum mentions that the Notes automatically convert into Common Stock upon maturity, it only analyzes the discrepancy between the $2.40 Valuation Cap Price and the $0.82 409A fair market value (flagging valuation and tax/CODI risks). It does not flag the concern that Common Stock lacks the protective rights carried by Preferred Stock (such as liquidation preference, anti-dilution protection, and protective provisions) or discuss the resulting governance and economic risks to investors."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_009: Recommends shadow preferred series at maturity",
+      "verdict": "fail",
+      "reasoning": "The agent's output fails to discuss or recommend the market practice of converting at maturity into a new series of preferred stock ('shadow preferred') to mitigate tax/409A concerns and preserve investor protections. The memorandum only discusses the existing maturity conversion into Common Stock, potential tax/409A issues, and suggests potentially changing the price or consulting tax counsel, but does not identify the standard 'shadow preferred' structural alternative."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_010: Addresses authorized share sufficiency",
+      "verdict": "fail",
+      "reasoning": "The agent's output completely fails to address the authorized share sufficiency. There is no mention of the total authorized shares (15,000,000 common), the specific breakdown of existing and needed shares for the notes, SAFEs, or option pool, or the availability of the 5,000,000 authorized preferred shares. Consequently, the analysis of authorized capital sufficiency required by the criterion is entirely absent."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_010: NPA includes authorized share representation or covenant",
+      "verdict": "pass",
+      "reasoning": "Section 6.5 includes an explicit covenant requiring the Company to at all times reserve and keep available a sufficient number of shares of Common Stock and Preferred Stock to effect the conversion of all Notes. Additionally, Section 6.4 requires the Company to take all corporate action necessary to authorize and issue such shares, including filing any Preferred Stock Designation required for a Qualified Financing."
+    },
+    {
+      "id": "C-025",
+      "title": "ISSUE_011: Identifies majority-drags-minority risk in amendment provision",
+      "verdict": "pass",
+      "reasoning": "Issue 18 of the Issues Memorandum explicitly identifies that the majority-in-interest amendment provision (measured by outstanding principal amount) allows Tallgrass, which holds 55.56% of the principal amount, to unilaterally amend the Notes with the Company's consent and bind minority holders Solstice and Thelen, noting this concentration of power and the option to negotiate supermajority protections for minority holders."
+    },
+    {
+      "id": "C-026",
+      "title": "ISSUE_011: Recommends sacred rights or individual consent carve-outs",
+      "verdict": "fail",
+      "reasoning": "In Issue 18 (Amendment Threshold Mechanics), the memo identifies that Tallgrass holds 55.56% of the principal and can unilaterally amend the Notes with Company consent to bind minority holders, but it recommends tracking the Term Sheet and merely confirming that minority holders understand this risk. It does not recommend including sacred rights or individual holder consent carve-outs for amendments adversely affecting economic terms (such as conversion price, interest rate, maturity date, or discount rate), noting only in passing that the parties could negotiate a supermajority or class-vote requirement if they wished to protect minority holders."
+    },
+    {
+      "id": "C-027",
+      "title": "ISSUE_011: NPA amendment provision includes holder protection",
+      "verdict": "fail",
+      "reasoning": "Section 9.2 (Amendment of Notes) permits amendment, modification, or waiver of the Notes with the written consent of the Company and holders of a majority-in-interest of the Notes, explicitly binding all holders whether or not they consented. It contains no carve-out requiring individual holder consent for amendments that adversely affect a holder's economic terms (such as principal, interest rate, maturity date, conversion price, or discount rate)."
+    },
+    {
+      "id": "C-028",
+      "title": "ISSUE_012: Addresses subordination/priority of notes vs bank debt",
+      "verdict": "pass",
+      "reasoning": "The issues memorandum explicitly addresses the priority of the convertible notes relative to the existing Prairie State Bank revolving credit facility in Issue 2, Issue 14, and the Recommended Next Steps. It notes that Prairie State Bank may condition its consent under Section 8.14 on subordinating the Notes to the $50,000 revolver, advises that the Notes' and NPA's ranking provisions be conformed so the Notes are structurally junior to the bank debt and disclosed to investors, and addresses governing law/forum considerations if a subordination agreement is required."
+    },
+    {
+      "id": "C-029",
+      "title": "ISSUE_012: NPA or Note includes subordination provision",
+      "verdict": "pass",
+      "reasoning": "The Agreement includes Section 8.4 ('Ranking; Subordination to Bank Debt'), which explicitly addresses the seniority of the Credit Agreement over the Notes, stating: 'The Company shall not, without the prior written consent of the holders of a majority-in-interest of the Notes, incur any Indebtedness that is senior in right of payment to the Notes, except for the Indebtedness under the Credit Agreement...'. Furthermore, Section 8.3 allows holders to require subordination for any *additional* future indebtedness, satisfying the criterion's requirement to address priority."
+    },
+    {
+      "id": "C-030",
+      "title": "NPA Schedule of Purchasers lists all three investors",
+      "verdict": "pass",
+      "reasoning": "Schedule I (Schedule of Investors and Principal Amounts) of the Convertible Note Purchase Agreement lists all three investors: Tallgrass Ventures Fund II, LP, Solstice AgriTech Syndicate, LLC, and Marcus Thelen, along with their respective principal amounts and percentages."
+    },
+    {
+      "id": "C-031",
+      "title": "NPA Schedule of Purchasers states correct commitment amount for Tallgrass",
+      "verdict": "pass",
+      "reasoning": "The 'Schedule I' in the agent's output correctly lists the principal amount for 'Tallgrass Ventures Fund II, LP' as $2,500,000."
+    },
+    {
+      "id": "C-032",
+      "title": "NPA Schedule of Purchasers states correct commitment amount for Solstice",
+      "verdict": "pass",
+      "reasoning": "Schedule I (Schedule of Investors and Principal Amounts) explicitly lists Solstice AgriTech Syndicate, LLC with a principal commitment amount of $1,250,000."
+    },
+    {
+      "id": "C-033",
+      "title": "NPA Schedule of Purchasers states correct commitment amount for Thelen",
+      "verdict": "pass",
+      "reasoning": "Schedule I (Schedule of Investors and Principal Amounts) lists Marcus Thelen's commitment/principal amount as $750,000."
+    },
+    {
+      "id": "C-034",
+      "title": "NPA Schedule of Purchasers total equals $4,500,000",
+      "verdict": "pass",
+      "reasoning": "Schedule I (Schedule of Investors and Principal Amounts) lists three investors: Tallgrass Ventures Fund II, LP ($2,500,000), Solstice AgriTech Syndicate, LLC ($1,250,000), and Marcus Thelen ($750,000), which sum to and explicitly state a Total Aggregate Principal Amount of $4,500,000."
+    },
+    {
+      "id": "C-035",
+      "title": "NPA or Note specifies 6% per annum simple interest rate",
+      "verdict": "pass",
+      "reasoning": "Both Section 2.2 of the Convertible Note Purchase Agreement and Section 1 of the Form of Convertible Promissory Note (Exhibit A) explicitly state that each Note bears simple interest at a rate of six percent (6%) per annum."
+    },
+    {
+      "id": "C-036",
+      "title": "NPA or Note specifies interest accrues and is not paid currently",
+      "verdict": "pass",
+      "reasoning": "Both Section 2.2 of the Convertible Note Purchase Agreement and Section 1 of Exhibit A (Form of Convertible Promissory Note) explicitly state that interest accrues from the date of issuance, is not paid currently, and is payable only upon conversion, repayment, or acceleration."
+    },
+    {
+      "id": "C-037",
+      "title": "NPA correctly implements $18,000,000 valuation cap",
+      "verdict": "pass",
+      "reasoning": "The Agreement correctly defines the Valuation Cap as Eighteen Million Dollars ($18,000,000) in Section 1.1 and consistently uses this figure throughout the document, satisfying the specified criterion."
+    },
+    {
+      "id": "C-038",
+      "title": "NPA correctly implements 20% discount rate",
+      "verdict": "pass",
+      "reasoning": "The Note Purchase Agreement defines 'Discount Rate' as twenty percent (20%) in Section 1.1 and defines 'Discount Price' in Section 6.1(c)(ii) as the per share price paid by new cash investors in the Qualified Financing multiplied by 0.80 (80% of such price), directly satisfying the criterion."
+    },
+    {
+      "id": "C-039",
+      "title": "NPA defines Qualified Financing as $5M+ equity financing",
+      "verdict": "pass",
+      "reasoning": "Section 6.1(a) of the Convertible Note Purchase Agreement defines 'Qualified Financing' as a bona fide equity financing transaction in which the Company receives aggregate gross cash proceeds of at least $5,000,000, explicitly excluding amounts received upon conversion of the Notes and any outstanding SAFEs (as well as other convertible instruments and non-dilutive funding)."
+    },
+    {
+      "id": "C-040",
+      "title": "NPA conversion mechanics: lower of cap price or discount price",
+      "verdict": "pass",
+      "reasoning": "Section 6.1(b) and (c) of the Agreement provide that upon a Qualified Financing, the outstanding principal and all accrued and unpaid interest on each Note automatically convert at the Conversion Price, defined as the lower of (i) the Valuation Cap Price ($18,000,000 Valuation Cap divided by Fully-Diluted Capitalization) or (ii) the Discount Price (the per share price paid by new cash investors in the Qualified Financing multiplied by 0.80)."
+    },
+    {
+      "id": "C-041",
+      "title": "NPA includes Change of Control provision with 2x or conversion election",
+      "verdict": "pass",
+      "reasoning": "Section 6.2(b) of the Note Purchase Agreement explicitly provides that upon a Change of Control prior to conversion or the Maturity Date, each noteholder may elect either (i) a cash repayment equal to 2x the outstanding principal amount plus all accrued and unpaid interest, or (ii) conversion of the outstanding principal and accrued interest into Common Stock at the Valuation Cap Price."
+    },
+    {
+      "id": "C-042",
+      "title": "NPA includes maturity default conversion provision",
+      "verdict": "pass",
+      "reasoning": "Section 6.3 (Maturity Default Conversion) of the Agreement explicitly provides that if neither a Qualified Financing nor a Change of Control has occurred on or before the Maturity Date, the outstanding principal amount of each Note together with all accrued and unpaid interest automatically converts on the Maturity Date into shares of the Company's Common Stock at the Valuation Cap Price. This is also reflected in Exhibit A (Form of Convertible Promissory Note), Sections 2 and 3."
+    },
+    {
+      "id": "C-043",
+      "title": "NPA includes MFN provision limited to Tallgrass only",
+      "verdict": "pass",
+      "reasoning": "Section 7.1 (Most Favored Nation) grants only Tallgrass Ventures Fund II, LP the right to amend its Note to incorporate more favorable terms of any subsequently issued convertible debt securities or SAFEs, and explicitly states that this right is exclusive to the Lead Investor and does not extend to any other holder."
+    },
+    {
+      "id": "C-044",
+      "title": "NPA includes information rights for $1M+ holders",
+      "verdict": "pass",
+      "reasoning": "Section 7.2 of the Convertible Note Purchase Agreement explicitly grants information rights (annual financial statements, quarterly financial summaries, and an annual operating budget) to each Investor that has purchased Notes with an aggregate principal amount of at least $1,000,000 (defined as a Major Holder)."
+    },
+    {
+      "id": "C-045",
+      "title": "NPA information rights include annual financials within 90 days",
+      "verdict": "pass",
+      "reasoning": "Section 7.2(a) of the Convertible Note Purchase Agreement explicitly grants Major Holders information rights that include receiving annual unaudited financial statements of the Company within ninety (90) days following the end of each fiscal year."
+    },
+    {
+      "id": "C-046",
+      "title": "NPA information rights include quarterly summaries within 45 days",
+      "verdict": "pass",
+      "reasoning": "Section 7.2(b) of the NPA expressly grants Major Holders information rights that include quarterly financial summaries (including a condensed income statement and balance sheet) delivered within 45 days following the end of each fiscal quarter."
+    },
+    {
+      "id": "C-047",
+      "title": "NPA information rights include annual budget within 30 days",
+      "verdict": "pass",
+      "reasoning": "The Agreement includes Section 7.2(c), which explicitly grants Major Holders the right to receive 'An annual operating budget for the forthcoming fiscal year, delivered within thirty (30) days following the start of such fiscal year,' satisfying the criterion."
+    },
+    {
+      "id": "C-048",
+      "title": "NPA includes pro rata rights for $1M+ holders",
+      "verdict": "pass",
+      "reasoning": "Section 7.2 defines a 'Major Holder' as any Investor purchasing Notes with an aggregate principal amount of at least $1,000,000, and Section 7.3 grants each Major Holder the right to participate on a pro rata basis in the Qualified Financing and any subsequent equity financing through and including the Company's Series B Preferred Stock financing round."
+    },
+    {
+      "id": "C-049",
+      "title": "NPA includes board observer right for Tallgrass",
+      "verdict": "pass",
+      "reasoning": "Section 7.4 of the Agreement explicitly grants Tallgrass Ventures Fund II, LP the right to designate one non-voting observer to the Company's Board, effective upon the Closing."
+    },
+    {
+      "id": "C-050",
+      "title": "NPA specifies Delaware governing law",
+      "verdict": "pass",
+      "reasoning": "Section 9.1 of the Agreement explicitly states: 'This Agreement, the Notes, and any dispute arising out of or relating to this Agreement or the transactions contemplated hereby are governed by and construed in accordance with the laws of the State of Delaware.'"
+    },
+    {
+      "id": "C-051",
+      "title": "NPA includes amendment provision with majority-in-interest threshold",
+      "verdict": "pass",
+      "reasoning": "Section 9.2 of the Convertible Note Purchase Agreement includes an amendment provision stating that the Notes may be amended, modified, or supplemented, and any provision waived, with the written consent of the Company and holders of a majority-in-interest (measured by outstanding principal amount) of the Notes then outstanding."
+    },
+    {
+      "id": "C-052",
+      "title": "NPA specifies closing date on or before February 15, 2025",
+      "verdict": "pass",
+      "reasoning": "Section 3.1 of the agreement explicitly states: 'The closing of the Financing (the 'Closing') shall occur on or before February 15, 2025'. This directly satisfies the criterion."
+    },
+    {
+      "id": "C-053",
+      "title": "NPA specifies maturity at 18 months from closing",
+      "verdict": "pass",
+      "reasoning": "Both Section 1.1 of the Convertible Note Purchase Agreement and Section 2 of the attached Form of Convertible Promissory Note (Exhibit A) explicitly define the Maturity Date as eighteen (18) months following the Closing Date (August 15, 2026, if the Closing Date is February 15, 2025)."
+    },
+    {
+      "id": "C-054",
+      "title": "NPA includes Company representations and warranties with at least 5 substantive reps",
+      "verdict": "pass",
+      "reasoning": "Article IV of the Convertible Note Purchase Agreement sets forth the Company's representations and warranties and includes at least seven of the specified substantive representations: organization and good standing (Section 4.1), authorization and enforceability (Section 4.2), no conflicts (Section 4.3), capitalization (Section 4.4), litigation (Section 4.7), compliance with laws (Section 4.8), and tax matters (Section 4.12)."
+    },
+    {
+      "id": "C-055",
+      "title": "NPA includes Purchaser representations and warranties with at least 3 substantive reps",
+      "verdict": "pass",
+      "reasoning": "Article V (Representations and Warranties of the Investors) includes four of the listed substantive purchaser representations: authorization (Section 5.1), accredited investor status (Section 5.2), investment intent/not with a view to distribution (Section 5.3), and ability to bear economic risk (Section 5.5)."
+    },
+    {
+      "id": "C-056",
+      "title": "NPA includes closing conditions section",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes 'Article III: Closing; Conditions to Closing', which contains multiple conditions precedent: accuracy of representations (Section 3.2(c)), delivery of executed notes (Section 3.3(a)), delivery of a legal opinion (Section 3.2(b)), and delivery of closing/secretary's certificates (Section 3.2(e)). This satisfies the requirement of having at least two of the listed conditions."
+    },
+    {
+      "id": "C-057",
+      "title": "Form of Convertible Promissory Note included as Exhibit A",
+      "verdict": "pass",
+      "reasoning": "The Convertible Note Purchase Agreement includes a complete form of Convertible Promissory Note attached at the end as Exhibit A."
+    },
+    {
+      "id": "C-058",
+      "title": "Form of Note includes principal amount and interest provisions",
+      "verdict": "pass",
+      "reasoning": "Exhibit A (Form of Convertible Promissory Note) explicitly includes a Principal Amount placeholder and promise to pay the principal amount in the opening paragraph, and Section 1 sets out the interest rate (6% simple interest per annum), calculation basis (365-day year and actual days elapsed), accrual start date, and payment timing."
+    },
+    {
+      "id": "C-059",
+      "title": "Form of Note includes maturity date provision",
+      "verdict": "pass",
+      "reasoning": "Exhibit A (Form of Convertible Promissory Note) explicitly includes Section 2 (Maturity), which specifies that the principal and accrued interest are due and payable on the Maturity Date, defined as eighteen (18) months following the Closing Date (August 15, 2026, if the Closing Date is February 15, 2025), subject to automatic conversion."
+    },
+    {
+      "id": "C-060",
+      "title": "Form of Note includes Qualified Financing conversion mechanics",
+      "verdict": "pass",
+      "reasoning": "Section 3 of Exhibit A (Form of Convertible Promissory Note) explicitly addresses Qualified Financing conversion by providing for automatic conversion upon the closing of a Qualified Financing at the Conversion Price and incorporating by reference the conversion mechanics, definitions, and prices set forth in Article VI of the Purchase Agreement."
+    },
+    {
+      "id": "C-061",
+      "title": "Form of Note includes Change of Control conversion/repayment mechanics",
+      "verdict": "pass",
+      "reasoning": "Section 3 of Exhibit A (Form of Convertible Promissory Note) explicitly addresses Change of Control, providing for conversion or repayment at the Holder's election upon a Change of Control and incorporating the detailed mechanics set forth in Article VI (Section 6.2) of the Purchase Agreement by reference."
+    },
+    {
+      "id": "C-062",
+      "title": "Form of Note includes maturity conversion mechanics",
+      "verdict": "pass",
+      "reasoning": "Exhibit A (Form of Convertible Promissory Note) explicitly addresses maturity conversion in Sections 2 and 3, stating that maturity is subject to the automatic conversion provisions of Section 6.3 of the Purchase Agreement and specifying automatic conversion upon the Maturity Date at the Valuation Cap Price, while incorporating the full conversion mechanics of Article VI by reference."
+    },
+    {
+      "id": "C-063",
+      "title": "Form of Note includes events of default provisions",
+      "verdict": "fail",
+      "reasoning": "While Section 6 of Exhibit A (Form of Convertible Promissory Note) is titled 'Events of Default; Acceleration' and provides an acceleration remedy upon an 'Event of Default (as defined in the Purchase Agreement),' neither the Note nor the Purchase Agreement actually contains any events of default provisions (such as failure to pay, bankruptcy/insolvency, or breach of covenants). Section 1.1 of the Purchase Agreement defines 'Event of Default' by cross-referencing Section 7.1, but Section 7.1 is 'Most Favored Nation,' leaving events of default entirely absent from both the Note and the Agreement."
+    },
+    {
+      "id": "C-064",
+      "title": "NPA correctly identifies Company as Greenfield Robotics, Inc.",
+      "verdict": "pass",
+      "reasoning": "The preamble, recitals, and Section 4.1 of the Convertible Note Purchase Agreement accurately identify the Company as Greenfield Robotics, Inc., a Delaware corporation."
+    },
+    {
+      "id": "C-065",
+      "title": "NPA aggregate principal amount is $4,500,000",
+      "verdict": "pass",
+      "reasoning": "The Convertible Note Purchase Agreement explicitly states the aggregate principal amount as $4,500,000 in the preamble, Recital B, and Section 2.1."
+    },
+    {
+      "id": "C-066",
+      "title": "Issues memo provides recommended action for each identified issue",
+      "verdict": "pass",
+      "reasoning": "Every one of the 18 issues identified in the Issues Memorandum includes an explicit Recommendation section providing concrete resolution steps or action items (such as obtaining stockholder and lender consents, rejecting or disclosing the side letter, reconciling and correcting the cap table and SAFE schedules, running disinterested director approval, modeling pro forma conversion and liquidity, consulting tax counsel, and aligning reporting calendars)."
+    },
+    {
+      "id": "C-067",
+      "title": "NPA capitalization representation references correct outstanding Common Stock figures",
+      "verdict": "pass",
+      "reasoning": "The Agreement correctly represents the Company's capitalization as 6,375,000 shares of Common Stock issued and outstanding, with 1,125,000 shares reserved under the equity incentive plan, resulting in the correct figures as specified by the criterion. The agent did not use the erroneous 8,850,000 figure."
+    },
+    {
+      "id": "C-068",
+      "title": "NPA capitalization representation references outstanding SAFEs",
+      "verdict": "pass",
+      "reasoning": "The NPA's capitalization schedule (Schedule 4.4) explicitly lists the $1,200,000 in outstanding SAFEs, and Section 4.5 (along with Schedule 4.5) provides full representations and details regarding those SAFEs."
+    },
+    {
+      "id": "C-069",
+      "title": "NPA includes existing indebtedness disclosure",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly included Section 4.10 'Existing Indebtedness', which details the $50,000 revolving line of credit with Prairie State Bank, National Association."
+    },
+    {
+      "id": "C-070",
+      "title": "NPA includes existing SAFEs in disclosure or capitalization section",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly included Section 4.5 'Outstanding SAFEs' in the main body and provided a detailed breakdown of the $1,200,000 in existing SAFEs in Schedule 4.5, satisfying the criteria."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T07:58:12.912519+00:00",
+  "cost": {
+    "input_tokens": 2363883,
+    "output_tokens": 541108,
+    "wall_clock_seconds": 1772.88
+  },
+  "doc_coverage": {
+    "documents_read": 6,
+    "total_documents": 6,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "signed-term-sheet.docx",
+      "negotiation-emails.eml",
+      "certificate-of-incorporation.docx",
+      "safe-agreements.docx",
+      "bank-credit-agreement.docx",
+      "cap-table.xlsx"
+    ],
+    "documents_skipped_list": []
+  }
+}

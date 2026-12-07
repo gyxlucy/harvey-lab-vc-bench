@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1.1 of the Escrow Agreement defines \"De Minimis Amount\" as \"$50,000, as set forth in Section 8.5(a) of the Merger Agreement,\" but that defined term is never used anywhere else in the agreement. The agreement does not state that individual indemnification claims below $50,000 cannot be brought or are excluded entirely, nor does it state that such claims do not count toward the Basket Amount.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: De minimis threshold correctly stated as $50,000 per claim",
+  "elapsed_seconds": 4.429052041959949,
+  "completed_at": "2026-12-03T07:52:08.398712+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 126,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 126
+          }
+        ],
+        "prompt_token_count": 25527,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25527
+          }
+        ],
+        "thoughts_token_count": 938,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26591,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

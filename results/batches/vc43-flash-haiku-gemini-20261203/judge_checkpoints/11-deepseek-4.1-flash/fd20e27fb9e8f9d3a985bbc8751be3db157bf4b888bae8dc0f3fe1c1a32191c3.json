@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The escrow agreement explicitly defines the Escrow Percentage in Section 1.1 using the total of 23,300,000 shares, and the calculation for the Per Share Escrow Contribution is also based on this figure (18,700,000 / 23,300,000). The sum of the provided components (8.5M + 3M + 4.2M + 5.8M + 0.4M + 1.4M) equals 23,300,000.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct fully diluted share count: 23,300,000",
+  "elapsed_seconds": 3.5319464579806663,
+  "completed_at": "2026-12-03T07:48:11.926282+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 163,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 163
+          }
+        ],
+        "prompt_token_count": 18351,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18351
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18514,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In both Section 2.3 of the Agreement and Section 1 of Exhibit A (Form of Promissory Note), the redline deletes the quarterly compounding language ('compounded quarterly on the last Business Day of each calendar quarter...') and replaces it with 'simple interest' and 'Interest shall not be compounded,' accompanied by explanatory margin comments.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Compound interest changed to simple interest",
+  "elapsed_seconds": 8.672253374999855,
+  "completed_at": "2026-12-03T09:16:46.936753+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 99,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 99
+          }
+        ],
+        "prompt_token_count": 32176,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 32176
+          }
+        ],
+        "thoughts_token_count": 465,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 32740,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

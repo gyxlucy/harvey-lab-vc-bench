@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly identifies Issue 6 (§ 8.1(b)), stating in both the markup commentary memorandum and the redline summary table that the 90-day Outside Date is mathematically insufficient given the timelines for HSR clearance, Ashford License consent, BARDA contract novation, and Kyowa-Linden's notice window, and proposes extending it to 180 days with a mutual 60-day extension option.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies 90-day outside date is too short (ISSUE_006)",
+  "elapsed_seconds": 4.1445695830043405,
+  "completed_at": "2026-12-03T08:26:41.627220+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 123,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 123
+          }
+        ],
+        "prompt_token_count": 22756,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22756
+          }
+        ],
+        "thoughts_token_count": 239,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23118,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Sections 5.1(b) and 5.2 of the FSPA, as well as Exhibit A (Vesting Schedule), explicitly specify that the 3,000,000 remaining shares vest post-cliff in monthly installments rounded down to 83,333 shares per month (with the 12-share remainder vesting on the 36th and final installment of 83,345 shares).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Vesting schedule uses correct rounding (83,333/month)",
+  "elapsed_seconds": 4.556019584008027,
+  "completed_at": "2026-12-03T08:38:14.155415+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 124,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 124
+          }
+        ],
+        "prompt_token_count": 16501,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16501
+          }
+        ],
+        "thoughts_token_count": 508,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17133,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

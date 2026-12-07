@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "Section 6.3(a) of the Agreement explicitly states: 'The authorized capital stock of the Company consists of 25,000,000 shares, of which (i) 15,000,000 shares are designated Common Stock... and (ii) 10,000,000 shares are designated Preferred Stock'. This matches the criterion exactly.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Capitalization representation references correct authorized shares (25,000,000 total: 15,000,000 common, 10,000,000 preferred)",
+  "elapsed_seconds": 2.963061208021827,
+  "completed_at": "2026-12-03T07:41:14.907491+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 28672
+          }
+        ],
+        "cached_content_token_count": 28672,
+        "candidates_token_count": 123,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 123
+          }
+        ],
+        "prompt_token_count": 30930,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 30930
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 31053,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly identifies the ROFR structure in section 4.3 (Transfer Restrictions), noting that the Company has a primary ROFR (30 days) and that Investors have a secondary ROFR (15 days after the Company period) pro rata based on fully diluted ownership. This directly satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Section 3: ROFR — Company primary right, Investors secondary right",
+  "elapsed_seconds": 3.5590775420423597,
+  "completed_at": "2026-12-03T08:54:01.723748+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 103,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 103
+          }
+        ],
+        "prompt_token_count": 16346,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16346
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16449,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

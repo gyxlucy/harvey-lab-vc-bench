@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 11 (Table 11.1 and accompanying text), the memo explicitly computes the drag-along threshold under Term Sheet Section 4.2 as 3x the aggregate liquidation preference stack, arriving at $313.0M on the base case (3x $104.34M, comprising $67.50M Series C + $11.64M Series A + $25.20M Series B) and $309.6M on the term sheet basis. The slight difference from $312.4M ($104.1M x 3) stems solely from the agent using the recomputed Series A share count of 3,881,079 ($11.64M preference) rather than the as-issued 3,820,616 count ($11.46M preference, which is also noted in Section 5.3) and is well within reasonable rounding.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Computes drag-along threshold of ~$312.4M",
+  "elapsed_seconds": 9.16319312498672,
+  "completed_at": "2026-12-03T09:00:17.740808+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 243,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 243
+          }
+        ],
+        "prompt_token_count": 20671,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20671
+          }
+        ],
+        "thoughts_token_count": 1034,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21948,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

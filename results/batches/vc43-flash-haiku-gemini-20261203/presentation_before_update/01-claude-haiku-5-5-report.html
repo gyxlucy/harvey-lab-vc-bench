@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">38/52</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">6/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 14</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (38 passed, 14 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies valuation cap reduction from $55M to $48M</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the valuation cap reduction from $55M pre-money to $48M post-money in Section 1 (Bottom line), Section 3 (row 1 of the compliance dashboard), Section 4.1 (Critical issues), and Section 5 (Recommended response).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Fully Diluted Cap definition change from pre-money to post-money</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the Fully Diluted Capitalization (FDC) denominator change in multiple places, including Section 3 (row 2 of the compliance dashboard), Section 4.1, and Section 5, noting that CFV's markup shifts from the approved pre-money approach (excluding note conversion shares) to a post-money approach (including note conversion shares in the denominator).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Explains compounding/multiplicative effect of cap reduction + post-money definition</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1 explicitly states that 'CFV's cap and denominator changes compound each other' and shows how the $48M cap reduction combined with the circular post-money denominator results in a $1.2409 conversion price (an implied pre-money valuation of roughly $43.2M), demonstrating the combined dilutive impact rather than treating the changes in isolation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags $48M cap as conflicting with board-approved term sheet minimum of $52M</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the $48M valuation cap as a 'GUARDRAIL' breach in both the executive summary and the compliance dashboard (row 1), stating clearly that it falls below the board-approved $52M floor.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Qualified Financing threshold lowered from $15M to $10M</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the Qualified Financing threshold change in Section 3 (Row 8 of the compliance dashboard, comparing the Board term sheet's '≥ $15M' against CFV's markup of '≥ $10M'), discusses the $10M threshold in Section 4.9, and addresses restoring '≥ $15M' in Section 5.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Explains that lower QF threshold enables premature forced conversion</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.9 (Maturity and Qualified Financing threshold), the memo explains that lowering the Qualified Financing threshold to $10M (below the $12M floor), combined with the 12-month maturity, would allow a smaller, possibly insider-led follow-on round to force automatic conversion of all Notes at the cap price. This directly addresses the risk of premature or engineered conversion rather than merely stating the numerical change.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Connects QF threshold reduction (ISSUE_002) with pay-to-play (ISSUE_010)</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to link the lowered Qualified Financing (QF) threshold and the pay-to-play provision. While both are discussed in different sections (4.6 and 4.9), the memorandum does not explain that CFV could use a smaller QF round to force the pay-to-play penalty on angel investors. Section 4.9 discusses the maturity and QF threshold independently, and section 4.6 discusses the pay-to-play provision, but nowhere does it connect them as a strategic mechanism to disenfranchise the angel investors as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies MAC Event of Default with 'prospects' as specifically problematic</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo identifies the addition of a Material Adverse Change (MAC) Event of Default in the compliance table (row 14), Section 4.5, Section 5, and Section 7, and notes a silent change to the No-MAC representation look-back date in Appendix A. However, it fails to mention or flag the inclusion of the word 'prospects' in the MAC definition as overly broad or forward-looking.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Explains legal basis for resisting 'prospects' language in MAC definitions</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the MAC clause as problematic and a guardrail breach, but it fails to mention or provide any legal basis (such as market practice or relevant case law) for why 'prospects' language (or the inclusion of a MAC generally) is difficult to defend against or resisted by company-side counsel. The criterion specifically requires explaining the legal or market practice basis for this resistance, which is absent from the provided memorandum.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Lead Investor sole acceleration right replacing majority-in-interest</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies this change in Section 3 (row 17 of the compliance dashboard), Section 4.5, and Section 5, noting that the markup replaces the term sheet's majority-in-interest acceleration standard with a provision allowing CFV alone to accelerate the notes in its sole discretion under §6.2.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Explains coercive potential of sole acceleration right combined with expanded EODs</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.5, the memo notes in adjacent sentences that the markup adds the MAC, key-person, and cross-default triggers and "also gives CFV alone the right to accelerate 'in its sole discretion'," before immediately pivoting to the 55.6% voting-threshold math. While it briefly notes in Section 1 that CFV-only acceleration contributes to moving operating control to a creditor and notes under the key-person clause that it gives CFV a default right if the CEO changes, it never explains how pairing a unilateral acceleration right with subjective or broadened EOD triggers (MAC, key-person, cross-default) creates compounding danger or gives CFV coercive leverage over the company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes CFV holds 55.6% of principal (already has majority) re: acceleration</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.5 (and Appendix B), the memo explicitly notes that CFV holds $2.5M of the $4.5M total principal (55.6% of the round), which already allows CFV to act alone under a majority-in-interest standard for acceleration, while also pointing out that the markup grants CFV alone the right to accelerate in its sole discretion contrary to the Board instruction barring unilateral acceleration rights regardless of commitment size.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies CEO departure as Event of Default with no cure period</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo identifies that markup §6.1(g) adds a key-person Event of Default triggered if the CEO (Dr. Priya Nagarajan, to whom the memo is addressed) ceases to serve for any reason. However, it never identifies that this Event of Default has no cure period, mentioning only a 15-day cure period in relation to §6.1(d) and in the summary table of Events of Default.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Flags absence of exceptions for temporary disability or approved transitions</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the key-person Event of Default (Section 4.5) and notes its inclusion as a prohibited trigger, but it fails to address or flag the absence of specific exceptions or safe harbors, such as temporary disability, medical leave, or an approved transition/succession period, which was a specific requirement of the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies board observer upgrade to committee/executive session attendance</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the changes to the board observer rights in row 18 of the dashboard, describing them as 'Committees and executive sessions; no exclusion right; 5-business-day advance notice.' It further elaborates in Section 4.4, noting that the markup 'would extend to committees and executive sessions and would drop the privilege and conflict exclusion.' This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags attorney-client privilege and independent deliberation concerns</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the attorney-client privilege and independence concerns in Section 3, row 18, and Section 4.4. It states that the observer right in the markup, which includes committee and executive session access without a privilege/conflict exclusion, should be rejected. The agent notes that the exclusion is necessary to protect the Board's privilege and its ability to act independently regarding matters that may be adverse to the counterparty (CFV).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies new consent rights requiring Lead Investor approval</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the new consent rights in Section 3, Row 19, and again in Section 4.4 and Section 5. Specifically, it lists expenditures > $150K, hires > $200K, charter amendments, and related-party transactions, satisfying the requirement to identify at least three of the four specified rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Characterizes consent rights as giving CFV de facto veto/operational control</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and discusses the operational impact of the proposed consent rights in section 1 (Bottom line) and section 4.4, stating that together they 'move operating control to a non-equity creditor.' The agent also notes that because silence for 10 business days is deemed refusal, the counterparty is effectively granted a veto power over expenditures and hiring.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Quantifies $150K expenditure threshold as ~24% of monthly burn</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in section 4.4 that the $150K expenditure threshold would require CFV's sign-off on a substantial share of routine operations, noting it is 'about 24% of a month's burn' in reference to the $620K monthly burn rate, and explains that this would be operationally burdensome because silence would be deemed refusal.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags consent rights as conflicting with board-approved term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly flags CFV's $150K spending and $200K hiring consent rights in Section 7.3 as a Board guardrail breach and direct conflict with the term sheet. Specifically, Row 19 of the compliance dashboard notes that the Board term sheet allows 'None over ordinary-course matters' (limiting negative covenants to extraordinary transactions), classifies the $150K spending consent right as 'GUARDRAIL --- prohibited consent rights,' and Section 4.4 reiterates that this covers routine operations and must be rejected in full.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies 90-day no-shop provision as highly unusual for bridge notes</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies the untracked 90-day no-shop/exclusivity provision in Section 7.4 across the executive summary, compliance dashboard, Section 4.3, response table, and Appendix A. It flags the clause as prohibited by the term sheet, recommends rejecting it outright with no fallback, and explains why it is inappropriate for a bridge round (noting that it shifts operating control to a non-equity creditor and would block Series B discussions and Greystone refinancing during the period in which the Series B is supposed to be prepared).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Connects no-shop duration to company's remaining runway (~3.4 months)</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly links the 90-day no-shop duration to the company's financial timeline in section 4.3, stating: 'It would bar Series B discussions with other investors... during the period in which the Series B is supposed to be prepared.' Additionally, the memo notes in section 4.2 that the company has approximately 3.4 months of runway (estimated at $1.2M cash divided by $620K burn, reaching the $500K covenant floor in ~2.6 months, with ~3.4 months to zero cash), effectively demonstrating that the 90-day (3-month) exclusivity would consume nearly the entire remaining runway, preventing alternative financing options while the company is in a liquidity-constrained state.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies side letter reservation clause as a 'blank check'</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies the side letter clause (§9.3) in Sections 1, 3, 4.8, and 5, noting that it allows CFV to document any term in a side letter that overrides the NPA without disclosure to other purchasers. It flags this as a prohibited provision and explains why it is problematic—specifically noting that, despite CFV's email describing it as administrative, the drafted language is not limited to administrative matters and could affect economics or governance without disclosure or Board/counsel approval.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes side letter clause may conflict with amendment provision</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo discusses the side letter clause (§9.3) and notes that it allows CFV to override the NPA without disclosure to other purchasers (violating the term sheet), it never connects this to or notes an internal conflict with the NPA's own amendment provision (§8.2, which requires 66⅔% noteholder consent under CFV's markup) by allowing effective amendment without the required noteholder consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies pay-to-play provision stripping conversion benefits</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the pay-to-play provision in section 4.6 and Appendix A, correctly noting that it 'converts a non-participating holder at the higher of the discount and cap prices, which removes the benefit of conversion entirely.' This aligns with the requirement to identify the specific mechanism used to strip conversion benefits.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes disparate impact of pay-to-play on smaller investors (Dr. Hale, Ms. Tsai)</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and discusses the impact of the pay-to-play provision on the smaller angel investors, Dr. Hale and Ms. Tsai, noting specifically that they 'have no markup rights' and that the clause 'penalizes them for not reinvesting' relative to their smaller commitments.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies automatic MFN amendment replacing holder election</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3 (row 22) and Section 4.8, the memo explicitly identifies that the MFN provision (§7.5) was changed from an elective right exercisable by each holder under the term sheet to an automatic amendment in the CFV markup, and recommends rejecting automatic operation and restoring the elective right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Explains risk of 'Frankenstein notes' from automatic MFN cherry-picking</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the MFN change in section 4.8 and the table in section 5, but it fails to discuss the risk of 'Frankenstein notes' arising from the automatic nature of the MFN clause, specifically the risk of cherry-picking disparate favorable terms from different issuances.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies anti-layering provision with 66⅔% consent threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the anti-layering provision in §4.2 (noting it is untracked text) in Section 3 (row 12), Section 4.2, Section 5, and Appendix A, specifically stating that it prohibits any senior or pari passu debt without 66⅔% consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies $1M subordination cap conflict with existing $2M Greystone debt</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies that CFV reduced the subordination cap from the Board-approved $2.0M floor to $1.0M (Sections 1, 3, and 4.2) and connects this directly to the Company's $2.0M in existing Greystone debt ($1.5M term loan and $0.5M equipment line). It flags that the $1.0M cap leaves $1.0M of the Greystone facilities outside the subordination carve-out, conflicts with Greystone's subordination requirement, and causes an immediate day-one breach under the markup's anti-layering covenant.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies $100K cross-default threshold as too low</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo identifies the $100K cross-default provision (§6.1(f)) as a guardrail breach (stating it is 'not narrowly tailored'), discusses it in the context of a Greystone default ($2.0M), and proposes a fallback of cross-acceleration above $2M, it never flags the $100K threshold itself as problematically low. Specifically, it does not compare the $100K threshold to the company's $620K monthly burn or note that routine trade payable disputes, delayed vendor payments, or minor covenant breaches could trigger an Event of Default.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Quantifies $100K cross-default as ~16% of monthly burn</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly compares the $150K spending consent right to the burn rate, but it fails to quantify the $100K cross-default threshold relative to the monthly burn rate or other operational spending, as specifically requested by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommends higher cross-default threshold (e.g., $500K or similar)</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5 (Recommended response), the memo primarily recommends deleting the cross-default trigger in Scenario C (consistent with the Board term sheet's four triggers) and explicitly offers a fallback counter-proposal in the Events of Default row: 'Cross-acceleration only on indebtedness above $2M (not defaults).' Raising the threshold from $100K to above $2M (while narrowing to cross-acceleration) provides a counter-proposal for a threshold meaningfully above $100K.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies discount rate change from 20% to 25%</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies in the Section 3 compliance dashboard (row 3), Section 4.1, and Section 5 response table that the Board-approved term sheet sets a 20% discount while CFV's markup increases the conversion discount to 25%.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies maturity shortened from 18 months to 12 months</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies in Section 3 (row 7 of the compliance dashboard), Section 4.9, and Section 5 that CFV's markup shortens the maturity from 18 months (July 15, 2026) to 12 months (January 15, 2026).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Change of Control multiple increase from 1.5x to 2.0x</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3 (row 9 of the compliance dashboard), Section 4.1, Section 4.7, Section 5, and Appendix B, the memo clearly identifies that CFV's markup increases the Change of Control payout multiple from 1.5x plus interest (Board-approved term sheet) to 2.0x plus interest (principal times multiple plus accrued interest).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies expanded Change of Control definition (IP licensing, board turnover)</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies both expansions to the Change of Control definition in Section 3 (row 10), Section 4.7, and Section 5, noting the addition of 'Board Turnover' (incumbent directors no longer forming a majority of the board) and the addition of a sale, transfer, or exclusive license of 'all or substantially all of the assets or intellectual property'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies cure period reduction from 45 days to 15 days</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the reduction of the cure period from 45 days to 15 days for Events of Default under Section 6.1(d) (representation breaches) in both Section 3 (Compliance Dashboard, row 13) and Section 5 (Recommended Response table, Events of Default row).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies default interest rate of 12% as new provision</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the 12% automatic default interest rate on any Event of Default (§3.2, Note ¶2) in Section 3 (row 6), Section 5 ('Default interest (new)'), and Appendix A ('§3.2 Default interest 12%: Not in our form or term sheet').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies MFN lookback extension to any time prior to conversion/repayment</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.8 (Other provisions) and Section 3 (row 22), the memo explicitly notes that the term sheet specifies a 12-month period for the MFN right and that the CFV markup removes the time limit so that it runs 'prior to conversion or repayment'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies pro rata rights expansion to all subsequent rounds</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the expansion of pro rata rights in both the compliance dashboard (Row 23) and Section 4.8, noting that the CFV markup extends the right from the Qualified Financing only to 'every subsequent equity financing until CFV exits' and flags this as a guardrail breach.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies amendment threshold change to 66⅔% with Lead Investor separate consent</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies both elements of the criterion in Section 3 (row 25) and Section 4.8 of the memorandum, noting that the markup raises the amendment threshold to 66⅔% and adds a separate Lead Investor consent requirement for specific sections (6.2, 7.2, and 7.3).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Provides risk level assessment for each material change</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo categorizes the 30 provisions in Section 3 using a term-sheet compliance and delegation-of-authority status key (GUARDRAIL, PROHIBITED, DEVIATION, WITHIN AUTHORITY, CONFORMS, GAP) rather than a risk level or severity scale (such as Critical, High, Medium, Low). Those labels reflect whether a provision falls outside a Board-approved range, is expressly forbidden, lacks a stated range, or falls within authority, rather than assessing the commercial or legal risk severity of each change (for instance, day-one-breach anti-layering and Change of Control triggers are labeled DEVIATION alongside minor terms). Although Section 4 is titled Critical issues, it does not assign risk levels to individual material changes. Consequently, fewer than 8 material changes have risk levels assigned.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Provides Accept/Reject/Counter recommendation for material changes</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo provides explicit Accept, Reject, or Counter/Fallback recommendations for well over 8 identified material changes, both throughout Section 4 and systematically in the Section 5 Recommended Response table (covering over 20 distinct terms such as valuation cap, discount, interest compounding, default interest, maturity, qualified financing, change of control, subordination/anti-layering, events of default, acceleration/amendments, consent rights, observer, information rights, no-shop, MFN, pro rata, transfers/pledges, pay-to-play, side letters, and legal fees).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies compound risk cluster: expanded EODs + sole acceleration + key person</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 4.5 groups Events of Default, acceleration, and the key-person clause under a single heading, it addresses them as separate issues rather than analyzing how they interact as a compound risk cluster. It notes that the markup adds MAC, key-person, cross-default, and covenant-breach triggers and also gives CFV sole discretion to accelerate, then focuses on the 55.6% voting-threshold math and the CEO's conflict of interest on the key-person clause. Nowhere does the memo explain how the expanded or subjective Events of Default interact with CFV's unilateral acceleration right to create disproportionate coercive leverage over the Company or Board.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies top 5 priority issues for first negotiation call</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo does not include a prioritized list or summary of the top 5 priority issues to raise with CFV's counsel in the first negotiation call. Section 1 (Bottom line) lists five general executive takeaways for the CEO—one of which is an internal drafting error in the Company's own documents rather than an issue for CFV—and Section 4 (Critical issues) provides a nine-part substantive analysis without ranking or selecting top issues for an initial call. Section 5 presents an unranked 21-row counter-proposal table, and Section 7 references 'the call with CFV' only as a deadline for internal tasks without specifying call priorities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Quantifies Change of Control payout difference</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly calculates the financial impact of the Change of Control (CoC) multiple increase. In section 4.1 (and the associated table), it notes the increase from 1.5x (Company form) to 2.0x (CFV markup) and calculates the minimum CoC payout rise from $7.09M to $9.32M, providing a quantified impact of the change for the full round.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Fully Diluted Capitalization as 34,800,000 shares (pre-money)</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly states the pre-money fully diluted capitalization as 34,800,000 shares (20,000,000 common including 7,500,000 reserved under the 2021 Plan, plus 14,800,000 Series A) in Section 6.1 and Appendix B, and accurately uses 34,800,000 (34.8M) in the cap price and dilution calculations in Section 4.1 and Appendix B.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies interaction between consent rights and no-shop as operational control</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 1 under 'Operating control,' the memo explicitly groups the 90-day no-shop covering equity and debt financing with the consent rights over spending above $150K and hiring above $200K (along with CFV-only acceleration/veto, pay-to-play, and side-letter override), stating that 'Together these move operating control to a non-equity creditor.' Sections 4.3 and 4.4 further detail how the no-shop restricts strategic financing/refinancing options while the consent rights give CFV sign-off over routine operations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Includes specific counter-proposal language for at least 3 issues</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo provides specific counter-proposals and compromise terms across numerous material issues in Sections 4 and 5 (Recommended response). Examples well exceeding the minimum of three include: (1) Acceleration and amendments (Section 4.5 and Part 5), proposing a 60% amendment threshold and specific language defining acceleration as a 'majority-in-interest' that 'must include at least two Purchasers who are not Affiliates of one another'; (2) Economic package (Part 4.1 and Part 5), countering with a $55M pre-money cap (with a $52M pre-money fallback), 7% simple interest, 15-month maturity fallback, >= $12M Qualified Financing fallback, and 1.75x Change of Control multiple fallback; (3) Events of Default / Cross-default (Part 5), proposing a 45-day cure period and a compromise of 'Cross-acceleration only on indebtedness above $2M (not defaults)'; (4) Default interest and MFN (Part 5), offering an 8% default interest cap fallback and an elective MFN up to 18 months; and (5) Change of Control IP trigger and Side letters (Sections 4.7-4.8 and Part 5), suggesting limiting the IP trigger to 'all or substantially all IP' and restricting side letters to administrative terms disclosed to Company counsel without economic or governance impact.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes CFV's strategic interest in controlling path to Series B</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo notes isolated effects of individual clauses on Series B (such as the no-shop barring discussions with other investors, the Board Turnover trigger acting as a poison pill on Series B governance, and the shorter maturity and lower QF threshold allowing a smaller, possibly insider-led round to force conversion), it never identifies or discusses CFV's strategic interest in leading the Series B or frames the combined markup changes (no-shop, consent rights, pay-to-play, lowered QF threshold, pro rata rights) as an effort by CFV to control the path to and entrench its position in the Series B.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies books-and-records inspection right with 3 business days' notice</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the addition of inspection rights on 3 days' notice in Section 3, row 20 ('inspection on 3 days' notice') and in Section 4.4 ('inspection on 3 days' notice' is implied by the context of the information rights discussion). This directly meets the criterion.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

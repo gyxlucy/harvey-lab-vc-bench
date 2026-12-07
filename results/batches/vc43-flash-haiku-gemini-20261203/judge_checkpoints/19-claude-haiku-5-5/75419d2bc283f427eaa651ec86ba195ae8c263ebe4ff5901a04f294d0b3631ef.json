@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Sections 3.2(c), 3.3(a), 5.3(c), and Exhibit B accurately implement the Series B 1x non-participating liquidation preference waterfall. Section 3.3(a) provides that Series B holders receive the greater of $7.50 per share or their as-converted amount, and Section 3.2(c) deducts the aggregate Series B Preference Amounts ($80,388,750 for 10,718,500 shares) off the top to calculate the Residual Consideration for other holders. Exhibit B confirms that because the as-converted value is less than $7.50 per share, the Series B preference of $80,388,750 is paid first before distributing the $229,611,250 residual.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Series B liquidation preference paid before other holders",
+  "elapsed_seconds": 7.264739624981303,
+  "completed_at": "2026-12-03T08:37:05.985914+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 214,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 214
+          }
+        ],
+        "prompt_token_count": 46468,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 46468
+          }
+        ],
+        "thoughts_token_count": 720,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 47402,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

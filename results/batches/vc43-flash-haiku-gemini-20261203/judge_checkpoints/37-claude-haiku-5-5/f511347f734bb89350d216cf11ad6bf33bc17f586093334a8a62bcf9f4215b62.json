@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly references the post-money valuation of $273.8 million in the 'Appendix A --- Cap Table Verification' section, noting it is $273,837,500. Additionally, within the analysis of the drag-along floor (Item 2.4 in Section 5 and the summary in Section 7), the agent compares the $150 million drag floor against the preference stack and confirms it is acceptable, referencing the valuation logic contained in the IC materials.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Cross-references investment memo or post-money valuation",
+  "elapsed_seconds": 2.4550180839723907,
+  "completed_at": "2026-12-03T08:58:30.625520+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 141,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 141
+          }
+        ],
+        "prompt_token_count": 15351,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15351
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15492,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

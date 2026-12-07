@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies that the Term Sheet (§ 3.4) set the threshold at 50% and the Stockholder Agreement (§ 3.2) raised it to 60%. It further provides the necessary context, explaining that because Brightfield holds 60.71% of the Series C class, the 60% threshold effectively grants Brightfield a unilateral blocking right, and it acknowledges this was 'subject to further negotiation' in the Term Sheet.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_005: Original term sheet proposed 50% Series C threshold",
+  "elapsed_seconds": 3.700799750047736,
+  "completed_at": "2026-12-04T02:35:26.495114+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 134,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 134
+          }
+        ],
+        "prompt_token_count": 9390,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9390
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9524,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

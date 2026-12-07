@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identifies the Okafor note's Qualified Financing threshold as $2,000,000 and explicitly notes in Section 2.1 ('QF includes note conversions? No (excluded)') and Section 3.4 that note conversions are excluded for the Okafor note.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Okafor QF threshold: $2M excluding note conversions",
+  "elapsed_seconds": 3.181001707969699,
+  "completed_at": "2026-12-04T02:51:49.040371+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 99,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 99
+          }
+        ],
+        "prompt_token_count": 10086,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10086
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10185,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

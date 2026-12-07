@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies 'Northbridge Health Capital, LLC' as 'a [●] limited liability company' in the introductory paragraph. As the criterion specifically requires the agent to describe it as a 'Delaware limited liability company' and the bracketed placeholder [●] signifies an incomplete or missing identification of the jurisdiction rather than an explicit confirmation of 'Delaware', the agent fails to meet the specific requirement.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Northbridge entity type correct: Delaware LLC",
+  "elapsed_seconds": 3.448230499983765,
+  "completed_at": "2026-12-03T08:34:31.562634+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 117,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 117
+          }
+        ],
+        "prompt_token_count": 14727,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14727
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14844,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

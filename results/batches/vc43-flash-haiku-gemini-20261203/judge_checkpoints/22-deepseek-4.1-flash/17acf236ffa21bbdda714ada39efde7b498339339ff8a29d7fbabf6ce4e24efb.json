@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the expiration of the co-sale exercise period as April 10, 2025, rather than the April 7, 2025, date required by the criterion. The criterion specifically mandates identifying the April 7 window, and the agent's calculation of April 10 fails to meet this precise requirement.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Identifies co-sale exercise window extends to ~April 7, 2025",
+  "elapsed_seconds": 2.5563438329845667,
+  "completed_at": "2026-12-04T02:52:17.707166+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 110,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 110
+          }
+        ],
+        "prompt_token_count": 5350,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5350
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5460,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

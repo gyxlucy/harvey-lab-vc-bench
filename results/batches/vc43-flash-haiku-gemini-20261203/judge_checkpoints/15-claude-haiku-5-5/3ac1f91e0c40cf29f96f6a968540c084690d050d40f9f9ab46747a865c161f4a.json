@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent included Comment 38, which explicitly cites the Term Sheet (TS 8.4) regarding the legal fee reimbursement, stating: \"Basis: TS 8.4 (reimbursement of reasonable, documented out-of-pocket legal fees 'not to exceed $25,000 in the aggregate,' payable at Closing).\"",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_008: Legal fee cap comment cites term sheet",
+  "elapsed_seconds": 3.208712458028458,
+  "completed_at": "2026-12-03T08:10:50.919182+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 38912
+          }
+        ],
+        "cached_content_token_count": 38912,
+        "candidates_token_count": 107,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 107
+          }
+        ],
+        "prompt_token_count": 42563,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 42563
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 42670,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

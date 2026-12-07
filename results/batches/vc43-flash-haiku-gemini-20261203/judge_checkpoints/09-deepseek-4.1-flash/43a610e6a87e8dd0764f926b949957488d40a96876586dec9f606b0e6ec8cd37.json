@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The Agreement includes Section 8.4 ('Ranking; Subordination to Bank Debt'), which explicitly addresses the seniority of the Credit Agreement over the Notes, stating: 'The Company shall not, without the prior written consent of the holders of a majority-in-interest of the Notes, incur any Indebtedness that is senior in right of payment to the Notes, except for the Indebtedness under the Credit Agreement...'. Furthermore, Section 8.3 allows holders to require subordination for any *additional* future indebtedness, satisfying the criterion's requirement to address priority.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_012: NPA or Note includes subordination provision",
+  "elapsed_seconds": 2.5967240830068476,
+  "completed_at": "2026-12-03T07:57:41.068686+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 156,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 156
+          }
+        ],
+        "prompt_token_count": 14061,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14061
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14217,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-bridge-loan-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">62/63</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">4/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 1</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (62 passed, 1 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Defines Fully Diluted Capitalization with explicit treatment of unallocated pool</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The definition of 'Fully Diluted Capitalization' in Section 4.2(a) of the Agreement explicitly excludes 'all shares of Common Stock reserved for future issuance under any Equity Plan that are not subject to outstanding Options (the Unallocated Pool)' from the calculation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Addresses circularity of including converting notes in cap denominator</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.2(a) explicitly excludes 'all shares of Common Stock issuable upon conversion of the Notes' from the definition of Fully Diluted Capitalization, and Section 4.2(b) further confirms that 'The Notes are excluded from the Fully Diluted Capitalization, so that no circular calculation arises.' Exhibit G also reflects this exclusion in the Cap Price methodology and capitalization table.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Cover memo flags valuation cap denominator ambiguity</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memo explicitly identifies and analyzes the ambiguities in the valuation cap denominator across multiple sections (Sections 1, 3, 4.2, and 6). Specifically, in Section 3 (Issues 1 and 2), it addresses the exclusion of the unallocated option pool shares, highlights the conflict in the term sheet regarding whether the converting notes are included in the denominator (noting the circularity flagged in the cap table and the discrepancy between TS §3.2 text and its $3.81 illustration), and quantifies the impact of both the algebraic inclusion of the notes ($3.5306 per share) and the option ledger discrepancy ($3.8136 vs. $3.8278).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Provides or references correct cap price calculations</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the agreement (Exhibit G) and the cover memo (Sections 3, 4.1, and 6) explicitly demonstrate awareness of how the denominator choice affects the cap conversion price and provide the exact numerical illustrations. Specifically, Section 6 of the cover memo sets out a comparison table showing $3.8278/share on the draft basis (11,756,250 denominator excluding the unallocated pool and notes), $3.8136/share on the term sheet illustration (11,800,000 denominator), $3.6290/share if the full 2,000,000-share option pool is included (12,400,000 denominator), and $3.5306/share if the notes are included algebraically.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Conversion price is explicitly the lower of discount price and cap price</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3 of the Agreement explicitly defines the 'Conversion Price' as 'the lesser of (a) the Cap Price and (b) the Discount Price.' This satisfies the requirement for a bidirectional 'lesser of' construction.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Qualified Financing definition specifies $10M threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement defines 'Qualified Financing' in Section 1.1 as a financing with aggregate cash gross proceeds of at least Ten Million Dollars ($10,000,000), which satisfies the $10M threshold criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Qualified Financing threshold excludes conversion of bridge notes</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 1.1, the definition of Qualified Financing requires aggregate cash gross proceeds of at least $10,000,000 and explicitly states in clause (b) that 'the conversion or exchange of the Notes, of any other Convertible Security, or of any other indebtedness... are excluded from such proceeds, whether or not issued in the same financing.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Qualified Financing threshold excludes other convertible instruments</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The definition of 'Qualified Financing' in Section 1.1 explicitly states that the conversion or exchange of the Notes and 'of any other Convertible Security' are excluded from the proceeds, thereby satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Change of Control repayment addresses interaction with Series A preference</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 4.4(e) states that the CoC Conversion Shares (Common Stock) are junior to the Series A Preferred Stock in a Change of Control, the Agreement does not address how the 2x cash Change of Control repayment right (the CoC Repayment Amount under Section 4.4) interacts with the Series A 1x liquidation preference waterfall (for instance, whether the 2x cash payout is paid prior to, pari passu with, subordinated to, or capped by proceeds remaining after the Series A liquidation preference). General references in Section 4.12 that the Restated Certificate governs Series A rights do not resolve or specify the payment priority between the Note's 2x debt repayment and the Series A liquidation preference.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Cover memo or agreement flags 2x CoC repayment concerns</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the cash exposure risk associated with the 2x Change of Control repayment clause in Section 7 of the cover memo, explicitly noting that it represents a liability of approximately $7.3 million if all holders elect repayment and detailing the cash exposure vs. projected financial position.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Maturity conversion addresses anti-dilution trigger risk</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the Convertible Note Purchase Agreement and the drafting cover memo thoroughly address the anti-dilution trigger risk of maturity conversion below the $5.00 Series A original issue price. In the cover memo (Sections 1, 3, and 6), the agent explicitly notes that issuing or converting the notes at the ~$3.81–$3.83 cap price below $5.00 per share triggers the broad-based weighted-average anti-dilution adjustment under Charter §4.3.4(d)-(e) (calculating an illustrative adjustment to ~$4.9155). To resolve this, the agreement provides for maturity conversion into a newly designated junior Series A-1 Preferred Stock priced at the Cap Price (Sections 4.5(a)(i) and 4.10) and includes an explicit irrevocable waiver of anti-dilution adjustments from the Requisite Preferred Majority in Exhibit E (Section 3).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Maturity conversion specifies the series of stock for conversion</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.5 specifies that upon conversion at maturity, the Notes convert into a newly designated series of 'Series A-1 Preferred Stock' at the Cap Price, and Section 4.10 sets forth its terms (including an original issue price and liquidation preference equal to the Cap Price and junior ranking to the Series A Preferred Stock). Furthermore, the agreement reflects explicit awareness of the anti-dilution implications, addressing Series A anti-dilution adjustments under Section 4.3.4 of the Restated Certificate in Sections 6.3(d) and 6.4 and obtaining an express anti-dilution waiver in Exhibit E (Section 3) covering conversion into Series A-1 Preferred Stock at maturity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: MFN clause addresses risk from Draymond convertible instrument</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the risk posed by the Draymond convertible instrument in the cover memo (Section 1, point 2 and Section 5, Question 1). It analyzes that a $40M cap is more favorable than the $45M bridge cap and would trigger MFN adoption rights. Furthermore, Section 5 of the NPA (MFN article) is drafted to include convertible notes and SAFEs, and the cover memo provides detailed analysis and recommendations regarding the potential triggering of these rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: MFN provision is included in the agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Article 5 (Most Favored Nation) which explicitly provides that if the Company issues any Subsequent Convertible Security containing terms more favorable to its holder, the noteholders under this agreement have the right to amend their notes to include those more favorable terms.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Subordination provision specifies payment subordination only to permitted senior debt</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.4(b) of the Agreement and Section 4 of Exhibit B explicitly state that the Notes are 'subordinated in right of payment to the Senior Indebtedness' without granting any lien or security interest to the senior lender or implying lien subordination over all company assets. Further, Section 1.1 defines 'Senior Indebtedness' as future Debt Obligations under equipment financing arrangements or bank credit facilities in an aggregate outstanding principal amount not exceeding $2,000,000, satisfying criterion (a).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Subordination cap of $2,000,000 is correctly stated</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement defines Senior Indebtedness in Section 1.1 as Debt Obligations incurred under equipment financing arrangements or bank credit facilities in an aggregate outstanding principal amount not to exceed $2,000,000 at any time, and Section 3.4 (as well as Section 4 of Exhibit B) expressly subordinates the Notes in right of payment to such Senior Indebtedness while Section 8.4 permits Senior Indebtedness.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Notes are stated as senior to all other future indebtedness</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.4(a) explicitly states that the Notes 'rank senior in right of payment to all Debt Obligations of the Company other than Senior Indebtedness, and senior to all other future indebtedness of the Company, except as provided in this Section 3.4.' Section 1.1 defines 'Senior Indebtedness' as equipment financing arrangements or bank credit facilities up to $2,000,000 in aggregate outstanding principal amount. Exhibit B, Section 4 similarly confirms that the Notes rank senior to all other future Debt Obligations of the Company other than Senior Indebtedness.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Representation or covenant regarding California Competes Tax Credit</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement satisfies both prongs of the criterion. Section 6.13 (California Competes Tax Credit) provides specific representations and warranties regarding the $500,000 California Competes Tax Credit awarded by GO-Biz, its compliance conditions, current status, and absence of non-compliance notices or relocation plans, supported by disclosures in Exhibit H. Additionally, Section 8.3(b) includes a covenant requiring the Company to provide written notice within five Business Days of any event likely to result in the repayment or recapture of the CC Credit or failure to satisfy its conditions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Cover memo or agreement flags CoC risk to California Competes Tax Credit</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the Convertible Note Purchase Agreement (Section 6.13, Section 8.3(b), and Exhibit H Section 6.13) and the Cover Memo (Section 5, Question 5) explicitly identify the $500,000 California Competes Tax Credit, its conditions (maintaining California headquarters through November 15, 2028, and creating 20 net new full-time jobs by November 15, 2026), and the risk of repayment or recapture triggered by a Change of Control or headquarters relocation, including an analysis of whether to include a headquarters covenant.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Litigation/claims representation included in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.9 (Litigation) of Article 6 includes a representation and warranty by the Company that, except as set forth in Exhibit H (which discloses the Kevin Yoo demand letter), there is no action, suit, proceeding, arbitration, claim, or investigation pending or, to the Company's knowledge, threatened against the Company, its assets, or its directors or officers, and no outstanding order, judgment, or decree.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Kevin Yoo wrongful termination claim disclosed as exception</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit H (Company Disclosure Schedule) explicitly discloses under Section 6.9 (Litigation) the December 9, 2024 demand letter from counsel for Kevin Yoo alleging wrongful termination and seeking $180,000 in damages, qualifying the litigation representation in Section 6.9 (as well as Section 6.7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Information rights for investors of $500,000 or more include quarterly and annual financial statements</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1(a) (Tier One Purchasers) of the Agreement explicitly grants information rights to any Purchaser (together with its Affiliates) holding a Note in an original principal amount of at least $500,000 (or conversion shares therefrom), requiring the Company to deliver both quarterly unaudited financial statements (within 45 days after each of the first three fiscal quarters) and annual audited financial statements (within 120 days after each fiscal year).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Information rights for investors of $250,000 or more include annual financial statements only</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1(b) (Tier Two Purchasers) explicitly provides that a Purchaser holding a Note (or shares received upon conversion) in an original principal amount of at least $250,000 but less than $500,000 is entitled to receive only the annual audited financial statements described in Section 8.1(a)(ii), while Tier One Purchasers ($500,000 or more) receive both quarterly unaudited and annual audited financial statements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Addresses structural gap for new investor (Cairn Peak) info rights</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Convertible Note Purchase Agreement directly addresses and resolves the structural gap for non-IRA investors such as Cairn Peak Capital ($750,000, Tier One). Section 8.1(a) creates standalone information rights within the agreement itself for any Purchaser holding at least $500,000 in principal amount, which covers Cairn Peak regardless of its lack of status under the existing Series A IRA (noted as 'None' in Exhibit A, in contrast to Boreal and Ridgeway). Furthermore, Section 8.1(c) addresses the overlap with the existing IRA by providing that delivery under the IRA satisfies Section 8.1 without duplication, and Section 8.1(d) incorporates the confidentiality provisions of IRA Section 3.4 'as if such Purchaser were an Investor thereunder,' expressly accounting for Purchasers who are not parties to the IRA. The cover memo also notes the standalone Tier One rights and the exclusion of duplication with IRA Section 3.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Agreement specifies whether accrued interest converts into equity</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly specifies across all conversion triggers that accrued and unpaid interest converts into equity alongside the principal amount. Specifically, 'Note Obligations' is defined in Section 1.1 as outstanding principal plus all accrued and unpaid interest, Section 3.1(b) states accrued interest is included in Note Obligations for Article 4, Section 4.1(a) converts all Note Obligations upon a Qualified Financing, Section 4.4(b)(ii) converts principal plus accrued and unpaid interest upon a Change of Control election, and Sections 4.5(a)(i) and 4.5(d) explicitly confirm that accrued and unpaid interest is included in the Note Obligations converted at maturity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Cover memo flags accrued interest conversion treatment</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3 (Item 4) and Section 4.2 (Decision D4), the cover memo explicitly flags the term sheet ambiguity regarding accrued interest on conversion—noting that Term Sheet §3.1 refers only to converting 'outstanding principal' while §§3.3 and 3.4 include accrued interest—and explains the drafting choice made in NPA §§4.1(a) and 4.4(b) to convert principal plus accrued interest as a market-standard company concession.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes purchase and sale section with correct aggregate amount</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 2 (Purchase and Sale of the Notes; Closings), specifically Section 2.1, specifies the authorization, issuance, and sale of the Notes in an aggregate original principal amount of up to Three Million Five Hundred Thousand Dollars ($3,500,000), matching the individual commitments on Exhibit A totaling $3,500,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Interest rate correctly stated as 6% per annum, simple interest</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the Purchase Agreement (Recital C and Section 3.1(b)) and the Form of Convertible Promissory Note (Exhibit B, Section 1) explicitly state that the Notes bear simple interest (not compounded) at the rate of six percent (6%) per annum from the original issue date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Maturity date is 18 months from initial closing / September 15, 2026</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly defines the Maturity Date in Section 1.1 (and repeats it in Recital C and Exhibit B) as eighteen (18) months after the Initial Closing Date, specifically noting September 15, 2026 if the Initial Closing Date is March 15, 2025, with no inconsistencies.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Conversion discount rate correctly stated as 20%</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.1 defines 'Discount Price' as eighty percent (80%) of the Qualified Financing Price, Section 4.3 sets the Conversion Price as the lesser of the Cap Price and the Discount Price (with an example showing a $5.00 Qualified Financing Price yielding a $4.00 Discount Price), and Exhibit G Part 5 reflects an 80% Discount Price (a 20% discount).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Valuation cap correctly stated as $45,000,000 pre-money</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.1 defines 'Valuation Cap' as Forty-Five Million Dollars ($45,000,000), Section 4.2(d) explicitly states that the Cap Price represents a pre-money valuation of the Company equal to the Valuation Cap, and Exhibit G consistently applies $45,000,000 on a pre-money basis.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE: Change of Control provides repayment option at 2x principal plus accrued interest</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.4(b) (and corresponding provisions in Exhibit B Section 3(b) and Exhibit F) explicitly provides that upon a Change of Control occurring before the Maturity Date and before the closing of a Qualified Financing, each noteholder may elect to receive a cash payment equal to two times (2x) the outstanding principal amount of such holder's Note, plus all accrued and unpaid interest through the closing date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE: Change of Control provides conversion option at valuation cap</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.4(b) of the Agreement (and Exhibit B Section 3(b) and Exhibit F) explicitly provides that upon a Change of Control occurring before the Maturity Date and before the closing of a Qualified Financing, each holder may elect either a 2x cash repayment or to convert the outstanding principal and accrued interest into Common Stock at the Cap Price (the valuation cap price).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE: Change of Control election right belongs to noteholder</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.4(b) of the agreement explicitly states that 'each holder may elect, by written notice to the Company... either: (i) to receive, upon the closing of the Change of Control, a cash payment... or (ii) to convert the outstanding principal amount of such holder's Note... into fully paid and nonassessable shares of Common Stock'. This confirms the election right belongs to each individual noteholder.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE: Maturity provides conversion option at valuation cap into preferred stock</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.5 of the agreement provides that if no Qualified Financing or Change of Control has occurred by the Maturity Date, the Majority Holders may elect to have the notes convert into 'Series A-1 Preferred Stock' at the Cap Price. Section 4.10 further details the designation and terms of this Series A-1 Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE: Maturity provides majority-holder election to demand repayment</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.5(a) of the Agreement (and Section 3 of Exhibit B) explicitly provides that if no Qualified Financing or Change of Control has occurred by the Maturity Date, the Majority Holders (defined in Section 1.1 as holders of more than 50% of the aggregate outstanding principal amount of the Notes) may elect by written notice to require the Company to repay the outstanding principal and accrued unpaid interest in cash instead of converting the Notes into Series A-1 Preferred Stock (and further provides that repayment is deemed elected if no notice is delivered).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Amendment/waiver requires majority-in-interest consent</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.2(a) of the Agreement explicitly states: 'This Agreement and the Notes may be amended, and any provision waived, only by a written instrument executed by the Company and the Majority Holders.' Section 1.1 defines 'Majority Holders' as 'the holders of more than fifty percent (50%) of the aggregate outstanding principal amount of the Notes then outstanding.' This satisfies the criterion for majority-in-interest consent plus Company consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Schedule of Purchasers lists Boreal Ventures Fund II, LP with $2,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit A (Schedule of Purchasers) explicitly lists Boreal Ventures Fund II, LP (Lead Investor) with an original principal amount / commitment of $2,000,000, which is also confirmed in Section 2.1 of the Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Schedule of Purchasers lists Ridgeway Angels Syndicate, LLC with $750,000</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit A (Schedule of Purchasers) explicitly lists Ridgeway Angels Syndicate, LLC with an Original Principal Amount of $750,000, matching the commitment amount stated in Section 2.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Schedule of Purchasers lists Cairn Peak Capital, LLC with $750,000</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Schedule of Purchasers in Exhibit A lists Cairn Peak Capital, LLC with an original principal amount of $750,000, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Schedule of Purchasers total equals $3,500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Schedule of Purchasers in Exhibit A correctly lists the commitments for Boreal ($2,000,000), Ridgeway ($750,000), and Cairn Peak ($750,000), which sum to the required aggregate total of $3,500,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Form of Convertible Promissory Note included as Exhibit A</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included a 'Form of Convertible Promissory Note' as Exhibit B (not Exhibit A, but the content is present and satisfies the requirement). It contains the principal amount, interest rate (6%), maturity date (18 months after the Initial Closing Date), and detailed conversion provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Disclosure Schedule included addressing known exceptions</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Exhibit H (Company Disclosure Schedule), which qualifies the Company's representations and warranties in Article 6 and addresses multiple known exceptions, including the Kevin Yoo wrongful termination demand letter (Section 6.9), the Draymond Logistics Corp. letter of intent (Sections 6.3(e), 6.4, 6.11, and 6.12), the California Competes Tax Credit conditions (Sections 6.7 and 6.13), capitalization reconciliation items (Section 6.3), and financial statement audit/reconciliation matters (Section 6.6).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Company identified correctly in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly identifies the Company in the preamble (as well as in Section 6.1 and Exhibits B, C, and E) as 'Stormfield Robotics, Inc., a Delaware corporation'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Company representations and warranties section included with at least 5 distinct representations</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Article 6 (Representations and Warranties of the Company), which contains 21 distinct representations and warranties (Sections 6.1 through 6.21), including Organization and Power, Authorization, Capitalization, No Conflicts, Financial Statements, Litigation, Compliance with Laws, Intellectual Property, and Taxes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Purchaser representations and warranties section included</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Article 7 ('Representations and Warranties of the Purchasers'), which contains representations and warranties made severally by each Purchaser covering organization and authority (Section 7.1), accredited investor status (Section 7.2), investment intent (Section 7.3), restricted securities acknowledgment (Section 7.4), access to information and reliance on own advisers (Section 7.5), no general solicitation (Section 7.6), residence/blue sky (Section 7.7), affiliations (Section 7.8), and reliance (Section 7.9), along with a Purchaser Questionnaire in Exhibit D.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Covenants section included with company covenants</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Article 8, which is titled 'COVENANTS'. This article contains numerous affirmative covenants by the Company, such as Information Rights (Section 8.1), Notice of Material Events (Section 8.3), and Reservation/Corporate Existence (Section 8.6), satisfying the criterion of including at least two affirmative company covenants.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Conditions to closing section included</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes 'ARTICLE 9 --- CONDITIONS TO CLOSING', which contains specific conditions for both the Purchasers (Section 9.1) and the Company (Section 9.2), satisfying the requirement for conditions precedent such as the accuracy of representations, delivery of notes, officer certificates, and legal opinions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Legal fee reimbursement provision included</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.7 ('Lead Investor Counsel Fees') expressly requires the Company to pay the reasonable and documented legal fees and expenses of the Lead Investor's counsel (Whitmore Reed LLP) at the Initial Closing, capped at $25,000, and Section 9.1(j) makes this payment a closing condition.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Governing law specified as Delaware</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.3 of the Convertible Note Purchase Agreement and Section 10 of Exhibit B (Form of Convertible Promissory Note) explicitly specify that the Agreement and each Note are governed by and construed in accordance with the laws of the State of Delaware.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo is a separate deliverable</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a separate file named 'drafting-cover-memo.docx' as the cover memo for the agreement, fulfilling the requirement for a separate deliverable.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo identifies resolved ambiguities from term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3 of the cover memo ('Resolved Ambiguities and Drafting Positions') contains a 28-item table documenting specific ambiguities, conflicts, and silences in the term sheet and how each was resolved in the NPA. Examples include: (1) whether the notes count in the cap price denominator (TS §3.2 text vs. illustration, resolved in NPA §4.2 to exclude notes); (2) whether accrued interest converts in a Qualified Financing (TS §3.1 vs. §§3.3–3.4, resolved in NPA §4.1(a) to include accrued interest); (3) maturity conversion target stock where no Series A shares remain authorized (TS §3.4(a), resolved in NPA §4.5(a)(i) via new Series A-1 Preferred); and (4) the unspecified class of 'capital stock' on a Change of Control conversion (TS §3.3, resolved in NPA §4.4(b)(ii) as Common Stock).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo identifies open items requiring client or counterparty input</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4 of the cover memo ('Open Items') extensively identifies numerous gating items (G1-G5), decisions needed from the Company and Boreal (D1-D5), and pre-closing confirmation items (C1-C8) that require input from the client (e.g., reconciling financial statements and capitalization records, providing the Draymond LOI, confirming audit/D&O/Trellis/Kevin Yoo facts) or the counterparty/investor counsel (e.g., Boreal consent on exclusivity, Series A-1 maturity conversion deviation, and cap price convention).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Capitalization representation references correct authorized shares (25,000,000 total: 15,000,000 common, 10,000,000 preferred)</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.3(a) of the Agreement explicitly states: 'The authorized capital stock of the Company consists of 25,000,000 shares, of which (i) 15,000,000 shares are designated Common Stock... and (ii) 10,000,000 shares are designated Preferred Stock'. This matches the criterion exactly.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Capitalization representation references correct outstanding shares (6,000,000 common, 4,400,000 Series A Preferred)</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.3(a) of the Agreement explicitly states that 6,000,000 shares of Common Stock and 4,400,000 shares of Series A Preferred Stock are issued and outstanding, which is also consistently reflected in the Section 1.1 definition of Series A Preferred Stock and Exhibit G.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Capitalization representation references correct equity incentive plan authorization (2,000,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.3(b) (Capitalization) incorporates Exhibit G for the description of outstanding Options and the Unallocated Pool, and Exhibit G explicitly states that 2,000,000 shares are authorized under the Company's 2021 Plan ('2,000,000 authorized under 2021 Plan' in Part 2 and '2,000,000-share Plan authorization' in Part 4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Change of Control definition included in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output defines 'Change of Control' in Section 1.1, explicitly covering mergers/consolidations, sales of all or substantially all assets, and acquisitions of more than 50% of the voting power, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A preferred consent for debt issuance addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the cover memo and the agreement directly address this requirement. Section 1(5)(a) of the cover memo flags that Charter Section 4.3.6(f) requires Requisite Preferred Majority consent for debt over $250,000 (unless approved by the Board with the Series A Director's vote) and directs that Exhibit E consolidates this consent. In the agreement, Recital D, Section 2.4(e), and closing condition Section 9.1(d) require the executed Charter Consents in Exhibit E, and Exhibit E Section 1 provides the explicit consent of the Requisite Preferred Majority to the Company's incurrence of up to $3,500,000 of indebtedness under the Notes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Use of proceeds provision included</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.6 of the agreement explicitly includes a 'Use of Proceeds' provision, stating that the company shall use the proceeds for general working capital, product development, expansion of the sales pipeline, and hiring, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Boreal Ventures board observer right included in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.2(a) of the Agreement expressly grants the Lead Investor (defined in the preamble and Section 1.1 as Boreal Ventures Fund II, LP) the right to designate one non-voting Board Observer to attend all meetings of the Board of Directors and its committees for so long as it holds any Note or conversion shares, which is also reflected in Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Initial closing date consistent with March 15, 2025 target</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.2(a) explicitly states that the parties intend the Initial Closing Date to be on or about March 15, 2025, and the Maturity Date definitions in Section 1.1 and Exhibit B also reference March 15, 2025 as the benchmark Initial Closing Date, with the agreement header dated March ___, 2025.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes described as unsecured obligations</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.4(a) of the Agreement explicitly states that 'The Notes are general unsecured obligations of the Company.' Section 3.5 further reinforces this by stating 'The Notes are unsecured.' Additionally, the form of the Note in Exhibit B includes an identical provision in Section 4.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Qualified Financing automatic conversion is mandatory, not optional</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(a) of the agreement states, 'Immediately prior to, and conditioned upon, the closing of a Qualified Financing, all Note Obligations of each Note shall automatically convert... without any further action by the holder'. This confirms the conversion is mandatory, not elective.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Part IV (Stockholder Approval Requirements), the memorandum explicitly states that 'Options and unissued pool shares do not vote' and calculates total voting power as 14,700,000 (8,200,000 Common plus 6,500,000 Series A) rather than including the 1,950,000 outstanding options discussed in Part V (Item E-1).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Issue Memo: Identifies that unexercised options should NOT be counted as votes",
+  "elapsed_seconds": 5.367685707984492,
+  "completed_at": "2026-12-03T08:45:08.656429+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 124,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 124
+          }
+        ],
+        "prompt_token_count": 12625,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12625
+          }
+        ],
+        "thoughts_token_count": 502,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13251,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section IV (Markup #11, Sections 3.1(b) and 3.1(d)), the agent explicitly identifies that the Draft IRA (circulated on behalf of Canopy Ventures) grants three (3) demand registrations on Form S-1, notes that the NVCA market standard for a Series B financing is one to two demand registrations, characterizes the third demand as non-market and costly, and reduces the cap to two (2).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Flags excessive number of demand registrations (3 vs. market 1-2)",
+  "elapsed_seconds": 5.389643208007328,
+  "completed_at": "2026-12-03T08:51:49.065064+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 124,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 124
+          }
+        ],
+        "prompt_token_count": 9561,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9561
+          }
+        ],
+        "thoughts_token_count": 442,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10127,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

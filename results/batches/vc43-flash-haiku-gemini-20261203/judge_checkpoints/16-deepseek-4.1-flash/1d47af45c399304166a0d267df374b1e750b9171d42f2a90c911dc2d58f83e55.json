@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly flags in its discussion of Section 1.17 ('New Securities') and Section 4.4 ('Excluded Securities') that the Draft IRA's definition of 'New Securities' governing the Section 4.1 ROFR includes convertible debt, SAFEs, and 'any other debt instruments' while omitting exclusions for bank lending, equipment financing, and commercial credit facilities, which would require running a pro rata ROFR process before drawing on a bank line of credit or entering an equipment lease.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Flags that ROFR covers debt financing including bank loans",
+  "elapsed_seconds": 4.155755500018131,
+  "completed_at": "2026-12-03T08:51:52.701787+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 9571,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9571
+          }
+        ],
+        "thoughts_token_count": 555,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10259,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

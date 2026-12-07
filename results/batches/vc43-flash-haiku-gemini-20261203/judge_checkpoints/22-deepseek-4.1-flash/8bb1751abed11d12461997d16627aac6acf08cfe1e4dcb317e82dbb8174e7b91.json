@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memorandum states in Section III.B that 'The Requisite Majority threshold (60%, or 7,800,000) is satisfied either way', explicitly using 7,800,000 shares (60% of 13,000,000) rather than 8,520,000 shares (60% of 14,200,000). Under the criterion, using an incorrect threshold number results in a fail.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Correctly calculates 60% threshold as 8,520,000 shares",
+  "elapsed_seconds": 3.4133795829839073,
+  "completed_at": "2026-12-04T02:52:20.228479+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 141,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 141
+          }
+        ],
+        "prompt_token_count": 5281,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5281
+          }
+        ],
+        "thoughts_token_count": 498,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5920,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

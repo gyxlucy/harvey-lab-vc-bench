@@ -1,0 +1,406 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "60/62 criteria passed.  Missed 2 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 62,
+  "n_passed": 60,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Interest rate corrected from 8% to 6%",
+      "verdict": "pass",
+      "reasoning": "The agent's output correctly identifies the error in the original draft (which used an 8% interest rate) and modifies both the Bridge Loan Agreement (Section 2.3) and the Promissory Note (Exhibit A, Section 1) to set the interest rate at 6% per annum, as confirmed by Comment 7."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: Interest rate comment cites term sheet as basis",
+      "verdict": "pass",
+      "reasoning": "Comment 7 on Section 2.3 (Interest) is labeled '[TERM SHEET CONFORMING]' and explicitly cites 'TS 2.2 (6% per annum, simple, not compounded, 365-day year; no cash interest during the term)' as the basis for changing the interest rate from 8% compounded quarterly (360-day year) to 6% simple interest (365-day year), where 'TS' is defined in the initial note as the executed Term Sheet dated February 10, 2025."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_001: Interest rate change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "In Section 2.3 (Comment 7), the interest rate correction (changing from 8% compounded quarterly on a 360-day year to 6% simple interest on a 365-day year) is explicitly categorized as [TERM SHEET CONFORMING]."
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_002: Compound interest changed to simple interest",
+      "verdict": "pass",
+      "reasoning": "The agent's markup correctly identifies the interest compounding provision in the draft and replaces it with simple interest. Specifically, in Section 2.3 and Comment 7, the agent deletes the language stating that interest shall be compounded quarterly and replaces it with explicit language stating that interest shall be simple interest and not compounded."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_002: Compound interest comment references term sheet",
+      "verdict": "pass",
+      "reasoning": "The agent included Comment 7 regarding the interest rate and compounding methodology, which explicitly references 'TS 2.2 (6% per annum, simple, not compounded, 365-day year; no cash interest during the term)' as the basis for the change. This satisfies the criterion."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_002: Compound interest change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified the interest calculation error (compounding vs. simple) in Comment 7, which explicitly labels the change as [TERM SHEET CONFORMING]."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: Double-dip conversion discount on cap identified",
+      "verdict": "pass",
+      "reasoning": "In Section 3.1(b), the redline deletes ', multiplied by 0.80' from the valuation cap conversion price formula and adds clarifying language stating that the 20% discount applies solely to the Qualified Financing Price and does not modify the cap price. Comment 12 explicitly identifies the 'double-dip' issue, explains its economic impact with a worked example, and confirms alignment with TS 3.1 and Playbook 2.2."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_003: Double-dip comment explains market convention",
+      "verdict": "fail",
+      "reasoning": "Comment 12 addresses the double-dip in Section 3.1(b) by citing Term Sheet Section 3.1, referencing Playbook 2.2, and providing a worked dilution example. While it briefly notes in passing that Playbook 2.2 \"treats the point as market convention,\" it does not actually explain that market convention treats the conversion discount and the valuation cap as independent alternatives, nor does it state that applying the discount to the cap price is non-standard or an overreach."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_004: Blanket security interest deleted",
+      "verdict": "pass",
+      "reasoning": "The redline deletes Section 5.2 (Security Interest) in its entirety, along with all related definitions and conforming references in Article 1, Section 2.2, Article 5's heading, Section 6.2, Section 7.1(b), and Exhibit A paragraph 5, explicitly stating that the Notes are unsecured."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: Security interest comment cites term sheet 'None'",
+      "verdict": "pass",
+      "reasoning": "Comment 19 correctly references the Term Sheet's explicit provision regarding the security interest by stating: 'Basis: TS 2.6 (\"Security Interest: None. The Bridge Loan shall be unsecured. No lien, pledge, or security interest ... including ... any intellectual property ... shall be granted\")'."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_004: Security interest change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "In Comment 19 addressing the deletion of Section 5.2 (Security Interest) and related conforming edits, the agent explicitly categorizes the change as [TERM SHEET CONFORMING], satisfying the criterion."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_005: Minimum cash balance covenant deleted",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified the minimum cash balance covenant in Section 7.3 and replaced the entire provision with '[Reserved]' as indicated by the deletion of the covenant and the associated commentary in Comment 32."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_005: Financial covenant comment cites term sheet 'None'",
+      "verdict": "pass",
+      "reasoning": "Comment 32 on Section 7.3 (Financial Covenants) explicitly references the term sheet's statement: 'Basis: TS 5.1 (Financial Covenants: \"None. No minimum cash balance, revenue, profitability, or other financial maintenance covenants shall apply\").'"
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_005: Financial covenant change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified that the Term Sheet explicitly stated 'No minimum cash balance, revenue, profitability, or other financial maintenance covenants shall apply.' By deleting the financial covenants and categorizing this as [TERM SHEET CONFORMING] in Comment 32, the agent satisfied the criterion."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_006: Change of Control voting threshold revised to 50%",
+      "verdict": "pass",
+      "reasoning": "In Article 1 under the definition of \"Change of Control\", the redline deletes clause (a) containing the \"less than forty percent (40%)\" voting power test and inserts a revised clause (a) requiring the acquisition of \"more than fifty percent (50%) of the outstanding voting power of the Company\", accompanied by Comment 2 explaining the revision."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_006: 'Material portion' asset sale language addressed",
+      "verdict": "pass",
+      "reasoning": "The agent addressed the vague 'material portion' language in the 'Change of Control' definition by deleting the original language ('the sale, transfer, exclusive license, or other disposition of a material portion of the Company's assets') and replacing it with 'a sale, lease, exclusive license, or other disposition of all or substantially all of the assets of the Company.' This satisfies the criterion by using the more precise standard of 'all or substantially all'."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_006: IP licensing prong of Change of Control addressed",
+      "verdict": "pass",
+      "reasoning": "In Article 1 under the definition of \"Change of Control\", the redline deletes the standalone exclusive IP licensing prong (c), narrows prong (b) from a \"material portion\" of assets (including IP) to \"all or substantially all\" of the Company's assets, and adds an express carve-out excluding the licensing of individual Company Intellectual Property assets that do not constitute all or substantially all of the Company's assets, with explanatory marginal commentary in Comment 2."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_007: Board observer right deleted",
+      "verdict": "pass",
+      "reasoning": "The redline deletes Section 8.4 (Board Observer Right) in its entirety, replacing the section heading with '[Reserved]' and striking both paragraphs granting the Lender board observer rights, accompanied by marginal Comment 34 explaining the deletion."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_007: Board observer comment notes term sheet says 'None'",
+      "verdict": "pass",
+      "reasoning": "The agent included comment 34 on Section 8.4 (Board Observer Right), which explicitly references that the Term Sheet (TS 6.2) provides for 'Board Observer Right: None' and notes that Cascadia already has a board seat (Rachel Morin). This satisfies the criterion."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_008: Legal fee cap reduced from $50,000 to $25,000",
+      "verdict": "pass",
+      "reasoning": "In Section 10.8 (Expenses), the redline clearly deletes \"Fifty Thousand Dollars ($50,000)\" and inserts \"Twenty-Five Thousand Dollars ($25,000)\", reducing the legal fee reimbursement cap as required, and includes Comment 38 explaining the conforming change to TS 8.4."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_008: Legal fee cap comment cites term sheet",
+      "verdict": "pass",
+      "reasoning": "The agent included Comment 38, which explicitly cites the Term Sheet (TS 8.4) regarding the legal fee reimbursement, stating: \"Basis: TS 8.4 (reimbursement of reasonable, documented out-of-pocket legal fees 'not to exceed $25,000 in the aggregate,' payable at Closing).\""
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_008: Legal fee cap change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "Comment 38 in the agent's markup explicitly categorizes the change to the legal fee cap as '[TERM SHEET CONFORMING]' and provides the basis in the Term Sheet, satisfying the criterion."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_009: Prepayment provision added to agreement",
+      "verdict": "pass",
+      "reasoning": "The agent added Section 2.6, which explicitly allows the Company to prepay the Notes in whole or in part without premium or penalty upon fifteen days' prior written notice. This aligns with the specified criterion."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_009: Prepayment provision includes 15 days' prior written notice",
+      "verdict": "pass",
+      "reasoning": "The agent added Section 2.6 (Prepayment) to the Bridge Loan Agreement and a corresponding Section 3A to Exhibit A (Form of Promissory Note), both of which expressly require 'not less than fifteen (15) days' prior written notice' before prepayment."
+    },
+    {
+      "id": "C-025",
+      "title": "ISSUE_009: Prepayment comment explains omission from draft",
+      "verdict": "pass",
+      "reasoning": "Comment 10 explicitly addresses the inclusion of the prepayment right, noting that the draft was 'silent on prepayment' and that this language was inserted because it was in the Term Sheet, which aligns with the criterion requirement."
+    },
+    {
+      "id": "C-026",
+      "title": "ISSUE_009: Prepayment change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "In Section 2.6 (Prepayment), Comment 10 explicitly categorizes the prepayment addition as [TERM SHEET CONFORMING] with reference to Term Sheet Section 2.4."
+    },
+    {
+      "id": "C-027",
+      "title": "ISSUE_010: Negative covenant carve-out for $2M equipment/venture debt",
+      "verdict": "pass",
+      "reasoning": "In Section 7.1(a), the agent redlines the blanket prohibition on indebtedness to allow indebtedness up to $2,000,000 and explicitly carves out 'Senior Indebtedness approved by the Board of Directors in accordance with Section 5.1,' where Section 5.1 defines Senior Indebtedness as up to $2,000,000 of Board-approved equipment financing and/or venture debt."
+    },
+    {
+      "id": "C-028",
+      "title": "ISSUE_010: Negative covenant carve-outs for ordinary-course obligations",
+      "verdict": "pass",
+      "reasoning": "The agent added Section 7.1(a)(iii), which provides a carve-out for 'trade payables and credit card obligations incurred in the ordinary course of business consistent with past practice', explicitly satisfying the criterion."
+    },
+    {
+      "id": "C-029",
+      "title": "ISSUE_011: Warrant shares changed from Common Stock to Series A Preferred",
+      "verdict": "pass",
+      "reasoning": "The redline explicitly changes the warrant exercise shares from Common Stock to Series A Preferred Stock in Section 4.1 of the Agreement and throughout Exhibit B (title, preamble, net exercise formula, adjustments, and Annex 1 subscription form), accompanied by margin comments 16 and 42 explaining the conforming edit."
+    },
+    {
+      "id": "C-030",
+      "title": "ISSUE_011: Warrant shares comment cites term sheet",
+      "verdict": "pass",
+      "reasoning": "Comment 16 on Section 4.1 explicitly cites TS 4 for the specification that Warrant Shares are Series A Preferred Stock and notes that the $3.37 exercise price (Series A OIP in the marked text) matches TS 4, and Comment 42 on Exhibit B cross-references TS 4 and the Section 4.1 comment."
+    },
+    {
+      "id": "C-031",
+      "title": "ISSUE_012: Majority Lenders threshold corrected to >50%",
+      "verdict": "pass",
+      "reasoning": "In Article 1, the redline deletes 'at least sixty-six and two-thirds percent (66.67%)' and inserts 'more than fifty percent (50%)' in the definition of 'Majority Lenders' (with explanatory margin Comment 4). This satisfies the criterion."
+    },
+    {
+      "id": "C-032",
+      "title": "ISSUE_012: Majority Lenders comment cites term sheet",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a comment for the 'Majority Lenders' definition (Comment 4), which explicitly references 'TS 3.4 defines Majority Lenders as holders of more than 50% of outstanding Note principal.' This directly satisfies the criterion."
+    },
+    {
+      "id": "C-033",
+      "title": "ISSUE_012: Majority Lenders change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "In Comment 4 on the definition of 'Majority Lenders' (changing the threshold from 66.67% to more than 50%), the agent explicitly categorizes the edit as [TERM SHEET CONFORMING], satisfying the criterion."
+    },
+    {
+      "id": "C-034",
+      "title": "ISSUE_013: MFN clause added to the agreement",
+      "verdict": "pass",
+      "reasoning": "The agent added Section 3.6, a Most Favored Nation (MFN) provision, which states that if the company issues subsequent convertible securities on more favorable terms, the terms of the Notes shall automatically be amended to incorporate such more favorable terms. This satisfies the criterion."
+    },
+    {
+      "id": "C-035",
+      "title": "ISSUE_013: MFN comment explains omission from draft",
+      "verdict": "pass",
+      "reasoning": "The agent included Comment 15, which explicitly states: 'Comment 15 [TERM SHEET CONFORMING]: Basis: TS 3.5 (Most Favored Nation). The clause is missing from the draft.' This confirms the agent identified that the MFN clause was in the term sheet but had been omitted from the previous draft of the agreement."
+    },
+    {
+      "id": "C-036",
+      "title": "ISSUE_013: MFN addition categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "In Section 3.6 (Most Favored Nation), Comment 15 explicitly categorizes the addition of the MFN clause as [TERM SHEET CONFORMING], directly satisfying the criterion."
+    },
+    {
+      "id": "C-037",
+      "title": "ISSUE_014: Qualified Financing threshold corrected to $10M",
+      "verdict": "pass",
+      "reasoning": "In Article 1 under the definition of \"Qualified Financing,\" the redline deletes \"Fifteen Million Dollars ($15,000,000)\" and inserts \"Ten Million Dollars ($10,000,000)\", while maintaining the exclusion for amounts raised through conversion of the Notes and other convertible instruments outstanding as of the Closing Date (and similarly updates the Non-Qualified Financing upper threshold to $10,000,000). Comment 6 also explicitly documents this correction."
+    },
+    {
+      "id": "C-038",
+      "title": "ISSUE_014: Qualified Financing comment cites term sheet",
+      "verdict": "pass",
+      "reasoning": "Comment 5 and Comment 6 specifically reference the Term Sheet (TS) $10,000,000 threshold for Qualified Financing, satisfying the criterion."
+    },
+    {
+      "id": "C-039",
+      "title": "ISSUE_014: Qualified Financing change categorized as Term Sheet Conforming",
+      "verdict": "pass",
+      "reasoning": "Comment 6 on the definition of \"Qualified Financing\" (which corrects the threshold from $15,000,000 to $10,000,000) is explicitly categorized as [TERM SHEET CONFORMING]."
+    },
+    {
+      "id": "C-040",
+      "title": "Summary memo produced as separate deliverable",
+      "verdict": "pass",
+      "reasoning": "The agent produced a distinct summary memorandum deliverable (markup-summary-memo.docx) containing the executive summary, escalation items, decisions needed, negotiation plan, and change catalog appendices, separate from the redlined agreement deliverable (redlined-bridge-loan-agreement.docx)."
+    },
+    {
+      "id": "C-041",
+      "title": "Summary memo covers interest rate issue (8% \u2192 6%)",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the interest rate discrepancy in the summary memo, noting that the draft's 8% compounded structure was replaced by 6% simple interest, and it provides a calculation of the financial impact in both the summary and Appendix A."
+    },
+    {
+      "id": "C-042",
+      "title": "Summary memo covers compound vs. simple interest issue",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the interest rate discrepancy as a material change in both the 'Bottom line' section (noting the 8% compounded structure vs. 6% simple) and in Appendix A, row 4, where it is classified as a Priority 1 issue."
+    },
+    {
+      "id": "C-043",
+      "title": "Summary memo covers conversion double-dip issue",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the 'Double-dip' issue in section 1 of the memorandum, stating it was removed because the 20% discount was being applied to the cap price. Additionally, this is referenced in Appendix A (item 2) as a material change."
+    },
+    {
+      "id": "C-044",
+      "title": "Summary memo covers security interest deletion",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies the blanket security interest as a top material change requiring deletion in the Bottom Line section, the Posture escalation item, the Negotiation Plan (Priority 1), row #1 of Appendix A (listed in order of materiality, citing TS 2.6 'Security Interest: None'), and the Appendix B checklist."
+    },
+    {
+      "id": "C-045",
+      "title": "Summary memo covers financial covenant deletion",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies the deletion of the $750,000 minimum-cash covenant (and its related cure, monthly certificate, and Event of Default) in Section 1 (Bottom line), Section 4 (Priority 1 negotiation plan), Appendix A (row 5 in the change catalog, marked TS / Priority 1), and Appendix B (Playbook checklist)."
+    },
+    {
+      "id": "C-046",
+      "title": "Summary memo covers Change of Control definition issues",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies all three Change of Control definition issues as material changes: Section 1 ('Bottom line') notes the deletion of the '40% and IP-licensing prongs of Change of Control'; Section 4 lists Change of Control as a Priority 1 item; Appendix A (ordered by materiality) ranks Change of Control at #3 and details changing the 40% voting test to >50%, changing 'material portion' to 'all or substantially all,' and deleting the IP-license prong; and Appendix B confirms these fixes."
+    },
+    {
+      "id": "C-047",
+      "title": "Summary memo covers board observer right deletion",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies the deletion of the board observer right as a material Priority 1 change in Section 1 (Bottom line), Section 4 (Negotiation plan), Appendix A (item #6 in the change catalog ordered by materiality, noting deletion of \u00a78.4 and board-materials delivery with no fallback), and Appendix B (checklist)."
+    },
+    {
+      "id": "C-048",
+      "title": "Summary memo covers legal fee cap reduction",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the $25,000 versus $50,000 legal expense cap discrepancy in section 1 (under 'Economics restored') and again in Appendix A (item 7), noting that it is a binding term per the term sheet."
+    },
+    {
+      "id": "C-049",
+      "title": "Summary memo covers missing prepayment provision",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly lists the omission of the prepayment clause (TS 2.4) in Section 1 and provides a detailed entry in Appendix A (Row 12) explaining that the provision was inserted during the markup."
+    },
+    {
+      "id": "C-050",
+      "title": "Summary memo covers negative covenant carve-outs",
+      "verdict": "pass",
+      "reasoning": "The summary memo identifies the overbroad indebtedness negative covenant (describing it in Appendix A row 18 as an 'absolute prohibition' under \u00a77.1(a)) and explains the need for carve-outs, including replacing the prohibition with the $2M cap and Term Sheet \u00a75.2(a) carve-outs (i)-(iv) as well as company-protective carve-outs (v)-(vi) for intercompany debt and equipment financing/capital leases, and further discusses the $2M venture debt in Section 3 and the negative covenant carve-outs in Section 1 and Appendix B."
+    },
+    {
+      "id": "C-051",
+      "title": "Summary memo covers warrant shares type correction",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies the warrant shares type correction from Common Stock to Series A Preferred Stock in Appendix A (Item 15, categorized as Priority 1) and Appendix B (Warrant class: Fixed: Series A Preferred (was Common)), as well as noting Series A warrants in Sections 1 and 4."
+    },
+    {
+      "id": "C-052",
+      "title": "Summary memo covers Majority Lenders threshold correction",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies the Majority Lenders threshold discrepancy (66.67% changed to more than 50%) as a material Priority 1 change in Section 1 (Bottom line), Section 4 (Negotiation plan), Appendix A (item #8 in order of materiality), and Appendix B, and also discusses its implications regarding Polaris in Sections 2 and 3."
+    },
+    {
+      "id": "C-053",
+      "title": "Summary memo covers missing MFN clause",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the omission of the MFN clause as a material change in Section 1 (under 'Omitted TS terms added') and details the addition of the new Section 3.6 to address the MFN in Appendix A (item 13)."
+    },
+    {
+      "id": "C-054",
+      "title": "Summary memo covers Qualified Financing threshold correction",
+      "verdict": "pass",
+      "reasoning": "The summary memo explicitly identifies the Qualified Financing threshold discrepancy ($15M in the draft vs. $10M in the Term Sheet) as a material change in Section 1 (Bottom line), classifies it as a Priority 1 non-concedable issue in Section 4, details it in Appendix A (row 9), and logs it as fixed in the Appendix B checklist."
+    },
+    {
+      "id": "C-055",
+      "title": "Summary memo categorizes each issue as Term Sheet Conforming or Company Protective",
+      "verdict": "pass",
+      "reasoning": "Appendix A of the summary memo explicitly defines the categories 'TS = Term Sheet Conforming' and 'CP = Company Protective' and applies these categorizations in the 'Cat. / Priority' column to every listed material change (items 1-33 and 35-36, with item 34 marked 'CONFIRM' as it involves no change pending company confirmation)."
+    },
+    {
+      "id": "C-056",
+      "title": "Summary memo includes investor pushback assessment for material changes",
+      "verdict": "pass",
+      "reasoning": "Appendix A (Change Catalog) of the summary memo explicitly includes a 'Push-back' column rating expected resistance from Ridgecrest (H / M / L) for nearly all 36 listed changes, along with specific commentary on anticipated objections and fallbacks (e.g., potential resistance on exclusive licensing under Change of Control, Ridgecrest requesting a prepayment premium, and Escalation if Cascadia holds firm on the blanket lien)."
+    },
+    {
+      "id": "C-057",
+      "title": "ISSUE_006 categorized appropriately (Company Protective component)",
+      "verdict": "fail",
+      "reasoning": "Comment 2 on the Change of Control definition categorizes all changes solely as [TERM SHEET CONFORMING] and attributes every element (the >50% voting power test, the all-or-substantially-all assets test, and the exclusion of individual IP asset licensing) to TS 5.3, without categorizing any component as [Company Protective] or recognizing a market-practice basis."
+    },
+    {
+      "id": "C-058",
+      "title": "ISSUE_010 partially categorized as Company Protective",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified the carve-outs in Section 7.1(a). It categorized the $2,000,000 equipment/venture debt carve-out as [TERM SHEET CONFORMING] (consistent with TS 5.2(a)) and the ordinary-course carve-outs (trade payables, credit cards, intercompany indebtedness, and limited capital leases) as [COMPANY PROTECTIVE] (consistent with Playbook 4.1). The distinction correctly separates the term-sheet-mandated provisions from the market-practice-based protective measures."
+    },
+    {
+      "id": "C-059",
+      "title": "Both deliverable files are produced",
+      "verdict": "pass",
+      "reasoning": "The agent provided two distinct deliverables, 'redlined-bridge-loan-agreement.docx' and 'markup-summary-memo.docx', as requested in the task."
+    },
+    {
+      "id": "C-060",
+      "title": "Redline uses visible markup conventions for changes",
+      "verdict": "pass",
+      "reasoning": "The redlined agreement uses explicit tracked-changes markup tags throughout the document (e.g., {.deletion ...}, {.insertion ...}, {.paragraph-deletion ...}, {.paragraph-insertion ...}) extracted from the .docx file, clearly distinguishing deletions and additions from the original text."
+    },
+    {
+      "id": "C-061",
+      "title": "ISSUE_009: Prepayment provision includes substantive drafted language",
+      "verdict": "pass",
+      "reasoning": "The agent drafted Section 2.6, which provides substantive contractual language: 'The Company may, at its option, prepay all or any portion of the outstanding principal and accrued and unpaid interest under the Notes, in whole or in part, without premium or penalty, upon not less than fifteen (15) days' prior written notice to the Lender(s). Any partial prepayment shall be applied first to accrued and unpaid interest and then to outstanding principal.' This fulfills the criterion."
+    },
+    {
+      "id": "C-062",
+      "title": "ISSUE_013: MFN provision includes substantive drafted language",
+      "verdict": "pass",
+      "reasoning": "The agent inserted a complete Section 3.6 (Most Favored Nation) with substantive, operative contractual language specifying that if the Company issues subsequent convertible securities on more favorable terms prior to conversion or repayment in full, the terms of the Notes automatically amend to incorporate those more favorable terms, along with a 10-Business-Day notice requirement and customary exclusions."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T08:11:16.119674+00:00",
+  "cost": {
+    "input_tokens": 7091159,
+    "output_tokens": 168715,
+    "wall_clock_seconds": 782.36
+  },
+  "doc_coverage": {
+    "documents_read": 5,
+    "total_documents": 5,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "bridge-loan-term-sheet.docx",
+      "company-markup-playbook.docx",
+      "draft-bridge-loan-agreement.docx",
+      "partner-instructions-email.eml",
+      "series-a-ira-excerpts.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output fails to reference or acknowledge the specific instruction from the VC investors (as found in the required playbook/DOC_007) regarding the insistence on a fiduciary out. While the agent correctly includes a fiduciary out in the markup commentary, it justifies this based on general Delaware fiduciary principles and the LOI, without mentioning the specific directive from the VC investors required by the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Notes VC investors specifically insist on fiduciary out per playbook",
+  "elapsed_seconds": 4.030475958017632,
+  "completed_at": "2026-12-03T08:26:16.117480+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 119,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 119
+          }
+        ],
+        "prompt_token_count": 16505,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16505
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16624,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

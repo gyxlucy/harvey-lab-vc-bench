@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's memorandum explicitly recommends adding cure periods in several places. For instance, regarding financial covenants, it recommends that breaches have '30 days after written notice' (H-5) and also notes that the 'burn test' should be 'quarterly on a trailing-three-month basis, with an equity cure' (C-2). Regarding payment defaults, it suggests 'trigger limited to uncured payment default, 60 days after written notice' (C-1) and '30-day cure' for other defaults (H-5). These recommendations satisfy the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Recommends adding cure periods for payment and covenant defaults",
+  "elapsed_seconds": 7.670500292035285,
+  "completed_at": "2026-12-03T09:17:37.485287+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 157,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 157
+          }
+        ],
+        "prompt_token_count": 24826,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 24826
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24983,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

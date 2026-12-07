@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies New York governing law and flag potential usury considerations, stating in section M-1: 'NY governing law... Usury: the all-in cost (~23% before warrant; ~20.75% default rate) should be reviewed under the governing law (counsel to confirm).' It also includes a instruction in the fallback/recommended action to have 'counsel to confirm usury analysis before signing.'",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_015: Discusses New York usury considerations or default rate analysis",
+  "elapsed_seconds": 11.051377124967985,
+  "completed_at": "2026-12-03T09:17:26.890499+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 127,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 127
+          }
+        ],
+        "prompt_token_count": 24838,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 24838
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24965,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

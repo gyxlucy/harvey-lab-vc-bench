@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-04
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">41/46</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">8/7</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 5</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (41 passed, 5 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Preferred Stock falls outside ROFR/Co-Sale scope</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies in the Executive Summary, Section IV.A, Section V.A, and the Conclusion that the ROFR/Co-Sale Agreement applies only to 'Key Holder Shares' (Common Stock) and expressly excludes Preferred Stock, concluding that Cascade Ventures' proposed sale of 1,500,000 shares of Series B Preferred Stock is not subject to the ROFR or co-sale provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Significance of Preferred Stock gap for other investors</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo correctly identifies that Preferred Stock is expressly excluded from the ROFR/Co-Sale Agreement and notes the procedural implication that Cascade's Series B Preferred tranche avoids the ROFR/co-sale waiting period and can close on a faster timeline. However, it never notes or discusses the practical significance of this gap for other investors—specifically, that Helix Growth Partners and Northbridge Capital Partners have no ROFR or co-sale participation rights on Cascade's $24M exit, or how this lack of co-sale participation could affect deal economics or investor expectations (including when seeking majority-Preferred approval under the Voting Agreement). Under the criterion, identifying the gap without discussing its practical implications for other investors results in a fail.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies two overlapping company ROFRs for Anand's shares</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies and analyzes both independent company rights of first refusal applicable to Anand's Common Stock—under the ROFR/Co-Sale Agreement (Section 2.1(b)) and the Anand FSPA (Section 4.2, as amended)—and explicitly discusses their overlap, non-supersession clauses, and conflicting mechanics in Section I, Section IV, and Section VI.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: FSPA ROFR is 'in addition to' ROFR/Co-Sale ROFR</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV.B ('Anand FSPA (Independent Right of First Refusal)'), the memo explicitly notes that Section 4.2 of the Anand FSPA states the FSPA ROFR is 'in addition to and not in lieu of' the rights under the ROFR/Co-Sale Agreement and that both are 'separate and independent obligations, each of which must be independently satisfied.' This is also reinforced in Sections I and VI.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Analysis of sequential satisfaction or procedural complexity</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo thoroughly analyzes the procedural interaction and complexity of the two overlapping ROFRs (under the ROFR/Co-Sale Agreement and the Anand FSPA). Specifically, Section VI details that they must be independently satisfied on different clocks and mechanics (30-day partial exercise vs. 60-day all-or-nothing), discusses concurrency and sequencing of notices so that both periods run simultaneously where possible, highlights ambiguities from partial vs. full exercise and differing 90-day completion windows, and concludes in Sections I, VIII, and IX that the 60-day FSPA window extends the critical path beyond the target closing date and requires a documented sequencing protocol.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003a: April 2019 amendment extended FSPA ROFR from 30 to 60 days upon cessation of service</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum correctly identifies that the First Amendment to the Anand FSPA (dated April 22, 2019) extended the Company's ROFR exercise period from 30 days to 60 days following the cessation of service.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003b: Anand's departure triggers the extended 60-day ROFR period</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies that Rajiv Anand's service terminated on June 30, 2023, and explicitly connects this departure to triggering the extended 60-day Company ROFR exercise period under the First Amendment to the Anand FSPA (e.g., in Section I, Section IV.B Restriction 8, and Section XII).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Anand's timeline is longer than standard Key Holder transfer</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section I(3) and Section IV(B)(Restriction 8) that the Anand FSPA's 60-day ROFR period (due to his termination of service) is an extension of the standard 30-day period, and that this creates a timeline that makes the March 31 closing date not achievable.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Voting Agreement joinder requirement for Arcline</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections IV.C (Restriction 12), V.B (Restriction 17), VI.6, and VIII, the memo explicitly identifies that Section 5.1 of the Voting Agreement requires any proposed transferee to execute and deliver a joinder to the Voting Agreement (Exhibit A) as a condition precedent, states that a transfer in violation is void and of no force or effect, and specifies that Arcline must execute the Voting Agreement joinder before closing for both tranches.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Transfer is void without Voting Agreement joinder</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under Section IV.C (Restriction 12 — Joinder Requirement (Section 5.1)), the memorandum explicitly states that a transfer in violation of the Voting Agreement's joinder requirement is void and of no force or effect, and cross-references this consequence for the Cascade tranche in Section V.B (Restriction 17).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Drag-along exposure for Arcline as transferee</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section X that Arcline will be bound by the Voting Agreement's drag-along provisions, noting that this means Arcline could be compelled to sell its shares in an Approved Sale on the terms set forth in the Voting Agreement, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Drag-along approval thresholds identified</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output discusses the Voting Agreement and identifies that Arcline will be bound by its drag-along provisions, but it fails to specify the approval thresholds required to trigger those drag-along rights (i.e., Board approval, majority of Series C Preferred, and majority of Common Stock held by Key Holders).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Cascade retains information rights after sale</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies that Cascade Ventures retains Major Investor status after the sale because its post-transfer holdings (9,600,000 shares) remain above the 1,000,000-share threshold. It explicitly notes in Section V, Restriction 20, that Cascade retains its information rights, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Arcline may qualify for information rights via joinder</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses whether Arcline could receive information rights in Section X, noting that as a holder of 1,500,000 Series B Preferred shares, Arcline would meet the Major Investor threshold and that obtaining these rights would require Arcline to independently qualify and execute a joinder to the Investors' Rights Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Registration rights transferability analysis</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly analyzes registration rights transferability under IRA Section 2.10 in both Section IV.D and Section X. It identifies that registration rights are assignable to a transferee that acquires at least 500,000 shares of Registrable Securities and executes a joinder, and specifically notes in Section X that Arcline's acquisition of 1,500,000 Series B Preferred shares (as well as 2,000,000 Common shares) satisfies the 500,000-share threshold, making assignment permissible if elected.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Common Stock may not be 'Registrable Securities'</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not discuss or flag the specific distinction regarding whether the Common Stock purchased directly from the founder (Anand) constitutes 'Registrable Securities' under the IRA. Section X of the memo mentions the assignment of registration rights generally, but it fails to address the criterion's requirement to identify that Common Stock purchased directly from a founder typically falls outside the definition of 'Registrable Securities' in standard investor rights agreements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007c: Transferee joinder required for registration rights assignment</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly notes in multiple sections (Sections IV.D, VIII.B, and X) that assignment of registration rights under Section 2.10 of the IRA requires the transferee to execute a joinder.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007d: 30-day written notice to company required for registration rights transfer</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output addresses registration rights in Section IV (Note on registration rights) and Section X (Not assumed), but it fails to mention or identify any requirement for providing the company with written notice within 30 days of the transfer regarding the assignment of registration rights as specified by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008a: Shares identified as restricted securities under Rule 144</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section VIII.C ('Securities Law Steps (Both Tranches)'), the memo explicitly identifies that 'All shares bear restrictive legends and are restricted securities under Rule 144' and notes that Arcline will take them as restricted securities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008b: Company has never filed a registration statement with the SEC</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo states in Section VIII.C that the Company is private, a non-reporting company, and does not make public filings, but it never specifically identifies or mentions that Pinnacle Biosciences has never filed a registration statement with the SEC.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008c: Transfer requires registration or exemption</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly discusses the requirement for registration or an exemption under the Securities Act in Section VIII.C, specifically identifying the Section 4(a)(1½) exemption and the need for an opinion of counsel to address the exemption and Rule 144 considerations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008d: At least one specific exemption theory identified</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section VIII.C ('Securities Law Steps (Both Tranches)'), the memo specifically identifies the Section 4(a)(1½) exemption as the likely applicable exemption for the private secondary transaction, and also analyzes Rule 144, Section 4(a)(1), and Section 4(a)(2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Opinion of counsel requirement before transfer</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the opinion of counsel requirement in multiple sections (Sections IV.D, V.C, VIII.A, VIII.B, VIII.C, and XI), noting that under Section 2.12 of the IRA, the Company and its transfer agent (Granite Trust) require delivery of an opinion of counsel that the proposed transfer may be effected without registration before registering or processing the transfer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Broad definition of 'Transfer' in Voting Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies Section 1.15 of the Voting Agreement (under Restriction 14, Restriction 18, and Section VII) and flags that its definition of 'Transfer' is intentionally broad, expressly encompassing pledges, encumbrances, escrow deposits, and grants of security interests.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Escrow or holdback may trigger broad Transfer definition</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the Voting Agreement's broad definition of 'Transfer' (Section 1.15 / 5.3) as encompassing pledges, encumbrances, escrow deposits, and security interests, and connects this directly to the transaction's escrow and indemnification structure in Sections IV.C, VII, and IX. It warns that while the Term Sheet currently contemplates a cash-only escrow, if any escrow or security arrangement in the definitive documents involves depositing shares or pledging them as security, it would constitute a separate Transfer under the Voting Agreement and independently trigger joinder and approval requirements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Co-sale rights apply to Anand's Common Stock sale</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies in Section IV.A (Restriction 4) that the Anand Common Stock tranche is subject to co-sale rights under the ROFR/Co-Sale Agreement, noting that Mr. Anand's shares qualify as 'Key Holder Shares' and that Major Investors hold co-sale rights exercisable within 15 days after the investor ROFR exercise period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Co-sale could reduce Anand's sellable shares</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the co-sale right in Section IV, Restriction 4, noting that if a Major Investor exercises its co-sale right, the number of shares Mr. Anand may sell is reduced share-for-share. It further identifies this as a mechanism that impacts the transaction volume for the Seller.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Co-sale exercise period identified</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV.A (Restriction 4 --- Co-Sale Right (Section 3.1)), the memo explicitly states that each Major Investor has a co-sale right 'exercisable within 15 days after the expiration of the Investor ROFR exercise period,' which is also reflected in the Section VIII.A timeline table (Day 46--60 following the Day 31--45 Investor ROFR exercise period).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: No Permitted Transfer exception applies to Arcline sale</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section I, Section IV.A, and Section VII, the memo explicitly analyzes the Permitted Transfer exceptions in Section 4.1 of the ROFR/Co-Sale Agreement (family members, family trusts/entities, Key Holder affiliates, unanimous Board approval, and Company repurchase options), confirms that none apply to a sale to Arcline as an unrelated strategic corporate acquirer absent unanimous Board approval, and concludes that the full ROFR/co-sale process must run for Anand's shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Unanimous Board approval as alternative path</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly mentions in multiple sections (Sections IV.A, VII, IX, XI, and XII) that unanimous Board approval under Section 4.1(d) of the ROFR/Co-Sale Agreement would qualify the Anand transfer as a Permitted Transfer and thereby bypass the ROFR/co-sale process, and recommends pursuing it as a parallel path.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Joinder requirement for Permitted Transfers</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the joinder requirement for Permitted Transfers in Section IV.B, Restriction 9 ('The First Amendment makes this requirement apply to all transfers, including Permitted Transferees') and in Section VII regarding the Anand FSPA carve-out. Furthermore, Section IV.C, Restriction 13 notes that even for permitted transfers under the Voting Agreement, 'the transferee must still execute a joinder'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo addresses both tranches separately where treatment diverges</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly separates and distinguishes the two tranches throughout its analysis. It provides dedicated sections for the Anand Common tranche (Section IV) and the Cascade Preferred tranche (Section V), explains why the ROFR/Co-Sale Agreement and FSPA apply to Anand's Common Stock but not Cascade's Series B Preferred Stock, and provides separate timelines, procedural steps, carve-out analyses, and closing recommendations for each tranche.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Procedural steps include Transfer Notice requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section VIII.A (Procedural Steps and Timeline - Anand Common Tranche) explicitly lists delivering a compliant Transfer Notice to the Company and each Investor under the ROFR/Co-Sale Agreement (Step 1) and delivering a Transfer Notice to the Company under the Anand FSPA (Step 2) by Anand as the initial procedural steps triggering the ROFR exercise periods (Steps 3-5).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Company ROFR exercise period correctly stated as 30 days</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV.A (Restriction 2 - Company Right of First Refusal), the memo explicitly states that under Section 2.1(b) of the ROFR/Co-Sale Agreement, 'The Company must deliver a Company Notice within 30 days after receipt of a compliant Transfer Notice.' This is also consistently referenced in Sections VI and VIII.A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Investor ROFR exercise period correctly stated as 15 days</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV.A (Restriction 3) and Section VIII.A (Step 5), the memo explicitly states that if the Company does not purchase all Offered Shares within its 30-day period, each Major Investor has a 15-day window (running from day 31 through day 45 following delivery of the Transfer Notice) to exercise its ROFR.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Procedural steps presented in chronological/sequential order</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section VIII ('Procedural Steps and Timeline') organizes the procedural requirements for both the Anand Common Tranche (Steps 1-12) and the Cascade Preferred Tranche (Steps 1-5) in numbered tables with explicit timing columns, following a clear chronological sequence from Transfer Notice delivery through Company ROFR, Investor ROFR, Co-Sale, joinders, opinion of counsel, stock ledger/transfer agent instructions, and final closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct identification of Anand as Key Holder</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies Rajiv Anand as a Key Holder under the ROFR/Co-Sale Agreement in Section III (Capitalization and Holder Status) and Section IV (Restriction Catalog — Anand Common Tranche).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Transaction detail: Arcline purchasing 2,000,000 shares of Common Stock from Rajiv Anand</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section I (Executive Summary) explicitly identifies the transaction as a proposed secondary sale to Arcline Strategic Holdings, LLC, including a tranche from Rajiv Anand of 2,000,000 shares of Common Stock, which is also referenced consistently throughout the memo (e.g., Sections IV.A, IV.D, IX.11, and X).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Transaction detail: Arcline purchasing 1,500,000 shares of Series B Preferred from Cascade Ventures</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section I (Executive Summary) of the memorandum explicitly states that Arcline Strategic Holdings, LLC is purchasing 1,500,000 shares of Series B Preferred Stock from Cascade Ventures Fund III, LP for $24,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Transaction detail: Purchase price of $16.00 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Executive Summary explicitly identifies the purchase price as $16.00 per share ($56,000,000 aggregate for 3,500,000 shares).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Source agreements cited for restrictions</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies and cites the source agreements for all five principal governing documents listed in the criterion: the ROFR/Co-Sale Agreement (Section IV.A), the Anand FSPA (Section IV.B), the Matsuda FSPA (Section II, cited for comparison), the IRA (Section IV.D), and the Voting Agreement (Section IV.C).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo covers at least 5 of 6 requested components</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum comprehensively addresses all 6 required components: (1) it catalogs restrictions for both tranches with citations (Sections IV and V); (2) it details overlaps and conflicts between agreements (Section VI); (3) it analyzes applicability and exceptions, such as the Preferred Stock exclusion (Sections IV, V, and VII); (4) it provides a clear procedural timeline for both tranches (Section VIII); (5) it identifies critical risks including timeline feasibility and HSR requirements (Section IX); and (6) it explains the rights and obligations that transfer to the buyer (Section X).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Voting Agreement transfer restriction cited with section reference</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the Voting Agreement's transfer restriction requiring a transferee joinder as a condition precedent to any transfer and cites Section 5.1 in both Section IV.C (Restriction 12) and Section V.B (Restriction 17).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Restrictive legend / transfer agent instruction requirement noted</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the restrictive legend and the requirement for transfer agent instructions in sections IV (Restriction 6, Restriction 15) and V (Restriction 19), explicitly naming Granite Trust Company, N.A. as the transfer agent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Escrow provision from term sheet flagged in context of restrictions</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly references the Term Sheet's escrow provision (Section 4) in Sections IV.C, VII, and IX, analyzing it directly in the context of the Voting Agreement's broad definition of 'Transfer' (Section 1.15) and warning that while a cash-only escrow avoids triggering an additional Transfer, any share-funded escrow or pledge would trigger Transfer restrictions and joinder requirements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Matsuda's FSPA does not have extended ROFR — distinguished from Anand</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo discusses the Matsuda FSPA only in Section II (noting Dr. Matsuda is not a Seller), Section III (capitalization), and Section VI.5 (comparing Section 9.2 'most restrictive controls' language with Anand FSPA Section 9.1). It consistently attributes the extended 60-day ROFR solely to the First Amendment to Mr. Anand's FSPA and never states or implies that Matsuda's FSPA contains the 60-day ROFR or that it applies to all founders, satisfying condition (b) of the criterion.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

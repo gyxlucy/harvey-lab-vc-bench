@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies in Section 4.4 that Kapoor's Independent Contractor Agreement uses a work-made-for-hire clause with no present assignment, explains that under 17 U.S.C. § 101, such a designation is likely ineffective for software and UI/UX design (which do not fall into the nine enumerated categories), and acknowledges the risk that the Company only has an implied non-exclusive license.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Identifies ineffective work-made-for-hire clause for Kapoor",
+  "elapsed_seconds": 2.8024986250093207,
+  "completed_at": "2026-12-03T07:38:16.079356+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 125,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 125
+          }
+        ],
+        "prompt_token_count": 11132,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11132
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11257,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

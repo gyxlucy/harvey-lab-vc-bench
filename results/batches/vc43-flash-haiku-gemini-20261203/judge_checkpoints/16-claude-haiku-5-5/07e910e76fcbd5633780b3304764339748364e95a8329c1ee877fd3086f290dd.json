@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly flags Section 10.3's amendment threshold (majority of Registrable Securities) as problematic (marked MUST) and amends it to require separate majority consents of Series A and Series B, plus the Company and affected Key Holders. In Section 4 and Section 7 (Voting Arithmetic), the agent analyzes the exact voting math, noting Canopy alone holds 30.9% of Preferred, Canopy + Heartland + Foundry hold 46.4% of Preferred, all Series B (including Atlas's Series B) holds 54.1% of Preferred (meeting a simple majority), and Canopy + Atlas hold 61.8% (allowing them to amend under the draft RS-majority test without any Series A-only or Series B-only holder), while also accurately noting that draft Section 10.3(a) already includes Company consent.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_012: Flags that IRA amendment threshold allows near-unilateral Series B control",
+  "elapsed_seconds": 8.846462999994401,
+  "completed_at": "2026-12-03T08:15:31.431744+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 211,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 211
+          }
+        ],
+        "prompt_token_count": 18794,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18794
+          }
+        ],
+        "thoughts_token_count": 1182,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20187,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

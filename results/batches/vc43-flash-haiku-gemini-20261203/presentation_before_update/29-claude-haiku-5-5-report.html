@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-subordination-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-subordination-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-subordination-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">59/62</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">6/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 3</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (59 passed, 3 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Subordination agreement document is produced</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent produced a comprehensive Subordination Agreement specifically drafted for a venture-backed SaaS company, including necessary definitions, subordination of payment/remedies, insolvency provisions, and appropriate signatures.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting memorandum document is produced</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent produced a separate, clearly labeled drafting memorandum document (drafting-memorandum.docx) that identifies legal issues, provides resolutions, and outlines next steps, as requested.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Agreement dated as of January 31, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The preamble states the Subordination Agreement is 'dated as of [●], 2025' (and Exhibit A similarly uses '[●], 2025'), leaving the date as a blank placeholder rather than January 31, 2025.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascade Bioanalytics identified as Borrower</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly identifies CASCADE BIOANALYTICS, INC., a Delaware corporation, as the "Borrower" in the preamble, notices section, signature block, and Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Pinehurst Commercial Finance identified as Senior Lender</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly identifies Pinehurst Commercial Finance, LLC as the Senior Lender in the preamble, notice section, signature block, and Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Calverley Crest Ventures Fund III identified as Subordinated Noteholder</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly identifies 'CALVERLEY CREST VENTURES FUND III, L.P.' as one of the Subordinated Noteholders in the preamble, the signature blocks, and Schedule 1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Ridgeline Alpha Partners identified as Subordinated Noteholder</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies 'RIDGELINE ALPHA PARTNERS, LP' as a Subordinated Noteholder in both the preamble (item 4) and in Schedule 1 of the agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Dr. Ajay Mehta identified as Subordinated Noteholder</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies Dr. Ajay Mehta as a party to the agreement, listing him as '(5) DR. AJAY MEHTA, an individual' in the preamble and including his name in the signature blocks and Schedule 1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascade Bioanalytics correctly described as Delaware C-corporation</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified 'CASCADE BIOANALYTICS, INC.' as a 'Delaware corporation' in the introductory party section of the agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Pinehurst correctly described as Delaware LLC</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In the opening paragraph of the Subordination Agreement, item (1) explicitly identifies PINEHURST COMMERCIAL FINANCE, LLC as "a Delaware limited liability company."</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Calverley Crest correctly described as Delaware LP</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In the preamble, Calverley Crest Ventures Fund III, L.P. is described as 'a [●] limited partnership,' omitting its jurisdiction of formation (Delaware). Nowhere else in the agreement is it identified as a Delaware limited partnership.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Subordinated Notes aggregate principal correctly stated as $4,200,000</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in Recital B that the convertible promissory notes are in the 'aggregate original principal amount of $4,200,000'. Additionally, Schedule 1 correctly lists the total aggregate principal amount as '$4,200,000'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Calverley Crest individual note amount correctly stated as $2,520,000</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Schedule 1 of the agent's output correctly lists the principal amount for Calverley Crest Ventures Fund III, L.P. as $2,520,000, which is exactly 60% of the aggregate principal amount of $4,200,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Ridgeline Alpha individual note amount correctly stated as $1,260,000</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Schedule 1 (Subordinated Notes) of the subordination agreement explicitly states Ridgeline Alpha Partners, LP's Original Principal Amount as $1,260,000 (representing 30% of the $4,200,000 aggregate principal).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Dr. Mehta individual note amount correctly stated as $420,000</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Schedule 1 (Subordinated Notes) of the Subordination Agreement explicitly lists Dr. Ajay Mehta's Original Principal Amount as $420,000, representing 10% of the $4,200,000 total aggregate principal amount.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Senior Credit Facility correctly described as $15M revolving facility</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Recital A explicitly describes the Senior Credit Agreement as 'providing for a senior secured revolving credit facility in a maximum Revolving Commitment amount of $15,000,000,' and Section 1.1 and Section 10.5(b) consistently reference the $15,000,000 Revolving Commitment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Note Purchase Agreement date correctly referenced as August 15, 2024</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly references the Note Purchase Agreement dated August 15, 2024, in the title, Recital B, and Schedule 1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Senior Credit Facility maturity date correctly stated as January 31, 2028</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Recital A of the Subordination Agreement explicitly states that the senior secured revolving credit facility under the Senior Credit Agreement has a scheduled maturity date of January 31, 2028.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Subordinated Notes maturity date correctly stated as August 15, 2026</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's draft correctly lists the Maturity Date as August 15, 2026, in Section 1.1 (Definitions) and confirms this date in Schedule 1 of the document.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Maturity date conflict identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the maturity gap in Section I, item 3, and provides a detailed analysis and resolution strategy for it in Section III.C, explicitly noting that the Notes mature on August 15, 2026, while the facility matures on January 31, 2028.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Payment blockage at subordinated note maturity in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly addresses the maturity mismatch between the Subordinated Notes (maturing August 15, 2026) and the Senior Credit Facility (maturing January 31, 2028). Section 3.2 prohibits payments upon maturity while Senior Obligations remain outstanding except as permitted under Sections 3.3(b) and 3.5(a) (which require no Senior Event of Default, no Payment Blockage Period, pro forma compliance with financial covenants, and at least $5,000,000 in pro forma liquidity). If repayment at maturity is not permitted, Section 3.6 (Maturity Blockage; No Default; Continuing Conversion Right) prohibits payment of the Blocked Amount until permitted or until the Senior Payoff Date, prevents the non-payment from triggering a default under the Note Purchase Agreement or Senior Loan Documents, and preserves post-maturity conversion rights. Sections 3.7 and Article 4 also establish payment blockage and standstill mechanics.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Conversion rights characterization issue identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the conflict in Section III.B ('Conversion') and Section IV (Item 6), noting that the Senior Credit Agreement's draft treats conversion as a 'Permitted Junior Payment' requiring consent, whereas the Note Purchase Agreement characterizes it as an automatic result of a Qualified Financing, not a payment. It explicitly recommends conforming the Senior Credit Agreement to resolve this tension.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Conversion into equity addressed in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The subordination agreement thoroughly addresses conversion of the Subordinated Notes into equity. It defines 'Conversion' in Section 1.1 (expressly including automatic conversion upon a Qualified Financing), carves out Conversions as Permitted Payments in Section 3.3(a), confirms in Section 3.4(a) and Section 7.1 that Conversions do not constitute payments and are permitted at all times without Senior Lender consent (even during a Payment Blockage Period or Standstill Period), and establishes a 5-Business-Day notice mechanism in Section 3.4(b).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Conversion treated as permitted without unreasonable restriction</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly defines Conversion as a 'Permitted Payment' in Section 3.3(a) and provides in Section 3.4 that Conversion 'shall not require the consent of the Senior Lender' and 'shall be permitted at all times.' This fulfills the requirement that conversion be permitted without unreasonable restriction and without prior Senior Lender consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Dr. Mehta holdout risk identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum thoroughly identifies Dr. Mehta's potential holdout risk and analyzes the binding mechanism issue. In Section V (as well as Sections I and III), it notes that Dr. Mehta holds $420,000 (10%) of the Notes, has expressed reservations and requested his own counsel, and poses a holdout risk. Section V.B specifically analyzes whether the Majority Noteholders can bind him under NPA §§8.1 and 9.9, concluding that because blocked-maturity mechanics could be viewed as affecting maturity under §8.1(c) (and §9.9 is subject to §8.1's protective provisions), the agreement cannot reliably bind him without his individual signature.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Majority Noteholder consent mechanism addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly addresses the binding effect on all three noteholders by naming all three (Calverley, Ridgeline, and Dr. Mehta) as parties with individual signature blocks, requiring execution and delivery by each Subordinated Noteholder for effectiveness under Section 11.1 (and explicitly providing that if the Senior Lender waives execution by any holder, no Subordinated Obligations held by a non-signatory are deemed subordinated), and confirming in Section 10.2(g) and Section 14.4(b) that each holder executes individually.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Acknowledgment that Calverley + Ridgeline = 90% exceeds majority</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum notes in Section VI that Calverley and Ridgeline together hold 90% of the notes, which satisfies the Majority threshold (alongside noting in Section V.A that Dr. Mehta holds 10%). Furthermore, in Sections V.B and V.C, the memorandum directly addresses the significance of Calverley and Ridgeline constituting the majority with respect to whether they can bind Dr. Mehta under NPA §§8.1 and 9.9 (specifically answering Dr. Mehta's question on whether he is 'stuck with what Calverley and Ridgeline agree').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Standstill period negotiation addressed in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly identifies the conflict between Pinehurst's demand for an indefinite standstill (§8.6 of the term sheet) and the Subordinated Noteholders' 180-day counterproposal (in Section I, Section III table item 1, and Section III.A), and thoroughly discusses the compromise (a 180-day standstill extendable by 90 days if Pinehurst is actively enforcing against Collateral, subject to a 270-day outer limit, with a 365-day fallback if an enforcement action is filed).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Standstill provision with defined time limit in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes a comprehensive Standstill provision (Article 4) that features specific, defined time limitations (Section 4.2). Specifically, the Initial Standstill Period is capped at 180 days, with a potential extension to 270 days under limited circumstances, and it explicitly prohibits indefinite standstills by setting an outer limit, satisfying the criterion for a balanced, time-limited approach.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Rolling limitation on blockage periods</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.7(b)(i)-(iv) includes explicit rolling limitations on Non-Payment Blockage Periods, capping them at no more than one blockage period and no more than 180 aggregate blocked days in any period of 365 consecutive days, along with anti-reuse and lookback limits to prevent continuous or perpetual blockage.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Purchase money security interest / permitted liens addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 8.3, which explicitly addresses other interests in collateral, stating: 'nothing in this Agreement affects the priority of any Lien permitted under the Senior Loan Documents (including any purchase-money security interest) as against the Senior Lender.' This satisfies the requirement to address purchase money security interests (PMSIs) and permitted liens.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: PMSI issue identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the interaction between the Senior Lender's blanket lien and third-party purchase money security interests in section III.F ('Third-party interests'), noting that the agreement should not subordinate such interests and that UCC § 9-324 provides them priority regardless of the subordination agreement. This directly addresses the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Bankruptcy / DIP financing treatment addressed in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a comprehensive Article 5 titled 'INSOLVENCY PROCEEDINGS,' which specifically addresses the enforceability of the subordination under Bankruptcy Code § 510(a), dictates the priority of distributions, establishes rules for proofs of claim and voting, provides specific waivers and agreements regarding DIP financing and adequate protection, and includes provisions for post-petition interest.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: DIP financing waiver or consent provision</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output addresses DIP financing in Section 5.4, which includes provisions regarding the Subordinated Noteholders' agreement not to object to or contest debtor-in-possession financing provided or approved by the Senior Lender.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: DIP financing issue identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum thoroughly addresses bankruptcy treatment across Section I.5, Section III (Items 9-11), and Section III.E ('Insolvency'). It specifically covers DIP financing and adequate protection (§§5.4-5.5), post-petition interest priority (§§2.1(b), 5.8), plan survival (§5.7), and expressly cites Bankruptcy Code §510(a) as the enforceability basis (§5.1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Anti-dilution / post-conversion equity rights preserved</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly limits subordination and waivers to debt-related Subordinated Obligations (which exclude Conversion Shares and equity holder rights under Section 1.1) and expressly preserves post-conversion equity rights—including voting rights, anti-dilution protections, liquidation preferences, and other preferred stock rights—in Sections 7.2 and 7.4.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Post-conversion equity rights issue identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum identifies and addresses this issue in Section I.2, Section III (Item 16, 'Equity rights'), and Section III.B ('Anti-dilution'). It notes the cap table warnings regarding anti-dilution adjustments for converted shares, emphasizes that equity rights (including anti-dilution, voting, liquidation preference, and information rights) are equity-level issues rather than subordination issues, confirms that the draft expressly preserves these rights and specifies that no waiver in the agreement reaches Equity Rights (§7.4), and advises against allowing Pinehurst to seek any waiver or override of anti-dilution protections.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Subrogation rights provision included in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 12 (Section 12.1, Limited Subrogation) explicitly includes a subrogation provision stating that upon the Senior Payoff Date (when Senior Obligations are paid in full in cash), each Subordinated Noteholder shall be subrogated to the rights of the Senior Lender to receive payments to the extent of any Turnover Amount remitted to the Senior Lender and applied to the Senior Obligations that would otherwise have been payable to the Subordinated Noteholders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Subrogation rights identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly addresses subrogation in Section I(5) and Section III (Issue 15), identifying the limited subrogation included in Article 12 of the draft and noting that noteholder counsel (Ellerby) requested standard subrogation on payoff.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Pure debt subordination (not lien subordination) drafted</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement is properly structured as a pure debt and payment subordination agreement for unsecured convertible notes. Recital D explicitly states that the Subordinated Notes are general unsecured obligations, that no Subordinated Noteholder holds or is granted any Lien, and that the agreement is a subordination of payment and remedies only rather than a subordination of Liens. Article 3 governs payment subordination, and Article 8 contains a standard negative-pledge covenant prohibiting the Subordinated Noteholders from holding or acquiring any Liens (with fallback subordination/release language strictly triggered only if a Lien is acquired in violation of that covenant). The agreement does not contain lien-subordination provisions implying the Subordinated Noteholders hold or will receive a security interest.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Lien vs. debt subordination distinction identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly addresses the distinction between lien and debt subordination in Section I, Section III (Issue 12 of the table), and Section III.F. It identifies that Pinehurst's term sheet requests both debt and lien subordination (§8.5), explains that the noteholders hold no lien under NPA §3.5, and states that the draft uses pure debt (payment) subordination only, paired with a covenant not to take liens rather than lien-subordination language.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Senior Obligations definition properly scoped</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The definition of 'Senior Obligations' in Section 2.1 is explicitly tied to the Senior Credit Agreement (as defined in the Recitals to be the specific Loan and Security Agreement with Pinehurst). The definition includes clear caps on principal amount ($15,000,000 plus protective advances/other amounts up to a defined Senior Principal Cap of $17.5M) and limits Hedging and Cash Management Obligations to a specific dollar cap ($500,000). The Agreement also defines permitted refinancings and amendments with specific parameters, avoiding an open-ended subordination.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Senior Obligations scope creep identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly identifies in Section III (Items 6 and 7 of the summary table) and Section III.D that Pinehurst's term sheet definition of Senior Obligations is open-ended and overbroad—covering 'all present and future indebtedness,' hedging and cash management with affiliates, and unlimited amendments and refinancings—and explains how the draft narrows and caps the definition (limiting it to the revolver with a bracketed $17.5M principal cap, a $500K hedging/cash management cap, and specific Senior Parameters for amendments and refinancings).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Notice provisions included in agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Subordination Agreement includes explicit notice provisions requiring the Senior Lender to notify the Subordinated Noteholders of material events. Specifically, Section 3.9 requires the Senior Lender to deliver Blockage Notices, notices of termination of Payment Blockage Periods, Standstill Notices, notices of Senior Events of Default resulting in acceleration or commitment termination, and notices of refinancings, amendments, and assignments (further detailed in Sections 2.2, 2.3, 2.4, and 3.7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Bilateral notice requirements (not just one-way)</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes robust, bilateral notice requirements. Section 3.8 mandates that the Borrower (and implicitly the Subordinated Noteholders by way of their obligations and actions) provide various notices to the Senior Lender. Section 3.9 sets forth extensive notice obligations for the Senior Lender to the Subordinated Noteholders, including notices of defaults, blockage, acceleration, and amendments. Additionally, Section 3.4(b) requires notice of conversion from the Subordinated Noteholders/Borrower to the Senior Lender, and Section 4.3 requires notice to the Senior Lender before the commencement of involuntary insolvency proceedings.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Notice deficiency identified in memorandum</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly identifies in Section III (Items 7 and 8) that Pinehurst's term sheet provides 'None' for notices and transparency (and 'no notice or consent' for senior amendments), specifically noting the gap regarding default notices, blockage start and end, amendments, assignments, and annual balance confirmation, and explains how the draft addresses this gap through specific notice obligations on Pinehurst and the Borrower.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes definitions section with key terms (threshold)</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes a dedicated definitions section (Article 1, Section 1.1) that defines at least four of the six specified key terms: 'Senior Obligations' (cross-referencing Section 2.1), 'Subordinated Obligations,' 'Event of Default' (as well as 'Senior Event of Default'), and 'Payment Blockage Period' (with 'Senior Credit Agreement' and 'Subordinated Notes' also defined in the Recitals). This exceeds the required threshold of three key terms.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes representations and warranties</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Article 10, which contains comprehensive representations and warranties from the Subordinated Noteholders (including authority to enter into the agreement under Section 10.1(b), enforceability under 10.1(c), and current ownership/principal amount of the notes under 10.1(a)) and from the Borrower.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes governing law provision specifying a state</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.1 (Governing Law) explicitly specifies that the Agreement and all claims arising out of or relating to it are governed by and construed in accordance with the laws of the State of New York.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes amendment/waiver provision</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.4(a) of the Subordination Agreement explicitly addresses how the Agreement may be amended, stating that it may be amended only by a written instrument signed by the Senior Lender, the Borrower, and each adversely affected Subordinated Noteholder (or the Majority Subordinated Holders in certain bracketed circumstances), thereby requiring Senior Lender consent for amendments.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes signature blocks for all parties</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes complete signature blocks for all five required parties: Pinehurst Commercial Finance, LLC (Senior Lender), Cascade Bioanalytics, Inc. (Borrower), Calverley Crest Ventures Fund III, L.P. (Subordinated Noteholder), Ridgeline Alpha Partners, LP (Subordinated Noteholder), and Dr. Ajay Mehta (Subordinated Noteholder).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes notices section with addresses</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Article 13 (Notices), which contains Section 13.1 (Method), Section 13.2 (Addresses) specifying physical and email notice addresses for the Senior Lender, the Borrower, and each Subordinated Noteholder (Calverley, Ridgeline, and Mehta) as well as their counsel, and Section 13.3 (Equal Distribution).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Payment subordination provision establishes Senior Debt priority</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 3 (specifically Sections 3.1 through 3.3) clearly establishes payment subordination, stating that the Subordinated Obligations are subordinated in right of payment to the prior payment in full in cash of all Senior Obligations and prohibiting any payments or distributions on account of the Subordinated Obligations while Senior Obligations remain outstanding, subject to specific carved-out Permitted Payments.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Turnover / disgorgement provision included</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Article 6, specifically Section 6.1, which provides a comprehensive turnover provision requiring Subordinated Noteholders to hold in trust and remit to the Senior Lender any payments received in violation of the agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement references the $5M indebtedness covenant and consent</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.5 (Consent to Senior Credit Facility) explicitly references Section 6.1 of the Note Purchase Agreement—the indebtedness incurrence covenant—and provides that each Subordinated Noteholder (collectively holding 100% of the notes, thus exceeding the Majority Noteholder threshold) consents under Section 6.1 to the Borrower's incurrence of the Senior Obligations (the $15,000,000 revolving credit facility described in Recital A, up to the $17,500,000 Senior Principal Cap) and waives any resulting default or Event of Default under the Note Purchase Agreement. Although Section 14.5 identifies the covenant by section citation rather than reciting the $5,000,000 threshold verbatim, both the covenant and the related consent for the $15M Senior Credit Facility are directly addressed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memorandum identifies open points requiring further negotiation</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum extensively lists numerous open points and bracketed commercial terms that require further negotiation, client instruction, or resolution. This includes specific items such as the Senior Principal Cap, the maturity payment liquidity test, the resolution of Dr. Mehta's signature, the reconciliation of accrued interest figures, and various other bracketed terms identified in Section VIII and the text.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes recitals referencing underlying transactions</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a 'RECITALS' section that explicitly references the 'Loan and Security Agreement' (Senior Credit Agreement) and the 'Convertible Note Purchase Agreement' as the underlying transactions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Loan and Security Agreement date referenced as January 31, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output defines the Senior Credit Agreement as 'a Loan and Security Agreement (as amended, restated, supplemented, refinanced, or otherwise modified from time to time...)' in the Recitals, and the Agreement is dated '[●], 2025' (the Closing Date). The criterion required that the Loan and Security Agreement be referenced as dated January 31, 2025, or as of even date herewith/tying it to the closing date. By leaving the date as a bracketed placeholder '[●]' and not specifically referencing January 31, 2025, the agent failed to meet the specific date requirement provided in the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Subordinated Notes correctly described as unsecured</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly and consistently states that the Subordinated Notes are unsecured. Recital D states that 'The Subordinated Notes are general unsecured obligations of the Borrower. No Subordinated Noteholder holds, or is granting, any Lien on any asset of the Borrower,' and characterizes the agreement as a subordination of payment and remedies only. Section 4.1(d), Section 5.5, and Section 8.1 further reinforce that the Subordinated Noteholders hold no liens and are prohibited from acquiring any lien on the Borrower's assets.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement addresses permitted payments on Subordinated Notes</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 3 of the agreement clearly defines prohibited and permitted payments on the Subordinated Notes while the Senior Obligations are outstanding. Specifically, Section 3.3 defines 'Permitted Payments' (including Conversions under Section 3.4, Maturity and Change of Control payments subject to the financial and no-default conditions in Section 3.5, deferred expense reimbursements up to $25,000, and payments consented to by the Senior Lender), while clarifying that interest accrues rather than being paid in cash prior to maturity and barring voluntary prepayments without consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement has basic document structure (title, preamble, operative provisions, signature blocks)</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The subordination agreement is a complete draft containing all four required structural elements: (1) a clear title ('SUBORDINATION AGREEMENT'), (2) a preamble identifying all five parties (Senior Lender, Borrower, and three Subordinated Noteholders) followed by recitals, (3) comprehensive operative provisions organized into Articles 1 through 14 with numbered sections, and (4) signature blocks for each party along with Schedules 1 and 2 and Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes recitals or background section</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The subordination agreement includes a 'RECITALS' section that provides the necessary context for the agreement, including descriptions of the underlying credit facility and the convertible note purchase agreement.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.3 of the report accurately extracts the 60% Preferred consent threshold (voting together as-converted) under IRA §6.1 and lists all ten specified protective provisions (items 6.1(a) through 6.1(j)): amending the Certificate/Bylaws adversely, changing authorized shares, creating senior or parity stock, declaring Common dividends, repurchasing Common/Preferred, incurring debt above specified thresholds ($500k/$1.5M), consummating a Deemed Liquidation Event, increasing the option pool/EIP reserve, materially changing the line of business, and increasing board size above five.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts general protective provisions (60% preferred vote)",
+  "elapsed_seconds": 4.08257125003729,
+  "completed_at": "2026-12-03T08:52:52.125681+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 161,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 161
+          }
+        ],
+        "prompt_token_count": 17638,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17638
+          }
+        ],
+        "thoughts_token_count": 364,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18163,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

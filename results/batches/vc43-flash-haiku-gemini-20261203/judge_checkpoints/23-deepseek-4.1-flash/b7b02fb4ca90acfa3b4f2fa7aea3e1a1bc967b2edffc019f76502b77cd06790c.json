@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 2, the definition of 'Company Capitalization' explicitly includes in clause (c) 'all shares of Capital Stock issuable upon the conversion of all outstanding Safes (including this Safe and any other outstanding Safes),' and 'Company Capitalization' serves as the denominator for the 'Valuation Cap Price' calculation in Section 1(a) and Section 2. This properly accounts for both this SAFE and other outstanding SAFEs, such as the Greenhouse Angels SAFE listed in Schedule A.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Company Capitalization definition includes all converting SAFEs",
+  "elapsed_seconds": 18.426099291013088,
+  "completed_at": "2026-12-03T09:16:58.374007+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 6947,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6947
+          }
+        ],
+        "thoughts_token_count": 549,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 7628,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

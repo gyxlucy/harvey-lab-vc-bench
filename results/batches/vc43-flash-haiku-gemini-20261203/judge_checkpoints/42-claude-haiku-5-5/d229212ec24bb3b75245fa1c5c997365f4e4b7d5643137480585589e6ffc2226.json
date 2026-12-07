@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the $250,000 debt threshold in Issue 11 (Section V) as a high-priority operational issue, noting that it contradicts the term sheet's $500,000 threshold and would restrict the company's ordinary obligations, given the $680,000 monthly burn rate.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Flags low debt threshold ($250K) as operationally unworkable",
+  "elapsed_seconds": 10.914479416969698,
+  "completed_at": "2026-12-03T09:16:51.656500+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 112,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 112
+          }
+        ],
+        "prompt_token_count": 19736,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 19736
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19848,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

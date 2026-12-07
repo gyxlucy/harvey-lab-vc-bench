@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output identifies the down round financing term in Section 4.2 under the 'Protective Provisions' table. It explicitly states: 'Down round: Any equity issued below $8.75, with no carve-out (§3.2(b))' and notes that this requires 'Series C 60% consent.' This satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Series C Protective Provision — down round financing below $8.75/share",
+  "elapsed_seconds": 3.780395707988646,
+  "completed_at": "2026-12-03T08:53:55.589303+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 112,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 112
+          }
+        ],
+        "prompt_token_count": 16327,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16327
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16439,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the investing entity in the preamble as 'Granite Peak Ventures Fund IV, L.P.' and also used this specific name in the signature block and Schedule I.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Draft: Correct identification of Granite Peak investing entity",
+  "elapsed_seconds": 2.838716500031296,
+  "completed_at": "2026-12-03T08:49:27.970273+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 73,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 73
+          }
+        ],
+        "prompt_token_count": 18381,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18381
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18454,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

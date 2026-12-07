@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent accurately calculates both cap prices per share for the Apex note: $1.2195 ($10M / 8.2M, including the option pool per the cap table) and $1.3889 ($10M / 7.2M, literal reading excluding the option pool) across Sections 2A, 3.1, 4 (I-1), 6, and 7.2, clearly explaining the underlying share-base ambiguity.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Cap price per share for Apex: ~$1.22 ($10M / 8.2M) or ~$1.39 ($10M / 7.2M)",
+  "elapsed_seconds": 5.573626665980555,
+  "completed_at": "2026-12-03T08:48:31.996797+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 134,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 134
+          }
+        ],
+        "prompt_token_count": 20368,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20368
+          }
+        ],
+        "thoughts_token_count": 592,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21094,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

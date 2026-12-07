@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Both documents explicitly identify that Section 8.3 of the buyer's draft includes a $19,400,000 target termination fee payable by the Company but omits any corresponding reverse termination fee payable by NovaCrest if NovaCrest breaches or fails to close, flagging this asymmetry as a Critical priority issue.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies absence of reverse termination fee (ISSUE_005)",
+  "elapsed_seconds": 3.893771457951516,
+  "completed_at": "2026-12-03T08:26:39.990513+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 99,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 99
+          }
+        ],
+        "prompt_token_count": 22765,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22765
+          }
+        ],
+        "thoughts_token_count": 405,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23269,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

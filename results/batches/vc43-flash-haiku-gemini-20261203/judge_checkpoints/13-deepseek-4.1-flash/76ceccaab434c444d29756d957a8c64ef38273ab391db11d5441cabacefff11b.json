@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output identifies Foundry Peak Ventures, L.P. as a Series B investor with 350,000 shares in Schedule A. The Recitals state the purchase price of Series B Preferred Stock is $10.00 per share, which calculates to 350,000 shares * $10.00/share = $3,500,000. Thus, the agent correctly identified the investment metrics.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "IRA correctly lists Foundry Peak Ventures with correct Series B share count and amount",
+  "elapsed_seconds": 3.1237413339549676,
+  "completed_at": "2026-12-03T07:52:16.556486+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 135,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 135
+          }
+        ],
+        "prompt_token_count": 22843,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22843
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 22978,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

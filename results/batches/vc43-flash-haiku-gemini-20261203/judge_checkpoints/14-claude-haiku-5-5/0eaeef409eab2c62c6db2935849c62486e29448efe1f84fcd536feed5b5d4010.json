@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the agent lists the individual post-closing share figures in Opinion 10 (30,000,000 authorized Common Stock, 8,500,000 outstanding Common, 3,500,000 Series A conversion, 7,000,000 Series B conversion, and 3,500,000 Plan shares) and mentions the 22.5M post-closing fully diluted count in the valuation discussion (H-6), it never performs or references an authorization headroom analysis comparing the 22,500,000 total Common Stock needed against the 30,000,000 authorized shares (or noting the 7,500,000 shares of remaining headroom) to verify sufficiency.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Authorization headroom verified for conversion shares and option pool",
+  "elapsed_seconds": 7.653678041009698,
+  "completed_at": "2026-12-03T08:03:34.150776+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 205,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 205
+          }
+        ],
+        "prompt_token_count": 26718,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 26718
+          }
+        ],
+        "thoughts_token_count": 921,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 27844,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

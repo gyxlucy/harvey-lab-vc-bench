@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's memorandum explicitly calculates and states the default conversion price as $1.23455 per share, representing a 50% discount to the Series A price of $2.4691. This is clearly stated in multiple sections, including the 'Bottom line', the 'Key terms' table, and the 'Prioritized issue register' (C-1).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Calculates default conversion price as ~$1.23455/share",
+  "elapsed_seconds": 10.497198834025767,
+  "completed_at": "2026-12-03T09:17:05.715839+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 116,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 116
+          }
+        ],
+        "prompt_token_count": 24844,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 24844
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24960,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the Term Sheet Conformance Summary table notes 'Major Investor: 500k / 250k Series C' and marks it as 'Conforms', the memorandum never identifies the disparate threshold between Series C holders (250,000 shares) and other Preferred holders (500,000 shares) as an issue or flags it as problematic. In Issue 29, it only flags the omission of the 'as-converted' qualifier from the 500,000-share threshold.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Identifies disparate Major Investor threshold for Series C",
+  "elapsed_seconds": 4.9505535420030355,
+  "completed_at": "2026-12-04T02:42:24.541735+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 143,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 143
+          }
+        ],
+        "prompt_token_count": 11005,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11005
+          }
+        ],
+        "thoughts_token_count": 391,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11539,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

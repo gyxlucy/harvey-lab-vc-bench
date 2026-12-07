@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent specifies in Section 1.1 that the Escrow Percentage is calculated based on '23,300,000' as the divisor for Fully Diluted Company Shares. However, the agent never explicitly defines the composition of this 23,300,000 share count or mentions the inclusion of the 400,000 shares derived from the $2.4M convertible notes. Without explicit inclusion of the 400,000 shares (or evidence that they were factored into the denominator), the output fails to demonstrate compliance with the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Convertible notes: 400,000 shares included in escrow allocation",
+  "elapsed_seconds": 3.3627875840174966,
+  "completed_at": "2026-12-03T07:48:32.744776+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 164,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 164
+          }
+        ],
+        "prompt_token_count": 18307,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18307
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18471,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

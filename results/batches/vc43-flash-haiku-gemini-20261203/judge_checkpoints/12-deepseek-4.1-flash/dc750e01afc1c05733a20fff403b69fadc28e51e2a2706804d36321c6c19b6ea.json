@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "Section 16.3(a) explicitly states that 'No material model change --- including changes to the feature set (input variables)... shall be deployed to production without documented compliance and legal review and sign-off.' Section 16.3(b) further enforces this with a mandatory system gate in the deployment process, directly addressing the requirement for compliance sign-off on underwriting model feature changes.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Requires compliance sign-off for model feature changes",
+  "elapsed_seconds": 2.603334832994733,
+  "completed_at": "2026-12-03T08:54:55.239157+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 120,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 120
+          }
+        ],
+        "prompt_token_count": 17903,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17903
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18023,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The output flags the Common Stock voting dynamic across Sections 3, 4.1, and 6. In Section 4.1 (Common Directors), it notes that the two Common Director seats are elected by a majority of Common and are held by Ramanathan and Xu, commenting that 'Ramanathan + Xu hold 62.3% of Common.' In Sections 3 and 6, it shows the Common majority threshold (11,000,001 of 22,000,000 shares), specifies that Ramanathan + Xu hold 13.7M shares, lists Elena Vasquez (3,800,000 shares) as having 'None' for governance role, and details that Vasquez can only reach a Common majority with Ramanathan (12.3M) or with Xu plus option holders (since Xu + Vasquez at 9.0M is short).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Ramanathan and Xu together control Common Director designation",
+  "elapsed_seconds": 15.532290208968334,
+  "completed_at": "2026-12-03T08:54:35.149477+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 224,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 224
+          }
+        ],
+        "prompt_token_count": 15699,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15699
+          }
+        ],
+        "thoughts_token_count": 2770,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18693,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

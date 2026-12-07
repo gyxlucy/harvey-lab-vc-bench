@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "Neither the Escrow Agreement nor the cover memorandum addresses the scenario in which 110% of pending Fundamental Representations Claims exceeds the remaining balance of the Escrow Fund at the 18-month Second Release Date. Although 'Fundamental Representations Cap' ($37,400,000) is defined in Section 1.1 of the Escrow Agreement, that defined term is never used in the operative provisions or discussed in the cover memorandum. Sections 6.3 and 6.4 simply state that the Second Release Amount equals the remaining balance less the 110% Fundamental Representations Reserve Amount without specifying that retention is capped at the remaining escrow balance (so all remaining funds are retained and no negative release occurs) or addressing recourse above the escrow up to the $37,400,000 cap.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Addresses scenario where pending claims exceed remaining escrow",
+  "elapsed_seconds": 11.76987579202978,
+  "completed_at": "2026-12-03T07:48:01.439064+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15545
+          }
+        ],
+        "cached_content_token_count": 15545,
+        "candidates_token_count": 199,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 199
+          }
+        ],
+        "prompt_token_count": 23252,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23252
+          }
+        ],
+        "thoughts_token_count": 1442,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24893,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

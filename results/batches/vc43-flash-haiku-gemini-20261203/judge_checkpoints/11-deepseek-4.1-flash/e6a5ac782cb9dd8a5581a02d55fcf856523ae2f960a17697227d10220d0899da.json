@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The Escrow Agreement includes a working capital adjustment mechanism (Section 6.1) that permits shortfall draws from the Working Capital Sub-Account and, if insufficient, from the general Escrow Fund. However, while it addresses the order of draw between the Working Capital Sub-Account and the Escrow Fund, it nowhere specifies that the working capital adjustment is resolved before or takes priority over indemnification claims, nor does it address the sequencing of working capital draws relative to indemnification claims.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Specifies working capital priority over indemnification claims",
+  "elapsed_seconds": 15.716346582979895,
+  "completed_at": "2026-12-03T07:47:56.577285+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 125,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 125
+          }
+        ],
+        "prompt_token_count": 17564,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17564
+          }
+        ],
+        "thoughts_token_count": 1111,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18800,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

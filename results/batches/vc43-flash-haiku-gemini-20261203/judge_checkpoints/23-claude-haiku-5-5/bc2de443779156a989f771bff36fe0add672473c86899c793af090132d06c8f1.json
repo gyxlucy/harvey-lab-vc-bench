@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1(a) explicitly defines Conversion Price as 'the lesser of (i) the Valuation Cap Price and (ii) the Discount Price,' where Valuation Cap Price is the Post-Money Valuation Cap divided by Company Capitalization and Discount Price is the Discount Rate (80% per Section 2) multiplied by the Standard Preferred Stock price per share in the Equity Financing.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "SAFE: 'Lesser of' conversion mechanic between cap and discount",
+  "elapsed_seconds": 5.939432042010594,
+  "completed_at": "2026-12-03T08:41:52.085479+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 107,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 107
+          }
+        ],
+        "prompt_token_count": 8387,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8387
+          }
+        ],
+        "thoughts_token_count": 354,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8848,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

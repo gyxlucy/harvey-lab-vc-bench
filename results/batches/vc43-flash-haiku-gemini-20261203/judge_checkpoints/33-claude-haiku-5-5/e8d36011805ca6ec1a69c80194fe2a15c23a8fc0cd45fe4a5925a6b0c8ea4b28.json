@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The report clearly flags the angel investors' share count discrepancy in Section 1 and breaks it down in detail in Section 5.2. It identifies the individual and combined stated shares (60,000 + 52,143 + 45,000 = 157,143), compares them against the implied shares from their $3,000,000 total investment at $7.00/share (171,429 + 142,857 + 114,286 = ~428,572), and explicitly notes the combined variance of -271,428 shares.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags share count discrepancy for angel investors",
+  "elapsed_seconds": 5.2122381659573875,
+  "completed_at": "2026-12-03T08:52:29.006077+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 181,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 181
+          }
+        ],
+        "prompt_token_count": 17619,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17619
+          }
+        ],
+        "thoughts_token_count": 505,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18305,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

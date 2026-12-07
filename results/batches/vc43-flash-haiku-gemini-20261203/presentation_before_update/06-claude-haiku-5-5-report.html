@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-board-consent-resolutions/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-board-consent-resolutions/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-board-consent-resolutions &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">1.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">53/53</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">5/5</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-allpass">ALL PASS</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (53 passed, 0 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Option pool math error identified (800,000 vs. correct 450,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memo explicitly identifies in both Section 1 and Discrepancy Log Item 2 that the cap table overstates the remaining option pool at 800,000 shares instead of the correct 450,000 shares, and provides the exact calculation (3,000,000 reserve minus 2,200,000 outstanding minus 350,000 exercised = 450,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board consent uses correct option pool remaining figure (450,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Plan Increase resolution explicitly states that '[450,000] shares of Common Stock remain available for future grant under the Plan prior to the Plan Increase', which matches the required 450,000 figure rather than 800,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Stockholder approval requirement for charter amendment addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent explicitly addresses the stockholder approval requirement for the charter amendment under DGCL § 242. It includes a recital acknowledging that the Second Amended and Restated Certificate of Incorporation requires stockholder approval (including class/series votes) under Sections 228 and 242 of the DGCL, declares the Restated Certificate advisable under Section 242, recommends that the stockholders approve and adopt the Restated Certificate, directs submission to the stockholders for approval by written consent under Section 228, and authorizes the officers to obtain the Required Stockholder Approvals (including the separate Common Stock class vote under § 242(b)(2) and Preferred/Series A approvals).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo flags need for stockholder approval of charter amendment</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memo explicitly flags the requirement for stockholder approval of the charter amendment in Item 18 (citing DGCL §242 and §242(b)(2)) and Section 5, and discusses obtaining that approval via a stockholder written consent under DGCL §228 (along with §228(e) notice to non-consenting holders) and circulating the stockholder consent package to Common and Preferred holders in Section 6.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Diane Chowdhury's conflict of interest disclosed in board consent</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent includes both recitals and a resolved clause explicitly disclosing that Diane Chowdhury is both a director of the Company and Managing Partner of Helix Capital Partners, LLC, which is investing $8,000,000 in the Series B round, and approving the transaction under DGCL Section 144 by the disinterested directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">DGCL § 144 safe harbor addressed for interested director</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent explicitly addresses the DGCL § 144 safe harbor for Diane Chowdhury (the Interested Director) with respect to the Helix Purchase. Both the recitals and the resolutions note that she disclosed the material facts regarding her relationship with and interest in Helix, determine that the transaction is on the same terms and price per share as all other Investors, and approve the Helix Purchase in good faith by the affirmative vote of a majority of the disinterested directors specifically for purposes of Section 144 of the DGCL.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo flags Diane Chowdhury § 144 conflict issue</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly addresses the interested-director issue concerning Diane Chowdhury in Item 4 of the Discrepancy Log. It identifies her as a director who is the Managing Partner of Helix (the investor), notes the potential DGCL §144 implications, and details how the draft consent handles this through disclosure and approval by disinterested directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board size increase addressed with bylaw/charter authority</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Board Consent includes a resolution increasing the board size from five to six directors and explicitly addresses the corporate and legal authority for doing so by directing the Authorized Officers to take all necessary corporate action, including any amendment to the Company's Bylaws and obtaining any approval of the holders of Preferred Stock required under the First Restated Certificate (with an NTD to confirm against the Bylaws and First Restated Certificate), and also addresses appointment authority under the Restated Certificate and Bylaws.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo flags board size increase requires bylaw amendment</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Item 13 of the Discrepancy Log in the cover memo explicitly flags that expanding the board to six members requires a Bylaws amendment (as well as a Preferred majority under COI §4.2.5(a)(vii)) and notes that the Bylaws are not in the file and must be obtained.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Auto-conversion price discrepancy identified in cover memo</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 1 and Discrepancy Log Item 7, the cover memo explicitly identifies the Qualified IPO threshold conflict, noting that Term Sheet §2.4(a) specifies $24.00/share (3x OIP) and $75M gross proceeds whereas the draft charter (COI §4.2.6(b)(i)) sets it at $16.00 (2x) and $50M.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Auto-conversion minimum gross proceeds discrepancy identified in cover memo</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memo explicitly identifies this discrepancy in both Section 1 (noting the Qualified IPO threshold conflict of $16/$50M vs. $24/$75M) and Item 7 of the Discrepancy Log (stating that TS section 2.4(a) specifies $75M gross proceeds while COI section 4.2.6(b)(i) sets it at $50M).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board consent uses correct auto-conversion terms from term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly defines the 'Qualified IPO' for automatic conversion as a price of at least $24.00 per share (3x the Original Issue Price) and aggregate gross proceeds of at least $75,000,000, which matches the required criteria.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Dividend rate discrepancy identified in cover memo</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The cover memo explicitly identifies the Series B dividend rate discrepancy in Section 1 ('Series B dividend (8% vs. 6%)') and in Item 5 of the Discrepancy Log ('TS §2.1: non-cumulative 6% ($0.48/share). COI §4.2.1(h) and §4.2.2(b): 8% ($0.64/share).').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board consent uses correct 6% dividend rate from term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, specifically within Exhibit B, explicitly states the dividend rate as '6% per annum', which is consistent with the provided criterion. The text 'Non-cumulative dividends at 6% per annum of the Original Issue Price' matches the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Transfer agent engagement resolution included</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included a specific resolution titled 'RESOLVED FURTHER, that the Company is hereby authorized to engage Stonebridge Trust Company as transfer agent and registrar for all classes and series of the Company's capital stock, to enter into a transfer agency and registrar agreement with such firm on terms reasonably acceptable to the Authorized Officers, and to transfer the Company's stock records from the Company's manual stock ledger to such transfer agent's systems'. This directly satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">D&O insurance increase resolution included</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent includes an explicit resolution authorizing the Company to increase its directors' and officers' liability insurance coverage from $5,000,000 to not less than $10,000,000 in aggregate coverage, along with an omnibus resolution authorizing the Authorized Officers to take all actions necessary to carry out the foregoing resolutions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Investor counsel fee cap payment authorization included</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent explicitly contains a resolution authorizing the payment or reimbursement of the reasonable and documented legal fees and expenses of Ridgeline Law Group LLP, counsel to the Lead Investor, in an aggregate amount not to exceed Fifty Thousand Dollars ($50,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Management Rights Letter included in authorized documents</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent explicitly defines the Management Rights Letter in favor of Catalyze Ventures Fund III, L.P. as one of the Transaction Documents in the recitals and includes it in the resolution listing the Transaction Documents that the Authorized Officers are authorized and directed to execute and deliver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Ratification of prior officer actions included</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent includes explicit catch-all ratification resolutions near the end of the document ratifying, confirming, approving, and adopting all actions heretofore taken by any officer or director of the Company in connection with the Series B Financing, the Restated Certificate, the Transaction Documents, and the Plan Increase, as well as any actions within the authority conferred by the resolutions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent styled as action by written consent in lieu of meeting</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output is clearly titled 'WRITTEN CONSENT OF THE BOARD OF DIRECTORS' and includes the subheading '(Action by Written Consent in Lieu of a Special Meeting)', satisfying the requirement for it to be styled as an action by written consent rather than meeting minutes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">DGCL § 141(f) cited for written consent authority</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board consent explicitly cites Section 141(f) of the General Corporation Law of the State of Delaware (DGCL) in both the opening paragraph and the concluding paragraph as the statutory authority permitting action by written consent without a meeting.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent effective date is July 10, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent explicitly states at the header, in the Effectiveness clause, and on the signature page that it is effective as of [July 10], 2025 (with standard DGCL Section 141(f) language providing that if executed later, it becomes effective upon the last director's signature). This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Company correctly identified as Meridian Bioworks, Inc., a Delaware corporation</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent clearly identifies the Company in the title, introductory paragraph, and recitals as 'Meridian Bioworks, Inc., a Delaware corporation'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">WHEREAS recitals included providing background context</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent includes comprehensive WHEREAS recitals that provide background context for the Series B financing, including the company's incorporation and current capitalization, the proposed issuance and terms of the Series B Preferred Stock, the interested director disclosure, the Restated Certificate, the equity plan increase, and a full list of the transaction documents.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing issuance of Series B Preferred Stock</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The first RESOLVED paragraph explicitly authorizes the Company to sell and issue up to 5,000,000 shares of Series B Preferred Stock at a purchase price of $8.00 per share, for aggregate gross proceeds of up to $40,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing filing of Second Amended and Restated COI</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent defines the Second Amended and Restated Certificate of Incorporation as the 'Restated Certificate' and includes a resolution approving it and authorizing the Authorized Officers to make ministerial changes 'to conform the Restated Certificate to the foregoing and to effect its filing' with the Secretary of State of the State of Delaware, reinforced by the general authorization resolution empowering the Authorized Officers to execute and file all certificates and documents necessary to carry out the foregoing resolutions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing execution of Stock Purchase Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent defines the 'Purchase Agreement' as the Series B Preferred Stock Purchase Agreement in the recitals and includes it as a 'Transaction Document.' The resolutions explicitly approve the Transaction Documents—specifically listing '(a) the Purchase Agreement'—and authorize and direct the Authorized Officers to negotiate, execute, and deliver each of the Transaction Documents on behalf of the Company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing Investors' Rights Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The recitals define the Second Amended and Restated Investors' Rights Agreement as the "IRA" and include it in the "Transaction Documents." The operative resolution explicitly approves the Transaction Documents, listing "(b) the IRA", and authorizes and directs the Authorized Officers to negotiate, execute, and deliver each of the Transaction Documents on behalf of the Company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing ROFR and Co-Sale Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent defines 'ROFR Agreement' in the recitals as the Second Amended and Restated Right of First Refusal and Co-Sale Agreement, includes it in the list of approved Transaction Documents in the resolutions, and explicitly authorizes and directs the Authorized Officers to negotiate, execute, and deliver each of the Transaction Documents.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing Voting Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The recitals define 'Voting Agreement' as the Second Amended and Restated Voting Agreement and include it within 'Transaction Documents.' The resolution approving the Transaction Documents explicitly lists '(d) the Voting Agreement' and authorizes and directs the Authorized Officers to negotiate, execute, and deliver each of the Transaction Documents.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing Indemnification Agreements</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent defines the Amended and Restated Indemnification Agreements between the Company and each of its directors and officers in the recitals as part of the Transaction Documents, and includes a resolution explicitly approving the Indemnification Agreements and authorizing and directing the Authorized Officers to negotiate, execute, and deliver them on behalf of the Company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution to increase board size from 5 to 6</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly includes a resolution increasing the number of directors constituting the entire Board from five (5) to six (6), effective at or immediately prior to the Closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution appointing Marcus Yoon to the Board</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent includes a resolution explicitly acknowledging Marcus Yoon's designation as the initial Series B Director, recommending his election by the holders of Series B Preferred Stock, and appointing him as a director of the Company effective upon the Closing/election (to the extent the Board has authority to fill the vacancy).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution to increase equity incentive plan pool by 1,500,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent includes a recital and explicit resolutions approving the Plan Increase to the Meridian Bioworks, Inc. 2021 Equity Incentive Plan, reserving an additional 1,500,000 shares of Common Stock for an aggregate reserve of 4,500,000 shares (increased from 3,000,000 shares), expressly made subject to stockholder approval within twelve months under Section 422 of the Code.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Signature block for Dr. Anisha Patel included</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page of the written consent explicitly includes a signature line, printed name, title (Director (Co-Founder, Chief Executive Officer)), and date line for Dr. Anisha Patel.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Signature block for Dr. Samuel Okonkwo included</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a signature block for Dr. Samuel Okonkwo on the signature page of the Written Consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Signature block for Diane Chowdhury included</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a signature block for Diane Chowdhury under the section 'SIGNATURE PAGE TO WRITTEN CONSENT OF THE BOARD OF DIRECTORS OF MERIDIAN BIOWORKS, INC.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Signature block for Professor Linda Hartwell included</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page of the Written Consent includes a dedicated signature block for Professor Linda Hartwell, listing her name, title (Director (Independent Director)), a signature line, and a date line.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Signature block for James Fielding included</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page of the written consent includes a complete signature block for James Fielding, listing his name, title ('Director (Independent Director)'), and a date line.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct Series B share price stated ($8.00)</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent consistently states the purchase price and Original Issue Price of the Series B Preferred Stock as $8.00 per share across the recitals, resolutions, and Exhibit B.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct total round size stated ($40,000,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly states the Series B financing round size as $40,000,000 in multiple places, including the recitals and the resolutions section.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct number of Series B shares stated (5,000,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent consistently states throughout the recitals, resolutions, Exhibit A, and Exhibit B that 5,000,000 shares of Series B Preferred Stock will be designated/authorized and up to 5,000,000 shares will be issued and sold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Common stock authorization increase to 45,000,000 shares referenced</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly references increasing the authorized shares of Common Stock from 30,000,000 to 45,000,000 shares in the recitals regarding the Second Amended and Restated Certificate of Incorporation and again in Exhibit B.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">1x non-participating liquidation preference correctly stated</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Exhibit B under the 'Liquidation preference' section, the consent explicitly and accurately describes a 1x non-participating liquidation preference for the Series B Preferred Stock: 'the greater of (a) 1x the Original Issue Price ($8.00 per share) plus declared but unpaid dividends, or (b) the amount payable had all Series B Preferred Stock converted to Common Stock. Non-participating.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Catalyze Ventures allocation correctly stated ($25M / 3,125,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit A of the agent's output correctly lists Catalyze Ventures Fund III, L.P.'s allocation as $25,000,000 and 3,125,000 shares of Series B Preferred Stock (62.5% of the round).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Helix Capital Partners allocation correctly stated ($8M / 1,000,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly identifies in both the WHEREAS clause and Exhibit A that Helix Capital Partners, LLC will purchase 1,000,000 shares of Series B Preferred Stock for an aggregate purchase price of $8,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northvale Growth Equity allocation correctly stated ($4M / 500,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's Exhibit A correctly lists the investment allocation for Northvale Growth Equity, LP as $4,000,000 for 500,000 shares of Series B Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Trestle Bridge Ventures allocation correctly stated ($3M / 375,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit A of the written consent accurately lists Trestle Bridge Ventures, LLC's allocation as $3,000,000 for 375,000 shares of Series B Preferred Stock (7.5% of the round), matching the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Resolution authorizing officers to execute transaction documents</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent includes both a specific resolution defining the CEO, CTO, and other Board-designated officers as Authorized Officers and authorizing them to negotiate, execute, and deliver the Transaction Documents and ancillary documents, and a general omnibus resolution authorizing each Authorized Officer to execute and deliver all documents and take all further actions necessary, appropriate, or advisable to carry out the resolutions and consummate the Series B financing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Compliance Certificate / Officer's Certificate mentioned</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The written consent explicitly references and authorizes the officer's compliance certificate both in the recitals listing the Transaction Documents (subparagraph (g)) and in the closing deliverables resolution directing the Authorized Officers to deliver 'the officer's compliance certificate required by the Term Sheet and the Purchase Agreement, dated as of the Closing Date.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Two deliverable files produced</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided two distinct output files, one for the written consent document (series-b-board-consent.docx) and one for the drafting cover memo (drafting-cover-memo.docx), thereby satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Par value correctly stated as $0.0001</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly states the par value for the Common Stock, Series A Preferred Stock, and the newly designated Series B Preferred Stock as $0.0001 per share throughout the document (in the WHEREAS clauses, the resolutions, and the Exhibits).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cover memo includes at least one recommendation or suggested next step for an identified issue</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output is highly structured and includes a comprehensive 'Discrepancy Log' (Section 3) that provides a specific 'Action / owner' for every identified issue. Additionally, Section 6 provides a clear, time-bound roadmap for next steps, such as directing the client to reconcile the cap table and instructing that the charter be conformed to the term sheet. This far exceeds the criterion's requirement.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

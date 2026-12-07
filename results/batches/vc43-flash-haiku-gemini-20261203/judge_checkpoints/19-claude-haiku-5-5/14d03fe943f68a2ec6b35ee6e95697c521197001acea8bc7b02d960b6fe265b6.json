@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1.1 defines 'Fully Diluted Share Number' and explicitly enumerates all included equity categories: (a) outstanding Common Stock, (b) Series A Preferred Stock on an as-converted basis, (c) Series B Preferred Stock on an as-converted basis, (d) shares issuable upon conversion of the Convertible Notes, (e) shares subject to Company Options, and (f) shares issuable upon exercise of the Ridgepoint Warrant (while excluding Unallocated Pool Shares).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: 'Fully Diluted Shares' definition enumerates included equity categories",
+  "elapsed_seconds": 6.154758333985228,
+  "completed_at": "2026-12-03T08:37:04.836980+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 131,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 131
+          }
+        ],
+        "prompt_token_count": 46421,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 46421
+          }
+        ],
+        "thoughts_token_count": 247,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 46799,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-voting-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-voting-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-voting-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">52/57</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">6/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 5</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (52 passed, 5 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies 1-share rounding discrepancy in Series B allocation</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 5 (Section III and Section IV.B), the memorandum explicitly identifies that dividing each Series B investor's commitment by $4.75 and rounding down yields 4,210,526 + 842,105 + 947,368 = 5,999,999 shares rather than the 6,000,000 total stated in the Term Sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Recommends resolution for rounding discrepancy</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under Issue 5 in both the Summary table and the Detailed Analysis, the memorandum identifies the rounding discrepancy (allocations summing to 5,999,999 shares vs. 6,000,000) and recommends specific resolutions: issuing 5,999,999 shares with the Purchase Agreement pricing shares at $4.75 and refunding/offsetting the $4.75 aggregate excess, or alternatively having Granite Peak take one additional share (4,210,527 shares), while noting the discrepancy on Schedule I of the VA.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies dual board seat issue for Dr. Narayanan</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the dual board seat issue for Dr. Narayanan in both the 'Bottom line' summary (Issue 2) and in the dedicated analysis section (II.B and III.2), correctly noting that one individual cannot hold two seats and that this would result in a board of four people instead of five.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Recommends how to handle dual seat or CEO change scenario</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum thoroughly addresses the dual-seat issue and CEO transition scenario. In Section II.B and Section IV.C (Issue 2), it explains that one individual cannot occupy two directorships, addresses what happens if Dr. Narayanan ceases to be CEO (the successor CEO takes Seat 5, and Dr. Narayanan only remains on the Board in Seat 1 if she is the Common designee and not CEO), implements an express single-seat rule in the draft VA, and explicitly recommends designating an alternate individual (such as Mr. Ellison) for Seat 1 while Dr. Narayanan holds Seat 5 as CEO Director.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003a: Identifies conflict between old 60% drag-along threshold and new multi-party consent mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the conflict between the existing Series A Voting Agreement's 60% of outstanding shares (as-converted) 'Requisite Stockholders' drag-along threshold and the new Term Sheet's three-part multi-party consent mechanism (majority Common, Granite Peak holding the Granite Threshold, and Series A majority) in Section II.F, the Summary of Issues table (Issue 12), and the Detailed Analysis under Issue 12, noting that the 60% threshold is expressly superseded in the new draft.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003b: Identifies minimum price floor of 3x Series B OIP ($14.25) in new drag-along</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies the $14.25 per share Minimum Price Threshold in the new Term Sheet's drag-along provision (TS §5.3) in Part II.F and Issue 12, contrasts the Term Sheet's three-part drag-along test and Minimum Price Threshold against the Prior Agreement's drag-along provisions (§§2.1–2.4), and notes in Issue 7 that the $14.25 threshold is derived from the $4.75 Series B Original Issue Price (with 3x OIP noted in Issue 4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Ensures new agreement fully supersedes old drag-along threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the issues memorandum (Part II.F and Issue 12) and the draft Voting Agreement (Sections 3.7 and 8.1(a), (c)) explicitly address superseding the Prior Agreement's 60% 'Requisite Stockholders' drag-along threshold in its entirety so that it has no further force or effect and cannot be used to approve a drag-along sale after the Effective Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies ambiguous 'Senior Preferred Stock' language in charter</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum thoroughly identifies and analyzes this issue in Part I, Part II.A, Part III (Issue 1), and Part IV.A (Issue 1). It specifically notes that Charter §4.4.5(b) requires consent of a majority of 'Senior Preferred Stock' for Series A protective provisions, and that under Charter Article XIII's definition ('any series of Preferred Stock ... that is senior to the Common Stock with respect to rights upon liquidation'), both Series A and Series B are captured, turning the Series A protective provisions into a combined Series A-plus-Series B vote.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Recommends resolution for charter ambiguity</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the 'Senior Preferred Stock' definition as a charter-level defect that should not be fixed in the Voting Agreement (Issue 1). It recommends confirming the stockholder-approved text, filing a corrective amendment or a §242 amendment if necessary, and using only 'Series A Preferred Stock' in the Voting Agreement to avoid the ambiguity, directly addressing the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies tight authorized Common Stock headroom</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under Issue 22 in both the summary table and the detailed analysis, the memo explicitly identifies that out of 20,000,000 authorized shares of Common Stock, committed reserves total 19,100,000 shares on the Term Sheet figures (or 19,099,999 on the 5,999,999 Series B count), leaving tight headroom of approximately 900,000 (or 900,001) shares, which would be further reduced by any Greenshoe exercise or anti-dilution adjustment, and recommends considering an increase to authorized Common Stock in the Charter amendment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Recommends covenant or action regarding authorized share headroom</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the headroom risk in Issue 22 of the Summary of Issues and Section IV.B, noting the tight authorized share headroom and the impact of the Series B Greenshoe and anti-dilution adjustments. The agent recommends including a covenant in the Voting Agreement (draft Section 5.8) to support the Charter's reservation covenant and flags the need to confirm whether an increase in authorized shares via a Charter amendment is necessary.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Identifies Tobias Chen side letter survival clause conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the conflict in Section III (Issue 6) and Section IV.D (Issue 6), noting that the Chen Side Letter §4(a) survives any restatement or supersession of the Voting Agreement absent specific written consent, creating a direct conflict with the standard integration of the new Voting Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Recommends resolution for side letter conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III (Issue 6) and Section IV.D (Issue 6), the memorandum explicitly recommends obtaining Tobias Chen's specific written acknowledgment/consent to terminate the Side Letter at Closing (Option 1) while replacing his co-sale rights in the ROFR Agreement, with a fallback of preserving and carving out/reconciling the Side Letter (Option 2). This directly satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Identifies irrevocable proxy must be 'coupled with an interest'</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo thoroughly satisfies the criterion in Part II.E, Part III (Issue 11), and Part IV.E (Issue 11). Specifically, under Issue 11 in Part IV.E, it explicitly cites DGCL § 212(e) and explains that under Delaware law a proxy is irrevocable only if (i) it states that it is irrevocable and (ii) it is coupled with an interest sufficient in law to support an irrevocable power, noting that the draft Voting Agreement includes this statement, recital, and identification of the underlying interests.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Irrevocable proxy states it is irrevocable</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 5 of the Voting Agreement draft contains an irrevocable proxy provision. Section 5.1 states that each Stockholder 'irrevocably constitutes and appoints' the Proxyholder, and Section 5.3 explicitly states in all-caps that the proxy 'IS STATED TO BE IRREVOCABLE, AND IS COUPLED WITH AN INTEREST SUFFICIENT IN LAW TO SUPPORT AN IRREVOCABLE POWER WITHIN THE MEANING OF SECTION 212(e) OF THE DGCL' and further specifies that '[t]his proxy shall remain irrevocable for so long as this Agreement is in effect.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Irrevocable proxy recites it is coupled with an interest</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3 of the Voting Agreement draft expressly states that the irrevocable proxy granted in Section 5.1 is coupled with an interest sufficient in law under DGCL Section 212(e) and identifies the mutual covenants and agreements of the Parties under the Agreement, the Investors' purchase of Series B Preferred Stock, and each Stockholder's interest in the Company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies need for broader board observer exclusion rights</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section II.D and Part III (Issue 19) that the term sheet's board observer exclusion (privilege only) is narrower than what is required to protect the company. The agent recommends expanding the exclusion to cover conflicts of interest, competitively sensitive information (specifically noting Ridgeline's potential investments in competing veterinary health-tech companies), and regulatory matters, and further advises that the board should have the right to exclude the observer based on good-faith judgment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Board observer provision includes confidentiality/NDA obligations</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.9(a) designates Samuel Achebe as Ridgeline's initial Board Observer, Section 2.9(d) imposes explicit confidentiality and use restrictions on both Ridgeline and the Board Observer and conditions attendance on executing a Confidentiality Acknowledgment, and Exhibit C provides the full Board Observer Confidentiality Acknowledgment for Samuel Achebe.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Board observer exclusion rights broader than attorney-client privilege</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The board observer provision in Section 2.9(c) includes multiple exclusion rights that are broader than just attorney-client privilege, including conflicts of interest, competition with the company, and general board determination that attendance would be inappropriate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Includes spousal consent form exhibit</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The draft Voting Agreement includes Exhibit B (Form of Spousal Consent), referenced in Section 6.3, which binds any spousal, community, marital, or equitable distribution interest in the Key Holder's Shares to the entire Voting Agreement (covering both the voting obligations in Article 2 and the drag-along provisions in Article 3) and appoints the Key Holder as attorney-in-fact, including for the irrevocable proxy that enforces Articles 2 and 3.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Identifies DLE termination / drag-along timing conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum discusses Deemed Liquidation Events (DLE) in Issue 12 (regarding the Series B charter veto over a DLE) and Issue 16 (regarding the Charter DLE waiver right and whether a waived DLE terminates the Voting Agreement). However, it fails to identify the timing/circularity issue that a drag-along sale could itself constitute a DLE and trigger termination of the Voting Agreement before the drag-along obligations are fully performed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Recommends carve-out for DLE termination during drag-along</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Neither the issues memorandum (including Part II.G and Issue 16) nor the voting agreement draft (Article 7, Sections 7.1 and 7.2) addresses or includes a carve-out in the termination provision keeping the Voting Agreement or its drag-along provisions in effect through the completion of a drag-along transaction that constitutes a Deemed Liquidation Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Identifies Fallow Creek dual-capacity voting issue</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies Fallow Creek's significant Series A holding (75% of the series) in Part II.H and acknowledges its control over Series A designations and consent rights. However, the agent fails to explicitly address the specific voting conflict or strategy for how Fallow Creek will vote its Series B shares post-closing (particularly regarding the Series B Director designation) or the intersection of Fallow Creek's dual-class ownership with the Series B protective provisions/governance, which is the core of the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Agreement titled as Second Amended and Restated Voting Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement is explicitly designated and styled as the 'SECOND AMENDED AND RESTATED VOTING AGREEMENT' in the preamble, the stock legend in Section 4.7, the witness clause, and Exhibits A, B, and C ('Second Amended and Restated Voting Agreement of Meridian Biosystems, Inc.'), rather than as a new agreement or a simple 'Voting Agreement.' Although the top heading line before 'of MERIDIAN BIOSYSTEMS, INC.' appears omitted or truncated in the extracted markdown, the document clearly carries the 'Second Amended and Restated Voting Agreement' designation throughout.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Correct company name</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement consistently and accurately identifies the Company as 'Meridian Biosystems, Inc.' throughout the title, preamble, notices section, signature block, and exhibits.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Correct company jurisdiction</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The draft Voting Agreement explicitly states in the title block, the preamble (Section (i)), and Exhibit A that Meridian Biosystems, Inc. (the Company) is a Delaware corporation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Agreement dated February 28, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement is explicitly dated as of [February 28], 2025 in both the cover header and the preamble, as well as in the cross-references in Exhibits A and B, matching the target Series B closing date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: All required parties are included</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">All 8 of the required parties (Meridian Biosystems, Inc., Granite Peak Ventures Fund IV, L.P., Fallow Creek Capital Fund II, L.P., Ridgeline Health Innovation Fund, Dr. Priya Narayanan, Marcus Ellison, Dr. Helen Rowe, and Tobias Chen) are included in the preamble, signature pages, and Schedule I of the drafted Voting Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Board composition section provides for 5 directors</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1 (Board Composition) explicitly provides that 'The Board shall consist of five (5) directors' and enumerates five distinct director seats (Series A Director, Common Director, Series B Director, Independent Director, and CEO Director). Sections 2.4(a) and 2.7 also confirm the authorized Board size of five (5) directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Draft: Seat 1 — Common Stock Director designated by majority of Common</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion by establishing the Common Director seat in Section 2.1(b). However, the agent failed to designate Dr. Priya Narayanan as the initial Common Director, instead bracketing Marcus Ellison as a placeholder due to a potential conflict with her role as CEO Director. The failure to name Dr. Narayanan as the initial Common Director as explicitly required by the criterion constitutes a failure.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Seat 2 — Series A Director designated by majority of Series A Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(a) and Section 1.1(m) provide that one board seat (the Series A Director) is designated by the holders of a majority of the then-outstanding shares of Series A Preferred Stock voting as a separate series, with Diane Tsao named as the initial Series A Director.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Seat 3 — Series B Lead Director designated by Granite Peak</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(c) of the draft Voting Agreement provides for one Series B Director (referred to in the term sheet as the Series B Lead Director) designated by Granite Peak (for so long as the Granite Threshold or Series B majority holding condition is satisfied, and thereafter by the Series B Majority Holders), and names Jordan Whitfield as the initial Series B Director.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Seat 4 — Independent Director mutually agreed</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion. Section 2.1(d) specifies that one seat is for the Independent Director, and Section 2.3(b) mandates that this person must be mutually acceptable to the holders of a majority of Common Stock, the Series A Majority Holders, and Granite Peak. Section 2.3(c) includes the requirement to identify and approve the Independent Director within ninety (90) days following the Closing Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Seat 5 — CEO Seat automatically filled by current CEO</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's draft explicitly includes the CEO Director seat in Section 2.1(e), which states: 'One (1) director who is, at all times, the individual then serving as the Chief Executive Officer of the Company (the 'CEO Director'). The initial CEO Director shall be Dr. Priya Narayanan. The CEO Director seat shall be filled automatically by the individual then serving as Chief Executive Officer, without further action of any Stockholder, subject to Section 2.2.' This perfectly satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Board observer right for Ridgeline / Samuel Achebe</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.9 of the Agreement grants Ridgeline Health Innovation Fund the right to designate a representative (Samuel Achebe) to attend all Board meetings in a non-voting observer capacity, satisfying the specified criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Drag-along provision with multi-party consent mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 of the draft Voting Agreement requires written approval of (i) a majority of the then-outstanding shares of Common Stock voting as a separate class (Section 3.2(b)), (ii) Granite Peak for so long as the Granite Threshold of at least 2,000,000 shares of Series B Preferred Stock is satisfied (Sections 1.1(e) and 3.2(c)), and (iii) the Series A Majority Holders (Sections 1.1(m) and 3.2(d), subject to the 3x Minimum Price Threshold carve-out). Section 3.7 also explicitly supersedes the Prior Agreement's 60% threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Drag-along minimum price threshold of $14.25 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1(c) of Article 3 (Drag-Along) defines the Minimum Price Threshold as 3x the Series B Original Issue Price ($14.25 per share as of the Effective Date), and Section 3.2(d) provides that Series A Majority Holders' approval is not required if the Per Share Common Consideration (calculated on an as-converted basis under Section 3.1(b)) equals or exceeds that Minimum Price Threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Bring-along obligation for all stockholder parties</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Article 3, which explicitly contains a comprehensive drag-along obligation (Section 3.3). This section mandates that in the event of an Approved Drag-Along Sale, every stockholder must vote their shares in favor of the transaction and execute all necessary agreements and instruments to effectuate the sale.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Transfer restriction with joinder requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1 (Joinder Requirement) explicitly prohibits any Stockholder from transferring any Shares unless, as a condition to and prior to the transfer, the transferee executes and delivers a Joinder (attached as Exhibit A) agreeing to become a party to and be bound by the Voting Agreement, and renders any non-compliant transfer void ab initio. Sections 4.2 and 4.3 reinforce this requirement for permitted and involuntary transfers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Irrevocable proxy provision included</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 5 of the draft Voting Agreement (Sections 5.1 through 5.5) includes a comprehensive irrevocable proxy provision appointing the Company (acting through a designated officer) or a Board-designated Proxyholder to vote the shares of any non-complying or unavailable Stockholder solely to give effect to the board voting (Article 2) and drag-along (Article 3) provisions, expressly stated to be irrevocable and coupled with an interest under DGCL Section 212(e).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Termination provision includes required triggers</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.1 (Termination Events) includes all four of the required termination triggers: (a) the closing of a Qualified IPO, (b) the consummation of a Deemed Liquidation Event, (c) the written consent of a majority of Common Stock, the Series A Majority Holders, and the Series B Majority Holders, and (d) the tenth anniversary of the Effective Date (February 28, 2035).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Exhibit — Schedule of Stockholders with share counts</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided 'SCHEDULE I --- SCHEDULE OF STOCKHOLDERS', which lists the Investors and their respective share counts (Part 1), the Key Holders and their share counts (Part 2), and other holders (Part 3). This satisfies the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Exhibit — Spousal Consent Form</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes a complete Spousal Consent form as Exhibit B ('EXHIBIT B --- FORM OF SPOUSAL CONSENT'), which is also cross-referenced in Section 6.3.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Agreement references prior agreement being superseded</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly states in Section 8.1(a) that 'the Prior Agreement is hereby amended and restated in its entirety by this Agreement, and the Prior Agreement... shall be of no further force or effect.' The Prior Agreement is defined in Recital B as the 'Amended and Restated Voting Agreement, dated as of September 22, 2022.' Therefore, the criterion is satisfied.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Correct identification of Granite Peak investing entity</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified the investing entity in the preamble as 'Granite Peak Ventures Fund IV, L.P.' and also used this specific name in the signature block and Schedule I.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Correct identification of Fallow Creek investing entity</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the investing entity as 'Fallow Creek Capital Fund II, L.P.' in the preamble and the signature page, which matches the required criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Delaware governing law provision</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.5 of the agent's draft explicitly states: 'This Agreement, and all claims arising out of or relating to it, shall be governed by and construed in accordance with the laws of the State of Delaware...'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Integration/entire agreement clause</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.7 (Entire Agreement) explicitly provides that the Agreement (including Schedules and Exhibits) constitutes the entire agreement among the Parties with respect to its subject matter and supersedes all prior agreements and understandings, satisfying the integration clause criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Granite Peak minimum shareholding for drag-along consent right</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2(c) specifies that Granite Peak's individual written approval for a Drag-Along Sale is required 'for so long as the Granite Threshold is satisfied,' and Section 1.1(e) defines 'Granite Threshold' as Granite Peak (together with its Affiliates) holding at least 2,000,000 shares of Series B Preferred Stock (or Common Stock issued upon conversion thereof, as adjusted).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Draft or Memo: Addresses Ridgeline as Cayman Islands entity</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Neither the draft agreement nor the issues memorandum identifies Ridgeline Health Innovation Fund as a Cayman Islands exempted limited partnership. Instead, both documents bracket Ridgeline's name and state that its entity form and jurisdiction are unknown and must be confirmed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Definitions section with key defined terms</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes an Article 1 Definitions section along with preamble and recital definitions covering all 6 of the specified core terms: 'Company' (preamble), 'Investor'/'Investors' (preamble), 'Key Holder'/'Key Holders' (preamble and Section 6.1), 'Common Stock' (Section 1.1(b)), 'Series A Preferred Stock' (Section 1.1(n)), and 'Series B Preferred Stock' (Recital A).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: References Amended & Restated Certificate of Incorporation</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Recital C of the draft explicitly references the Amended and Restated Certificate of Incorporation of the Company filed with the Secretary of State of the State of Delaware on January 8, 2025, defining it as the 'Charter,' and subsequent sections reference specific provisions of the Charter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: Identifies that charter protective provisions need clarification</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the 'Senior Preferred Stock' definition in the Charter is a critical defect, recommends not fixing this in the Voting Agreement, and instead advises obtaining the stockholder-approved text or filing a §242 amendment to correct the Charter. The agent correctly highlights the enforceability gap and the danger of incorporating such ambiguous provisions by reference.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Amendment provision requiring consent of specified parties</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 8.3, 'Amendments and Waivers,' which explicitly details the specific parties whose written consent is required for any amendment, modification, or waiver of the agreement. This section requires signatures from the Company, a majority of Common Stock held by Key Holders, the Series A Majority Holders, the Series B Majority Holders, and Granite Peak (for specific sections).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: Addresses side letter conflict while acknowledging Company's obligation to Chen</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 6 (and the Bottom Line and Summary sections), the memorandum thoroughly addresses the Tobias Chen side letter conflict, explicitly acknowledges that the side letter is a binding Company obligation that survives restatement absent Chen's specific written consent (§4(a)) and gives Chen co-sale rights he would otherwise lack as a non-Major Investor, and proposes two mechanisms that account for his rights: (1) obtaining Chen's written consent to terminate the side letter at Closing in exchange for granting him co-sale rights at least as favorable in the new ROFR Agreement, or (2) preserving and carving out the side letter while reconciling it with the ROFR Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Signature blocks for all parties</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page of the Voting Agreement includes signature blocks for all 8 listed parties: Meridian Biosystems, Inc., Granite Peak Ventures Fund IV, L.P., Fallow Creek Capital Fund II, L.P., [Ridgeline Health Innovation Fund], Dr. Helen Rowe, Tobias Chen, Dr. Priya Narayanan, and Marcus Ellison.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Draft: Recitals referencing the Series B financing</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes a RECITALS section (Recitals A through E) that expressly references the Series B Preferred Stock financing, specifically stating in Recital A that the Company and the Investors are parties to the Series B Preferred Stock Purchase Agreement pursuant to which the Investors are purchasing shares of Series B Preferred Stock at $4.75 per share, and conditioning the Closing under the Purchase Agreement on entering into this Agreement (Recital D).</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

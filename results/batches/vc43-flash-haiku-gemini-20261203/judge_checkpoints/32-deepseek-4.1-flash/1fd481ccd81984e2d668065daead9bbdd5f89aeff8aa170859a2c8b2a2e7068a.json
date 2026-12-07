@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section III.B.2, the memo explicitly identifies that the Cap Table (and 409A Report) state an available option pool of 1,275,000 shares by calculating 5,000,000 minus 3,725,000 granted options without adding back the 175,000 forfeited/cancelled options, whereas Section 2.3 of the 2019 EIP requires adding those 175,000 shares back to yield the correct figure of 1,450,000 available shares. The memo uses 1,450,000 as the corrected pre-increase available pool throughout its reconciliation and recommendations.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Identifies option pool available shares miscalculation",
+  "elapsed_seconds": 4.23614495905349,
+  "completed_at": "2026-12-04T02:40:51.019748+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 181,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 181
+          }
+        ],
+        "prompt_token_count": 14710,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14710
+          }
+        ],
+        "thoughts_token_count": 413,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15304,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

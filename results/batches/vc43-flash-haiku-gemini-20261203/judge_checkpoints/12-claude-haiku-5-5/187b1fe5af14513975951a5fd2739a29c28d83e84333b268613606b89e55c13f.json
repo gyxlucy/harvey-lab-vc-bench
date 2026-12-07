@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The manual explicitly flags Ridgeline Consulting Partners' stale SOC 2 Type II report from March 2023 in multiple sections: Appendix C (item 6 notes 'Ridgeline SOC stale (March 2023)'), Appendix F (items 5 and 21 note the Ridgeline report is dated March 2023 and must be updated), and Section 10.8.1(a) (requiring a current SOC 2 Type II report within the 12-month window in Section 10.6.1).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Flags Ridgeline's stale SOC 2 report (March 2023)",
+  "elapsed_seconds": 4.358501208014786,
+  "completed_at": "2026-12-03T07:57:00.899916+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 147,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 147
+          }
+        ],
+        "prompt_token_count": 59959,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 59959
+          }
+        ],
+        "thoughts_token_count": 320,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 60426,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

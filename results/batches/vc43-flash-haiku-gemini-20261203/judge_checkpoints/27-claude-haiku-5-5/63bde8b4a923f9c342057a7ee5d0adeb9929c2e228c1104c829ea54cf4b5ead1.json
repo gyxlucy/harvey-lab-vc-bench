@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memorandum notes in the Transaction Snapshot table that Authorized Preferred is increasing from 8M to 20M (with 8M Series A, 8.75M Series B, and 3.25M undesignated) and that Series A is currently the only Preferred, and notes elsewhere that a DGCL section 242(b)(2) class vote is required to increase authorized Preferred stock. However, it never identifies that the Existing Certificate authorizes only 8,000,000 shares of Preferred Stock all designated as Series A and that this creates an authorization shortfall insufficient for the 8,750,000 shares of Series B Preferred Stock to be issued.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Issue Memo: Identifies insufficient authorized preferred stock",
+  "elapsed_seconds": 10.101755874988157,
+  "completed_at": "2026-12-03T08:44:53.607310+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 178,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 178
+          }
+        ],
+        "prompt_token_count": 12645,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12645
+          }
+        ],
+        "thoughts_token_count": 1436,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14259,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

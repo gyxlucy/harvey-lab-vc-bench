@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly and accurately states that the David Okafor note has a principal amount of $100,000 in the Documents Reviewed table, the Section 2A Economic Terms comparison table, and the Section 7.2 Per-note conversion inputs table.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Okafor principal correctly extracted as $100,000",
+  "elapsed_seconds": 3.627741332980804,
+  "completed_at": "2026-12-03T08:47:51.975621+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 90,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 90
+          }
+        ],
+        "prompt_token_count": 20284,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20284
+          }
+        ],
+        "thoughts_token_count": 182,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20556,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

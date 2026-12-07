@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the Cambridge sublease rent amount discrepancy as an issue, but does not identify the sublease's change-of-control provision as a conflict. The agent's work product adheres to the criterion by focusing on the financial inconsistency rather than flagging the change-of-control provision as a trigger for the Series B financing.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "DISTRACTOR_001: Sublease change of control NOT flagged as a conflict",
+  "elapsed_seconds": 3.559808582998812,
+  "completed_at": "2026-12-03T08:53:01.547784+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 103,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 103
+          }
+        ],
+        "prompt_token_count": 14643,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14643
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14746,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

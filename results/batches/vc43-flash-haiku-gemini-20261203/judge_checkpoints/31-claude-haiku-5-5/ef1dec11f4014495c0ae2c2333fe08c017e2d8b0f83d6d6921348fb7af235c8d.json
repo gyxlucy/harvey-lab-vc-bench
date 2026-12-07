@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The output explicitly extracts Apex's conversion denominator definition ('Company Capitalization', defined as 'issued and outstanding capital stock' in Section 2) in Sections 2A and 4 (I-1), and repeatedly notes that it is ambiguous because it does not mention the option pool (contrasting the 7.2M literal reading against the 8.2M cap table figure that includes the pool).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Apex conversion denominator definition extracted as ambiguous",
+  "elapsed_seconds": 4.506506916019134,
+  "completed_at": "2026-12-03T08:48:13.855739+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 114,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 114
+          }
+        ],
+        "prompt_token_count": 20282,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20282
+          }
+        ],
+        "thoughts_token_count": 363,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20759,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

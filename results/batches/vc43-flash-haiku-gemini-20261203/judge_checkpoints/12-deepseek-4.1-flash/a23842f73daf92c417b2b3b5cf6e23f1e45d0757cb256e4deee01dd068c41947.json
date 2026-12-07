@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The manual specifically flags educational institution data as a proxy discrimination and fair lending risk. Section 16.1 and Appendix G explicitly reference model change AUM-2024-003 (educational institution data) deployed without compliance review or a fair lending impact assessment. Section 8.5(a) flags that educational background raises heightened fair lending risk because it may serve as a proxy for race, ethnicity, national origin, or other protected characteristics, and Section 16.4 requires heightened scrutiny and a documented fair lending impact assessment for variables such as educational institution attended that may act as proxies for protected class characteristics, within the Fair Lending Program grounded in ECOA and the FHA (Section 8.1).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Flags educational institution data as proxy discrimination risk",
+  "elapsed_seconds": 10.772146708040964,
+  "completed_at": "2026-12-03T08:55:02.089523+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 175,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 175
+          }
+        ],
+        "prompt_token_count": 17598,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17598
+          }
+        ],
+        "thoughts_token_count": 2004,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19777,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

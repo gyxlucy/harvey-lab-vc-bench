@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the potential for different anti-dilution terms in Issue 16 but fails to identify the specific Delaware law requirement that all shares within the same series of preferred stock must have uniform rights. Consequently, the agent does not warn that giving special anti-dilution treatment to Aldersgate within the Series A would necessitate the creation of a separate sub-series to remain compliant with Delaware law.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Flags Delaware uniform-rights-within-series problem",
+  "elapsed_seconds": 4.821061750000808,
+  "completed_at": "2026-12-03T07:32:55.625504+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 120,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 120
+          }
+        ],
+        "prompt_token_count": 9687,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9687
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9807,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.3 includes a multi-year table showing how the 8% cumulative, compounding dividends grow over time ($2.08M at year 1 to $12.20M at year 5), explicitly noting that this 'Adds to preference from day one' and results in '1.5x preference plus accrued ≈ $51.2M, before any other class' by year 5. Section 6 further illustrates how the accrued dividends ($9.37M at year 4, raising the Series B preference to $48.37M) reduce proceeds to Series A and Common and push the Series B conversion breakeven to roughly $164M-$182M.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Explains growing liquidation overhang from cumulative dividends",
+  "elapsed_seconds": 14.175310166028794,
+  "completed_at": "2026-12-03T09:17:42.425471+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 182,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 182
+          }
+        ],
+        "prompt_token_count": 17011,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17011
+          }
+        ],
+        "thoughts_token_count": 725,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17918,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

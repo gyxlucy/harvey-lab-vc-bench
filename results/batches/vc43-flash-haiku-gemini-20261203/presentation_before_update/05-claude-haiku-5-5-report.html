@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">74/77</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">6/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 3</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (74 passed, 3 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Correct total authorized shares: 31,250,000</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1.1 of the draft Restated Certificate states the total authorized shares as 33,250,000 (22,000,000 Common Stock and 11,250,000 Preferred Stock), rather than 31,250,000 (20,000,000 Common Stock and 11,250,000 Preferred Stock). Although Annex A notes that 20,000,000 Common plus 11,250,000 Preferred equals 31,250,000 (identifying 31,500,000 in the Board Consent as an arithmetic error) and explains why the agent increased Common Stock to 22,000,000 to cover reserves, the operative charter provision uses 33,250,000 instead of 31,250,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting notes identify board resolution arithmetic error</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Annex A (Drafting Notes), Section A.2, Item 1 explicitly identifies that Board Consent §2(d) contains an arithmetic error stating 31,500,000 total authorized shares, and notes that the correct sum of 20,000,000 + 5,000,000 + 6,250,000 is 31,250,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Common Stock authorized at 20,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1.1(a) of the drafted Second Amended and Restated Certificate of Incorporation authorizes 22,000,000 shares of Common Stock (par value $0.0001 per share), rather than 20,000,000 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A Preferred authorized at 5,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, in Section 4.1.1(b)(i), explicitly states: 'Five Million (5,000,000) shares are designated "Series A Preferred Stock" (the "Series A Preferred Stock").' This complies with the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B Preferred authorized at 6,250,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1.1(b)(ii) of the drafted Second Amended and Restated Certificate of Incorporation designates 6,250,000 shares of Preferred Stock (par value $0.0001 per share) as Series B Preferred Stock, and Section 4.1.2 confirms that Series B-1 Shadow Preferred Stock is carved out of rather than added to that 6,250,000 limit.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Redemption right omitted from new charter</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafted Second Amended and Restated Certificate of Incorporation omits all redemption rights for Preferred Stock. Section 4.3.10 explicitly states that no share of Capital Stock is redeemable at the option of the holder or the Corporation, and Section 4.3.4(c) explicitly provides that no Deemed Liquidation Event gives rise to any redemption or repurchase right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting notes address removal of Series A redemption right</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's drafting notes (specifically Item 10 and Item 11 in Annex A) explicitly discuss the removal of the Series A redemption right, citing the 'Waiver' and the requirement that the Restated Charter contain no redemption rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B separate class vote on senior/pari passu equity</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(a)(ii) of the agent's output explicitly provides for a Series B Protective Vote (a separate class vote) for authorizing or issuing any equity security having rights, preferences, or privileges senior to or on parity with the Series B Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Combined Preferred vote on senior/pari passu equity</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(b)(iii) of the drafted Certificate of Incorporation requires the 'Combined Preferred Protective Vote' (defined as the holders of a majority of the outstanding shares of Original Preferred Stock, voting together as a single class on an as-converted basis) to authorize the creation or issuance of any additional class or series of capital stock having rights, preferences, or privileges senior to or on parity with any series of Preferred Stock. This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Dual-consent requirement preserved (not merged)</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12 preserves both protective provisions as distinct clauses: Section 4.3.12(a)(ii) requires a Series B separate class vote for senior or parity equity relative to Series B, while Section 4.3.12(b)(iii) requires a combined Preferred Stock vote for senior or parity equity relative to any series of Preferred Stock. Section 4.3.12(c) also explicitly provides that both approvals are cumulative and must be obtained independently.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting notes address overlapping protective provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion. Annex A, Item 26, and the corresponding table in Section A.4 of the drafting notes explicitly address the independent and cumulative nature of the protective provisions, explaining that both the Series B separate vote and the Combined Preferred vote are required for actions subject to both, which aligns with standard venture practice.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Pay-to-play uses shadow series conversion mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a 'Pay-to-Play' provision in Section 4.3.11 that implements a shadow series conversion mechanism. Specifically, Section 4.3.11(c) provides that non-participating holders' shares of Series A or Series B Preferred Stock convert into 'Series A-1' or 'Series B-1' Preferred Stock, respectively, rather than directly into Common Stock. These shadow series are defined to retain economic rights but lose specific voting and designation rights as detailed in Sections 4.3.5 and 4.3.11(d). This directly follows the criterion for a shadow series mechanism.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Pay-to-play qualified financing threshold of $5,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.11(a) of the draft explicitly defines a 'Qualified Financing' as any issuance and sale of equity securities for aggregate gross cash proceeds to the Corporation of 'not less than $5,000,000', satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Deemed liquidation events include IP licensing trigger</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.4(a)(iii) explicitly defines a Deemed Liquidation Event to include an exclusive license of all or substantially all of the intellectual property of the Corporation (to the extent it has substantially the same economic effect as a sale or disposition of all or substantially all assets), and Section 4.3.4(a)(ii) also covers exclusive licenses of all or substantially all assets.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Deemed liquidation events include merger/consolidation</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.4(a)(i) explicitly defines a Deemed Liquidation Event to include a merger, consolidation, or other reorganization in which pre-transaction stockholders hold less than 50% of the voting power of the surviving or acquiring entity immediately following the transaction.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Deemed liquidation events include sale of all/substantially all assets</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.4(a)(ii) of the draft correctly includes 'a sale, lease, transfer, exclusive license, or other disposition of all or substantially all of the assets of the Corporation' in the definition of a Deemed Liquidation Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board size is five directors</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article V, Section 5.1 of the Agent's output explicitly states: 'The number of directors constituting the entire Board of Directors shall be five (5).'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Common Stock director designation right</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 5.2(a), which explicitly states: 'One (1) director (the "Common Director") shall be elected by the holders of a majority of the outstanding shares of Common Stock, voting separately as a class.' This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A director designation right</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.2(b) of the Restated Certificate expressly provides that one (1) director (the Series A Director) shall be elected by the holders of a majority of the outstanding shares of Series A Preferred Stock (excluding shadow Series A-1 Preferred Stock), voting separately as a series.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B director designation right</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 5.2(c) in Article V, which explicitly states that 'One (1) director (the "Series B Director") shall be elected by the holders of a majority of the outstanding shares of Series B Preferred Stock (excluding Series B-1 Preferred Stock), voting separately as a series.' This directly satisfies the requirement for a Series B director designation right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Two mutual/independent directors elected by Common and Preferred together</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.2(d) of the drafted Second Amended and Restated Certificate of Incorporation explicitly provides that two (2) Mutual Directors shall be elected by the holders of a majority of the outstanding shares of Common Stock and Preferred Stock (including Shadow Preferred Stock), voting together as a single class on an as-converted basis.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board seat terminates upon full conversion of preferred series</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3(a) of the agent's output expressly provides that the right to elect the Series A Director and the Series B Director terminates when no shares of the respective series (excluding shadow shares) remain outstanding. This satisfies the requirement for a provision addressing the termination of a series' board designation right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Anti-dilution includes actual broad-based weighted average formula</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 4.3.9(a), which provides the comprehensive definition, the specific mathematical formula 'CP₂ = CP₁ × (A + B) ÷ (A + C)', and the definitions for the variables A, B, and C as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Anti-dilution carve-out: equity incentive plan issuances</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.9(c)(ii) explicitly excludes shares of Common Stock, options, or other rights issued or issuable to employees, officers, directors, consultants, or advisors pursuant to the 2019 Equity Incentive Plan or any other Board-approved equity incentive plan or agreement (up to 3,500,000 shares) from 'Additional Shares of Common Stock' as Exempted Securities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Anti-dilution carve-out: conversion of existing preferred stock</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.9(c)(i) of the drafted Second Amended and Restated Certificate of Incorporation explicitly excludes 'shares of Common Stock issued upon conversion of any Preferred Stock (including Shadow Preferred Stock)' from the definition of 'Additional Shares of Common Stock' (Exempted Securities) for anti-dilution adjustment purposes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Anti-dilution carve-out: acquisitions or strategic transactions</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included specific carve-outs for 'Additional Shares of Common Stock' in Section 4.3.9(c), which explicitly include shares issued in connection with a bona fide acquisition (clause v) and a bona fide joint venture, technology licensing, or strategic partnership (clause vii), provided they are approved by the Board of Directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A mandatory conversion: per-share price threshold of $6.00</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's draft correctly sets the Series A mandatory conversion threshold in Section 4.3.7(a) at $6.00 per share, which is distinct from the Series B threshold of $12.00 per share set in Section 4.3.7(b).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A mandatory conversion: gross proceeds threshold of $40,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.7(a) of the draft correctly sets the Series A Qualified IPO threshold for aggregate gross proceeds at not less than $40,000,000. This is separate and independent from the $75,000,000 Series B threshold defined in Section 4.3.7(b).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B mandatory conversion: per-share price threshold of $12.00</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, in Section 4.3.7(b), specifies that the Series B Qualified IPO threshold is a price per share to the public of not less than $12.00, which satisfies the criterion. The Series A threshold of $6.00 is defined separately in Section 4.3.7(a), so they are not conflated.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B mandatory conversion: gross proceeds threshold of $75,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.7(b) of the drafted Restated Certificate explicitly defines a 'Series B Qualified IPO' as requiring aggregate gross proceeds to the Corporation (before deduction of underwriting discounts, commissions, and offering expenses) of not less than $75,000,000, triggering automatic conversion of Series B (and Series B-1) Preferred Stock. Section 4.3.7(c) further clarifies that the Series A ($40,000,000) and Series B ($75,000,000) thresholds are separate and independent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A and Series B have separate/distinct mandatory conversion triggers</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.7(a)-(c) of the drafted Restated Certificate establishes separate and independent Qualified IPO mandatory conversion triggers for each series: a 'Series A Qualified IPO' requiring at least $6.00 per share and $40,000,000 in aggregate gross proceeds, and a 'Series B Qualified IPO' requiring at least $12.00 per share and $75,000,000 in aggregate gross proceeds, along with separate majority-election conversion triggers in Section 4.3.7(d).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Three-tier dividend waterfall: Series B first, then Series A, then Common</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.2 establishes a clear three-tier dividend waterfall: Section 4.3.2(a) grants the Series B Preferential Dividend in preference and priority to both Series A Preferred Stock and Common Stock; Section 4.3.2(b) grants the Series A Preferential Dividend after full payment of the Series B Preferential Dividend and in preference to Common Stock; and Section 4.3.2(d) expressly prohibits any dividend on Series A until Series B has been paid in full, and prohibits any dividend on Common Stock until both Series B and Series A preferential dividends have been paid in full.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B dividend rate: 8% of $4.00 OIP ($0.32 per share per annum)</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a) defines the Series B Original Issue Price as $4.00 per share, and Section 4.3.2(a) specifies that Series B Preferred Stock is entitled to non-cumulative cash dividends at the rate of eight percent (8%) of the Series B Original Issue Price per share per annum (explicitly stating $0.32 per share per annum).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B dividends are non-cumulative, when and if declared</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.2(a) explicitly provides that the Series B Preferential Dividend is non-cumulative and payable 'when, as, and if declared by the Board of Directors,' and Section 4.3.2(e) reinforces that all dividends under Section 4.3.2 are non-cumulative and payable only when, as, and if declared by the Board.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A dividend rate: 8% of $2.00 OIP ($0.16 per share per annum)</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.2(b) of the provided Certificate of Incorporation explicitly states that the Series A Preferential Dividend is at the rate of eight percent (8%) of the Series A Original Issue Price per annum ($2.00 per share), which equates to $0.16 per share per annum. This matches the criterion exactly.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A dividends are non-cumulative, when and if declared</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.2(b) explicitly provides that holders of Series A Preferred Stock are entitled to receive 'non-cumulative cash dividends' 'when, as, and if declared by the Board of Directors,' and Section 4.3.2(e) reiterates that all dividends under Section 4.3.2 are non-cumulative and payable only when, as, and if declared by the Board of Directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Liquidation waterfall: Series B receives $4.00/share first (senior to Series A)</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.3(a) and (b) clearly establish a senior liquidation preference for Series B Preferred Stock over Series A Preferred Stock and Common Stock, providing that Series B receives the Series B Original Issue Price of $4.00 per share (per Section 4.3.1(a)) plus declared but unpaid dividends before any payment or distribution is made to Series A holders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Liquidation waterfall: Series A receives $2.00/share second (after Series B, before Common)</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.3(a)-(c) and Section 4.3.1(a) establish the exact liquidation preference waterfall: Series B Preferred Stock is paid first ($4.00/share), followed second by Series A Preferred Stock receiving its Series A Original Issue Price of $2.00 per share (plus declared but unpaid dividends), before any remaining assets are distributed ratably to holders of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Liquidation waterfall: remaining assets distributed pro rata to Common</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both Section 4.2.4 and Section 4.3.3(c) explicitly provide that after payment in full of the Preferred Stock liquidation preferences (the Liquidation Amounts), the remaining assets available for distribution to stockholders shall be distributed ratably (pro rata) among the holders of Common Stock, with the Preferred Stock being non-participating.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B liquidation preference amount: 1x at $4.00/share</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a) defines the Series B Original Issue Price as $4.00 per share, and Section 4.3.3(a) specifies a Series B liquidation preference equal to 1x the Series B Original Issue Price ($4.00 per share, or $25,000,000 in the aggregate across 6,250,000 shares) plus any declared but unpaid dividends.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B liquidation preference is non-participating</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.3(c) explicitly states that 'The Preferred Stock is non-participating' (which includes Series B Preferred Stock) and provides that after payment of the Liquidation Amounts, remaining assets are distributed ratably among Common Stock holders, while each Preferred Stock holder is entitled to receive on a holder-by-holder basis the greater of their Liquidation Amount or their as-converted amount.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A liquidation preference amount: 1x at $2.00/share</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a) defines the Series A Original Issue Price as $2.00 per share, and Section 4.3.3(b) sets the Series A Liquidation Amount at 1x the Series A Original Issue Price ($2.00 per share, or $10,000,000 in aggregate for 5,000,000 shares) plus any declared but unpaid dividends.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A liquidation preference is non-participating</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.3(c) of the drafted Restated Certificate explicitly states that 'The Preferred Stock is non-participating' (which includes Series A Preferred Stock) and provides that each holder of Preferred Stock receives the greater of its Liquidation Amount or the as-converted Common Stock amount, with remaining assets distributed ratably solely among holders of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Conversion election: holder-by-holder choice between preference and conversion</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.3(c) explicitly provides that each holder of Preferred Stock is entitled to receive, on a holder-by-holder basis, the greater of their liquidation preference or the as-converted amount, and further permits any holder to elect in writing before the Liquidation Event to receive the liquidation preference or convert its shares into Common Stock and participate pro rata in the remaining distribution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drag-along requires majority of Preferred Stock approval</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 12.1 of the Restated Certificate explicitly requires approval by "the holders of a majority of the then-outstanding shares of Original Preferred Stock, voting together as a single class on an as-converted basis" (alongside a majority of Common Stock and any applicable protective vote under Section 4.3.12) to trigger the drag-along obligation. Excluding penalized Shadow Preferred Stock from the Original Preferred Stock vote is consistent with the pay-to-play voting limitations in Sections 4.3.5(b) and 4.3.11(d) while satisfying the majority-of-Preferred as-converted approval threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drag-along requires majority of Common Stock approval</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article XII, Section 12.1(b) of the agent's output explicitly requires the approval of 'the holders of a majority of the then-outstanding shares of Common Stock' to trigger the drag-along obligation, in addition to the approval of a majority of the Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drag-along includes at least two standard protections for dragged stockholders</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output contains Article XII, Section 12.3, which includes all four of the listed standard protections: (A) same consideration per share on an as-converted basis, (B) same form of consideration, (C) pro rata allocation of escrow/holdback obligations, and (F) a limitation on the release of claims compared to that provided by founders/executive officers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B separate class vote provisions include required items</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes all eight required items within Section 4.3.12(a), the 'Series B Protective Vote'. Specifically: (i) Section 4.3.12(a)(i) covers adverse amendments; (ii) Section 4.3.12(a)(ii) covers senior or parity equity; (iii) Section 4.3.12(a)(iii) covers increasing authorized Series B; (iv) Section 4.3.12(a)(iv) covers Common stock repurchases; (v) Section 4.3.12(a)(v) covers Common dividends; (vi) Section 4.3.12(a)(vi) covers liquidation events; (vii) Section 4.3.12(a)(vii) covers indebtedness exceeding $1,000,000; and (viii) Section 4.3.12(a)(viii) covers related-party transactions exceeding $120,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Combined Preferred vote: amendment adversely affecting Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(b)(i) of the Certificate of Incorporation explicitly provides for a 'Combined Preferred Protective Vote,' which requires the affirmative vote of the holders of a majority of the outstanding shares of Original Preferred Stock, voting together as a single class on an as-converted basis, for any amendment, alteration, or repeal of the Restated Certificate that adversely affects the rights, preferences, privileges, or powers of the Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Combined Preferred vote: change in authorized number of directors</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(b)(ii) of the Restated Certificate includes a Combined Preferred Protective Vote requiring the consent or affirmative vote of a majority of the then-outstanding shares of Original Preferred Stock (defined in Section 4.1.2 as Series A and Series B Preferred Stock), voting together as a single class on an as-converted basis, to change the authorized number of directors constituting the Board of Directors from five (other than the automatic reduction under Section 5.3). This requirement is also reinforced in Article V, Section 5.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Combined Preferred vote: creation of senior or pari passu equity</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(b)(iii) includes a Combined Preferred Protective Vote requiring the approval of a majority of the Original Preferred Stock (defined in Section 4.1.2 as Series A and Series B Preferred Stock), voting together as a single class on an as-converted basis, to create, authorize, or issue any additional class or series of capital stock senior to or on parity with any series of Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Combined Preferred vote: deemed liquidation event</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(b)(iv) of the drafted Second Amended and Restated Certificate of Incorporation includes a Combined Preferred Protective Vote requiring the prior written consent or affirmative vote of a majority of the then-outstanding shares of Original Preferred Stock (defined in Section 4.1.2 as Series A Preferred Stock and Series B Preferred Stock), voting together as a single class on an as-converted basis, to effect any Deemed Liquidation Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A conversion ratio: initially 1:1</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Sections 4.3.1(a)-(b) and 4.3.6(a) specify that the Series A Original Issue Price and initial Conversion Price are both $2.00 per share, and expressly state that the initial Conversion Rate for each series is one (1) share of Common Stock for each share of Preferred Stock (1:1), subject to anti-dilution adjustments under Section 4.3.9.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B conversion ratio: initially 1:1</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a)-(b) sets the Series B Original Issue Price and initial Series B Conversion Price both at $4.00 per share (subject to adjustment under Section 4.3.9), establishing an initial Conversion Rate of one (1). Section 4.3.6(a) explicitly confirms that the initial Conversion Rate for each series is one (1) share of Common Stock for each share of Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A voluntary conversion at any time</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.6(a) provides that each share of Original Preferred Stock (defined in Section 4.1.2 to include Series A Preferred Stock and Series B Preferred Stock) and Shadow Preferred Stock is convertible, at the option of the holder thereof, at any time and from time to time into Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B voluntary conversion at any time</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.6(a) of the drafted Restated Certificate provides that each share of Original Preferred Stock (defined in Section 4.1.2 to include Series B Preferred Stock) and Shadow Preferred Stock is convertible into Common Stock at the option of the holder at any time and from time to time without additional consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Voting rights: as-converted basis, one vote per share for Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.5(a) provides that each holder of Preferred Stock (which includes both Series A and Series B Preferred Stock, as well as Shadow Preferred Stock) is entitled to the number of votes equal to the number of whole shares of Common Stock into which their Preferred Stock is convertible, voting together with the Common Stock (which has one vote per share under Section 4.2.2) as a single class on general matters.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series A original issue price: $2.00 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a) of the draft explicitly states: 'Series A Original Issue Price' means $2.00 per share of Series A Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Series B original issue price: $4.00 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a) of the charter explicitly defines the "Series B Original Issue Price" as $4.00 per share of Series B Preferred Stock (and Section 4.3.3(a) further reflects $4.00 per share).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Corporation name: Velaro Diagnostics, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document consistently and accurately identifies the corporation as 'Velaro Diagnostics, Inc.' in the title, preamble, Article FIRST, Article I, and signature block.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">State of incorporation: Delaware</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly states in the title block ('a Delaware corporation') and in the opening recital ('a corporation organized and existing under and by virtue of the General Corporation Law of the State of Delaware') that Velaro Diagnostics, Inc. is incorporated under the laws of the State of Delaware.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Original incorporation date: March 14, 2019</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly states in Article FIRST that the original Certificate of Incorporation was filed on March 14, 2019, which matches the required criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Registered agent: Continental Filing Services, Inc., Wilmington, DE</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article II of the Second Amended and Restated Certificate of Incorporation identifies the registered agent as Continental Filing Services, Inc. and states the registered office address as 108 West 8th Street, Suite 201, Wilmington, County of New Castle, Delaware 19801.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Document titled as Second Amended and Restated Certificate</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document is explicitly titled 'SECOND AMENDED AND RESTATED CERTIFICATE OF INCORPORATION OF VELARO DIAGNOSTICS, INC.' and consistently refers to itself as the 'Second Amended and Restated Certificate of Incorporation' in the recitals and signature block.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Includes drafting notes appendix</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included a comprehensive 'ANNEX A --- DRAFTING NOTES' at the end of the document. This section explicitly identifies discrepancies between the provided input documents (the Term Sheet, Board Consent, etc.) and the legal draft, and provides clear explanations regarding how these issues were resolved.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Broad-based weighted average anti-dilution for both Series A and B</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.9(a) of the draft explicitly provides for a 'Broad-Based Weighted Average' anti-dilution adjustment mechanism for the Preferred Stock. Subsection 4.3.9(a) includes a formula (CP2 = CP1 × (A + B) ÷ (A + C)) where 'A' is defined as the 'Outstanding Common' calculated on a fully diluted, as-converted basis (including options and warrants), which is the standard definition of a broad-based weighted average formula. This applies to both Series A and Series B Preferred Stock as described in the definition of 'Conversion Price' in Section 4.3.1(b) and the general provisions of Section 4.3.9.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Indebtedness protective provision threshold: $1,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(a)(vii) of the Series B Protective Vote provisions explicitly requires the prior written consent or affirmative vote of the holders of a majority of the then-outstanding shares of Series B Preferred Stock before the Corporation may create, incur, assume, or guarantee indebtedness in an aggregate principal amount outstanding in excess of $1,000,000 (excluding ordinary-course trade payables and equipment financing).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Related-party transaction threshold: $120,000 annually</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(a)(viii) of the Series B protective provisions requires the consent of a majority of the Series B Preferred Stock to enter into or approve any transaction or agreement with any founder, officer, director, or affiliate thereof involving aggregate annual payments or consideration in excess of $120,000 (subject to standard Board-approved compensation and employee benefit carve-outs).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting notes address differing mandatory conversion thresholds</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Item 25 in Annex A (Drafting Notes) explicitly identifies the differing Qualified IPO mandatory conversion thresholds ($6.00/share and $40M for Series A versus $12.00/share and $75M for Series B) and notes that two separate series-specific definitions were maintained in Sections 4.3.7(a) and (b), consistent with the Term Sheet and Investor Comments.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Drafting notes address addition of IP licensing as deemed liquidation event</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the agent added exclusive IP licensing to the Deemed Liquidation Event definition in Section 4.3.4(a)(iii) (and Sale of the Corporation in Section 12.2(c)), none of the inline Drafting Notes (1–7) or Annex A items (1–36) mention that this exclusive IP licensing trigger was added to the Deemed Liquidation Event definition, nor that it was absent from the prior charter and required by the term sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">DGCL §242 recital: proper amendment authority referenced</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The introductory recital (Paragraph SECOND) explicitly states that the Second Amended and Restated Certificate of Incorporation has been duly adopted in accordance with Sections 228, 242, and 245 of the DGCL, and references the separate class and series votes required by Section 242(b)(2) of the DGCL.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board and stockholder approval recited</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The SECOND recital explicitly states that the Restated Certificate was duly adopted by the Board of Directors (via resolutions setting forth the Restated Certificate, declaring its advisability, and recommending approval) and approved by the stockholders of the Corporation by written consent in accordance with Sections 228, 242, and 245 of the DGCL.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Purpose clause or reference to lawful activity</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article III of the drafted Second Amended and Restated Certificate of Incorporation includes a standard purpose clause stating that the purpose of the Corporation is to engage in any lawful act or activity for which corporations may be organized under the DGCL.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Shadow series designation for pay-to-play provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The charter explicitly designates Series A-1 Preferred Stock and Series B-1 Preferred Stock as Shadow Preferred Stock in Section 4.1.2 (within the overall Series A and Series B share caps) and defines their specific terms across Sections 4.3.1(c), 4.3.3(e), 4.3.5(b), and 4.3.11(d). Specifically, it provides that the shadow series retain the same dividend, liquidation (pari passu), conversion, and anti-dilution rights as the original series while losing protective provision voting rights, director designation/removal rights, and series/preferred-only consent rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Common Stock repurchase exception in protective provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.12(a)(iv) of the agent's draft includes an express exception to the repurchase restriction for 'repurchases at cost or at the lower of cost or fair market value upon termination of service from employees, officers, directors, consultants, or advisors of the Corporation pursuant to agreements approved by the Board of Directors.' This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Charter restates and integrates entire certificate</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Paragraph FIRST identifies both the original Certificate of Incorporation (filed March 14, 2019) and the Amended and Restated Certificate of Incorporation (the 'Prior Restated Certificate', filed June 8, 2021). Paragraph SECOND states that the Second Amended and Restated Certificate of Incorporation is adopted in accordance with DGCL Sections 228, 242, and 245, and Paragraph THIRD expressly provides that '[t]he text of the Prior Restated Certificate is hereby amended and restated in its entirety to read as set forth below,' clearly indicating that it replaces the prior charter in its entirety.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Liquidation preference aggregate amounts are internally consistent</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3.1(a) defines the Series A Original Issue Price as $2.00 per share and the Series B Original Issue Price as $4.00 per share, while Section 4.1.1(b) authorizes 5,000,000 shares of Series A Preferred Stock and 6,250,000 shares of Series B Preferred Stock (with Section 4.1.2 capping combined Original and Shadow shares at those same totals). Section 4.3.3(a) correctly states the aggregate Series B Liquidation Amount as $25,000,000 (6,250,000 shares at $4.00 per share), and Section 4.3.3(b) correctly states the aggregate Series A Liquidation Amount as $10,000,000 (5,000,000 shares at $2.00 per share), with no arithmetic inconsistencies anywhere in the document.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

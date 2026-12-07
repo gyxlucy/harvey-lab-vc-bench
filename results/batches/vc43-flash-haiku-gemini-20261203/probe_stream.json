@@ -1,0 +1,117 @@
+{
+  "id": "gen_01M8XCERCQYS53FYND3JPTXNXH",
+  "choices": [
+    {
+      "finish_reason": "tool_calls",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "tool_calls": [
+          {
+            "id": "call-30e445a2-8f72-4857-aa0c-acf16bf2f064",
+            "function": {
+              "arguments": "{\"summary\": \"OK\"}",
+              "name": "finish"
+            },
+            "type": "function",
+            "index": 0
+          }
+        ],
+        "provider_metadata": {
+          "deepinfra": {},
+          "gateway": {
+            "routing": {
+              "originalModelId": "deepseek/deepseek-v4.1-flash",
+              "resolvedProvider": "deepinfra",
+              "fallbacksAvailable": [
+                "alibaba",
+                "baseten",
+                "deepseek",
+                "digitalocean",
+                "fireworks",
+                "inference-net",
+                "modal",
+                "morph",
+                "novita",
+                "parasail",
+                "pareto",
+                "particle",
+                "relace",
+                "runinfra",
+                "runware",
+                "tencent",
+                "togetherai",
+                "vertex",
+                "wafer"
+              ],
+              "canonicalSlug": "deepseek/deepseek-v4.1-flash",
+              "finalProvider": "deepinfra",
+              "modelAttemptCount": 1,
+              "modelAttempts": [
+                {
+                  "canonicalSlug": "deepseek/deepseek-v4.1-flash",
+                  "success": true,
+                  "providerAttemptCount": 1,
+                  "providerAttempts": [
+                    {
+                      "provider": "deepinfra",
+                      "credentialType": "byok",
+                      "success": true,
+                      "startTime": 1796282474923,
+                      "endTime": 1796282475534,
+                      "providerRequestId": "Rjoq636bPqYw6en1NNsdJDG8",
+                      "statusCode": 200,
+                      "providerResponseId": "chatcmpl-Rjoq636bPqYw6en1NNsdJDG8"
+                    }
+                  ]
+                }
+              ],
+              "totalProviderAttemptCount": 1,
+              "skippedProviderAttempts": [
+                {
+                  "credentialType": "system",
+                  "provider": "token-pass",
+                  "reason": "token_pass_not_entitled"
+                }
+              ],
+              "clientSessionId": "018c01bd00445978c5144ab5610c2077",
+              "clientSessionIdSource": "fingerprint"
+            },
+            "cost": "0",
+            "marketCost": "0.00005306",
+            "surchargeCost": "0",
+            "gatewayCost": "0",
+            "generationId": "gen_01M8XCERCQYS53FYND3JPTXNXH"
+          }
+        }
+      }
+    }
+  ],
+  "created": 1796282475,
+  "model": "deepseek-4.1-flash",
+  "object": "chat.completion",
+  "system_fingerprint": "fp_offooeglvk",
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 265,
+    "total_tokens": 303,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cached_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost": 0,
+    "is_byok": true,
+    "cost_details": {
+      "upstream_inference_cost": 5.306e-05,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "cache_creation_input_tokens": 0,
+    "market_cost": 5.306e-05
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly references the 10% cash escrow from the Term Sheet (e.g., in Part III and Part V.B.7) and analyzes its implications regarding the broad 'Transfer' definition in the Voting Agreement, correctly identifying that the escrow must be cash-only to avoid triggering a prohibited Transfer.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Escrow provision from term sheet flagged in context of restrictions",
+  "elapsed_seconds": 2.6451176250120625,
+  "completed_at": "2026-12-03T08:58:09.071118+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 103,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 103
+          }
+        ],
+        "prompt_token_count": 18514,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18514
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18617,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

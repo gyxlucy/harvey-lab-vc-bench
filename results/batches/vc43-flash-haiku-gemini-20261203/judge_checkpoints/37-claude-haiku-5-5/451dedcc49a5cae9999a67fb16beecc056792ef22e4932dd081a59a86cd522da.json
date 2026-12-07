@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo references the 180-day general lock-up and the 365-day Founder lock-up in Section 5.1 (items 2.8 and 2.9), Section 7, and Appendix B (TS §6.3), but it never identifies any drafting ambiguity regarding whether those lock-up periods run concurrently (365 days total) or sequentially (545 days total) due to the word 'additional'.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Identifies Founder lock-up ambiguity (concurrent vs. sequential)",
+  "elapsed_seconds": 4.335844874964096,
+  "completed_at": "2026-12-03T08:58:24.560907+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 129,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 129
+          }
+        ],
+        "prompt_token_count": 14960,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14960
+          }
+        ],
+        "thoughts_token_count": 430,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15519,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

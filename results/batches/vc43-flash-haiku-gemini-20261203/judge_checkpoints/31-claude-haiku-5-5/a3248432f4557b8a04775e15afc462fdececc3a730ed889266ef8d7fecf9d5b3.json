@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the agent's comparison table notes under 'Senior debt' that Okafor's note is subordinated to Senior Indebtedness and Tier 3 mentions Okafor's subordination clause as 'unusual for a non-institutional noteholder,' the output does not flag the absence of subordination provisions in the Cascadia, Apex, and Northstar notes as an inconsistency or issue. In I-10 and R8, the agent only addresses conflicting senior debt consent covenants and does not identify that the other three notes lack subordination language or that future institutional/venture debt lenders will likely require all notes to be subordinated.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Flags missing subordination in three notes",
+  "elapsed_seconds": 6.58793425001204,
+  "completed_at": "2026-12-03T08:48:29.716322+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 156,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 156
+          }
+        ],
+        "prompt_token_count": 20312,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20312
+          }
+        ],
+        "thoughts_token_count": 860,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21328,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the output lists the Founders' individual Common share counts (8,500,000; 5,200,000; and 3,800,000), their combined 62.3% Common stake for Ramanathan + Xu, their fully diluted percentages (20.16%, 12.33%, and 9.01%), and the two-founder combinations needed to reach the 11,000,001 Common majority threshold, it never calculates or discusses the individual Founder ownership percentages relative to the 22,000,000 total Common shares (approximately 38.6%, 23.6%, and 17.3%). Under the criterion's explicit failure condition, this results in a fail.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: No single Founder holds majority of Common Stock",
+  "elapsed_seconds": 6.0508403750136495,
+  "completed_at": "2026-12-03T08:54:24.661252+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 205,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 205
+          }
+        ],
+        "prompt_token_count": 15724,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15724
+          }
+        ],
+        "thoughts_token_count": 904,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16833,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

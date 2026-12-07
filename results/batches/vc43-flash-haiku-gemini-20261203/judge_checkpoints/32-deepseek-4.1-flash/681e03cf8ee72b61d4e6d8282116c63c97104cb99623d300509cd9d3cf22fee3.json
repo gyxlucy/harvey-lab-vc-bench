@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo provides a corrected pre-money capitalization reconciliation table in Section III.C that explicitly lists the pre-increase Available Option Pool as 1,450,000 shares (reconciled from the 1,204,000 Term Sheet figure and the 1,275,000 Cap Table/409A figure by adding back 175,000 forfeited shares under Section 2.3 of the 2019 EIP). In Section V.A, the memo provides a corrected pre-money fully diluted ownership summary table with share counts and ownership percentages that uses this corrected 1,450,000-share base plus the Term Sheet Section 1.10 pre-closing pool increase of 2,500,000 shares (yielding 3,950,000 shares, with the accompanying note explicitly reflecting the 175,000 forfeited-share add-back rather than the uncorrected 1,275,000 figure).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Corrected pre-money ownership table includes corrected available option pool (1,450,000)",
+  "elapsed_seconds": 26.778254457982257,
+  "completed_at": "2026-12-04T02:41:30.038826+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 249,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 249
+          }
+        ],
+        "prompt_token_count": 14633,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14633
+          }
+        ],
+        "thoughts_token_count": 4912,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19794,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

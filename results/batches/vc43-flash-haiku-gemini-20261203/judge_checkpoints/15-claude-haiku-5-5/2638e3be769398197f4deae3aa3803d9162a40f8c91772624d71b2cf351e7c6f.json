@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent included Comment 15, which explicitly states: 'Comment 15 [TERM SHEET CONFORMING]: Basis: TS 3.5 (Most Favored Nation). The clause is missing from the draft.' This confirms the agent identified that the MFN clause was in the term sheet but had been omitted from the previous draft of the agreement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_013: MFN comment explains omission from draft",
+  "elapsed_seconds": 3.2163569999975152,
+  "completed_at": "2026-12-03T08:10:59.792362+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 38912
+          }
+        ],
+        "cached_content_token_count": 38912,
+        "candidates_token_count": 107,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 107
+          }
+        ],
+        "prompt_token_count": 42561,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 42561
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 42668,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

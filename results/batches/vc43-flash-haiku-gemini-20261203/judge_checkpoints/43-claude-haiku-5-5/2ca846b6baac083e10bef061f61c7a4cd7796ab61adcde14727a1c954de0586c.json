@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 4.5 and Item 5 of the matrix, the memo thoroughly explains who bears the dilution from the 2.0M-share option pool increase and why the pricing and pre-money mechanics conflict. It explains that the $3.27 price was calculated on 22.0M shares excluding the pool increase (SPA § 3.3), whereas the term sheet includes the pool in the pre-money capitalization (which would lower the price to $3.00) and SPA § 2.4 expressly provides that the pool dilution is to be borne by Common and Series A stockholders and shall not reduce Series B's ownership percentage. It also models the ownership percentages showing how Common/existing holders (e.g., Dr. Narayanan) bear the dilution while Series B maintains ~26.55% under the pre-money/§ 2.4 reading, versus all holders including Series B being diluted to 24.89% at $3.27.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_014: Explains dilution falls entirely on existing holders",
+  "elapsed_seconds": 11.102084707992617,
+  "completed_at": "2026-12-03T09:18:11.641437+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 240,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 240
+          }
+        ],
+        "prompt_token_count": 17019,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17019
+          }
+        ],
+        "thoughts_token_count": 1787,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19046,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

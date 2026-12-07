@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies in Section 1 (Item C-1) and Section 4 (C-1) that the $4,500,000 note issuance breaches the Bank's revolving credit facility (specifically citing negative covenants and the absence of a general basket exception for this amount), and correctly notes that the Bank's prior written consent is a necessary closing condition.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Identifies Prairie State Bank negative covenant violation",
+  "elapsed_seconds": 2.463653000013437,
+  "completed_at": "2026-12-03T07:40:55.539069+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 115,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 115
+          }
+        ],
+        "prompt_token_count": 19262,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 19262
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19377,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

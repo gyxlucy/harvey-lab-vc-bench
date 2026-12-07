@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.3.1(a) defines the Series A Original Issue Price as $2.00 per share and the Series B Original Issue Price as $4.00 per share, while Section 4.1.1(b) authorizes 5,000,000 shares of Series A Preferred Stock and 6,250,000 shares of Series B Preferred Stock (with Section 4.1.2 capping combined Original and Shadow shares at those same totals). Section 4.3.3(a) correctly states the aggregate Series B Liquidation Amount as $25,000,000 (6,250,000 shares at $4.00 per share), and Section 4.3.3(b) correctly states the aggregate Series A Liquidation Amount as $10,000,000 (5,000,000 shares at $2.00 per share), with no arithmetic inconsistencies anywhere in the document.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Liquidation preference aggregate amounts are internally consistent",
+  "elapsed_seconds": 5.844178542029113,
+  "completed_at": "2026-12-03T07:28:50.354030+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 249,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 249
+          }
+        ],
+        "prompt_token_count": 21224,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21224
+          }
+        ],
+        "thoughts_token_count": 675,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 22148,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

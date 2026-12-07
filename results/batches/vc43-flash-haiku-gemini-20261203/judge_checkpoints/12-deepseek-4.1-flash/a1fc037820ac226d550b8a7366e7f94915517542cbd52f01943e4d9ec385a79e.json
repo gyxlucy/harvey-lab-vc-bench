@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "Section 8.1 of the manual states: 'The Company is subject to the Equal Credit Opportunity Act ('ECOA')... and to the Fair Housing Act ('FHA')... This Section establishes the Company's fair lending program and supersedes the Fair Lending Policy dated 2020.' While the manual notes that the new section includes the FHA and supersedes the 2020 policy, it fails to explicitly state that the 2020 policy itself had an omission by failing to reference the FHA.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Fair lending section flags prior FHA omission",
+  "elapsed_seconds": 3.5923276250250638,
+  "completed_at": "2026-12-03T08:54:52.450374+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 148,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 148
+          }
+        ],
+        "prompt_token_count": 17901,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17901
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18049,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

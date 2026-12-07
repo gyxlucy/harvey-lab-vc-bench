@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly flags the overbroad information rights scope in Section 2.2 of the draft IRA—specifically identifying the 'strategic and technical' access as a core leakage risk in both the commentary memo (Sections 3 and 4) and the tracked-changes markup, where it deletes 'access to all financial, operating, strategic, and technical information' and narrows the scope to necessary financial and operating data with carve-outs for trade secrets, source code, and proprietary technical information.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags overbroad information rights scope",
+  "elapsed_seconds": 6.4030018339981325,
+  "completed_at": "2026-12-03T08:14:59.739798+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 129,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 129
+          }
+        ],
+        "prompt_token_count": 49381,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 49381
+          }
+        ],
+        "thoughts_token_count": 409,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 49919,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

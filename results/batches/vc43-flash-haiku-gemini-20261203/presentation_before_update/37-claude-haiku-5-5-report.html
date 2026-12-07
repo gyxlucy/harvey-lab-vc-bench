@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">22/39</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">6/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 17</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (22 passed, 17 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies incorrect fully diluted ownership percentage</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies and explains in Section 1 (item 1), Section 4 (item 1.1), and Appendix A that Whitfield's stated ownership percentage of 22.4% is incorrect and should be 17.35% (5,000,000 of 28,825,000 fully diluted shares).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Correct calculation showing ~17.35% ownership</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified that Whitfield's post-closing ownership is 17.35% (5,000,000 / 28,825,000) rather than the 22.4% figure stated in the draft, providing the correct calculation in both the bottom line summary (Section 1) and the detailed analysis (Section 4.1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Explains ESOP expansion omission caused the error</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (Item 1.1), the memo explicitly identifies the root cause of the discrepancy, stating that 22.4% equals 5,000,000 divided by 22,325,000 (instead of the correct 28,825,000 post-closing fully diluted denominator) because it uses the pre-expansion, pre-closing count, omitting both the 1,500,000-share ESOP pool increase and Whitfield's own shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Cross-references cap table as contradicting the draft</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the ownership error in section 1.1 and 4.1.1, explicitly stating that Meridian's post-money tab (the cap table) shows Whitfield's post-closing ownership as 17.35% and that 'Draft Schedule B's 28,825,000 total confirms the denominator,' which contradicts the 22.4% figure cited in the recital and the term sheet. The memo consistently relies on the cap table data (Meridian workbook) to identify discrepancies throughout the document.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: Identifies disparate Major Investor threshold for Series C</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo does not identify any disparate Major Investor threshold (250,000 shares for Series C vs. 500,000 shares for other Preferred holders) or flag it as problematic. In fact, Appendix B explicitly states that Draft §1.1 'Conforms' to TS §7.1 regarding Major Investor thresholds.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: Notes risk of low-value transferees gaining Major Investor rights</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo does not discuss the 250,000-share Major Investor threshold, its $2.375M implied value, or the risk that low-value transferees could gain Major Investor information and inspection rights. Instead, Appendix B marks TS §7.1 (Major Investor thresholds) as conforming without flagging any concern.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Identifies debt covenant lacks carve-outs</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (item 1.7) and Section 5.2 ('Debt and capex thresholds; carve-outs'), the memo explicitly identifies that the Draft raises the debt consent threshold to $3,000,000 (§3.2(e)) without carrying over the Existing SA's carve-outs for trade payables, equipment financing, and ordinary-course credit facilities, and recommends restoring those carve-outs.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Notes $3M threshold is restrictive given company size</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo notes that the Draft increases the debt threshold from $2M to $3M and drops the Existing SA carve-outs for trade payables and equipment financing (Section 1.7 and Section 5.2), and references $31.2M ARR in Appendix A, but it never mentions the company's 340 employees or analyzes the commercial impact of a $3,000,000 debt cap relative to the company's size or how it could impede normal business operations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Identifies drag-along floor concern relative to valuation</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo discusses the $150,000,000 drag-along floor solely in relation to the $82,250,000 liquidation preference stack (noting it is 1.82x the stack and exceeds the IC's 1.5x minimum) and lists it as a term to protect. It never compares the $150M floor to the $273,837,500 post-money valuation (~54.8%) or flags the concern that stockholders could be dragged into a sale at a substantial discount to the Series C round price.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Notes impact on Common holders under non-participating structure</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the $150M drag-along floor (Section 7 and Appendix A) and notes that the waterfall allocation must be in accordance with liquidation preferences (Section 5.1, item 2.5). However, the agent fails to explicitly analyze or discuss the specific impact of the non-participating preferred structure on the Common holders (Founders and employees) in such a sale, specifically that they would receive significantly less per share than if it were a participation-right or different allocation, or quantifying the 'leftover' value for common relative to the preferred preference stack ($82.25M) after the $150M threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Identifies co-sale trigger threshold evasion risk</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the co-sale provision in Section 4.3 but does not address the specific evasion risk associated with the 50,000-share threshold, nor does it recommend adding an anti-evasion aggregation provision to prevent repeated sub-threshold transfers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Recommends adding aggregation or anti-evasion provision</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo discusses the co-sale provision in item 2.15 (pro rata calculation basis) and lists the 50,000-share co-sale threshold in Section 7 and Appendix B as conforming, without identifying any aggregation gap or recommending an anti-evasion or rolling-period aggregation mechanism for Founder transfers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Identifies non-compete overbreadth and enforceability risk</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the non-compete covenant as 24-months and nationwide in Section 1.9 and Section 4, Item 1.9, flags its 'enforceability exposure' and 'overbreadth', and details risks under California, Texas, and Delaware law.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Flags California enforceability concern</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (item 1.9), the memo explicitly flags California enforceability risk, noting the La Jolla office and citing Cal. Bus. & Prof. Code §§ 16600 and 16600.5 (voiding employee non-competes regardless of where signed) as well as Cal. Labor Code § 925 and the unlikelihood of the § 16601 sale-of-business exception applying.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Discusses Delaware reasonableness standard</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.9 notes that the 24-month, nationwide non-compete with a broad definition of 'competitive' carries enforceability risk and states that the Delaware Court of Chancery has declined to blue-pencil overbroad non-competes (citing Kodiak Building Partners and Sunder Energy) and declined to apply Delaware law where another state has a materially greater interest (NuVasive). However, the memo never references Delaware's reasonableness standard for non-competes or discusses that Delaware courts evaluate reasonableness across scope, geography, and duration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Identifies absence of pay-to-play provision</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The issue memorandum makes no mention of a pay-to-play provision or its absence from the draft Stockholder Agreement anywhere in the document (it only notes the absence of pre-emptive rights in item 3.17, which is a different provision).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Explains purpose and significance of pay-to-play</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output is an issue memorandum reviewing a specific draft of a Stockholder Agreement. Upon review, the memorandum does not contain any mention, explanation, or discussion of pay-to-play provisions. Since the criterion requires the memo to explain the purpose and significance of such provisions, the agent failed to meet this requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies lack of board deadlock resolution mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the absence of a board deadlock resolution mechanism in Section 1 (item 3) and Section 4 (item 1.3), noting that the draft contains no deadlock provision despite the IC Memo requesting one, and recommends an escalation and non-binding mediation procedure while rejecting a casting vote for either Founder.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Flags ambiguity in second Independent Director appointment</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the seventh board seat (which is the Independent Director position in the context of this board structure) as lacking a process, timeline, or fallback mechanism in Section 4, item 1.3. It also provides a recommended position to fix this ambiguity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Identifies ROFR mechanics are incomplete</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the ROFR provision is missing several key mechanics in Section 5.1 (Issue 2.1). Specifically, it points out the lack of exercise periods for the Company/Investors, missing over-allotment/unsubscribed share procedures, and the absence of a completion deadline for the transfer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Cross-references existing Series B agreement ROFR mechanics</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.1 (Item 2.1), the memo explicitly compares Draft §4.2(a)-(d) against Existing SA §4.1 (defined in Section 2 as the Series B Stockholder Agreement), noting that the draft omits ROFR exercise periods, over-allotment, completion deadline, and joinder mechanics that were specified in Existing SA §4.1 (specifically citing 15 business days for the Company and 10 business days for Investors).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Flags 120-day annual financial statement deadline as non-standard</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo notes that the Existing SA had a 90-day deadline while the Draft has a 120-day deadline (item 3.11), but it does not flag the 120-day annual audited financial statement deadline as exceeding the 90-day market standard for venture-backed companies or recommend shortening it. Instead, the memo recommends accepting and protecting the 120/45/30-day timelines (Sections 1, 6, and 7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Identifies Founder lock-up ambiguity (concurrent vs. sequential)</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo references the 180-day general lock-up and the 365-day Founder lock-up in Section 5.1 (items 2.8 and 2.9), Section 7, and Appendix B (TS §6.3), but it never identifies any drafting ambiguity regarding whether those lock-up periods run concurrently (365 days total) or sequentially (545 days total) due to the word 'additional'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Notes commercial reasonableness concern if sequential</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo references the 365-day Founder lock-up and 180-day general lock-up in Section 4.4 (treating them as conforming terms to protect in Section 7), as well as the two-Investor-Director consent discrepancy and LP distribution carve-out in items 2.8 and 2.9. However, it never mentions the risk of the 180-day and 365-day lock-up periods being interpreted sequentially (totaling 545 days / ~18 months) or any commercial reasonableness concern regarding Founder liquidity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_012: Identifies dual veto on CEO hiring/termination</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output fails to explicitly identify the dual-veto structure on CEO hiring and termination created by the interplay between the Board approval provisions (Section 1.4) and the Series C protective provisions (Section 1.7 and the Series C-specific mapping). While the agent discusses both provisions in isolation, it does not flag the overlapping nature of these rights as a dual-veto or highlight the potential for conflict/redundancy in this specific mechanic.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_012: Notes potential for deadlock or inter-series conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo discusses general Board deadlock provisions (Section 1.3) and inter-series friction arising from collapsing Series A and Series B class protective provisions into a Preferred-wide vote (Section 1.7), it does not identify or discuss the specific dual-veto deadlock risk over CEO removal/appointment or any inter-series friction from granting CEO consent rights solely to Series C rather than all Preferred holders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Severity: ISSUE_001 rated Critical or High</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified the incorrect ownership percentage (22.4% vs. 17.35%) as a 'Tier 1 --- Critical' issue in section 1.1 of the memo, which aligns with the criterion for Critical or High severity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Severity: ISSUE_009 rated Critical or High</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5 (Tier 2 --- High Issues), item 2.1 explicitly identifies the ROFR mechanics omissions ('ROFR has no exercise periods, over-allotment, completion deadline, non-cash pricing or joinder (§4.2(a)--(d))'), categorizing it as a High severity issue.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Severity: ISSUE_012 rated Critical or High</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not identify or prioritize the dual veto on CEO termination issue. In Section 4 (item 1.4), the memo notes that Draft Section 2.5 covers only the CEO and CFO rather than all C-suite officers as required by Term Sheet Section 3.2, and in Section 7 it lists 'Investor-Director approval for CEO and CFO changes' as a conforming/favorable term to protect, without flagging any dual veto (such as Founder Director veto) on CEO termination as a Critical or High issue.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Each issue includes a specific recommended resolution or markup</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided detailed, specific, and actionable recommendations for every identified issue. For instance, in item 1.3 (Board mechanics), it specified a exact mechanism for the seventh seat (nationally recognized search firm, 30/60 day timelines), provided exact quorum language, and proposed a specific deadlock resolution procedure (escalation to Chair/principals for 10 days, then non-binding mediation). Similarly, in item 1.7 (Protective Provisions), it identified the exact clauses from the Term Sheet that were missing and explicitly stated which provisions should be added, deleted, or modified. The memo consistently avoids generic advice and instead specifies the exact legal mechanics or thresholds required.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo identifies correct investor and company names</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the company as 'Covalent Health Technologies, Inc.' in the header and the investor as 'Whitfield' (Stonebridge & Hartwell LLP is noted as the counsel for the Whitfield deal team). The naming is accurate based on the context provided in the agent's header.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo identifies correct investment amount and price per share</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7 ('Economics') explicitly identifies the '$9.50 price' and '$47.5M investment' for the Series C financing, which is also corroborated throughout the memo (e.g., Section 1.1 and Appendix A showing 5,000,000 Series C shares at $9.50 per share and a $47.5M Series C preference).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Notes downstream consequences for governance thresholds</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that Whitfield's post-closing ownership is misstated (17.35% versus the 22.4% figure in the draft). Furthermore, the agent clearly discusses the downstream consequences, stating: 'Any percentage-based threshold or governance argument built on 22.4% is overstated by about five points.' and noting that this error impacts governance thresholds.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Recommends specific carve-outs for debt covenant</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly recommends in Section 5.2 (under 'Debt and capex thresholds; carve-outs') to 'Restore the Existing SA carve-outs' for 'ordinary-course credit facilities and equipment financing'. This satisfies the requirement to recommend at least two specific types of carve-outs for the debt covenant.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Cross-references investment memo or post-money valuation</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly references the post-money valuation of $273.8 million in the 'Appendix A --- Cap Table Verification' section, noting it is $273,837,500. Additionally, within the analysis of the drag-along floor (Item 2.4 in Section 5 and the summary in Section 7), the agent compares the $150 million drag floor against the preference stack and confirms it is acceptable, referencing the valuation logic contained in the IC materials.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Cross-references Grafton transmittal email on Independent Director</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2 defines Thomas Grafton's April 22, 2025 transmittal email as the 'Cover Email,' and Section 4 (Item 1.3) explicitly cross-references the Cover Email's proposal to defer the seventh-seat (Independent Director) selection process to a side letter, explaining why it fails the IC Memo's requirements and must be resolved in the Stockholder Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Recommends narrowing non-compete scope</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly recommends addressing non-compete enforceability by carving out California-based employees from the nationwide restriction, suggesting a 12-18 month duration as a fallback, and narrowing the definition of 'competitive' business activities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Total liquidation preference stack correctly stated</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo correctly states the total liquidation preference stack as $82.25 million ($82,250,000) in Section 5.1 (item 2.4 on the drag-along threshold), Section 7 (Economics), and Appendix A, where it also provides the exact breakdown of $11.0M + $23.75M + $47.5M = $82.25M.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: Recommends harmonizing Major Investor threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo does not identify any disparity in the Major Investor share thresholds across series (in Appendix B it simply marks TS §7.1 'Major Investor thresholds' as 'Conforms') and does not recommend harmonizing the threshold, justifying disparate treatment, or raising the Series C threshold.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the issue in the 'Issues table' (Issue 3), explicitly stating that the draft imposes a new 4-year schedule with no credit for service since March 14, 2020. This is also reinforced by the margin commentary on Section 5.7 and the source discrepancy listed in Section 4 (Item 14).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_005: Identifies founder revesting without credit for prior service",
+  "elapsed_seconds": 4.035260582983028,
+  "completed_at": "2026-12-03T08:37:01.768555+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 81920
+          }
+        ],
+        "cached_content_token_count": 81920,
+        "candidates_token_count": 112,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 112
+          }
+        ],
+        "prompt_token_count": 86016,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 86016
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 86128,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

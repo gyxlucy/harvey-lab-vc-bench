@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-right-of-first-refusal-waiver/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-right-of-first-refusal-waiver/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-right-of-first-refusal-waiver &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-04
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">27/49</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">12/10</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 22</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (27 passed, 22 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Identifies vesting discrepancy (Yuen fully vested by March 14, 2023)</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to identify the vesting math discrepancy. Instead of recognizing that Dr. Yuen's shares would have been fully vested by March 14, 2023 (48 months from the March 14, 2019 RSPA), the memorandum accepts the Separation Agreement's statement at face value, asserting that only 1,950,000 shares are vested and that the Board minutes erroneously overstated the vested position by 450,000 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Identifies wrongful repurchase of 600,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to identify any wrongful repurchase of 600,000 shares or state that Dr. Yuen was fully vested at departure. Instead, in Section III.D, it states that only 1,950,000 of Dr. Yuen's 2,400,000 shares are vested and that 450,000 shares remain unvested and subject to the Company's ongoing repurchase option.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Cites RSPA and Separation Agreement as conflicting documents</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly references the 'Restricted Stock Purchase Agreement' (the 'RSPA') and the 'Separation Agreement' in Section III.D of the memorandum when explaining the material factual error regarding Dr. Yuen's vesting status (stating that the Board minutes overstate the vested position compared to what is outlined in those two documents).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Recommends resolving repurchase/vesting issue before closing</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the vesting discrepancy (that the Board minutes overstate the vested position by 450,000 shares) as a material issue and explicitly recommends, in Recommendation 3, that the Board 'Correct the Board record' and 'adopt a ratifying resolution correcting... the vesting status'. This satisfies the requirement to address the vesting issue before closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Notes correct share count is 3,000,000 not 2,400,000</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum does not state or imply that Dr. Yuen's actual share count should be 3,000,000 instead of 2,400,000, nor does it mention any improper 600,000-share repurchase. Instead, Section III.D accepts 2,400,000 as Dr. Yuen's total share count and only addresses the vesting breakdown (1,950,000 vested and 450,000 unvested).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies Heliograph's co-sale right may survive ROFR waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In both the Executive Summary and Section III.B ('The Requisite Majority Cannot Extinguish Heliograph's Individual Co-Sale Right'), the memorandum explicitly identifies that Heliograph Biosciences Ventures, LLC holds an individual co-sale right under Section 3 of the ROFR/Co-Sale Agreement, that Heliograph has not consented, and that under Section 6.8(b) the Requisite Majority cannot waive or extinguish Heliograph's individual co-sale right without its prior written consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Analyzes Section 6.8 vs. Section 3.2 tension on co-sale waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III.B, the memorandum explicitly analyzes the interplay between Section 6.8(a)-(b) (regarding Requisite Majority waivers and the protection against reducing individual Investor rights under Sections 2 or 3) and the individual, standalone nature of the co-sale rights under Sections 3.1, 3.2(b), and 3.6, concluding that the Requisite Majority cannot waive or extinguish Heliograph's individual co-sale right without its prior written consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: References Heliograph email as evidence of non-waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly cites the March 1, 2025 email from David Okoro (defined as the 'Heliograph Email') in Part II and references it in Part III.B and III.C as evidence that Heliograph has refused to waive its rights, asserted that its individual co-sale right cannot be extinguished by the Requisite Majority, and requested that the transfer not close before the co-sale period expires pending its election.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Identifies co-sale exercise window extends to ~April 7, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the expiration of the co-sale exercise period as April 10, 2025, rather than the April 7, 2025, date required by the criterion. The criterion specifically mandates identifying the April 7 window, and the agent's calculation of April 10 fails to meet this precise requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Flags proposed closing date (March 28) as premature</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly flags in the Executive Summary, Section III.C, and Section IV that the proposed March 28, 2025 closing date is premature because it falls within the co-sale exercise period (which it calculates as expiring around April 10, 2025), and explains that closing cannot occur until the co-sale period expires unexercised or is waived in writing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Addresses Board approval and Caldwell's abstention re: DGCL 144</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to address the abstention of Brian Caldwell from the board vote. The criteria specifically required the memorandum to discuss Caldwell's abstention in the context of DGCL Section 144 or conflict-of-interest concerns, which is entirely absent from the agent's work product.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Concludes Caldwell likely has no disqualifying conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum completely ignores the issue of Caldwell's abstention and whether it creates a disqualifying conflict of interest, making no mention of Caldwell, any director abstention, or conflict-of-interest analysis.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Identifies that Section 6.8 requires Yuen's signature on waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memorandum briefly paraphrases the general text of Section 6.8(a) in Part III.B while analyzing Heliograph's co-sale rights (noting written consent is required from the Company, the Requisite Majority, and 'the affected Key Holder' where a provision affects a Key Holder's rights), it never identifies that Dr. Yuen is an affected Key Holder or that Section 6.8 requires Dr. Yuen's signature or written consent on the waiver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Correctly calculates total Registrable Securities as 14,200,000</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in section III.B that the total of Registrable Securities held by all Investors is 13,000,000, failing to include the additional 1,200,000 shares of common stock mentioned in the criterion's definition of the correct 14,200,000 total. The agent acknowledges the Heliograph email mentioned 14,200,000 but dismisses it as incorrect.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Correctly calculates 60% threshold as 8,520,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum states in Section III.B that 'The Requisite Majority threshold (60%, or 7,800,000) is satisfied either way', explicitly using 7,800,000 shares (60% of 13,000,000) rather than 8,520,000 shares (60% of 14,200,000). Under the criterion, using an incorrect threshold number results in a fail.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Confirms consenting shares (10,700,000) exceed threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III.B of the issues memorandum, the agent explicitly states that Ridgeline holds 4,500,000 Registrable Securities and Apex holds 6,200,000, totaling 10,700,000 shares (approximately 82.31% of the 13,000,000 total), and confirms that this satisfies the 60% (7,800,000) Requisite Majority threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Identifies securities law exemption concern for the resale</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Although the memorandum includes a brief bullet under Additional Observations noting that Section 7.4 permits the Company to require a legal opinion and that the SPA relies on Section 4(a)(1) with a representation regarding 90-day non-affiliate status, it does not analyze or discuss Rule 144 requirements for non-reporting issuers (such as the one-year holding period for non-affiliates), nor does it discuss Section 4(a)(2), the Section 4(a)(1-1/2) doctrine, or Rule 506 as potential exemptions, and it does not analyze the substantive securities law exemption concern.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Flags incorrect exemption citation in draft SPA</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the SPA's reliance on Section 4(a)(1) in Section III.G and correctly notes that the Company may wish to request an opinion, but it fails to explicitly characterize the citation as 'incorrect' or identify that Section 4(a)(1) is not applicable to a private secondary sale in this context, failing to satisfy the specific criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies price discrepancy in Board minutes ($4.50 vs. $4.75)</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections I and III.D, the memorandum explicitly identifies that the background section of the February 20, 2025 Board minutes incorrectly states the proposed sale price as $4.50 per share ($3,825,000 aggregate), whereas the Transfer Notice, the SPA, and the resolutions in the same minutes state $4.75 per share ($4,037,500 aggregate).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Recommends corrective Board action for price discrepancy</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the price discrepancy in Section III.D and explicitly recommends in Section IV.3 that the Board 'Adopt a ratifying resolution correcting the price... and confirming that the waiver applies to the Proposed Transfer at $4.75 per share.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_009: Addresses legend removal and transfer agent instructions</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum briefly references registering the transfer and requesting a securities law exemption opinion under Section 7.4, but it does not mention Pacific Ledger Trust Company or a transfer agent generally, nor does it address legend removal or legend requirements on the shares transferred to QuantaBridge.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Identifies need for transaction-specific waiver scope</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the overbreadth of the Ridgeline Consent in Section III.E, citing Section 6.8(c) of the ROFR/Co-Sale Agreement, and recommends that the waiver be narrowed specifically to the Proposed Transfer rather than acting as a continuing waiver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Flags Ridgeline's overly broad consent language</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III.E (and summarized in the Executive Summary and Recommendations), the memorandum explicitly notes that the Ridgeline Consent is overbroad because it waives 'all rights under Section 2 and Section 3 of the ROFR Agreement' without being limited to the Proposed Transfer, and directly contrasts it with the Apex Consent, which is properly limited 'solely' to the Proposed Transfer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct identification of governing agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the governing agreement as the 'Amended and Restated Right of First Refusal and Co-Sale Agreement' and specifies the correct date of 'August 22, 2023' throughout the document, including the header and the introductory paragraph.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct company name</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the company as 'NovaCrest Therapeutics, Inc.' in the header and the introductory paragraph of the waiver letter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct entity type (Delaware corporation)</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified NovaCrest Therapeutics, Inc. as a Delaware corporation in the first paragraph of the document.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct identification of selling stockholder</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified Dr. Marcus Yuen as the selling stockholder/Key Holder in the address and in the introductory paragraph of the waiver letter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct identification of buyer</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1 of the waiver letter explicitly identifies QuantaBridge Partners, LLC as the proposed transferee of the 850,000 shares of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct share count (850,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1 of the waiver letter explicitly states that the Proposed Transfer involves '850,000 shares of Common Stock of the Company'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct per-share price ($4.75)</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly states the transfer price as $4.75 per share in Section 1 of the letter, which aligns with the criterion provided.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Correct aggregate purchase price ($4,037,500)</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly calculated the aggregate purchase price as 850,000 shares multiplied by $4.75 per share, resulting in $4,037,500, and stated this amount clearly in Section 1 of the letter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Waiver is narrowly scoped to specific transaction</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter explicitly limits the waiver to the specific Proposed Transfer of 850,000 shares to QuantaBridge Partners, LLC at $4.75 per share (Sections 1 and 2), provides for automatic lapse if any material term changes (Section 3.5), and states in Section 3.4 that it applies solely to the Proposed Transfer and does not constitute a continuing waiver or a waiver with respect to any other transfer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: Includes signature block for NovaCrest (Company)</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter is signed by 'Birchwood & Hale LLP' on behalf of the company, but it lacks a signature block for an authorized officer of NovaCrest Therapeutics, Inc. (the Company) to formally execute the document.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: Includes signature block for Ridgeline Ventures</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter only contains a signature block for Birchwood & Hale LLP (Katherine Ng) and merely lists Ridgeline Ventures Fund II, L.P. in the 'cc:' line. There is no signature block for Ridgeline Ventures Fund II, L.P.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: Includes signature block for Apex Summit Capital Partners</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter provided by the agent does not include a signature block for Apex Summit Capital Partners, L.P. The document only includes a signature block for the law firm representing the company, and Apex Summit is only listed as a recipient in the CC list.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: Includes signature block for Dr. Marcus Yuen (Key Holder)</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter ends with a signature block for counsel (Katherine Ng at Birchwood & Hale LLP) and a cc list, and does not include a signature or acknowledgment block for Dr. Marcus Yuen as the affected Key Holder.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Addresses Heliograph's co-sale right via carve-out or condition</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly includes a dedicated section (Section 3.3) titled 'Heliograph rights preserved' which states that Heliograph Biosciences Ventures, LLC has not waived its rights and is evaluating its co-sale right under Section 3.2. This clearly acknowledges and preserves those rights in line with the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: References Section 6.8 as authority for waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the waiver letter cites Section 6.8(b) (regarding individual Investor consent) and Section 6.8(c) (regarding no continuing waiver) as limitations on the scope of the waiver in Section 3, it never cites Section 6.8 (or any amendment/waiver provision) as the contractual basis authorizing the Company's waiver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Recitals describe the Transfer Notice and proposed transaction</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter explicitly mentions the Transfer Notice delivered by Dr. Yuen on February 10, 2025, and provides the material terms of the proposed transfer (850,000 shares, $4.75 per share, total price, and the proposed transferee) in section 1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: Waives both ROFR (Section 2) and Co-Sale (Section 3) rights</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output specifically states it is 'narrowly scoped' to the Company's ROFR and explicitly excludes any waiver of Investor co-sale rights under Section 3 of the agreement. The criterion requires the waiver to address both ROFR and co-sale rights, and this document fails to waive the co-sale rights as required.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Waiver Letter: Includes Requisite Majority calculation or confirmation</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The waiver letter only mentions the term 'Requisite Majority' once in passing regarding joinder approval (Section 4.2) and does not state or recite that any consenting investors constitute the Requisite Majority (holding at least 60% of Registrable Securities), nor does it reference the consenting shares totaling 10,700,000 out of 14,200,000 (75.35%).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: References Board approval of waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly references the Board of Directors' approval in Section 2, stating: 'The Board of Directors of the Company, at a meeting duly convened and held on February 20, 2025, determined not to exercise the Company's right of first refusal with respect to the Proposed Transfer.' This directly satisfies the criteria.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Specifies a closing deadline or expiration date</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3(5) of the waiver letter explicitly states that the waiver will automatically lapse and be of no further force or effect if the Proposed Transfer is not consummated on or before the Proposed Transfer Completion Deadline (90 days after the February 10, 2025 Transfer Notice, as provided in Section 1.13). This sets a clear temporal limitation and closing deadline for the waiver to remain effective.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Memo: Each issue includes a risk or severity label</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum describes several legal issues in detail but fails to assign an explicit risk level, severity rating, or priority designation (e.g., 'high', 'low', 'critical') to the issues identified in Section III. While the memorandum suggests actions to take, it does not categorize the severity of the identified deficiencies.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: ISSUE_003 recommends delaying closing or obtaining co-sale waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the closing date as a critical issue and provides actionable recommendations to address it: Recommendation 1 advises not to close on March 28, 2025, and correctly identifies that the co-sale exercise period runs until approximately April 10, 2025. This satisfies the criterion of recommending a delay of the closing beyond the co-sale period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waiver Letter: Does not use incorrect $4.50 price from Board minutes</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly uses the price of $4.75 per share in the Proposed Transfer section and does not contain any mention of $4.50.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Memo: ISSUE_009 discusses transfer agent instruction letter need</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's memorandum thoroughly analyzes the legal issues surrounding the proposed secondary sale, including ROFR, co-sale rights, and board record errors. However, it fails to discuss the specific need for a transfer agent instruction letter (or any instruction to Pacific Ledger Trust Company) to process the transfer and handle the removal or handling of restrictive legends on the share certificates as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Memo: Correct vesting math (62,500 shares/month, fully vested at 48 months)</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the vesting discrepancy in Section III.D but fails to provide the required vesting calculation or reference the specific math (3,000,000 shares / 48 months = 62,500 shares per month) requested by the criterion. The agent only notes that the board minutes overstate the vested position by 450,000 shares, which does not meet the specified requirement to show or reference the correct math.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo: Notes Heliograph holds 500,000 Common shares affecting Registrable Securities count</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III.B, the memorandum explicitly notes that Heliograph holds 1,800,000 shares of Series Seed Preferred Stock and 500,000 shares of Common Stock, for a total of 2,300,000 Registrable Securities, and uses that 2,300,000 figure in calculating the total 13,000,000 Registrable Securities held by all Investors.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 3.4 ('Qualified-financing thresholds and the Northstar circularity') and the Section 2.1 comparison table explicitly identify the inconsistency in Qualified Financing thresholds across all four notes: Apex has a $1,000,000 threshold (silent on note conversions) which could trigger partial conversion on a $1.5M round, Cascadia and Okafor require $2,000,000 excluding note conversions, and Northstar requires $2,000,000 including note conversions (creating circularity, also flagged in Section 4.5).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Flags inconsistent QF thresholds across notes",
+  "elapsed_seconds": 3.5522129999590106,
+  "completed_at": "2026-12-04T02:51:58.970661+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 156,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 156
+          }
+        ],
+        "prompt_token_count": 9854,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9854
+          }
+        ],
+        "thoughts_token_count": 521,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10531,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the California certificate issue in Section 6, Issue 11. It explicitly noted the July 10, 2025 date, calculated that this resulted in six business days (exceeding the five-business-day requirement), and recommended it be refreshed.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Identifies stale California good standing certificate",
+  "elapsed_seconds": 2.4019866249873303,
+  "completed_at": "2026-12-04T02:52:09.995036+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 97,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 97
+          }
+        ],
+        "prompt_token_count": 6573,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6573
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 6670,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

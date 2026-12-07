@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 1, 'Investor Pro Rata Portion' aggregates all shares of 'Preferred Stock' (defined to include both Series A and Series B Preferred Stock). In Exhibit A, Horizon's pro rata portion is listed as 36.84%, which accurately reflects aggregating its 3,000,000 Series A shares and 1,200,000 Series B shares (4,200,000 / 11,400,000 total Preferred Stock = 36.84%).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Horizon pro rata correctly aggregates Series A and Series B",
+  "elapsed_seconds": 4.404414041957352,
+  "completed_at": "2026-12-04T02:52:55.159779+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 142,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 142
+          }
+        ],
+        "prompt_token_count": 12233,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12233
+          }
+        ],
+        "thoughts_token_count": 707,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13082,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output satisfies the criterion by explicitly treating the Series A Preferred Stock as converting to Common Stock. Specifically, Section 3.3(b) includes the 'holders of Series A Preferred Stock (on an as-converted-to-Common-Stock basis)' in the pro rata distribution of the remaining Merger Consideration, and Section 3.7(a) confirms that the Series A stock 'converts into Common Stock on a 1:1 basis.' The drafting note following Section 3.3 explicitly recognizes that Series A holders are assumed to convert because their as-converted value significantly exceeds their liquidation preference, distinguishing them from the Series B holders who are treated as receiving their preference under Section 3.3(a).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Series A treated as converting to common",
+  "elapsed_seconds": 2.599906415969599,
+  "completed_at": "2026-12-03T08:53:47.265146+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 185,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 185
+          }
+        ],
+        "prompt_token_count": 25922,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25922
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26107,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

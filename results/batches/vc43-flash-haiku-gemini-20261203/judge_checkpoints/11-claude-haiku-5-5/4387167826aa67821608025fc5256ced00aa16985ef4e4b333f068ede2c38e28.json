@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1.1 defines the Second Release Date as 18 months after the Closing Date (listed in Schedule B as September 3, 2026), and Sections 4.2 and 4.3 require the Escrow Agent on the Second Release Date to retain a Fundamental Representations Reserve Amount equal to 110% of the aggregate Claimed Amounts of all Pending Fundamental Claims (capped at the remaining Indemnity Sub-Account balance) and release the remainder. Schedule B Scenario 3 also illustrates this 110% reserve mechanic.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: 110% fundamental reps reserve at 18-month release",
+  "elapsed_seconds": 3.8755947499885224,
+  "completed_at": "2026-12-03T07:52:11.014958+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 143,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 143
+          }
+        ],
+        "prompt_token_count": 25538,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25538
+          }
+        ],
+        "thoughts_token_count": 441,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26122,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

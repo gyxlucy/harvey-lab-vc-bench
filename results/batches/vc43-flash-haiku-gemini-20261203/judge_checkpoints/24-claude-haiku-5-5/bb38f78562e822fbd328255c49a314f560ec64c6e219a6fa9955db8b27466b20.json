@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's vesting schedule specifies a cliff of 1,000,000 shares plus 35 installments of 83,333 shares and one final installment of 83,345 shares. The math calculates as 1,000,000 + (35 * 83,333) + 83,345 = 1,000,000 + 2,916,655 + 83,345 = 4,000,000. This is consistent and sums to the exact required total.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "FSPA vesting totals exactly 4,000,000 shares",
+  "elapsed_seconds": 2.784627624962013,
+  "completed_at": "2026-12-03T08:38:24.156432+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 174,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 174
+          }
+        ],
+        "prompt_token_count": 17122,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17122
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17296,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

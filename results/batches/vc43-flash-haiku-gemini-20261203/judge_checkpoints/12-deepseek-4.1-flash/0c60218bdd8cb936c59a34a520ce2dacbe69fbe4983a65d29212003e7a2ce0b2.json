@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "Section 15.8 of the manual explicitly identifies the August 14, 2024 internal misdirection incident, specifying that an employee inadvertently emailed a spreadsheet containing the names and last four digits of Social Security numbers (along with application identifiers and statuses) of 312 loan applicants to an internal distribution list.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies August 2024 data incident (312 applicants, names and partial SSNs)",
+  "elapsed_seconds": 3.105241000012029,
+  "completed_at": "2026-12-03T08:55:27.361955+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15520
+          }
+        ],
+        "cached_content_token_count": 15520,
+        "candidates_token_count": 98,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 98
+          }
+        ],
+        "prompt_token_count": 17586,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17586
+          }
+        ],
+        "thoughts_token_count": 165,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17849,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

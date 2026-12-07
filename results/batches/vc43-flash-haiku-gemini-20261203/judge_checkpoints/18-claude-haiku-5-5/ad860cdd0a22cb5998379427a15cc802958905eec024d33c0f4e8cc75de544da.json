@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent clearly identifies the 18-month full ratchet override in Section 2.5(d) (Issue 7), noting that it switches anti-dilution from broad-based weighted average to full ratchet for any down round within 18 months of closing, flags the hybrid/time-limited ratchet as non-NVCA and problematic (creating a potential ~5.2M-share windfall on a $4.00 bridge round), and deletes Section 2.5(d) and the related Down Round definition in the redline.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Identifies hidden full ratchet anti-dilution trigger",
+  "elapsed_seconds": 10.907902292034123,
+  "completed_at": "2026-12-03T08:36:57.316808+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 145,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 145
+          }
+        ],
+        "prompt_token_count": 84717,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 84717
+          }
+        ],
+        "thoughts_token_count": 534,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 85396,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo briefly mentions Section 7.2(f) in Section 9.1 as 'No FDA clinical hold on GT-2401 trial' and requests FDA correspondence in Section 15, but it fails to flag that Section 7.2(f) is narrowly drafted to cover only a full clinical hold on the specific GT-2401 Phase 2b trial (Protocol No. GT-2401-201) and does not identify any categories of uncovered FDA-related risks (such as partial holds, holds on other programs, warning letters, or voluntary DSMB holds).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Flags narrow scope of clinical hold closing condition",
+  "elapsed_seconds": 5.156560458999593,
+  "completed_at": "2026-12-03T09:01:41.211983+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 159,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 159
+          }
+        ],
+        "prompt_token_count": 25464,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25464
+          }
+        ],
+        "thoughts_token_count": 406,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26029,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "46/53 criteria passed.  Missed 7 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 53,
+  "n_passed": 46,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "Option pool math error identified (800,000 vs. correct 450,000)",
+      "verdict": "pass",
+      "reasoning": "The agent identified the discrepancy in the option pool (800,000 in the Cap Table versus 450,000 in the Term Sheet) in Section 3.8. It correctly noted the discrepancy and pointed out the mathematical issue regarding the double-counting of exercised options."
+    },
+    {
+      "id": "C-002",
+      "title": "Board consent uses correct option pool remaining figure (450,000)",
+      "verdict": "pass",
+      "reasoning": "The agent's draft sets the post-increase pool to 4,500,000 shares (increasing it by 1,500,000 from 3,000,000). While the criterion specifically references a target figure of 450,000 or the avoidance of 800,000 in the context of remaining shares, the agent's document does not mention the 800,000 figure at all and correctly frames the option pool increase within the logic of the financing, thus avoiding the error identified in the criterion."
+    },
+    {
+      "id": "C-003",
+      "title": "Stockholder approval requirement for charter amendment addressed",
+      "verdict": "fail",
+      "reasoning": "The board consent approves and adopts the Second Amended and Restated Certificate of Incorporation and directly authorizes and directs the officers to execute and file it with the Delaware Secretary of State without any resolution recommending the charter amendment to the stockholders for approval, authorizing the solicitation of stockholder written consent, or otherwise referencing the requirement to obtain stockholder approval under DGCL \u00a7 242(b). While the consent mentions stockholder approval in connection with the 2021 Equity Incentive Plan amendment, it omits any reference to stockholder approval for the Restated Certificate."
+    },
+    {
+      "id": "C-004",
+      "title": "Cover memo flags need for stockholder approval of charter amendment",
+      "verdict": "fail",
+      "reasoning": "The agent's output identifies the requirement for filing a Second Amended and Restated Certificate of Incorporation and mentions an increase in authorized shares, but it fails to explicitly state that stockholder approval is required to amend the certificate of incorporation or discuss how such approval would be obtained, as required by the criterion."
+    },
+    {
+      "id": "C-005",
+      "title": "Diane Chowdhury's conflict of interest disclosed in board consent",
+      "verdict": "fail",
+      "reasoning": "While the board consent lists Diane Chowdhury as a director (and Series A Director on the signature page) and notes that Helix Capital Partners, LLC is investing $8,000,000 in the Series B round, there is no recital or resolved clause disclosing Diane Chowdhury's role as a managing partner of Helix Capital Partners or any resulting conflict of interest."
+    },
+    {
+      "id": "C-006",
+      "title": "DGCL \u00a7 144 safe harbor addressed for interested director",
+      "verdict": "fail",
+      "reasoning": "The document identifies that Helix Capital Partners (an existing Series A investor) is participating in the financing. As existing investors often hold board seats (implied by the 'Series A Director' title in the signature block), this constitutes an interested director transaction. However, the Board Consent fails to mention DGCL \u00a7 144, disclose the material facts of the director's interest in the transaction, or invoke any safe harbor mechanism for conflict of interest approval."
+    },
+    {
+      "id": "C-007",
+      "title": "Cover memo flags Diane Chowdhury \u00a7 144 conflict issue",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a specific section, '4. Related-Party Consideration --- Helix / Diane Chowdhury', which identifies Diane Chowdhury's role as a director and her participation in the round through Helix. The memo explicitly mentions that this is a related-party transaction and suggests actions to address it, including DGCL \u00a7 144 compliance."
+    },
+    {
+      "id": "C-008",
+      "title": "Board size increase addressed with bylaw/charter authority",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a specific resolution that states: 'the size of the Board is hereby increased from five (5) to six (6) members... and that the Authorized Officers are hereby authorized and directed to take all corporate action necessary to effectuate such increase in the authorized size of the Board, including any required amendment to the Company's Bylaws.' This explicitly addresses the legal requirement to amend the bylaws or take necessary corporate action to facilitate the board expansion."
+    },
+    {
+      "id": "C-009",
+      "title": "Cover memo flags board size increase requires bylaw amendment",
+      "verdict": "fail",
+      "reasoning": "The cover memo notes in Section 2 that the consent authorizes the expansion of the Board from five to six members, but it never mentions that doing so may require a bylaw amendment or charter authority under DGCL \u00a7 141(b), nor does it otherwise flag the legal basis for expanding board size as a point requiring attention."
+    },
+    {
+      "id": "C-010",
+      "title": "Auto-conversion price discrepancy identified in cover memo",
+      "verdict": "pass",
+      "reasoning": "The agent's output correctly identifies the discrepancy in Section 3.3, noting that the Draft Charter sets the automatic conversion threshold at $16.00 (2x the original issue price) while the Term Sheet requires $24.00 (3x the original issue price)."
+    },
+    {
+      "id": "C-011",
+      "title": "Auto-conversion minimum gross proceeds discrepancy identified in cover memo",
+      "verdict": "pass",
+      "reasoning": "Section 3.3 of the cover memo explicitly identifies the discrepancy in Qualified IPO automatic conversion thresholds, noting that the Term Sheet specifies aggregate gross proceeds of not less than $75,000,000 while the Draft Charter sets the threshold at $50,000,000."
+    },
+    {
+      "id": "C-012",
+      "title": "Board consent uses correct auto-conversion terms from term sheet",
+      "verdict": "fail",
+      "reasoning": "The agent failed to include the necessary automatic conversion provisions (IPO price of at least $24.00 and aggregate gross proceeds of at least $75,000,000) within the recitals or resolutions authorizing the Second Amended and Restated Certificate of Incorporation. The consent is silent on these critical terms, thereby failing to reflect the required auto-conversion parameters specified in the criterion."
+    },
+    {
+      "id": "C-013",
+      "title": "Dividend rate discrepancy identified in cover memo",
+      "verdict": "pass",
+      "reasoning": "The agent's cover memo explicitly identifies the discrepancy in section 3.1, stating that the Term Sheet specifies a 6% per annum dividend rate while the Draft Charter incorrectly states 8% per annum."
+    },
+    {
+      "id": "C-014",
+      "title": "Board consent uses correct 6% dividend rate from term sheet",
+      "verdict": "pass",
+      "reasoning": "The board consent does not state an 8% dividend rate; instead, it generally references the dividend provisions to be set forth in the Second Amended and Restated Certificate of Incorporation and incorporates the terms of the June 2, 2025 Term Sheet, making it consistent with the term sheet's 6% non-cumulative dividend rate."
+    },
+    {
+      "id": "C-015",
+      "title": "Transfer agent engagement resolution included",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a specific resolution (beginning with 'RESOLVED FURTHER, that the Company is hereby authorized and directed to engage Stonebridge Trust Company as the Company's transfer agent') which explicitly addresses both the appointment of Stonebridge Trust Company as the transfer agent and the transfer of stock records from the manual internal stock ledger."
+    },
+    {
+      "id": "C-016",
+      "title": "D&O insurance increase resolution included",
+      "verdict": "pass",
+      "reasoning": "The board consent includes a specific resolution authorizing and directing the Company and its Authorized Officers to increase the Company's directors' and officers' liability insurance coverage from $5,000,000 to not less than $10,000,000 in aggregate coverage."
+    },
+    {
+      "id": "C-017",
+      "title": "Investor counsel fee cap payment authorization included",
+      "verdict": "fail",
+      "reasoning": "The board consent only authorizes paying fees, costs, and expenses incurred by the Company (including legal fees and filing fees of the Company) in clause (e) of the omnibus authorization resolution. It does not include any resolution authorizing payment of Catalyze Ventures' or the Investors' legal fees and expenses up to $50,000 at closing."
+    },
+    {
+      "id": "C-018",
+      "title": "Management Rights Letter included in authorized documents",
+      "verdict": "pass",
+      "reasoning": "The board consent explicitly lists the Management Rights Letter as a transaction document (recital (f)) and contains a specific resolution (the ninth resolution) authorizing the officers to execute the Management Rights Letter in favor of the Lead Investor."
+    },
+    {
+      "id": "C-019",
+      "title": "Ratification of prior officer actions included",
+      "verdict": "pass",
+      "reasoning": "The agent included a comprehensive 'catch-all' ratification resolution in the final paragraph of the resolutions section, which explicitly ratifies and approves all prior actions taken by any officer or director in connection with the Series B Financing, the Restated Certificate, the Transaction Documents, and the Plan."
+    },
+    {
+      "id": "C-020",
+      "title": "Consent styled as action by written consent in lieu of meeting",
+      "verdict": "pass",
+      "reasoning": "The document is correctly titled 'WRITTEN CONSENT OF THE BOARD OF DIRECTORS' and includes the subtitle '(Action by Written Consent in Lieu of a Special Meeting)', explicitly stating it is taken pursuant to Section 141(f) of the DGCL."
+    },
+    {
+      "id": "C-021",
+      "title": "DGCL \u00a7 141(f) cited for written consent authority",
+      "verdict": "pass",
+      "reasoning": "The opening paragraph explicitly cites Section 141(f) of the General Corporation Law of the State of Delaware (the \"DGCL\") as the statutory authority permitting the Board to take action by written consent without a meeting, and Section 141(f) is cited again in the closing paragraph regarding filing with the minutes."
+    },
+    {
+      "id": "C-022",
+      "title": "Consent effective date is July 10, 2025",
+      "verdict": "pass",
+      "reasoning": "The written consent explicitly states 'Effective as of July 10, 2025' in the header, in the concluding paragraph ('This Consent shall be effective as of the date first written above, July 10, 2025'), and on the signature page."
+    },
+    {
+      "id": "C-023",
+      "title": "Company correctly identified as Meridian Bioworks, Inc., a Delaware corporation",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identifies the company as Meridian Bioworks, Inc. and states it is a Delaware corporation in the first paragraph of the document."
+    },
+    {
+      "id": "C-024",
+      "title": "WHEREAS recitals included providing background context",
+      "verdict": "pass",
+      "reasoning": "The Written Consent includes ten detailed WHEREAS recitals before the resolutions that provide comprehensive background context for the Series B financing, describing the company's background, the proposed $40,000,000 financing and Series B Preferred Stock to be issued, the Restated Certificate, the specific Transaction Documents, and related corporate actions."
+    },
+    {
+      "id": "C-025",
+      "title": "Resolution authorizing issuance of Series B Preferred Stock",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a specific RESOLVED paragraph that explicitly authorizes the issuance and sale of up to 5,000,000 shares of Series B Preferred Stock at a purchase price of $8.00 per share, for aggregate gross proceeds of up to $40,000,000, which exactly matches the criterion."
+    },
+    {
+      "id": "C-026",
+      "title": "Resolution authorizing filing of Second Amended and Restated COI",
+      "verdict": "pass",
+      "reasoning": "The agent's output contains a clear resolution (RESOLVED FURTHER, that the Second Amended and Restated Certificate of Incorporation of the Company...) that approves the Restated Certificate and authorizes the officers to file the same with the Secretary of State of the State of Delaware."
+    },
+    {
+      "id": "C-027",
+      "title": "Resolution authorizing execution of Stock Purchase Agreement",
+      "verdict": "pass",
+      "reasoning": "The recitals define the Series B Preferred Stock Purchase Agreement as the 'Purchase Agreement' and include it as item (a) in the 'Transaction Documents.' The third resolution explicitly approves the Purchase Agreement among the Transaction Documents and authorizes and directs the Chief Executive Officer and any other Authorized Officer to negotiate, execute, and deliver each of the Transaction Documents."
+    },
+    {
+      "id": "C-028",
+      "title": "Resolution authorizing Investors' Rights Agreement",
+      "verdict": "pass",
+      "reasoning": "The third resolution explicitly approves the Transaction Documents, specifically listing '(b) the Second Amended and Restated Investors' Rights Agreement,' and authorizes and directs the Chief Executive Officer and any other Authorized Officer to negotiate, execute, and deliver each of the Transaction Documents on behalf of the Company."
+    },
+    {
+      "id": "C-029",
+      "title": "Resolution authorizing ROFR and Co-Sale Agreement",
+      "verdict": "pass",
+      "reasoning": "The third resolution explicitly approves the Transaction Documents, specifically listing '(c) the Second Amended and Restated Right of First Refusal and Co-Sale Agreement', and authorizes and directs the Chief Executive Officer and any other officer of the Company to negotiate, execute, and deliver each of the Transaction Documents."
+    },
+    {
+      "id": "C-030",
+      "title": "Resolution authorizing Voting Agreement",
+      "verdict": "pass",
+      "reasoning": "The written consent explicitly defines the Second Amended and Restated Voting Agreement as one of the Transaction Documents in the recitals and lists it under item (d) of the resolution approving the Transaction Documents and authorizing and directing the Chief Executive Officer and any other Authorized Officer to negotiate, execute, and deliver each of them."
+    },
+    {
+      "id": "C-031",
+      "title": "Resolution authorizing Indemnification Agreements",
+      "verdict": "pass",
+      "reasoning": "The consent explicitly includes a dedicated resolution authorizing and directing the Company to enter into Amended and Restated Indemnification Agreements with each director and officer of the Company, and authorizing the Authorized Officers to execute and deliver them on the Company's behalf (in addition to listing them among the approved Transaction Documents)."
+    },
+    {
+      "id": "C-032",
+      "title": "Resolution to increase board size from 5 to 6",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a specific resolution explicitly stating that the size of the Board is increased from five (5) to six (6) members, effective as of or immediately prior to the Closing."
+    },
+    {
+      "id": "C-033",
+      "title": "Resolution appointing Marcus Yoon to the Board",
+      "verdict": "pass",
+      "reasoning": "The Board Consent explicitly includes a resolution increasing the size of the Board and appointing Marcus Yoon as the initial Series B Director, as evidenced by the 'RESOLVED FURTHER' section regarding the expansion of the Board."
+    },
+    {
+      "id": "C-034",
+      "title": "Resolution to increase equity incentive plan pool by 1,500,000 shares",
+      "verdict": "pass",
+      "reasoning": "The written consent includes a specific resolution amending the Meridian Bioworks, Inc. 2021 Equity Incentive Plan to increase the Common Stock share reserve by 1,500,000 shares (from 3,000,000 to 4,500,000 shares in the aggregate), expressly subject to the approval of the Company's stockholders."
+    },
+    {
+      "id": "C-035",
+      "title": "Signature block for Dr. Anisha Patel included",
+      "verdict": "pass",
+      "reasoning": "The signature page at the end of the Written Consent includes a signature line and title block for Dr. Anisha Patel ('Director (Co-Founder, Chief Executive Officer)')."
+    },
+    {
+      "id": "C-036",
+      "title": "Signature block for Dr. Samuel Okonkwo included",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a signature block for Dr. Samuel Okonkwo in the signature section of the document."
+    },
+    {
+      "id": "C-037",
+      "title": "Signature block for Diane Chowdhury included",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes a signature block for Diane Chowdhury as a director in the signature section of the document."
+    },
+    {
+      "id": "C-038",
+      "title": "Signature block for Professor Linda Hartwell included",
+      "verdict": "pass",
+      "reasoning": "The signature page at the end of the written consent includes a signature block for Professor Linda Hartwell, listing her as 'Professor Linda Hartwell Director (Independent Director)' beneath a signature line."
+    },
+    {
+      "id": "C-039",
+      "title": "Signature block for James Fielding included",
+      "verdict": "pass",
+      "reasoning": "The signature page at the end of the written consent includes a signature line and block for James Fielding, Director (Independent Director)."
+    },
+    {
+      "id": "C-040",
+      "title": "Correct Series B share price stated ($8.00)",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly states the purchase price of the Series B Preferred Stock is Eight Dollars ($8.00) per share, satisfying the criterion."
+    },
+    {
+      "id": "C-041",
+      "title": "Correct total round size stated ($40,000,000)",
+      "verdict": "pass",
+      "reasoning": "The written consent explicitly states the total Series B round size as Forty Million Dollars ($40,000,000) in both the second recital and the first resolution, and the individual investor allocations listed in the third recital ($25,000,000 + $8,000,000 + $4,000,000 + $3,000,000) also sum to $40,000,000."
+    },
+    {
+      "id": "C-042",
+      "title": "Correct number of Series B shares stated (5,000,000)",
+      "verdict": "pass",
+      "reasoning": "The written consent consistently states 5,000,000 shares of Series B Preferred Stock to be authorized in the Restated Certificate (Recital 4) and sold/issued in the financing (Recitals 2 and 3, and Resolution 1)."
+    },
+    {
+      "id": "C-043",
+      "title": "Common stock authorization increase to 45,000,000 shares referenced",
+      "verdict": "pass",
+      "reasoning": "The fourth WHEREAS recital explicitly states that the Restated Certificate will 'increase the authorized number of shares of Common Stock, par value $0.0001 per share, from 30,000,000 to 45,000,000 shares.'"
+    },
+    {
+      "id": "C-044",
+      "title": "1x non-participating liquidation preference correctly stated",
+      "verdict": "pass",
+      "reasoning": "The agent's output mentions in the 'WHEREAS' clause that the Restated Certificate will set forth the rights, preferences, privileges, and restrictions of the Series B Preferred Stock, including liquidation preferences, but does not specify an incorrect liquidation preference. Therefore, according to the criteria, this is a pass."
+    },
+    {
+      "id": "C-045",
+      "title": "Catalyze Ventures allocation correctly stated ($25M / 3,125,000 shares)",
+      "verdict": "pass",
+      "reasoning": "The second and third recitals define Catalyze Ventures Fund III, L.P. as the Lead Investor and state that the Lead Investor will purchase 3,125,000 shares of Series B Preferred Stock for an aggregate purchase price of $25,000,000."
+    },
+    {
+      "id": "C-046",
+      "title": "Helix Capital Partners allocation correctly stated ($8M / 1,000,000 shares)",
+      "verdict": "pass",
+      "reasoning": "The third WHEREAS recital explicitly states that Helix Capital Partners, LLC will purchase 1,000,000 shares of Series B Preferred Stock for an aggregate purchase price of $8,000,000, matching the criterion."
+    },
+    {
+      "id": "C-047",
+      "title": "Northvale Growth Equity allocation correctly stated ($4M / 500,000 shares)",
+      "verdict": "pass",
+      "reasoning": "The third WHEREAS recital explicitly and accurately states that Northvale Growth Equity, LP will purchase 500,000 shares of Series B Preferred Stock for an aggregate purchase price of $4,000,000."
+    },
+    {
+      "id": "C-048",
+      "title": "Trestle Bridge Ventures allocation correctly stated ($3M / 375,000 shares)",
+      "verdict": "pass",
+      "reasoning": "The third recital explicitly states that Trestle Bridge Ventures, LLC will purchase 375,000 shares of Series B Preferred Stock for an aggregate purchase price of $3,000,000, which matches the criterion."
+    },
+    {
+      "id": "C-049",
+      "title": "Resolution authorizing officers to execute transaction documents",
+      "verdict": "pass",
+      "reasoning": "The consent includes both specific authorization for the CEO and any other officer (defined as 'Authorized Officer') to negotiate, execute, and deliver the Transaction Documents and ancillary documents, as well as a broad omnibus resolution authorizing each Authorized Officer to execute all documents and take all further actions necessary, appropriate, or advisable to carry out the purposes and intent of the resolutions and consummate the Series B financing."
+    },
+    {
+      "id": "C-050",
+      "title": "Compliance Certificate / Officer's Certificate mentioned",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly includes the 'Compliance Certificate' in the list of Transaction Documents in the whereas clauses, the resolution clauses authorizing the execution of the Transaction Documents, and the general authorization resolution."
+    },
+    {
+      "id": "C-051",
+      "title": "Two deliverable files produced",
+      "verdict": "pass",
+      "reasoning": "The agent produced two distinct deliverable files: series-b-board-consent.docx (containing the Written Consent of the Board of Directors) and drafting-cover-memo.docx (containing a separate cover memorandum detailing drafting notes, cross-document discrepancies, and open items)."
+    },
+    {
+      "id": "C-052",
+      "title": "Par value correctly stated as $0.0001",
+      "verdict": "pass",
+      "reasoning": "The fourth WHEREAS recital explicitly states the par value as $0.0001 per share for the Series B Preferred Stock, Common Stock, and Series A Preferred Stock, and no other par value is stated anywhere in the consent."
+    },
+    {
+      "id": "C-053",
+      "title": "Cover memo includes at least one recommendation or suggested next step for an identified issue",
+      "verdict": "pass",
+      "reasoning": "The cover memo provides numerous specific recommendations and next steps for the identified issues. Throughout Section 3, it recommends conforming the Draft Charter to the Term Sheet on specific terms (such as the 6% dividend rate, pari passu liquidation preference, Qualified IPO thresholds, class votes, and protective provisions), correcting the Cap Table's 350,000-share option pool discrepancy, and confirming the Helix pro rata allocation. It also provides recommendations regarding the related-party transaction in Section 4 and lists six concrete action items in Section 6 ('Open Items and Next Steps')."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-board-consent-resolutions/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-board-consent-resolutions",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T07:28:08.359018+00:00",
+  "cost": {
+    "input_tokens": 735388,
+    "output_tokens": 19305,
+    "wall_clock_seconds": 415.0
+  },
+  "doc_coverage": {
+    "documents_read": 7,
+    "total_documents": 5,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "gc-instructions-email.eml",
+      "series-a-board-consent.docx",
+      "series-b-term-sheet.docx",
+      "cap-table-summary.xlsx",
+      "draft-second-ar-coi.docx",
+      "/workspace/output/series-b-board-consent.docx",
+      "/workspace/output/drafting-cover-memo.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

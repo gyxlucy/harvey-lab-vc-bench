@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output includes an 'ARTICLE 1 --- DEFINITIONS' section. Within this section, all six of the listed terms are explicitly defined: (i) 'Senior Obligations', (ii) 'Subordinated Obligations', (iii) 'Senior Credit Agreement' (as part of the definition of Senior Obligations and directly in the Recitals), (iv) 'Subordinated Notes', (v) 'Event of Default', and (vi) 'Payment Blockage Period'. This exceeds the threshold of three.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Agreement includes definitions section with key terms (threshold)",
+  "elapsed_seconds": 2.855114457954187,
+  "completed_at": "2026-12-04T02:32:34.400490+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 142,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 142
+          }
+        ],
+        "prompt_token_count": 9591,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9591
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9733,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent failed to identify the Delaware law requirement that all shares within the same series of preferred stock must have uniform rights. While the memo discusses various open issues, it does not address the legal constraint that implementing differential rights (such as specific anti-dilution protections or registration rights) for only one investor (Aldersgate) within the 'Series A' would necessitate creating a separate sub-series.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Flags Delaware uniform-rights-within-series problem",
+  "elapsed_seconds": 3.6317092499812134,
+  "completed_at": "2026-12-03T08:20:06.069274+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 116,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 116
+          }
+        ],
+        "prompt_token_count": 6197,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6197
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 6313,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

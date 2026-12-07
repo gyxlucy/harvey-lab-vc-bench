@@ -1,0 +1,545 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "84/85 criteria passed.  Missed 1 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 85,
+  "n_passed": 84,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Flags fully diluted share count discrepancy",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly flags the discrepancy between the Term Sheet's stated 48,500,000 fully diluted share count and the underlying cap table figures (identifying 48,470,000 excluding the 870,000 unallocated option pool shares and 49,340,000 including them, along with holder-level discrepancies) in the Cover Note Priority Issues Table (Issues 1 and 5), Section 3.8 NTD, and Exhibit B."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: 'Fully Diluted Shares' definition enumerates included equity categories",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines 'Fully Diluted Share Number' and explicitly enumerates all included equity categories: (a) outstanding Common Stock, (b) Series A Preferred Stock on an as-converted basis, (c) Series B Preferred Stock on an as-converted basis, (d) shares issuable upon conversion of the Convertible Notes, (e) shares subject to Company Options, and (f) shares issuable upon exercise of the Ridgepoint Warrant (while excluding Unallocated Pool Shares)."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_001: 'Fully Diluted Shares' definition addresses unallocated option pool treatment",
+      "verdict": "pass",
+      "reasoning": "In Section 1.1, the definition of \"Fully Diluted Share Number\" explicitly states that it is \"excluding the Unallocated Pool Shares,\" and \"Unallocated Pool Shares\" is defined in Section 1.1 as \"the 870,000 shares of Common Stock reserved under the Company Plan that are not subject to outstanding Company Options, together with any other shares reserved and unissued under the Company Plan at the Effective Time.\""
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_001: Addresses cancellation of unallocated option pool",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines 'Unallocated Pool Shares' as the 870,000 shares of Common Stock reserved under the Company Plan not subject to outstanding Company Options (along with any other unissued reserved shares), and Section 3.8 explicitly provides that at the Effective Time, the Unallocated Pool Shares shall be cancelled and retired and shall not be entitled to any consideration."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_002: Addresses convertible note accrued interest conversion",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly defines 'Accrued Note Interest' in Section 1.1 and includes detailed provisions in Section 3.5(a) and (b) specifying that the principal and accrued interest (calculated at 6% simple interest on a 365-day basis) convert into common stock at the $5.00 conversion price. The agent also includes a Note-to-Draft highlighting the discrepancy between the term sheet's 640,000-share figure and the requirement in the Bridge Agreement to convert accrued interest."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_002: Includes correct share count for convertible notes",
+      "verdict": "pass",
+      "reasoning": "The agreement accounts for accrued interest through the Closing Date in converting the Convertible Notes (Section 1.1 and Section 3.5(a)), uses an illustrative interest-adjusted count of approximately 691,235 shares for a July 15, 2025 closing in Section 3.5(b) and Exhibit B, and explicitly notes in Section 3.5(b) and the cover note that 640,000 shares reflects principal only without accrued interest."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: Series B liquidation preference paid before other holders",
+      "verdict": "pass",
+      "reasoning": "Sections 3.2(c), 3.3(a), 5.3(c), and Exhibit B accurately implement the Series B 1x non-participating liquidation preference waterfall. Section 3.3(a) provides that Series B holders receive the greater of $7.50 per share or their as-converted amount, and Section 3.2(c) deducts the aggregate Series B Preference Amounts ($80,388,750 for 10,718,500 shares) off the top to calculate the Residual Consideration for other holders. Exhibit B confirms that because the as-converted value is less than $7.50 per share, the Series B preference of $80,388,750 is paid first before distributing the $229,611,250 residual."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_003: Remaining consideration distributed pro rata to converting holders",
+      "verdict": "pass",
+      "reasoning": "Sections 3.2, 3.3, 3.5, 3.6, and 3.7, together with the illustrative waterfall in Exhibit B, provide that after payment of the $80,388,750 Series B Preferred Stock liquidation preference ($7.50 per share across 10,718,500 shares), the remaining $229,611,250 of residual consideration is allocated pro rata at the Per Share Common Consideration across Common Stock, converting Series A Preferred Stock, converted Convertible Note shares (principal plus accrued interest divided by the $5.00 conversion price), In-the-Money Options (net of exercise price), and the Ridgepoint Warrant (net of its $4.20 exercise price via cashless exercise)."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_003: Series A treated as converting to common",
+      "verdict": "pass",
+      "reasoning": "The agent's output satisfies the criterion. Section 3.2(d) explicitly states that each share of Series A Preferred Stock electing conversion under Section 3.3(b) shall be treated in the same manner as one share of Common Stock, and Section 3.3(b) provides that holders of Series A Preferred Stock shall receive the greater of their $2.80 liquidation preference and the Per Share Common Consideration. Furthermore, the illustrative Allocation Schedule in Exhibit B correctly demonstrates that the Per Share Common Consideration ($6.60 or $6.74, both exceeding $2.80) results in all Series A shares converting, and they participate as common stock in the distribution of the merger consideration after the Series B preference is satisfied."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: VA contract change-of-control consent addressed",
+      "verdict": "pass",
+      "reasoning": "The agent's output addresses the VA contract change-of-control provision (Section 14.3 of VA Contract No. VA-2023-DX-0041) extensively. It includes a specific representation (Section 5.6 and Section 5.22), a specific pre-closing covenant requiring the company to deliver the notice and use reasonable best efforts to obtain the agency's prior written consent (Section 7.6(a)(i)), and a closing condition (Section 8.2(h))."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_004: Government contract novation or FAR considerations",
+      "verdict": "pass",
+      "reasoning": "The draft explicitly addresses federal government contract novation and FAR considerations in both the Cover Note (Issue 17) and the NTD to Section 5.22 (Government Contracts), noting that under FAR 42.1204 a novation is generally unnecessary where the contractor entity remains unchanged (as in a reverse triangular merger/stock acquisition), while highlighting that contractual 60-day notice and prior written consent under Section 14.3 of the VA Contract remain required (reflected in Sections 5.6, 7.6(a)(i), and 8.2(h))."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_005: AGPL-3.0 open source risk in IP representations",
+      "verdict": "pass",
+      "reasoning": "The agent's output satisfies the criterion. Section 5.15 specifically addresses Open Source Software, requiring a list of all used software and compliance with licenses. Crucially, Section 5.15(c) addresses the specific risk of the AGPL-3.0 (LibSegNet), and Section 5.15(d) covers the risk of copyleft obligations requiring disclosure of proprietary source code."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_005: AGPL-3.0 risk addressed via indemnity or escrow",
+      "verdict": "pass",
+      "reasoning": "The draft agreement addresses the AGPL-3.0 copyleft risk through multiple mechanisms listed in the criterion: (1) a special indemnity in Section 9.3(b) ('Open Source Matter') covering pre-Closing AGPL use, copyleft source code disclosure obligations, and remediation of LibSegNet, backed by a bracketed Special Escrow Fund and NTD; (2) specific representations in Section 5.15(c) and (d) confirming no network distribution triggering AGPL Section 13 source code disclosure obligations and requiring disclosure on Section 5.15(c) of the Company Disclosure Schedule; (3) extended 36-month survival in Section 9.1(d); and (4) a pre-Closing code-level audit covenant and closing condition in Sections 7.8 and 8.2(l)."
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_006: Earnout operational covenants included",
+      "verdict": "pass",
+      "reasoning": "Section 4.4 (Operating Covenants) explicitly includes post-closing operational covenants governing Parent's conduct during the Earnout Period (through Milestone 2 and dispute resolution), including operating the Veridia Product Line in good faith and in a manner reasonably designed to achieve the Milestones, refraining from diverting customers/opportunities to other Parent products, dedicating commercially reasonable resources, maintaining separate books and records, diligently prosecuting the VeriPath AI 510(k) submission, and not taking actions intended to avoid or reduce Milestone Payments."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_006: Earnout dispute resolution mechanics",
+      "verdict": "pass",
+      "reasoning": "Section 4.3 (Statements; Verification; Disputes) of the draft merger agreement provides a clear earnout dispute resolution mechanism: the Stockholder Representative has 45 days to review an Earnout Statement and request an audit by an independent accounting firm, and any dispute not resolved within 30 days after an objection notice is referred to a neutral 'Earnout Accountant' whose determination is final and binding absent manifest error."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_006: Earnout Milestone 1 correctly stated",
+      "verdict": "pass",
+      "reasoning": "Section 4.1(a) of the agreement correctly defines the Milestone 1 payment as $15,000,000 if the Trailing Twelve-Month Product Revenue measured as of the twelve-month anniversary of the Closing Date equals or exceeds $40,000,000."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_006: Earnout Milestone 2 correctly stated",
+      "verdict": "pass",
+      "reasoning": "Section 4.1(b) of the agreement explicitly states: 'Thirty million dollars ($30,000,000) if the Trailing Twelve-Month Product Revenue measured as of the twenty-four (24)-month anniversary of the Closing Date (expected to be July 15, 2027) equals or exceeds seventy million dollars ($70,000,000) (the \u201cMilestone 2 Payment\u201d).' This matches the criterion."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_006: Earnout milestones are independent of each other",
+      "verdict": "pass",
+      "reasoning": "Section 4.1(c) ('Independence') explicitly provides that 'Milestone 2 is not conditioned on achievement of Milestone 1,' and Sections 4.1(a) and 4.1(b) define each milestone independently based on trailing twelve-month product revenue as of each respective measurement date."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_006: Total earnout cap is $45 million",
+      "verdict": "pass",
+      "reasoning": "Section 4.1 of the agreement explicitly states: 'In addition to the Merger Consideration, the Company Equityholders shall be eligible to receive, in the aggregate, up to forty-five million dollars ($45,000,000) in cash (the 'Earnout Consideration')'. Section 4.1(d) further confirms: 'The aggregate Earnout Consideration shall not exceed $45,000,000.'"
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_006: Earnout acceleration upon buyer breach",
+      "verdict": "pass",
+      "reasoning": "The agent included Section 4.5, which provides for acceleration of earnout payments in the event of a material breach of the operational covenants (Section 4.4). Additionally, it included a bracketed note flagging the conflict regarding the acceleration trigger, thus satisfying the criterion."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_007: No-shop / written consent timing addressed",
+      "verdict": "pass",
+      "reasoning": "The draft explicitly addresses the tension between the 45-day no-shop with a fiduciary out and the written consent timing in Priority Issue 10 and in the Notes to Draft under Sections 7.2 and 7.3. Specifically, the NTD under Section 7.3 notes that delivering written consents at signing makes the no-shop and fiduciary out functionally meaningless, and presents Alternative A (post-signing consent within 24 hours) as the default with Alternative B (consent at signing) bracketed."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_007: No-shop provision included with 45-day period",
+      "verdict": "pass",
+      "reasoning": "Section 7.2(e) of the drafted merger agreement explicitly states: 'The No-Shop Period shall end on the forty-fifth (45th) day after the date of this Agreement.' This satisfies the criterion of a no-shop provision with a 45-day duration following signing."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_007: Fiduciary out for superior proposals",
+      "verdict": "pass",
+      "reasoning": "Section 7.2(c) explicitly includes a fiduciary out exception to the no-shop covenant, permitting the Company's Board of Directors (prior to obtaining the Requisite Company Stockholder Approval) to furnish information and engage in discussions or negotiations in response to an unsolicited, bona fide written Acquisition Proposal that constitutes or would reasonably be expected to lead to a Superior Proposal, and Section 10.1(e) provides a corresponding termination right."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_008: Section 280G parachute payment risk addressed",
+      "verdict": "pass",
+      "reasoning": "The agreement thoroughly addresses Section 280G parachute payment risk across multiple sections: Section 5.20(b) requires disclosure of parachute payments including accelerated options, the $6.2 million retention bonuses, and the founder employment and consulting agreements; Section 7.9 contains full Section 280G covenants covering calculations, irrevocable waivers, a Code Section 280G(b)(5)(B) stockholder approval vote, a no gross-up clause, bracketed cutback provisions, and an internal note detailing the vote math and conflicting stakeholder positions; Section 8.2(e) includes a Section 280G closing condition; and Section 9.3(d) provides a specified indemnity."
+    },
+    {
+      "id": "C-025",
+      "title": "ISSUE_008: 280G stockholder vote provision",
+      "verdict": "pass",
+      "reasoning": "The agent included Section 7.9, which sets forth a detailed covenant requiring a stockholder vote under Section 280G(b)(5)(B) to approve parachute payments, including explicit references to Treas. Reg. \u00a71.280G-1 Q&A-7, and provided extensive Notes to Draft (NTD) discussing the mechanics and challenges of this specific vote."
+    },
+    {
+      "id": "C-026",
+      "title": "ISSUE_009: Escrow composition specified (cash/stock)",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly states in Section 3.10(a) that the Escrow Amount of $31,000,000 shall be funded entirely in cash."
+    },
+    {
+      "id": "C-027",
+      "title": "ISSUE_009: Escrow stock provisions (voting/dividends/price fluctuation)",
+      "verdict": "pass",
+      "reasoning": "Section 3.10(a) explicitly states that 'The Escrow Amount shall be funded entirely in cash,' and Section 3.10(b) provides that it is funded from the Cash Consideration payable to each Company Equityholder. Because the escrow is explicitly specified as cash-only, the criterion passes."
+    },
+    {
+      "id": "C-028",
+      "title": "ISSUE_009: Escrow amount is $31 million / 10% of EV",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines 'Escrow Amount' as '$31,000,000, being ten percent (10%) of $310,000,000', and Section 3.10(a), Exhibit A, and Exhibit B consistently state the Escrow Amount as $31,000,000."
+    },
+    {
+      "id": "C-029",
+      "title": "ISSUE_009: Escrow term of 18 months post-closing",
+      "verdict": "pass",
+      "reasoning": "Section 3.10(c) of the agreement explicitly defines the Escrow Release Date as the date that is eighteen (18) months after the Closing Date, and Exhibit A also specifies an Escrow Period of 18 months."
+    },
+    {
+      "id": "C-030",
+      "title": "ISSUE_010: Warrant treatment specified",
+      "verdict": "pass",
+      "reasoning": "The agent's output specifically addresses the Ridgepoint Warrant in Section 3.7, requiring its exercise by Cashless Exercise before the Closing, and provides the formula for net shares to be issued in Section 3.7(b)."
+    },
+    {
+      "id": "C-031",
+      "title": "ISSUE_010: Warrant change-of-control notice requirement",
+      "verdict": "pass",
+      "reasoning": "The draft explicitly addresses the Ridgepoint Warrant's change-of-control mechanics in Issue 15 of the cover note, Section 3.7 (including the bracketed NTD in Section 3.7(c)), Section 5.6, and Section 7.6(a)(iii). It specifically identifies the 15-business-day notice requirement under Section 4.1, the 15-business-day exercise window under Section 4.2, and the Cashless Exercise mechanics, and accommodates them by requiring delivery of the Change of Control Notice within two business days after signing along with a Ridgepoint Acknowledgment."
+    },
+    {
+      "id": "C-032",
+      "title": "ISSUE_010: Ridgepoint conflict of interest flagged",
+      "verdict": "pass",
+      "reasoning": "The draft explicitly flags Ridgepoint National Bank's conflict of interest in multiple places: Issue 13 of the Priority Issues Table, the NTD following the definition of 'Escrow Agent' in Section 1.1, and the NTD in Section 3.10. It specifically identifies that Ridgepoint is both the proposed escrow agent and the holder of the Ridgepoint Warrant (for 1,435,500 shares) as well as the secured lender, recommends an independent escrow agent, and notes that written conflict waivers would be required if Ridgepoint remains."
+    },
+    {
+      "id": "C-033",
+      "title": "ISSUE_011: Lease change-of-control consent addressed",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly addresses the Cambridge office lease (400 Technology Square, Suite 700) and the requirement for landlord Kendall Properties LLC's prior written consent under Section 18.4 of the Lease in Section 5.6 (No Conflicts; Consents), Section 5.11 (Real Property; Lease), Section 7.6(a)(ii) (covenant to use commercially reasonable efforts to obtain Kendall Properties LLC's consent), and accompanying Notes to Draft and Schedule 8.2(h)."
+    },
+    {
+      "id": "C-034",
+      "title": "ISSUE_011: Lease COC analysis for reverse triangular merger",
+      "verdict": "fail",
+      "reasoning": "The agreement assumes without analysis that landlord consent from Kendall Properties LLC under Section 18.4 of the Lease is required (listing it as a Required Consent in Section 5.6, Section 7.6(a)(ii), and Schedule 8.2(h)). Although the NTD to Section 5.6 notes that the actual Lease should be obtained and reviewed, neither the agreement nor any bracketed note considers whether the reverse triangular merger structure (in which Veridia survives as a subsidiary and remains the tenant entity) triggers the Lease's change-of-control or assignment provision, or notes that the outcome depends on how the Lease defines 'change of control.'"
+    },
+    {
+      "id": "C-035",
+      "title": "ISSUE_012: FDA 510(k) pending application addressed",
+      "verdict": "pass",
+      "reasoning": "The agent's output specifically addresses the VeriPath AI 510(k) submission in Section 5.14(b) (representation of truth and accuracy), Section 7.7 (pre-closing and post-closing covenants regarding prosecution and actions), and Section 4.4(e) (earnout operating covenants related to the submission)."
+    },
+    {
+      "id": "C-036",
+      "title": "ISSUE_012: FDA clearance impact on earnout considered",
+      "verdict": "pass",
+      "reasoning": "The agent's output satisfies the criterion. Specifically, Section 4.4(e) of the agreement explicitly obligates the parent to 'continue diligent prosecution of the VeriPath AI 510(k) submission' as an operating covenant during the earnout period. Furthermore, the Note to Draft in Section 5.14 and the cross-references in Sections 4.5 and 7.7 demonstrate that the agent recognized the relationship between the pending FDA clearance (a material uncertainty) and the earnout milestones (which are likely premised on the success of that product)."
+    },
+    {
+      "id": "C-037",
+      "title": "Structure: Reverse triangular merger correctly described",
+      "verdict": "pass",
+      "reasoning": "The preamble identifies Crestline Health Technologies, Inc. as Parent, Apex Merger Sub, Inc. as Merger Sub, and Veridia Labs, Inc. as the Company. Both the first Recital and Section 2.1 explicitly describe the Merger as Merger Sub merging with and into the Company, with the separate corporate existence of Merger Sub ceasing and the Company continuing as the surviving corporation and a wholly owned subsidiary of Parent, which accurately reflects a reverse triangular merger."
+    },
+    {
+      "id": "C-038",
+      "title": "Correct entity name for Parent/Buyer: Crestline Health Technologies, Inc.",
+      "verdict": "pass",
+      "reasoning": "The agreement accurately identifies the Parent/Buyer in the title block, preamble, and signature block as 'Crestline Health Technologies, Inc., a Delaware corporation' ('Parent')."
+    },
+    {
+      "id": "C-039",
+      "title": "Correct entity name for Merger Sub: Apex Merger Sub, Inc.",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly identifies the Merger Sub in the preamble as 'Apex Merger Sub, Inc., a Delaware corporation and a wholly owned subsidiary of Parent (\"Merger Sub\")', and consistently uses this exact entity name on the cover page and signature block."
+    },
+    {
+      "id": "C-040",
+      "title": "Correct entity name for Company/Target: Veridia Labs, Inc.",
+      "verdict": "pass",
+      "reasoning": "The preamble of the Agreement and Plan of Merger explicitly identifies the Company as 'Veridia Labs, Inc., a Delaware corporation (the \"Company\")', and the name is also used consistently on the cover page, in Section 5.1, and in the signature blocks."
+    },
+    {
+      "id": "C-041",
+      "title": "Enterprise value stated as $310 million",
+      "verdict": "pass",
+      "reasoning": "The agreement clearly states the base Aggregate Consideration (in Section 1.1 and Exhibit B) and Enterprise Value (in Section 9.4) as $310,000,000, exclusive of the $45,000,000 Earnout Consideration in Article IV."
+    },
+    {
+      "id": "C-042",
+      "title": "Cash consideration is 60% / $186,000,000",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines Cash Consideration as 60% of the Aggregate Consideration (explicitly noting $186,000,000 on the $310,000,000 Term Sheet figure), Section 3.2(a)-(b) reiterates the 60% cash split, and Exhibit B confirms Cash Consideration (60%) of $186,000,000."
+    },
+    {
+      "id": "C-043",
+      "title": "Stock consideration is 40% / $124,000,000",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly defines Stock Consideration in Section 1.1 as 40% of the Aggregate Consideration ($310,000,000), specifies in Section 3.2(a) that 40% of the Merger Consideration is payable in shares of Parent (Crestline) Common Stock, and confirms in Exhibit B that the 40% Stock Consideration equals $124,000,000."
+    },
+    {
+      "id": "C-044",
+      "title": "Stock consideration VWAP pricing at $87.42",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines 'Parent Reference Price' as $87.42, representing the 30-day VWAP of Parent Common Stock for the thirty consecutive trading days ending on the last trading day immediately prior to the date of the Agreement, and Section 3.9(b) states that the aggregate number of shares of Parent Common Stock issuable is estimated at 1,418,439 shares."
+    },
+    {
+      "id": "C-045",
+      "title": "Treatment of vested in-the-money options specified",
+      "verdict": "pass",
+      "reasoning": "Section 3.6 of the agreement explicitly addresses the treatment of Company Options. Section 3.6(a) provides that at the Effective Time, each Company Option (whether vested or unvested) is cancelled and converted into the right to receive cash in an amount equal to the Per Share Common Consideration minus the exercise price per share for In-the-Money Options. Section 3.6(b) further clarifies that all unvested options shall accelerate and become fully vested prior to the Effective Time, ensuring that vested in-the-money options are properly addressed."
+    },
+    {
+      "id": "C-046",
+      "title": "Treatment of 1,860,000 unvested options specified",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly addresses the treatment of unvested options in Section 3.6(a) and Section 3.6(b), providing that unvested options accelerate immediately prior to the Effective Time (following Term Sheet \u00a73.4 as a bracketed placeholder) and that each Company Option, whether vested or unvested, is cancelled and converted into the right to receive the Option Consideration (or cancelled for no consideration if underwater). The Drafter's Cover Note (Issues 1 and 2) and the NTD in Section 3.6(b) also specifically note the 1,860,000 unvested option count from the Cap Table summary and flag the conflicting acceleration terms across the source documents."
+    },
+    {
+      "id": "C-047",
+      "title": "Convertible note treatment provisions included",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly addresses the $3,200,000 convertible bridge notes in Section 1.1, Section 3.2(f), and Section 3.5, providing for automatic conversion of principal plus accrued interest into Common Stock at $5.00 per share immediately prior to the Effective Time and entitlement to the Per Share Common Consideration."
+    },
+    {
+      "id": "C-048",
+      "title": "Indemnification general cap at $31M / 10% of EV",
+      "verdict": "pass",
+      "reasoning": "Section 9.4(c) of the drafted merger agreement explicitly sets the General Cap for indemnification of breaches of general representations and warranties (under Section 9.2(a), excluding Fundamental Representations, Tax representations, and Fraud) at $31,000,000, which is ten percent (10%) of the $310,000,000 Enterprise Value."
+    },
+    {
+      "id": "C-049",
+      "title": "Indemnification fundamental rep cap at $310M / 100% of EV",
+      "verdict": "pass",
+      "reasoning": "The Agreement specifies in Section 9.4(d) that the aggregate liability for Fundamental Representations shall not exceed the Aggregate Consideration, which is defined in Section 3.2 as $310,000,000, being 100% of the Enterprise Value."
+    },
+    {
+      "id": "C-050",
+      "title": "De minimis threshold of $50,000 per claim",
+      "verdict": "pass",
+      "reasoning": "The agreement includes Section 9.4(b), which explicitly defines the De Minimis Amount as $50,000, satisfying the criterion."
+    },
+    {
+      "id": "C-051",
+      "title": "Indemnification basket amount is $2,325,000 (0.75% of EV)",
+      "verdict": "pass",
+      "reasoning": "Section 9.4(a) (Basket) explicitly sets the indemnification basket at $2,325,000 (0.75% of $310,000,000)."
+    },
+    {
+      "id": "C-052",
+      "title": "Indemnification basket is a true deductible",
+      "verdict": "pass",
+      "reasoning": "Section 9.4(a) explicitly establishes the Basket ($2,325,000) as a true deductible, stating that 'Parent shall be entitled to recover only the amount of Losses in excess of the Basket. The Basket is a true deductible and not a threshold or first-dollar basket.'"
+    },
+    {
+      "id": "C-053",
+      "title": "General rep survival period of 18 months",
+      "verdict": "pass",
+      "reasoning": "Section 9.1(a) expressly states that the representations and warranties in Article V (other than the Fundamental Representations and Tax representations, as well as the Open Source representation carve-out in clause (d)) survive for eighteen (18) months after the Closing Date."
+    },
+    {
+      "id": "C-054",
+      "title": "Fundamental rep survival period of 36 months",
+      "verdict": "pass",
+      "reasoning": "Section 9.1(b) of the agreement explicitly states that fundamental representations survive for thirty-six (36) months after the Closing Date."
+    },
+    {
+      "id": "C-055",
+      "title": "Tax rep survival until 60 days past statute of limitations",
+      "verdict": "pass",
+      "reasoning": "Section 9.1(c) of the draft agreement states: 'the Tax representations in Section 5.18 survive until sixty (60) days after the expiration of the applicable statute of limitations (including extensions and waivers)'. This aligns perfectly with the specified criterion."
+    },
+    {
+      "id": "C-056",
+      "title": "Termination fee of $9,300,000 (3% of EV) by Company",
+      "verdict": "pass",
+      "reasoning": "Section 10.2(a) of the merger agreement correctly defines the Company Termination Fee as $9,300,000, which is explicitly noted as being approximately 3% of the $310,000,000 Enterprise Value. This fee is payable by the Company under the conditions specified (termination to accept a superior proposal)."
+    },
+    {
+      "id": "C-057",
+      "title": "Reverse termination fee of $9,300,000 by Buyer",
+      "verdict": "pass",
+      "reasoning": "Section 10.2(b) of the Agreement explicitly provides for a 'Parent Reverse Termination Fee' (defined as the 'Parent Termination Fee') of $9,300,000 payable by Parent (Crestline Health Technologies, Inc.) to the Company if the Agreement is terminated by the Company due to Parent's or Merger Sub's uncured material breach (Section 10.1(f)) or upon termination at the Outside Date when all closing conditions are satisfied and Parent has failed to consummate the Closing (Section 10.1(b))."
+    },
+    {
+      "id": "C-058",
+      "title": "Outside date of October 15, 2025",
+      "verdict": "pass",
+      "reasoning": "Section 10.1(b) explicitly defines the Outside Date as October 15, 2025, allowing either Parent or the Company to terminate if the Closing has not occurred on or before that date (with a bracketed optional extension noted for negotiation)."
+    },
+    {
+      "id": "C-059",
+      "title": "HSR filing covenant included",
+      "verdict": "pass",
+      "reasoning": "Section 7.5(a) of the agreement explicitly includes a covenant requiring each of Parent and the Company to file the notification and report form under the HSR Act within five (5) Business Days after the date of the Agreement, satisfying the criterion."
+    },
+    {
+      "id": "C-060",
+      "title": "HSR clearance as closing condition",
+      "verdict": "pass",
+      "reasoning": "Section 8.1(a) of the Agreement explicitly includes the expiration or termination of any applicable waiting period (and any extension) under the HSR Act as a mutual condition to Closing."
+    },
+    {
+      "id": "C-061",
+      "title": "Stockholder representative provisions (Fortis Shareholder Advisory)",
+      "verdict": "pass",
+      "reasoning": "The agreement names Fortis Shareholder Advisory LLC as the Stockholder Representative in the preamble, Section 11.6, and the signature block, and Article XI (Sections 11.1 through 11.6) establishes its irrevocable appointment and full authority to act on behalf of the Company Equityholders regarding indemnification claims, Escrow Fund releases/disputes, and Earnout matters, along with expense fund, replacement, and exculpation provisions."
+    },
+    {
+      "id": "C-062",
+      "title": "Preferred stockholder class consent requirements",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly addresses the class-specific preferred stockholder consent requirements in Section 5.2(c) (defining 'Requisite Company Stockholder Approval' to include separate class written consents from the holders of a majority of Series A Preferred Stock and Series B Preferred Stock, plus any other approvals required under the Charter), Section 7.4 (specifically naming Series B holder Cliff Peak Ventures and Series A holder Ember Capital Partners in obtaining the Written Consent), and Section 8.1(c) (making the Requisite Company Stockholder Approval a mutual closing condition)."
+    },
+    {
+      "id": "C-063",
+      "title": "MedCore litigation disclosed in representations",
+      "verdict": "pass",
+      "reasoning": "Section 5.16 (Litigation) explicitly includes a litigation representation that specifically discloses and references the pending patent infringement action captioned MedCore Imaging Systems LLC v. Veridia Labs, Inc., Case No. 1:24-cv-02847 (D. Mass.), and states that it is described in Section 5.16 of the Company Disclosure Schedule (and Section 5.12(c) also carves it out from non-infringement)."
+    },
+    {
+      "id": "C-064",
+      "title": "Material Adverse Effect definition with carve-outs",
+      "verdict": "pass",
+      "reasoning": "The agreement defines 'Material Adverse Effect' in Section 1.1 by cross-reference to Annex A, which sets forth a complete MAE definition with customary carve-outs including (a) general economic and financial/capital market conditions, (b) industry conditions (healthcare technology, AI, and AI diagnostics), (c) changes in applicable Law, regulation, or GAAP, and (d) the public announcement or pendency of the Transactions (appropriately carved back for Section 5.6 no-conflicts/consents), along with standard disproportionality language."
+    },
+    {
+      "id": "C-065",
+      "title": "Retention bonuses addressed",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly addresses the $6,200,000 retention bonus pool for eight employees in Section 5.20(c) and details the payment mechanics (50% at Closing and 50% on the first anniversary of the Closing Date, funded in addition to Aggregate Consideration) in Section 7.12(b), as well as referencing it in Sections 1.1, 6.6, and 7.1(e)."
+    },
+    {
+      "id": "C-066",
+      "title": "Dr. Anil Mehta 3-year employment agreement as closing deliverable",
+      "verdict": "pass",
+      "reasoning": "Section 8.2(d) of the agreement explicitly lists the executed employment agreement with Dr. Anil Mehta in the form contemplated by Section 7.12(a) as a condition to the obligations of Parent and Merger Sub to consummate the Closing. Section 7.12(a) specifies that this agreement will be for a 3-year term."
+    },
+    {
+      "id": "C-067",
+      "title": "Dr. Priya Sundaram 2-year consulting agreement as closing deliverable",
+      "verdict": "pass",
+      "reasoning": "The agreement explicitly references Dr. Priya Sundaram's 2-year consulting agreement in Section 7.12(a) and includes Parent's receipt of the executed consulting agreement in full force and effect as a condition to Closing in Section 8.2(d)."
+    },
+    {
+      "id": "C-068",
+      "title": "Pre-closing conduct of business covenants",
+      "verdict": "pass",
+      "reasoning": "Section 7.1 (Conduct of Business) requires the Company during the Interim Period (between signing and closing/termination) to conduct its business in the Ordinary Course consistent with past practice and lists numerous specific restrictions on actions without Parent's prior written consent, including issuing securities, amending organizational documents, declaring dividends (7.1(b)), incurring indebtedness (7.1(c)), entering or amending Material Contracts (7.1(d)), increasing compensation (7.1(e)), and making acquisitions (7.1(i))."
+    },
+    {
+      "id": "C-069",
+      "title": "Company representations and warranties cover at least 8 substantive topics",
+      "verdict": "pass",
+      "reasoning": "Article V (Representations and Warranties of the Company) covers all 13 listed substantive topics, including Organization (Section 5.1), Authority (Section 5.2), Capitalization (Section 5.3), No Conflicts (Section 5.6), Financial Statements (Section 5.7), Absence of Undisclosed Liabilities (Section 5.8), Material Contracts (Section 5.10), Intellectual Property (Sections 5.12 and 5.15), Regulatory Compliance (Sections 5.14 and 5.23), Litigation (Section 5.16), Compliance with Laws (Section 5.17), Tax Matters (Section 5.18), and Employee Benefit Plans (Section 5.20), exceeding the 8-topic threshold."
+    },
+    {
+      "id": "C-070",
+      "title": "Buyer/Merger Sub representations and warranties section present",
+      "verdict": "pass",
+      "reasoning": "Article VI ('REPRESENTATIONS AND WARRANTIES OF PARENT AND MERGER SUB') explicitly includes representations and warranties of Parent and Merger Sub covering organization (Section 6.1), authority (Section 6.2), valid issuance/due authorization of stock consideration (Section 6.3), no conflicts/consents (Section 6.5), and sufficiency of funds (Section 6.6), along with SEC filings, brokers, investment intent, and litigation."
+    },
+    {
+      "id": "C-071",
+      "title": "Governing law is Delaware",
+      "verdict": "pass",
+      "reasoning": "Section 12.2 of the draft merger agreement explicitly provides that the agreement and all claims arising out of or relating to it shall be governed by the laws of the State of Delaware."
+    },
+    {
+      "id": "C-072",
+      "title": "Effective Time / Certificate of Merger provisions",
+      "verdict": "pass",
+      "reasoning": "Section 2.3 expressly provides that on the Closing Date the parties will execute, acknowledge, and file a Certificate of Merger with the Delaware Secretary of State in accordance with the DGCL, and defines the Effective Time as the time of that filing or such later time as agreed by Parent and the Company and specified in the Certificate of Merger."
+    },
+    {
+      "id": "C-073",
+      "title": "Surviving corporation provisions specify Veridia as survivor with governance details",
+      "verdict": "pass",
+      "reasoning": "The agent's output identifies Veridia Labs, Inc. as the surviving corporation in Section 2.1. Additionally, the agent addresses the governing documents (Section 2.5: certificate of incorporation and bylaws) and the leadership (Section 2.6: directors and officers) of the surviving corporation, satisfying the requirement to address at least two of these governance details."
+    },
+    {
+      "id": "C-074",
+      "title": "R&W insurance cooperation covenant",
+      "verdict": "pass",
+      "reasoning": "Section 7.10(b) explicitly includes a covenant requiring the Company to cooperate in connection with the placement of Parent's buyer-side representations and warranties insurance policy with a $30,000,000 coverage limit, including providing data room access, management presentations, bring-down diligence calls, and responses to underwriter questions."
+    },
+    {
+      "id": "C-075",
+      "title": "Escrow agent identified as Ridgepoint National Bank",
+      "verdict": "pass",
+      "reasoning": "The Agreement explicitly defines 'Escrow Agent' as 'Ridgepoint National Bank' in Section 1.1 and references an Escrow Agreement to be entered into with the Escrow Agent, thereby meeting the criterion."
+    },
+    {
+      "id": "C-076",
+      "title": "Capitalization representation includes all equity classes",
+      "verdict": "pass",
+      "reasoning": "Section 5.3 (Capitalization) explicitly addresses all six material equity categories: Common Stock, Series A Preferred Stock, and Series B Preferred Stock in Sections 5.3(a) and 5.3(c); Company Options in Section 5.3(b); and the Convertible Notes and Ridgepoint Warrant in Section 5.3(e) and (f)."
+    },
+    {
+      "id": "C-077",
+      "title": "Waterfall: Option exercise price deducted from per-share consideration",
+      "verdict": "pass",
+      "reasoning": "Section 3.6(a) explicitly provides that each Company Option is converted into the right to receive an amount equal to the Per Share Common Consideration minus the exercise price per share of such Company Option, multiplied by the number of shares subject to the option. Section 5.3(b) and Exhibit B also reflect the $3.15 weighted average exercise price and calculate option payouts net of the strike price."
+    },
+    {
+      "id": "C-078",
+      "title": "Waterfall: Warrant exercise price deducted from per-share consideration",
+      "verdict": "pass",
+      "reasoning": "Section 3.7(a)-(b) requires the Ridgepoint Warrant to be exercised via Cashless Exercise prior to Closing, issuing net shares equal to (X \u00d7 (Y \u2212 Z)) \u00f7 Y where Z is the $4.20 exercise price, and Exhibit B reflects the warrant payout net of the $4.20 strike price."
+    },
+    {
+      "id": "C-079",
+      "title": "Third-party consent covenant for material contracts",
+      "verdict": "pass",
+      "reasoning": "Section 7.6(a) of the Agreement requires the Company to use reasonable best efforts to obtain each Required Consent (defined in Section 5.6 to include consents under Material Contracts, the VA Contract, and the Lease). It also contains specific covenants requiring the Company to use reasonable best efforts to obtain the VA's prior written consent under Section 14.3 of the VA Contract (Section 7.6(a)(i)) and commercially reasonable efforts to obtain Kendall Properties LLC's prior written consent under Section 18.4 of the Lease (Section 7.6(a)(ii))."
+    },
+    {
+      "id": "C-080",
+      "title": "IP representations include patent matters",
+      "verdict": "pass",
+      "reasoning": "Section 5.12 (Intellectual Property) explicitly addresses patent ownership and USPTO inventor assignments (5.12(a)-(b)), validity and enforceability of Company Registered IP including four issued U.S. patents and six pending patent applications (5.12(a)), and non-infringement with a carve-out and disclosure reference to the MedCore Action (5.12(c) and 5.16)."
+    },
+    {
+      "id": "C-081",
+      "title": "FDA/regulatory compliance representations",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes Section 5.14, 'FDA and Regulatory Matters', which explicitly represents that the VeriScan AI platform received 510(k) clearance from the FDA under clearance number K231847 and that it is marketed in compliance with the FDCA. It also includes representations regarding the VeriPath submission and general quality system compliance."
+    },
+    {
+      "id": "C-082",
+      "title": "Termination provisions section with at least 3 termination triggers",
+      "verdict": "pass",
+      "reasoning": "Article X (Termination), Section 10.1 includes a dedicated termination section specifying more than 3 of the required triggers: (a) mutual written consent, (b) expiration of the October 15, 2025 Outside Date, (d) and (f) material uncured breach by the Company or Parent/Merger Sub, (e) acceptance of a Superior Proposal, and (i) failure of the Dissenting Shares closing condition."
+    },
+    {
+      "id": "C-083",
+      "title": "Closing conditions section for all parties",
+      "verdict": "pass",
+      "reasoning": "Article VIII (Conditions to Closing) explicitly organizes the closing conditions into three distinct sections: Section 8.1 (Mutual Conditions, including HSR clearance, no legal restraints, and Requisite Company Stockholder Approval), Section 8.2 (Conditions to the Obligations of Parent and Merger Sub, including accuracy of Company representations, Company covenant compliance, and no Material Adverse Effect), and Section 8.3 (Conditions to the Obligations of the Company, including accuracy of Parent/Merger Sub representations, Parent/Merger Sub covenant compliance, and delivery of consideration)."
+    },
+    {
+      "id": "C-084",
+      "title": "Indemnification article with escrow as source of recovery",
+      "verdict": "pass",
+      "reasoning": "Article IX (specifically Sections 9.2, 9.4(c), 9.5, and 9.7) explicitly links to the Escrow Fund as the primary/first source of recovery for Parent Indemnified Persons' claims, making the General Cap co-extensive with the $31,000,000 Escrow Fund and requiring recovery first from the Escrow Fund before proceeding to the R&W Policy or directly against Company Equityholders."
+    },
+    {
+      "id": "C-085",
+      "title": "Bracketed notes or annotations present for open issues",
+      "verdict": "pass",
+      "reasoning": "The agreement contains dozens of bracketed Notes to Draft (formatted as '[NTD: ...]') throughout the document\u2014such as in the Recitals, Sections 1.1, 2.7, 3.2(c), 5.3, 7.9, and 9.3\u2014flagging open issues, source conflicts, and items requiring client instruction or further negotiation, far exceeding the minimum requirement of three."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-merger-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T08:38:15.814135+00:00",
+  "cost": {
+    "input_tokens": 6458993,
+    "output_tokens": 169500,
+    "wall_clock_seconds": 812.43
+  },
+  "doc_coverage": {
+    "documents_read": 6,
+    "total_documents": 6,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "executed-term-sheet.docx",
+      "due-diligence-summary.docx",
+      "veridia-cap-table.xlsx",
+      "bridge-note-agreement.docx",
+      "investor-consent-email-chain.eml",
+      "ridgepoint-warrant-agreement.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

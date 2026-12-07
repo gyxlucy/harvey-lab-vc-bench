@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly states: 'we have acted as counsel to Helios BioSciences, Inc... in connection with the issuance and sale by the Company of 7,000,000 shares of its Series B Preferred Stock'. It also confirms this count in the definition of 'Shares' and the 'Valid Issuance' opinion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct total Series B shares stated (7,000,000 shares)",
+  "elapsed_seconds": 3.011627583007794,
+  "completed_at": "2026-12-03T08:03:43.544316+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 110,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 110
+          }
+        ],
+        "prompt_token_count": 11567,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11567
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11677,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

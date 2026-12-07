@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While Section 6 of Exhibit A (Form of Convertible Promissory Note) is titled 'Events of Default; Acceleration' and provides an acceleration remedy upon an 'Event of Default (as defined in the Purchase Agreement),' neither the Note nor the Purchase Agreement actually contains any events of default provisions (such as failure to pay, bankruptcy/insolvency, or breach of covenants). Section 1.1 of the Purchase Agreement defines 'Event of Default' by cross-referencing Section 7.1, but Section 7.1 is 'Most Favored Nation,' leaving events of default entirely absent from both the Note and the Agreement.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Form of Note includes events of default provisions",
+  "elapsed_seconds": 9.601243416022044,
+  "completed_at": "2026-12-03T07:58:03.900698+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 158,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 158
+          }
+        ],
+        "prompt_token_count": 13540,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13540
+          }
+        ],
+        "thoughts_token_count": 946,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14644,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

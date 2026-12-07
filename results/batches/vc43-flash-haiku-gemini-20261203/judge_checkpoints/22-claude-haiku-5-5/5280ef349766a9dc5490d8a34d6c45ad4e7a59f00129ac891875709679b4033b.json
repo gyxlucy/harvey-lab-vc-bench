@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memorandum thoroughly analyzes the conflict between the RSPA vesting schedule (under which all 3,000,000 shares fully vested on March 14, 2023, lapsing the Company's repurchase option) and the Separation Agreement/Company records (which reflect a repurchase of 600,000 shares, leaving 2,400,000 shares). It explicitly notes that if the RSPA schedule controls, the Company repurchased 600,000 vested shares without a contractual right and Dr. Yuen could seek rescission or return of those shares, and it also demonstrates the resulting impact on total share ownership (2.4M vs. 3.0M) in its co-sale calculation in Section 4.C5.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Notes correct share count is 3,000,000 not 2,400,000",
+  "elapsed_seconds": 9.661026916990522,
+  "completed_at": "2026-12-03T08:35:09.088985+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 198,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 198
+          }
+        ],
+        "prompt_token_count": 12739,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12739
+          }
+        ],
+        "thoughts_token_count": 1114,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14051,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

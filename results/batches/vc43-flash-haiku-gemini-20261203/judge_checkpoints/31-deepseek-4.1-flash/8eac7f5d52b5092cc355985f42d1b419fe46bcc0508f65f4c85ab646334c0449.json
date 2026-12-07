@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly states in the 'Economic Terms' section table (2.3) that Okafor's Change of Control treatment is '1x principal + interest, cash'. It further reinforces this in section 3.5, stating 'Okafor --- 1x cash. Okafor: 1x principal + interest, cash. The most Company-favorable CoC term.' This correctly identifies the 1x par repayment without an additional multiplier.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Okafor CoC: 1x repayment (par) of principal plus interest",
+  "elapsed_seconds": 2.6173117499565706,
+  "completed_at": "2026-12-04T02:51:49.806676+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 10080,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10080
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10213,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

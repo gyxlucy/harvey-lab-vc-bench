@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies this issue in Section II, Issue 4, bullet 3. It correctly points out that Section 9.1(b) requires subordination agreements for SAFEs/convertible notes, which conflicts with Section 6.9 and the CFO-certified cap table showing that the relevant investors hold Series A Preferred Stock, not SAFEs or notes.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Identifies subordination agreement for nonexistent instruments",
+  "elapsed_seconds": 3.8530272920033894,
+  "completed_at": "2026-12-04T02:51:02.339968+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 111,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 111
+          }
+        ],
+        "prompt_token_count": 10125,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10125
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10236,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

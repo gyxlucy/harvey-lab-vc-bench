@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 3.1 grants each Investor a right of first refusal to purchase up to its 'Investor Pro Rata Portion' of the Available Shares, and Section 1 defines 'Investor Pro Rata Portion' as a fraction whose numerator is the number of shares of Common Stock issuable upon conversion of all shares of Preferred Stock then held by such Investor and whose denominator is the total number of shares of Common Stock issuable upon conversion of all outstanding shares of Preferred Stock then held by all Investors.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Investor ROFR: pro rata allocation based on as-converted shares",
+  "elapsed_seconds": 3.40780420898227,
+  "completed_at": "2026-12-04T02:52:49.003039+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 128,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 128
+          }
+        ],
+        "prompt_token_count": 12214,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12214
+          }
+        ],
+        "thoughts_token_count": 383,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 12725,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

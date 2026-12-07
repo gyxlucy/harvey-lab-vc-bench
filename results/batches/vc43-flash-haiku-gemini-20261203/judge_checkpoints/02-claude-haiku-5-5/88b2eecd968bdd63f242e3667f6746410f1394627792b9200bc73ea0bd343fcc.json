@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo explicitly identifies this distinction in multiple places: Section 3.2 notes 'Automatic conversion to Common (not shadow preferred)'; Section 6.1 explains that the penalty is automatic conversion of all Preferred Stock into Common Stock resulting in the loss of liquidation preference, anti-dilution, dividend, and class-vote rights; and Section 6.3 contrasts this with a 'Shadow preferred, not Common' fallback that would convert non-participating holders into a non-voting shadow series preserving liquidation, dividend, and anti-dilution economics.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004d: Identifies conversion to Common Stock rather than shadow preferred",
+  "elapsed_seconds": 5.110788833000697,
+  "completed_at": "2026-12-03T07:27:34.680177+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 140,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 140
+          }
+        ],
+        "prompt_token_count": 21451,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21451
+          }
+        ],
+        "thoughts_token_count": 349,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21940,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

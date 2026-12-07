@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The cover memo does not flag a fractional share problem or identify that the 262,500 shares remaining after the one-year cliff do not divide evenly into 36 monthly installments (7,291.6667 shares per month). While Section 6 briefly notes as a drafting choice that monthly installments are rounded down with the remainder added to the final installment under Plan §6.4(d) and Agreement §3(d), the fractional share issue and the underlying math are never explicitly identified or flagged.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo: Identifies fractional share problem in monthly vesting",
+  "elapsed_seconds": 10.044937666039914,
+  "completed_at": "2026-12-03T08:37:39.210344+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 134,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 134
+          }
+        ],
+        "prompt_token_count": 7729,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 7729
+          }
+        ],
+        "thoughts_token_count": 1914,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9777,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

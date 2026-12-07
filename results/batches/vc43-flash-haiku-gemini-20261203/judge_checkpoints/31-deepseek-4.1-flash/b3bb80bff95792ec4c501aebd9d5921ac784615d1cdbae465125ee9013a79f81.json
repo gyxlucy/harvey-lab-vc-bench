@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The output explicitly extracts Apex's conversion denominator definition as 'Company Capitalization' (Sections 2.1, 2.2, and 3.2) and repeatedly flags the ambiguity regarding whether the 1,000,000-share option pool is included (Sections 3.2, 4.4, 5.1, and 5.7), modeling both the 7.2M outstanding-only and 8.2M fully diluted scenarios.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Apex conversion denominator definition extracted as ambiguous",
+  "elapsed_seconds": 3.3614007080323063,
+  "completed_at": "2026-12-04T02:51:55.288026+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 126,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 126
+          }
+        ],
+        "prompt_token_count": 9841,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9841
+          }
+        ],
+        "thoughts_token_count": 442,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10409,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

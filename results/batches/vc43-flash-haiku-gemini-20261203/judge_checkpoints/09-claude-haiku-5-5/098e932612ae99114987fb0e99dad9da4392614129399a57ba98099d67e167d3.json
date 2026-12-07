@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's memorandum addresses the sufficiency of authorized shares in Section 5 (H-17) and Appendix A (Table 7). It analyzes the Common Stock authorized (15,000,000) against the sum of issued shares, option reserves, notes (at maturity conversion), and SAFEs (at liquidity event), concluding the headroom is sufficient. While the specific numbers in the agent's analysis differ slightly from the criterion's examples (e.g., 2,554,110 shares for note conversion vs. 2,821,412), the agent conducts the required analysis of authorized share sufficiency using the provided document's facts.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Addresses authorized share sufficiency",
+  "elapsed_seconds": 3.1806219579884782,
+  "completed_at": "2026-12-03T07:41:07.101250+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 183,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 183
+          }
+        ],
+        "prompt_token_count": 19322,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 19322
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19505,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

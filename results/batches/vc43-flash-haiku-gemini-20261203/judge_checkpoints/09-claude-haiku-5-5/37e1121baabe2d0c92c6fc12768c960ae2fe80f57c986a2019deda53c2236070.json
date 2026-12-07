@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output includes Section 5.5 in the Convertible Note Purchase Agreement, which explicitly states: 'If neither a Qualified Financing nor a Change of Control has occurred on or before the Maturity Date, the entire outstanding principal amount of each Note, together with all accrued and unpaid interest thereon through the Maturity Date, shall automatically convert on the Maturity Date into shares of Common Stock at the Valuation Cap Price, determined as of the Maturity Date.' This satisfies the specified criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "NPA includes maturity default conversion provision",
+  "elapsed_seconds": 2.4816148749669082,
+  "completed_at": "2026-12-03T07:41:16.762244+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 25960,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25960
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26092,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

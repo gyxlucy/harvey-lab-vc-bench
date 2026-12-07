@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output uses the bracketed placeholders [8,750,000] and [$5.7143] throughout the document, which are explicitly marked as needing resolution and are inconsistent with the underlying deal economics identified in the agent's own Notes to Draft (NTD). Because these figures remain as unresolved placeholders rather than confirmed, correct values in the substantive portions of the consent, the document fails to satisfy the requirement to use the specific share count and price.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Consent: Uses correct Series B share count (8,750,000) and price ($5.7143)",
+  "elapsed_seconds": 3.19604537502164,
+  "completed_at": "2026-12-03T08:45:14.226910+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 136,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 136
+          }
+        ],
+        "prompt_token_count": 10833,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10833
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10969,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

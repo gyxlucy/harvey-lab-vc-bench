@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the memo identifies that the Series C term sheet's $8.18 price per share is based on an incorrect fully diluted share count of 22,004,000 shares, it never identifies the correct fully diluted share count of 23,170,616 shares. In its main reconciliation (Parts III–V), the memo omits the 450,000 shares of Common Stock from exercised options (using 10,000,000 Common shares instead of 10,450,000) and reports corrected counts of 22,570,616 (pre-increase, ex-warrant), 25,070,616 (post-increase, ex-warrant), and 25,220,616 (post-increase, incl. warrant). Even in Section VIII.F.1 when adjusting the 409A Report's share count (which uses 10,450,000 Common shares), the memo miscalculates the corrected figure as 23,220,616 shares rather than 23,170,616 shares.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Identifies term sheet price per share based on wrong share count",
+  "elapsed_seconds": 18.926711458014324,
+  "completed_at": "2026-12-04T02:41:05.703677+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 297,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 297
+          }
+        ],
+        "prompt_token_count": 14650,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14650
+          }
+        ],
+        "thoughts_token_count": 3621,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18568,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

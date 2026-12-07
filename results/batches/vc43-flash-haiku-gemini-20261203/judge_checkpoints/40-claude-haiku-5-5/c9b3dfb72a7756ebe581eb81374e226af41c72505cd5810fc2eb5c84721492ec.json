@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies in section G-9 that the existing $500K expense fund is too thin, and provides a clear recommendation to increase it to '$1.0M (fallback $750K)', which falls precisely within the required range of $750,000 to $1,500,000.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_012: Recommends increasing expense fund to $750K-$1.5M range",
+  "elapsed_seconds": 9.99155699997209,
+  "completed_at": "2026-12-03T09:17:18.002809+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 112,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 112
+          }
+        ],
+        "prompt_token_count": 22545,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22545
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 22657,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

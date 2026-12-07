@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memorandum fails to identify the vesting math discrepancy. Instead of recognizing that Dr. Yuen's shares would have been fully vested by March 14, 2023 (48 months from the March 14, 2019 RSPA), the memorandum accepts the Separation Agreement's statement at face value, asserting that only 1,950,000 shares are vested and that the Board minutes erroneously overstated the vested position by 450,000 shares.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Identifies vesting discrepancy (Yuen fully vested by March 14, 2023)",
+  "elapsed_seconds": 3.442316083004698,
+  "completed_at": "2026-12-04T02:52:16.319783+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 137,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 137
+          }
+        ],
+        "prompt_token_count": 5321,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5321
+          }
+        ],
+        "thoughts_token_count": 425,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5883,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

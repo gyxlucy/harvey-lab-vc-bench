@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the discrepancy between the angel investors' stated share count (157,143 shares) and the calculated share count based on their investment amount ($3,000,000 / $7.00 = 428,571 shares) in Section 13.2 and Section 13.3, and further highlights this in Flag 13-A.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags share count discrepancy for angel investors",
+  "elapsed_seconds": 2.987687124987133,
+  "completed_at": "2026-12-04T02:38:59.344750+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 124,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 124
+          }
+        ],
+        "prompt_token_count": 23568,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23568
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23692,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

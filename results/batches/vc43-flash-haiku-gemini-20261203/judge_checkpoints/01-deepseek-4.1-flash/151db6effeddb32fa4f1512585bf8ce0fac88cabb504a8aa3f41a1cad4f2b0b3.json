@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo catalogs 28 changes and classifies them by guardrail compliance (OUT vs. Within in Section III) and negotiating posture (Tier 1 Reject, Tier 2 Negotiable, Tier 3 Accept in Section V), but it does not assign a risk level or severity categorization (such as Critical, High, Medium, Low, or an equivalent severity scale) to the identified material changes.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Provides risk level assessment for each material change",
+  "elapsed_seconds": 8.059088582987897,
+  "completed_at": "2026-12-03T07:29:01.831691+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 110,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 110
+          }
+        ],
+        "prompt_token_count": 9705,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9705
+          }
+        ],
+        "thoughts_token_count": 943,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10758,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

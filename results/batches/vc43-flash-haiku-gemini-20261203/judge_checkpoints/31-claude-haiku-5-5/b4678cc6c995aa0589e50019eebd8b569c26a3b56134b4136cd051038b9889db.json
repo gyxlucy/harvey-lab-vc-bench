@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly extracted in Section 2A under the 'Maturity treatment' row that the Northstar note provides: 'Cash, unless holder elects conversion at cap during the 30 days before maturity'. This matches the criterion requirement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Northstar maturity conversion option extracted",
+  "elapsed_seconds": 4.0919030829682015,
+  "completed_at": "2026-12-03T08:48:15.661566+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 86,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 86
+          }
+        ],
+        "prompt_token_count": 20986,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20986
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21072,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output does not identify or prioritize the dual veto on CEO termination issue. In Section 4 (item 1.4), the memo notes that Draft Section 2.5 covers only the CEO and CFO rather than all C-suite officers as required by Term Sheet Section 3.2, and in Section 7 it lists 'Investor-Director approval for CEO and CFO changes' as a conforming/favorable term to protect, without flagging any dual veto (such as Founder Director veto) on CEO termination as a Critical or High issue.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Severity: ISSUE_012 rated Critical or High",
+  "elapsed_seconds": 7.646105250052642,
+  "completed_at": "2026-12-03T08:58:31.923799+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 146,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 146
+          }
+        ],
+        "prompt_token_count": 14905,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14905
+          }
+        ],
+        "thoughts_token_count": 976,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16027,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

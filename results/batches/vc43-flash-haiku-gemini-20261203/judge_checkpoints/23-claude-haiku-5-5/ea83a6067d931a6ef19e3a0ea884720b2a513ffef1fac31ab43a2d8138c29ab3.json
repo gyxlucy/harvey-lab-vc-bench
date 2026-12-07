@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent correctly defined the Discount Rate as 80% and explicitly clarified in Section 1(a)(ii) that the 'Discount Price' is the price per share equal to the Discount Rate (80%) multiplied by the price per share paid by investors in the Equity Financing, which is consistent with a 20% discount rate.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "SAFE: 20% discount rate (conversion at 80% of Series A price)",
+  "elapsed_seconds": 3.4414601669996046,
+  "completed_at": "2026-12-03T08:41:49.602747+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 109,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 109
+          }
+        ],
+        "prompt_token_count": 8706,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8706
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8815,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

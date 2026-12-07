@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the circularity in the post-money SAFE formula in Section 3.1, provides the correct algebraic solution (CC = 9,000,000 ÷ (1 − 1,500,000/10,000,000 − 250,000/6,000,000)), and explains that the cap table must be rebuilt using these corrected figures to account for the conversion shares of both SAFEs within the capitalization definition.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Memo explains or recommends resolution of SAFE circularity",
+  "elapsed_seconds": 3.313650999974925,
+  "completed_at": "2026-12-03T08:41:55.256498+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 148,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 148
+          }
+        ],
+        "prompt_token_count": 9741,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9741
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9889,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

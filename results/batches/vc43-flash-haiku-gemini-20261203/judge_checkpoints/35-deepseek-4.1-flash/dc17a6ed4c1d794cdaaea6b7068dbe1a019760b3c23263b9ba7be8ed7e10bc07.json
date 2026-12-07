@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the conflict in Section 7 of the document: 'SHA § 5.1(c) confirms that below that threshold [3.0x], the 60% Series C consent is still required in addition to the Drag-Along Approval.' The agent notes this as a 'MATERIAL DEVIATION' and clearly flags the interplay between the two provisions.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Conflict between drag-along and protective provisions for below-3.0x transactions",
+  "elapsed_seconds": 2.2203499999595806,
+  "completed_at": "2026-12-04T02:35:29.911304+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 113,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 113
+          }
+        ],
+        "prompt_token_count": 9416,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9416
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9529,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

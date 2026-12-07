@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The consent never recites that the total outstanding voting shares (on an as-converted basis) equal 14,700,000. While it separately lists 8,200,000 shares of Common Stock outstanding and 6,500,000 shares of Series A Preferred Stock outstanding (1:1 conversion) in Recital B—and implicitly uses 14,700,000 as the denominator when stating that 13,500,000 consenting shares represent approximately 91.84% of the outstanding capital stock—the number 14,700,000 is never explicitly stated anywhere in the document (the only aggregate share count recited in Recital B is 17,500,000 on a fully diluted, pre-money basis).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Consent: Recites total outstanding votes as 14,700,000",
+  "elapsed_seconds": 12.75010891596321,
+  "completed_at": "2026-12-04T02:41:30.341943+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 213,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 213
+          }
+        ],
+        "prompt_token_count": 8103,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8103
+          }
+        ],
+        "thoughts_token_count": 2564,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10880,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

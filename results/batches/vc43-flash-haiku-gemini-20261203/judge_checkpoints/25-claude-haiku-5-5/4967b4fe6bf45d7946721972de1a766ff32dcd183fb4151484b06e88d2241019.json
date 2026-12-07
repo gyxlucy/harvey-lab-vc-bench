@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly states in section 4, item 4 ('Practical effect') that 'The NSO portion (about 246,104 shares) is an NSO regardless' and notes that exercise after three months may 'convert the ISO portion to an NSO.' While it discusses the ISO/NSO distinction and the impact of the $100k limit, the memo does not explicitly explain the rule that shares exceeding the $100,000 annual ISO limit (the 'ISO limitation') are automatically treated as NSOs. It mentions the limit and describes the conversion risk, but does not clearly state the automatic recharacterization mechanism for the excess shares themselves.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo: Explains that excess shares over $100K limit are automatically treated as NSOs",
+  "elapsed_seconds": 2.9863769170478918,
+  "completed_at": "2026-12-03T08:37:30.726868+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 181,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 181
+          }
+        ],
+        "prompt_token_count": 7833,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 7833
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8014,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

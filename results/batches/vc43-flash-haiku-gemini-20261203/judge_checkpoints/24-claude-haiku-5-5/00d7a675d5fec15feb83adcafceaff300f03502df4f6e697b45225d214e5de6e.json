@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified and included the Company's principal office address as 4712 Prairie Wind Drive, Suite 200, Ames, Iowa 50010 in the summary table and the signature section of the Founders Stock Purchase Agreement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "FSPA references Company's principal office correctly",
+  "elapsed_seconds": 2.6857702920096926,
+  "completed_at": "2026-12-03T08:38:24.763683+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 91,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 91
+          }
+        ],
+        "prompt_token_count": 17084,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17084
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17175,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

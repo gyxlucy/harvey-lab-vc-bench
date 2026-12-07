@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Although the memo acknowledges in Section III.B.2 that 450,000 options have been exercised and notes in Section VIII.F.1 that the 409A Report uses 10,450,000 common shares, the memo's own corrected capitalization analysis and tables (Sections III.C, V.A, and V.B) use only 10,000,000 shares of Common Stock (Maya Chen 5,000,000 + Raj Venkatesh 3,500,000 + Lena Ostrowski 1,500,000) and omit the 450,000 shares from exercised options, resulting in an incorrect pre-money fully diluted total of 25,220,616 instead of 25,670,616.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct common stock outstanding count",
+  "elapsed_seconds": 9.960620750032831,
+  "completed_at": "2026-12-04T02:41:08.729463+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 223,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 223
+          }
+        ],
+        "prompt_token_count": 14657,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14657
+          }
+        ],
+        "thoughts_token_count": 1831,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16711,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

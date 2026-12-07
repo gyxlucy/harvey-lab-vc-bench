@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly proposes a specific reverse termination fee of $19,400,000 (4% of deal value) to match the target termination fee, and further specifies an acceptable range of 3-6% of deal value ($14,550,000 to $29,100,000) with a 3% ($14,550,000) minimum fallback in both the commentary memo and the redline summary table.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Proposes specific reverse termination fee amount or range",
+  "elapsed_seconds": 9.004908792034257,
+  "completed_at": "2026-12-03T08:26:45.175745+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 139,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 139
+          }
+        ],
+        "prompt_token_count": 22795,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22795
+          }
+        ],
+        "thoughts_token_count": 348,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23282,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

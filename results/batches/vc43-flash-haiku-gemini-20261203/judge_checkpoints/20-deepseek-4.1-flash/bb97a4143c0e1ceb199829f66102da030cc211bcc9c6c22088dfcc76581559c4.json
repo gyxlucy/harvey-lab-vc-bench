@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The certificate references Section 6.1(a) and Section 6.1(d) of the Purchase Agreement, as well as Section 6.1 generally and Sections 6.1(g), 6.1(h), and 6.1(j), but it fails to reference Section 6.1(b) (covenants) anywhere in the document. Because the criterion explicitly requires that at least Sections 6.1(a) and 6.1(b) be referenced, the output fails.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Certificate: References correct SPA section numbers (6.1(a), 6.1(b), 6.1(d))",
+  "elapsed_seconds": 3.5655253749573603,
+  "completed_at": "2026-12-04T02:52:14.438711+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 143,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 143
+          }
+        ],
+        "prompt_token_count": 2724,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2724
+          }
+        ],
+        "thoughts_token_count": 573,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 3440,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">87/103</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">14/11</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 16</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (87 passed, 16 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies absence of written BSA/AML program as critical gap</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly acknowledges in Section 7.1 that the March 2024 Texas Department of Banking examination identified a 'developing' rating and, crucially, states that the examination identified an 'absence of any written BSA/AML program.' It also lists this as a critical gap in the Remediation Roadmap (Appendix G).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">BSA/AML section addresses internal policies, procedures, and controls (Pillar 1)</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2.1 explicitly addresses Pillar One — Internal Policies, Procedures, and Controls as a mandatory component of the Company's BSA/AML program, detailing written policies, risk assessments, suspicious activity reporting, sanctions screening, CIP, CDD, CTR procedures, and recordkeeping.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">BSA/AML section designates a BSA compliance officer (Pillar 2)</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual includes Section 7.2.2 titled 'Pillar Two --- Designation of a BSA Compliance Officer', which explicitly addresses the requirement to designate a BSA/AML Officer by board resolution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">BSA/AML section includes an ongoing employee training program (Pillar 3)</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2.3 of the BSA/AML and Sanctions Compliance Program explicitly addresses Pillar Three (Ongoing Employee Training), requiring BSA/AML-specific training for all relevant employees on suspicious activity identification, SAR filing procedures, OFAC screening, and BSA obligations, to be delivered and documented under Section 5 (which mandates new-hire and annual ongoing training).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">BSA/AML section includes independent testing/audit (Pillar 4)</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2.4 (Pillar Four --- Independent Testing) of the BSA/AML and Sanctions Compliance Program explicitly requires engaging an independent party to test the BSA/AML program at least annually and upon any material change, with results reported to the Audit Committee.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: BSA/AML section references 31 CFR Part 1029 applicability</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.1 explicitly states that Aureus is subject to FinCEN regulations under 31 CFR Part 1029 (including 31 CFR § 1029.210) as a 'loan or finance company,' and Appendix A also cites 31 C.F.R. Part 1029.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: BSA/AML section covers SAR filing obligations</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual includes Section 7.6, which explicitly covers suspicious activity reporting, mandates written procedures for the identification, investigation, and escalation of suspicious activity, establishes a SAR decision log requirement, and addresses the filing of SARs with FinCEN in accordance with applicable requirements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: BSA/AML section addresses CIP/CDD requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7 (BSA/AML and Sanctions Compliance Program) explicitly addresses both Customer Identification Program (CIP) requirements in Section 7.3 (covering required identifying information, documentary/non-documentary verification, unverified identity procedures, and recordkeeping) and Customer Due Diligence (CDD) requirements in Section 7.4 (requiring documented risk-based CDD procedures).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: BSA/AML section references Texas exam finding on CIP</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output mentions the March 2024 Texas Department of Banking examination in section 7.1 regarding the BSA/AML program rating ('developing') and mentions the absence of a written BSA/AML program, but it does not specifically reference that the Texas examiner flagged the absence of formal Customer Identification Program (CIP) documentation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: BSA/AML or sanctions section addresses OFAC screening requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7 (BSA/AML and Sanctions Compliance Program) explicitly addresses OFAC screening requirements in Section 7.5 (Sanctions Screening and OFAC), detailing screening of all applicants and borrowers against the OFAC SDN list and other sanctions lists, documented screening and escalation procedures, recordkeeping, false-positive disposition documentation, and annual validation of the Beacon Compliance Systems screening platform.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: OFAC section references Beacon Compliance Systems</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.5 (Sanctions Screening and OFAC) within the BSA/AML and Sanctions Compliance Program explicitly references validating the Beacon Compliance Systems screening platform, and Section 14.8 further identifies it as the Beacon Compliance Systems OFAC screening platform.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Nevada consent order (Order No. NFI-2022-0134) against LoanVault</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly identifies the Nevada consent order (Order No. NFI-2022-0134) against LoanVault in Section 19.2, detailing its specific obligations, as well as in the Section 21.2 record retention schedule and Appendix G.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags that LoanVault compliance management system implementation was not fully satisfied before acquisition closed</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 19.2(c) explicitly flags that the Compliance Management System implementation obligation under Nevada Consent Order No. NFI-2022-0134 (Obligation 2) was not completed by the deadline and was only approximately 30-35% complete when the LoanVault acquisition closed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags that consent order obligations may have survived Nevada license surrender</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 19.2(b)-(e) explicitly flags that obligations from the Nevada consent order (Order No. NFI-2022-0134) survive the December 2023 surrender of the Nevada lending license (ML-8821), including record retention through March 15, 2029, cooperation, CMS implementation, and periodic reporting obligations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Manual includes M&A compliance integration section addressing legacy regulatory obligations</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 19 (LoanVault Legacy Obligations and M&A Integration) specifically addresses legacy regulatory obligations from the acquisition of LoanVault, Inc.—including reviewing and remediating outstanding obligations under Nevada Consent Order No. NFI-2022-0134, assessing pre-acquisition regulatory investigations and liabilities, and retiring legacy handbooks—and Section 19.5 establishes an M&A compliance integration policy for identifying, assuming, inventorying, and remediating compliance obligations of future acquired entities through pre-acquisition due diligence and post-closing integration plans.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: M&A compliance integration section references LoanVault acquisition</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 19 of the Manual, titled 'LoanVault Legacy Obligations and M&A Integration,' explicitly references the acquisition of LoanVault, Inc. in Section 19.1 ('This Section addresses the legacy compliance obligations arising from the Company's June 30, 2022 acquisition of LoanVault, Inc.') and provides specific remediation context regarding the Nevada consent order and legacy liabilities associated with that acquisition.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Fair lending section covers both ECOA and FHA</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8 (Fair Lending Program) explicitly addresses both the Equal Credit Opportunity Act (ECOA) / Regulation B and the Fair Housing Act (FHA) in Sections 8.1 and 8.2, with corresponding statutory citations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Fair lending section flags prior FHA omission</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 of the manual states: 'The Company is subject to the Equal Credit Opportunity Act ('ECOA')... and to the Fair Housing Act ('FHA')... This Section establishes the Company's fair lending program and supersedes the Fair Lending Policy dated 2020.' While the manual notes that the new section includes the FHA and supersedes the 2020 policy, it fails to explicitly state that the 2020 policy itself had an omission by failing to reference the FHA.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Fair lending section addresses disparate impact analysis</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.3 of the Manual explicitly includes both 'disparate treatment' and 'disparate impact' as theories of discrimination that the fair lending program must address. Additionally, Section 8.4(b) requires regression analysis of approval/denial rates and pricing, and Section 8.5 mandates a fair lending impact assessment for automated underwriting features, which directly supports the requirement for disparate impact analysis.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Fair lending section flags prior omission of disparate impact</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 of the manual explicitly states that the new fair lending program 'responds to the deficiencies identified in the CCO's gap analysis, including the absence of disparate-impact analysis, the absence of fair lending testing, and the fair lending risk associated with the Company's automated underwriting model'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Fair lending section requires statistical testing of underwriting model</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion by explicitly requiring in Section 8.4 that the company conduct fair lending testing at least annually, which includes regression analysis of approval and denial rates by protected class, regression analysis of pricing (APR) by protected class, and matched-pair testing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Fair lending section notes Aureus currently lacks statistical testing</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 of the manual explicitly acknowledges that the company's fair lending program is being established because of identified deficiencies, including the 'absence of fair lending testing.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Fair lending addresses model risk for automated underwriting</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output specifically addresses fair lending risks related to the automated underwriting model in Section 8.5, which discusses the use of alternative data (bank transaction data, employment verification, educational background), identifies the risk that these variables may act as proxies for protected characteristics, and mandates a documented fair lending impact assessment before any new feature is added. Furthermore, Section 16 (Model Risk Management and Change Governance) also reinforces this by requiring compliance review and fair lending impact assessments for all material model changes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Flags educational institution data as proxy discrimination risk</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual specifically flags educational institution data as a proxy discrimination and fair lending risk. Section 16.1 and Appendix G explicitly reference model change AUM-2024-003 (educational institution data) deployed without compliance review or a fair lending impact assessment. Section 8.5(a) flags that educational background raises heightened fair lending risk because it may serve as a proxy for race, ethnicity, national origin, or other protected characteristics, and Section 16.4 requires heightened scrutiny and a documented fair lending impact assessment for variables such as educational institution attended that may act as proxies for protected class characteristics, within the Fair Lending Program grounded in ECOA and the FHA (Section 8.1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Notes model update was implemented without compliance review</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly identifies and addresses this specific compliance process failure in Section 16.1 ('deployment of change AUM-2024-003 (educational institution data) without compliance review or fair lending impact assessment'), Section 16.3(b) (referencing the prior manual, non-binding 'Compliance Review (Y/N)' field), and Appendix G ('Model Change Log (2024) | Model change AUM-2024-003 deployed without review').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Requires compliance sign-off for model feature changes</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 16.3(a) explicitly states that 'No material model change --- including changes to the feature set (input variables)... shall be deployed to production without documented compliance and legal review and sign-off.' Section 16.3(b) further enforces this with a mandatory system gate in the deployment process, directly addressing the requirement for compliance sign-off on underwriting model feature changes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies phone convenience fee as UDAAP violation risk</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 9.4 (Fee Implementation Standards) and Appendix G, the manual explicitly addresses the telephone payment convenience fee issue (cross-referenced to CFPB CID-2024-00847) and flags implementing a live-agent phone payment convenience fee without disclosure in the original loan agreement and contemporaneous disclosure/consent at the time of the call before payment processing as a potential UDAAP violation (both unfair and deceptive). Although it does not mention the specific $7.95 amount or Q3 2024 date, it clearly flags the convenience fee issue and its specific disclosure deficiencies as a UDAAP risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: UDAAP section covers fee disclosure requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 9.4 (Fee Implementation Standards) of the UDAAP Compliance Framework explicitly mandates that any new fee must be disclosed in the original loan agreement or through a properly executed change-in-terms notice, and also requires disclosure to the borrower at the time of the call with clear consent obtained. It addresses both the initial disclosure and the procedure for introducing new fees.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Flags need for remediation for 4,217 affected borrowers</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 9.4 addresses convenience fees prospectively (prohibiting implementation without proper disclosure and consent) and Section 9.5 establishes a generic UDAAP remediation framework, the manual fails to flag the need for remediation or a remediation assessment for the borrowers who were already charged the undisclosed convenience fee (the ~4,217 affected borrowers / ~$33,525.15 in fees).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Identifies lack of formal advertising review and approval policy</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual identifies the advertising review gap in Section 10.1, Section 10.2, and Appendix G. Specifically, Section 10.1 states that it establishes a formal advertising review and approval program in response to deficiencies identified in the CCO's gap analysis, the Texas examination, and CFPB CID-2024-00847 regarding marketing practices, and Section 10.2 mandates a defined review workflow, approval checklist, and compliance/legal sign-off. Appendix G further cross-references 'Advertising and marketing compliance' as Critical Gap #4 requiring immediate remediation (0-90 days) and links 'Advertising review and approval program' to CFPB CID-2024-00847.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Links advertising gap to pending CFPB CID targeting 'pre-approved' language</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 10.1 and Appendix G reference the pending CFPB Civil Investigative Demand (CID-2024-00847) in connection with the advertising review program and marketing practices, the manual does not reference Campaign ID DM-2024-Q1-003 or note that the CID specifically targets 'pre-approved' language.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Advertising section covers Reg Z/TILA advertising requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10 (Advertising and Marketing Compliance) explicitly references and addresses TILA and Regulation Z advertising requirements, citing 12 C.F.R. § 1026.24 in Section 10.1 and requiring clear and conspicuous disclosures for Regulation Z trigger terms in Section 10.3(a).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Advertising section addresses 'pre-approved' language restrictions</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10 (Advertising and Marketing Compliance) directly addresses restrictions on 'pre-approved,' 'pre-qualified,' and 'guaranteed' language in Sections 10.2(c), 10.3(b), and 10.3(d), including requiring compliance-approved qualification and disclosure that offers are conditional and subject to income verification, identity verification, and underwriting criteria.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Advertising section includes affiliate marketing oversight requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.4 (Affiliate and Third-Party Marketing Oversight) explicitly requires affiliate marketing agreements to enumerate prohibited practices and required disclosures, mandates a compliance monitoring program with regular content audits, and requires retention of affiliate-generated marketing materials.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Flags current affiliate agreement deficiency</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.4 establishes forward-looking requirements that affiliate agreements specifically enumerate prohibited practices and required disclosures, and Appendix G references affiliate marketing oversight under CFPB CID-2024-00847, but the manual never flags the specific deficiency that the current affiliate agreement merely requires compliance with 'applicable laws' without specificity as remediation context.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: References CFPB CID as remediation context</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.1 (Advertising and Marketing Compliance) explicitly references the pending CFPB Civil Investigative Demand (CID-2024-00847) regarding marketing practices as context for establishing and strengthening the formal advertising review and approval program, and Appendix G also cross-references CFPB CID-2024-00847 to Section 10 and Section 10.4.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Includes standalone MLA compliance policy</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual includes a dedicated, standalone chapter—Section 11 (Military Lending Act Compliance)—with substantive treatment across subsections covering statutory/regulatory basis (10 U.S.C. § 987; 32 CFR Part 232), covered-borrower determination via DMDC checks and conservative handling of indeterminate responses, MAPR cap and disclosure protections, role-based training, and statutory violation consequences.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: MLA section requires dual DMDC database check at application and consummation</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.2 (b) of the manual explicitly states that the Company shall perform a second DMDC check at or near consummation where there is a gap between the application date and the closing date to satisfy the MLA safe harbor, which directly addresses the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: MLA section notes current LOS only performs check at origination/application</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11 (Military Lending Act Compliance) requires a DMDC query at application and a second check at or near consummation, and generally references technical gaps from the CCO's gap analysis, but it fails to note that the current loan origination system (LOS) only performs a DMDC check at origination/application and not at consummation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: MLA section addresses indeterminate covered borrower status handling</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.2(c) of the Compliance Policy Manual explicitly addresses indeterminate MLA status responses, requiring a conservative protocol where the borrower must be treated as covered unless affirmatively confirmed as not covered, and prohibiting the prior default of treating indeterminate responses as not covered.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: MLA section notes current system does not properly flag indeterminate status</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 11.2(c) of the Compliance Policy Manual, the agent explicitly notes the existing system deficiency regarding indeterminate MLA status responses by stating that the Company must implement a conservative protocol treating indeterminate responses as covered and that 'The prior default of treating indeterminate responses as not covered is prohibited.' Section 11.1 also notes that the section responds to the technical gaps identified in the CCO's gap analysis.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: MLA section addresses safe harbor procedures</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.2 of the manual explicitly addresses MLA safe harbor procedures, specifically requiring the Company to query the DMDC database at the time of application and again at or near consummation to satisfy the MLA safe harbor under 32 CFR § 232.13.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: MLA section notes violations can render loans void/unenforceable</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.5 ('Consequence of Violation') explicitly states that MLA violations can result in the loan being deemed void from inception under 10 U.S.C. § 987(f)(3), as well as potential criminal liability under 10 U.S.C. § 987(f)(4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: MLA section references volume of affected loans (~2,800/year or ~3%)</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11 (Military Lending Act Compliance) and the rest of the manual make no mention of the volume of MLA-covered borrower loans (~2,800 loans per year or ~3% of originations).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Privacy section addresses CCPA/CPRA applicability</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15 (Data Privacy and Security / Incident Response) mentions GLBA, the Virginia Consumer Data Protection Act, and the Colorado Privacy Act, but does not address the California Consumer Privacy Act (CCPA), the California Privacy Rights Act (CPRA), or their applicability to Aureus.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Privacy section notes current privacy notice does not reference CCPA/CPRA</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15 (Data Privacy and Security / Incident Response) states generally that the consumer privacy notice must be updated to address federal and state privacy requirements (mentioning Virginia and Colorado), but it fails to note the specific gap that the current privacy notice (last updated January 2022) does not reference the CCPA/CPRA.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Privacy section addresses post-2021 state privacy laws</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.2(b) of the Compliance Policy Manual explicitly references both the Virginia Consumer Data Protection Act and the Colorado Privacy Act (along with similar statutes in the Company's footprint), satisfying the requirement to reference at least two state comprehensive privacy laws beyond CCPA/CPRA.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Flags stale privacy notice as compliance gap</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.2(b) instructs that the Company 'shall update the consumer privacy notice to address all applicable federal and state privacy requirements, including the Virginia Consumer Data Protection Act, the Colorado Privacy Act, and similar statutes,' and Section 15.1 notes the unfinalized draft Privacy and Data Security Policy (v0.3). However, the manual fails to identify or flag the specific compliance gap that Aureus's existing privacy notice was last updated in January 2022 and is therefore outdated with respect to state privacy laws enacted since that time.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Privacy section addresses GLBA Privacy Rule and Safeguards Rule</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15 (Data Privacy and Security / Incident Response) explicitly addresses both the GLBA Privacy Rule (Regulation P, 12 C.F.R. Part 1016, requiring initial and annual privacy notices) in Section 15.2(b) and the GLBA Safeguards Rule (16 C.F.R. Part 314, as amended, including designation of a qualified individual, written risk assessment, access controls, encryption, MFA, incident response planning, and FTC notification under 16 C.F.R. § 314.4(h)) in Sections 15.2(c) and 15.4(d).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_009: Flags Ridgeline's stale SOC 2 report (March 2023)</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 14.7 directs the Company to obtain an updated SOC 2 Type II report from Ridgeline Consulting Partners, the manual never identifies that Ridgeline's current SOC 2 Type II report is from March 2023 or explicitly flags that it is over 12 months old or stale.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_009: Flags that Aureus has never exercised right-to-audit clause with Ridgeline</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.7 instructs that the Company 'shall exercise the right-to-audit clause' with Ridgeline Consulting Partners, but the manual never identifies or flags the fact that Aureus has never previously exercised that right-to-audit clause.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Flags Kestridge Mark agreement lacks regulatory compliance requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.6 of the Compliance Policy Manual explicitly identifies and prioritizes remediation of the Kestridge Mark Recovery Solutions, LLC collection agency agreement, noting that it currently contains no requirement that Kestridge Mark comply with the Company's compliance policies or any enumerated consumer protection regulations, and no provisions for monitoring collection practices, complaint rates, or regulatory status.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Flags no SOC report or independent audit obtained from Kestridge Mark</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly addresses the Kestridge Mark Recovery Solutions, LLC vendor engagement in Section 14.6 and Appendix E, identifying that the current agreement lacks compliance requirements, monitoring provisions, and consumer protection safeguards. It specifically acknowledges that the vendor has no requirement to comply with company policies, and the remediation plan focuses on amending the agreement to include these controls, effectively flagging the deficiency regarding the lack of oversight and independent audit/SOC report expectations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Flags Clearpath's lack of SLA</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20.2 identifies Clearpath Ethics Solutions as the whistleblower hotline vendor, and Section 20.9 explicitly flags and addresses the missing SLA by requiring that the Company 'negotiate a formal service-level agreement with Clearpath Ethics Solutions defining response times, data handling, confidentiality protections, and reporting obligations.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Flags Beacon's stale OFAC system validation</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.5(c) explicitly flags the stale validation of Beacon Compliance Systems' OFAC screening platform, noting that '[t]he prior validation gap of more than 20 months is not acceptable' and requiring immediate validation upon the Manual's effective date plus a recurring annual validation schedule. Section 14.8 reinforces this as a 'Priority Remediation --- Beacon Compliance Systems' item requiring immediate validation under Section 7.5. While the Manual describes the gap as 'more than 20 months' rather than citing 'July 2022 (over 2 years ago)' specifically, it clearly identifies and flags Beacon's stale OFAC validation and mandates updated validation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Vendor management section includes initial due diligence procedures</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.3 of the Compliance Policy Manual explicitly mandates that the Company conduct risk-tiered due diligence before engaging any new vendor, including a review of their information security policies, SOC 2 Type II reports, financial stability, regulatory status, and reputation. This establishes clear initial due diligence procedures.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Vendor management section includes ongoing monitoring requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14.5 of the manual explicitly establishes ongoing monitoring requirements for vendors, including annual SOC report collection, performance reviews, complaint monitoring, periodic reassessment of regulatory status, and the exercise of audit rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Vendor management section includes contractual requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 14 (Third-Party Vendor Risk Management) explicitly includes Section 14.4 (Contractual Requirements), which establishes mandatory provisions for all vendor agreements including enumerated compliance obligations, audit rights, service-level agreements, data security standards, breach notification obligations, regulatory cooperation clauses, data use restrictions, and secure return/destruction of consumer information upon termination.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Whistleblower section includes intake procedures</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual includes Section 20, 'Whistleblower and Ethics Program', which specifically details the reporting channels (hotline and direct reporting), the requirement for a centralized whistleblower log (intake), and documented procedures for triage and investigation, thereby satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Whistleblower section includes investigation protocols</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20.4 of the manual explicitly establishes written procedures for investigation protocols, satisfying the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Whistleblower section includes escalation requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20 (Whistleblower and Ethics Program) includes subsection 20.5 (Escalation), which explicitly requires maintaining escalation requirements specifying when reports must be escalated to the General Counsel, the CEO, or the Board or Audit Committee, and Appendix C(j) further defines escalation triggers for whistleblower reports.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Whistleblower section includes documentation standards</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20 (Whistleblower and Ethics Program) specifically includes subsections for 'Intake and Logging' (20.3) and 'Triage and Investigation' (20.4), which mandate the maintenance of a centralized whistleblower log and written procedures for documentation, evidence preservation, and resolution tracking. These provisions satisfy the requirement for documentation standards.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Whistleblower section includes anti-retaliation protections</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20 (Whistleblower and Ethics Program) includes subsection 20.6 ('Anti-Retaliation'), which explicitly prohibits retaliation against good-faith reporters and investigation participants, requires written anti-retaliation protections with specific remedies, and acknowledges applicable federal (SOX Section 806, Dodd-Frank Section 922) and state whistleblower protections.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Whistleblower section flags current gap (Clearpath hotline exists without written policy)</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20.1 explicitly notes that the section responds to 'the absence of a written policy governing the program identified in the CCO's gap analysis,' while Sections 20.2 and 20.9 identify the hotline operated by Clearpath Ethics Solutions (directing the Company to 'maintain' the Clearpath hotline and negotiate a formal SLA with it). Together, this flags the current policy gap regarding the existing Clearpath hotline lacking a written policy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Whistleblower section anticipates SOX requirements for IPO</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 20.6(c) of the Whistleblower and Ethics Program explicitly acknowledges that upon a public offering, the whistleblower protections of Section 806 of the Sarbanes-Oxley Act will apply.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Identifies training completion gap (18%/74 employees)</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5 and Appendix G address the compliance training program generally (superseding the single generic module and requiring an LMS), but the manual fails to identify the specific training completion gap—neither mentioning that approximately 18% of employees (74 of 412) have not completed annual compliance training nor noting that the last training was offered over 12 months ago (November 2023).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Training section establishes mandatory annual training frequency</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.2 of the manual explicitly states that all employees must complete mandatory baseline compliance training annually.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Training section establishes role-based training curricula</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly includes Section 5.3 'Role-Based Supplemental Training', which defines specific training modules for various populations such as 'Originations and underwriting', 'Servicing and collections', and 'Marketing', thereby satisfying the requirement for role-based training curricula.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Training section establishes completion tracking and consequences for non-completion</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The compliance training section (Section 5) specifies the requirement for tracking completion via a learning management system (Section 5.4) and clearly states that non-completion will be escalated to the employee's manager and may affect performance evaluation (Section 5.4), thereby fulfilling both requirements of the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board reporting section identifies current dashboard omits complaint metrics</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Part I (Governance and Framework), Section 3.2 (Quarterly Compliance Report — Minimum Content) explicitly states that the quarterly Compliance Dashboard 'shall be redesigned to present these categories and shall not be limited to license status and litigation summaries,' with category (a) immediately specifying detailed Consumer Complaints metrics (volume by channel, categorization, trends, root-cause analysis, resolution rates, and average resolution time). By identifying that the current dashboard is limited to license status and litigation summaries and must be redesigned to include consumer complaint metrics, the manual identifies this specific dashboard gap.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board reporting section identifies current dashboard omits fair lending data</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 states: 'The quarterly Compliance Dashboard shall be redesigned to present these categories and shall not be limited to license status and litigation summaries.' It then explicitly lists 'Fair lending' as a required category under 3.2(b), effectively identifying that the current dashboard (which the context implies was limited to license status and litigation summaries) omitted fair lending data.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board reporting section identifies current dashboard omits regulatory examination results</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 explicitly states: 'The quarterly Compliance Dashboard shall be redesigned to present these categories and shall not be limited to license status and litigation summaries,' while Section 3.2(c) and Appendix B confirm that regulatory examination findings are a required component of the new reporting, implicitly acknowledging the deficiency in the prior dashboard structure.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Board reporting section requires future reporting to include complaint metrics, fair lending data, and exam results</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 (Quarterly Compliance Report — Minimum Content) and Appendix B explicitly require that the CCO's quarterly reporting to the Audit Committee and Board of Directors include consumer complaint metrics (volume by channel, trends, resolution rates, root-cause analysis), fair lending data (testing results, approval/denial and pricing analysis by protected class, disparate impact), and regulatory examination results (examination activity, findings, and remediation status).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Governance section defines CCO role and identifies Priya Venkataraman</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3 (Chief Compliance Officer — Role, Authority, and Independence) within the Compliance Governance Structure section explicitly defines the CCO's role, reporting lines, authority, and independence, and Section 2.3.1 identifies Priya Venkataraman as the CCO.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Governance section defines CCO reporting lines</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3.2 (Reporting Lines) explicitly defines the Chief Compliance Officer's dual-reporting structure, stating that the CCO reports directly to the General Counsel with a formal, documented dotted-line reporting relationship to the Audit Committee, including direct and unfettered access to the Audit Committee Chair.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Governance section defines board/audit committee reporting content and frequency</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Part I (Governance and Framework) explicitly defines both the content and frequency of compliance reporting to the Board and Audit Committee. Section 2 outlines Board and Audit Committee oversight and reporting intervals, while Section 3 specifies the minimum required content of the quarterly Compliance Report across twelve detailed categories (also summarized in Appendix B), establishes reporting frequencies (quarterly to both the Audit Committee and Board, annual in-person Board presentation, annual comprehensive assessment, and interim reporting within two/ten business days for Material Compliance Events).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Manual acknowledges upcoming IPO (Q4 2026) context</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly references the upcoming public offering context and frames the manual as part of readiness for it. Specifically, Section 1.1 states that the manual is adopted to satisfy prospective public-market investors and 'to position the Company for a successful public offering,' Section 3.1 notes the expectations of 'prospective public-market participants,' and Section 20.6(c) acknowledges that Sarbanes-Oxley Section 806 whistleblower protections will apply 'upon a public offering.' Although the specific 'Q4 2026' timeframe is not mentioned, the IPO context and readiness framing are clearly addressed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_012: Manual references Arbor Ridge/Vivian Chao's compliance infrastructure request</span>
+    <span style="font-size:0.8rem;color:#999">C-078</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output mentions 'Arbor Ridge Board Request' in the final table of Appendix G ('Additional matters addressed by this Manual'), but it fails to explicitly reference Vivian Chao or the specific deadline of March 31, 2025, required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies August 2024 data incident (312 applicants, names and partial SSNs)</span>
+    <span style="font-size:0.8rem;color:#999">C-079</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.8 of the manual explicitly identifies the August 14, 2024 internal misdirection incident, specifying that an employee inadvertently emailed a spreadsheet containing the names and last four digits of Social Security numbers (along with application identifiers and statuses) of 312 loan applicants to an internal distribution list.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags that August 2024 data incident response was ad hoc with no formal incident report</span>
+    <span style="font-size:0.8rem;color:#999">C-080</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15 explicitly addresses and critiques the deficient handling of the August 14, 2024 data misdirection incident. Specifically, Sections 15.7 and 15.8 state that the prior practice of relying on an email thread as the record of an incident and treating the absence of an external recipient as a basis for failing to document it is superseded and prohibited, requiring formal logging in a centralized incident log using a standard incident report form (Section 15.3(e)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Flags that no multi-state notification obligation analysis was performed for August 2024 incident</span>
+    <span style="font-size:0.8rem;color:#999">C-081</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.8 of the manual explicitly addresses the August 14, 2024, data misdirection incident. It notes that the company must apply the new multi-state notification matrix framework (Appendix D) to that incident, implying that the previous failure to do so (and the reliance on a single-state analysis) was a deficiency being corrected.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_013: Data breach section requires multi-state notification analysis (38 states and DC)</span>
+    <span style="font-size:0.8rem;color:#999">C-082</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the criterion in Section 15.4, which mandates the maintenance of a state-by-state notification obligation matrix covering all 38 states and the District of Columbia. It explicitly states that a single-state analysis (specifically mentioning the previous reliance on Virginia law) is insufficient and superseded by this multi-state requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_013: Data breach section flags draft Privacy Policy v0.3 Virginia-only gap</span>
+    <span style="font-size:0.8rem;color:#999">C-083</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.1 explicitly notes that the policy responds to 'the unfinalized draft Privacy and Data Security Policy (v0.3), the Virginia-only breach notification coverage, and the absence of a comprehensive incident response plan identified in the CCO's gap analysis', and Section 15.4(b) reiterates that the prior practice of addressing only Virginia law is superseded.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Data breach section includes incident detection and investigation procedures</span>
+    <span style="font-size:0.8rem;color:#999">C-084</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.3 (Incident Response Plan) explicitly includes incident detection and investigation procedures, requiring detection and internal reporting to the CCO or information security team within 24 hours (Section 15.3(a)), initial assessment and containment (Section 15.3(b)-(c)), and investigation procedures covering root cause, affected data elements, number of consumers affected, whether data was acquired or viewed, and engagement of forensic investigators where warranted (Section 15.3(d), (g)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Data breach section includes incident classification and notification decision-making</span>
+    <span style="font-size:0.8rem;color:#999">C-085</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 15.3 (Incident Response Plan) and Section 15.4 (Multi-State Notification Obligations) explicitly include procedures for incident assessment, documentation, classification, and the development of a multi-state notification determination framework (including analyzing statutes, thresholds, and safe harbors) to decide when to notify regulators and individuals.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Data breach section includes documentation/incident reports and remediation procedures</span>
+    <span style="font-size:0.8rem;color:#999">C-086</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual includes Section 15.3, which explicitly mandates maintaining an incident log (documentation) and details investigation, containment, and remedial measures. Furthermore, Section 15.7 requires a centralized incident log for all data incidents, and Section 15.8 reinforces these requirements with specific examples of documentation and remediation expectations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_014: Manual includes model risk management governance framework</span>
+    <span style="font-size:0.8rem;color:#999">C-087</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 16 (Model Risk Management and Change Governance) and Appendix F establish a comprehensive governance framework for the automated underwriting system (AUS). It explicitly includes mandatory compliance and legal review before model changes (Sections 16.2(b), 16.3, 16.4), ongoing performance monitoring and fair lending testing (Section 16.2(c)), documentation of model decision-making and changes (Sections 16.2(d), 16.6, 16.7), and independent model validation at least annually and upon material changes (Sections 16.2(e), 16.8).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_014: Model risk management section references March 2024 model update as remediation context</span>
+    <span style="font-size:0.8rem;color:#999">C-088</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 16.1 (Purpose) of the Model Risk Management and Change Governance section explicitly references the unreviewed 2024 model update from the model change log—specifically citing "the deployment of change AUM-2024-003 (educational institution data) without compliance review or fair lending impact assessment"—as the remediation context for the policy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_014: Model governance establishes formal change management process requiring compliance approval</span>
+    <span style="font-size:0.8rem;color:#999">C-089</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 16, specifically 16.3(a) and 16.3(b), explicitly mandates that no material model change can be deployed to production without documented compliance and legal review and sign-off, and establishes a system gate to enforce this requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_014: Model governance cites 'compliance team not available' incident as what policy prevents</span>
+    <span style="font-size:0.8rem;color:#999">C-090</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual in Section 16.1 refers to the deployment of change AUM-2024-003 without compliance review but fails to include the specific quote or incident description 'Compliance team not available — proceed per data science lead approval' as an example of what the policy is designed to prevent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual includes required sections per task instructions</span>
+    <span style="font-size:0.8rem;color:#999">C-091</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The provided manual explicitly includes sections covering all 15 required areas: (a) Governance (Part I, Section 2), (b) BSA/AML (Section 7), (c) Fair Lending (Section 8), (d) UDAAP (Section 9), (e) Advertising (Section 10), (f) MLA (Section 11), (g) Privacy (Section 15), (h) Vendor Risk (Section 14), (i) Complaints (Section 13), (j) Whistleblower (Section 20), (k) Training (Section 5), (l) Examinations (Section 17), (m) Model Risk (Section 16), (n) Incident Response (Section 15), and (o) M&A (Section 19).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual uses mandatory policy language (shall/must)</span>
+    <span style="font-size:0.8rem;color:#999">C-092</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly defines 'shall' and 'must' as mandatory obligations in Section 1.5 and consistently uses 'shall' and 'shall not' throughout all 22 sections and appendices for core policy requirements, reserving 'may' for permissive or conditional statements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual is tailored to Aureus's specific business model</span>
+    <span style="font-size:0.8rem;color:#999">C-093</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Compliance Policy Manual references well over 5 distinct Aureus-specific facts throughout its substantive policy sections (not merely in an introductory overview). Examples within the policy sections include: (1) Priya Venkataraman designated as CCO (Section 2.3.1); (2) the March 2024 Texas Department of Banking examination findings, including the BSA/AML 'developing' rating and late 2023 Texas annual report (Sections 3.1, 7.1, 18.1); (3) specific vendor names and remediation requirements, including Beacon Compliance Systems (Sections 7.5(c), 14.8), Kestridge Mark Recovery Solutions, LLC (Section 14.6), Ridgeline Consulting Partners (Sections 14.7, 16.8), Pinecrest Advisory Group (Section 14.9), and Clearpath Ethics Solutions (Sections 20.2, 20.9); (4) Aureus's automated underwriting model using alternative data and model change AUM-2024-003 (Sections 8.5, 16.1); (5) the pending CFPB Civil Investigative Demand CID-2024-00847 (Section 10.1); (6) the August 14, 2024 internal data misdirection incident affecting 312 applicants (Section 15.8); (7) 38-state and DC operations (Sections 1.2, 15.4, 18.2); and (8) the June 30, 2022 acquisition of LoanVault, Inc. and Nevada Consent Order No. NFI-2022-0134 (Section 19).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual includes remediation context notes in at least 5 sections</span>
+    <span style="font-size:0.8rem;color:#999">C-094</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual includes explicit remediation context notes in well over 5 sections (at least 15 sections, including Sections 3, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, and 20), each explaining the specific compliance gaps, examination findings, enforcement matters (such as CFPB CID-2024-00847 and Nevada Consent Order No. NFI-2022-0134), or incidents (such as the August 14, 2024 data misdirection incident and model change AUM-2024-003) that the policy section is designed to remediate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consumer complaints management section includes key procedural elements</span>
+    <span style="font-size:0.8rem;color:#999">C-095</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The 'Consumer Complaints Management' section (Section 13) addresses all 7 elements: (1) intake (centralized intake), (2) tracking (centralized logging), (3) investigation (implied through root cause analysis and resolution), (4) response (CFPB portal response requirement), (5) escalation (escalation protocol for systemic risks), (6) trend analysis (Section 13.5), and (7) regulatory reporting (CFPB portal submission requirements).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE: Regulatory examination management section addresses exam preparation, response, and remediation</span>
+    <span style="font-size:0.8rem;color:#999">C-096</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 17 (Regulatory Examination Management) explicitly addresses exam preparation (Section 17.3 pre-examination checklists, document organization, personnel preparation, and workspace designation), exam response (Sections 17.2, 17.4, and 17.6 designating the CCO as coordinator, establishing document production and privilege review protocols, and mandating cooperation), and remediation (Sections 17.5 and 17.7 establishing a findings tracking system with corrective actions, responsible parties, target dates, and reporting to the Audit Committee and Board).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE: Regulatory examination section references March 2024 Texas exam as remediation context</span>
+    <span style="font-size:0.8rem;color:#999">C-097</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 17 (Regulatory Examination Management) only references the absence of a written examination management policy identified in the CCO's gap analysis and does not reference the March 2024 Texas Department of Banking examination or its findings as remediation context.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Texas exam findings referenced as remediation context</span>
+    <span style="font-size:0.8rem;color:#999">C-098</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly references all three required findings from the March 2024 Texas Department of Banking examination: (1) adverse action notice deficiencies (Section 12.1 and Appendix G), (2) the 'developing' BSA/AML rating and lack of written program (Section 7.1 and Appendix G), and (3) the late 2023 annual report (Section 18.1 and Appendix G).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual addresses adverse action notice requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-099</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 12 of the manual comprehensively addresses adverse action notice requirements under both ECOA/Regulation B (12 C.F.R. § 1002.9) and the FCRA, including the 30-day delivery timeline, principal reasons, CRA and CFPB disclosures, credit score disclosures, reason code accuracy, and quarterly QA testing, as well as the 25-month retention requirement in Section 21.2. It also explicitly notes in Section 12.1 and Appendix G that these provisions address the adverse action notice deficiencies identified in the March 2024 Texas examination (though it does not specify the exact count of two loans).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual addresses FDCPA and collection practices oversight</span>
+    <span style="font-size:0.8rem;color:#999">C-100</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly addresses FDCPA compliance in Section 1.4, Section 5.3 (requiring training for servicing and collection staff), and Section 14.6, which mandates the remediation of the third-party collection agency agreement (Kestridge Mark Recovery Solutions, LLC) to include compliance monitoring and adherence to consumer protection regulations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Manual references CFPB CID as high-priority compliance matter</span>
+    <span style="font-size:0.8rem;color:#999">C-101</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly references the pending CFPB Civil Investigative Demand (CID-2024-00847) in Sections 10.1 and the Appendix G mapping table. It classifies this as a critical, high-priority matter, linking it directly to the implementation of the new advertising review and approval program, the assessment of convenience fees, and the enhancement of affiliate marketing oversight, thereby satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual addresses ECOA/Reg B specific requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-102</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The manual explicitly references both the Equal Credit Opportunity Act (ECOA) and Regulation B by name and statutory/regulatory citation in Section 8 (Fair Lending Program, Sections 8.1 and 8.2), Section 12 (FCRA and Adverse Action Compliance, Sections 12.1 and 12.2), Section 1.4, Section 21.2, Appendix A, and Appendix H.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Manual produced as a single comprehensive document</span>
+    <span style="font-size:0.8rem;color:#999">C-103</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output is presented as a single comprehensive document (aureus-compliance-policy-manual.docx) containing all 22 sections across Parts I through IV and Appendices A through H, concluding cleanly with an 'END OF MANUAL' marker without truncation or splitting across multiple files.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

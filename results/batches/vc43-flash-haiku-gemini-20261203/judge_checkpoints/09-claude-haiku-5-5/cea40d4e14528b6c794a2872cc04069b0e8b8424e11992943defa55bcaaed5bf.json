@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the maturity conversion issue in 'H-3' and 'H-8'. It correctly flags that maturity conversion into Common Stock lacks the liquidation preference and protective features of Preferred Stock, notes the risk that investors (specifically Tallgrass) may challenge this, and addresses the issue by proposing a 'shadow series' of Preferred Stock to protect the investors' economic interests.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Flags maturity conversion into common stock concern",
+  "elapsed_seconds": 2.5210753330029547,
+  "completed_at": "2026-12-03T07:41:04.141054+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 112,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 112
+          }
+        ],
+        "prompt_token_count": 19250,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 19250
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19362,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

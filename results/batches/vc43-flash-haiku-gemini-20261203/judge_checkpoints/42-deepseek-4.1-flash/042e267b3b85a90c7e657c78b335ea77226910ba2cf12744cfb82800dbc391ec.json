@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Issue 4 (and Issue 24), the memorandum explicitly identifies the option pool pricing inconsistency: it explains that the Term Sheet requires the 2,000,000-share option pool increase to be included in the pre-money fully-diluted capitalization (bringing the denominator from 22,000,000 to 24,000,000 shares), whereas the draft documents priced the shares at $3.27 using 22,000,000 shares, and calculates the mathematically correct Original Issue Price as $72,000,000 ÷ 24,000,000 = $3.00 per share.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_014: Identifies option pool pricing inconsistency",
+  "elapsed_seconds": 4.307301375025418,
+  "completed_at": "2026-12-04T02:41:59.608528+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 186,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 186
+          }
+        ],
+        "prompt_token_count": 9923,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9923
+          }
+        ],
+        "thoughts_token_count": 309,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10418,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

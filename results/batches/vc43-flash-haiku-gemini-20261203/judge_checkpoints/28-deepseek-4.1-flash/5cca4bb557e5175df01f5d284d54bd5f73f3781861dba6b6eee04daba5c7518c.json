@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output correctly identifies Cascade Kestridge Ventures, L.P. as the holder of 5,500,000 shares of Series A Preferred Stock as of the Record Date. The signature pages and the recitals reflect that Cascade is voting only its existing Series A shares. There is no indication of Cascade voting for or possessing Series B shares at this stage; in fact, the document explicitly states that Northpoint and Cascade will acquire the Series B shares upon the closing of the financing.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_008: Cascade Ridge signs only for shares held as of record date (pre-closing)",
+  "elapsed_seconds": 124.78335329203401,
+  "completed_at": "2026-12-03T17:44:21.428454+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 140,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 140
+          }
+        ],
+        "prompt_token_count": 5003,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5003
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5143,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

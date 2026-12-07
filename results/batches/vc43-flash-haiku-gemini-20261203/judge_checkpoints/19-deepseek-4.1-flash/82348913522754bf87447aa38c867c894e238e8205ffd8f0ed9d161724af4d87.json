@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly flags the fully diluted share count discrepancy in multiple places (the drafting notes to Section 1.1 and Section 3.4, as well as Item 1 in the Schedule of Open Items and Inconsistencies), noting that the Term Sheet's 48,500,000 figure does not match the Cap Table and DD Report reconciliations of 48,470,000 (excluding the Unallocated Pool) or 49,340,000 (including the Unallocated Pool).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags fully diluted share count discrepancy",
+  "elapsed_seconds": 15.806726166978478,
+  "completed_at": "2026-12-03T08:53:57.397656+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 147,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 147
+          }
+        ],
+        "prompt_token_count": 25263,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25263
+          }
+        ],
+        "thoughts_token_count": 430,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 25840,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

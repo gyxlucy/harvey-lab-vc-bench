@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the $48M valuation cap as a deviation from the board-approved term sheet, stating: 'CFV proposes to reduce the valuation cap from $55M to $48M... The Term Sheet sets a $52,000,000 floor on the cap... [this] is independently outside the Guardrails.'",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Flags $48M cap as conflicting with board-approved term sheet minimum of $52M",
+  "elapsed_seconds": 6.426442666037474,
+  "completed_at": "2026-12-03T07:28:31.747629+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 114,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 114
+          }
+        ],
+        "prompt_token_count": 9858,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9858
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9972,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

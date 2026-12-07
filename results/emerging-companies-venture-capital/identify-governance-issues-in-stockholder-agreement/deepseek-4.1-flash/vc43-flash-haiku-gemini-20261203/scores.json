@@ -1,0 +1,270 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "17/39 criteria passed.  Missed 22 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 39,
+  "n_passed": 17,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Identifies incorrect fully diluted ownership percentage",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly flags Whitfield's stated post-closing ownership percentage of approximately 22.4% as arithmetically incorrect (Issue 1, Executive Summary, and Part IV), identifying 17.35% as the correct fully diluted ownership percentage."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: Correct calculation showing ~17.35% ownership",
+      "verdict": "pass",
+      "reasoning": "In both the Executive Summary and Issue 1, the memo identifies the misstated 22.4% figure and provides the exact calculation of 5,000,000 shares divided by 28,825,000 fully diluted shares, arriving at the correct post-closing ownership percentage of 17.35%."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_001: Explains ESOP expansion omission caused the error",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the arithmetic root cause in Issue 1, stating that the 22.4% figure was derived by excluding both the Series C shares and the 1,500,000-share ESOP expansion from the denominator, resulting in the use of 22,325,000 instead of the correct fully diluted count of 28,825,000."
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_001: Cross-references cap table as contradicting the draft",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly references the 'Meridian Advisory Partners capitalization table dated April 18, 2025' in Section I and Section II (Issue 1), noting that it computes Whitfield's ownership based on a total of 28,825,000 shares, which contradicts the 22.4% figure stated in the Term Sheet and the Draft."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_002: Identifies disparate Major Investor threshold for Series C",
+      "verdict": "fail",
+      "reasoning": "While the Term Sheet Conformance Summary table notes 'Major Investor: 500k / 250k Series C' and marks it as 'Conforms', the memorandum never identifies the disparate threshold between Series C holders (250,000 shares) and other Preferred holders (500,000 shares) as an issue or flags it as problematic. In Issue 29, it only flags the omission of the 'as-converted' qualifier from the 500,000-share threshold."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_002: Notes risk of low-value transferees gaining Major Investor rights",
+      "verdict": "fail",
+      "reasoning": "The memo mentions Major Investor only in passing regarding the delivery timeline quote in Issue 9, the omitted 'as-converted' qualifier in Issue 29, and the summary table entry noting '500k / 250k Series C'. It never discusses the risk or consequence that the lower 250,000-share threshold allows a transferee holding only 250,000 Series C shares (approximately $2.375M) to obtain Major Investor information and inspection rights, nor that such a threshold is unusually low for this stage."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: Identifies debt covenant lacks carve-outs",
+      "verdict": "fail",
+      "reasoning": "The agent's output failed to address the $3,000,000 aggregate indebtedness consent threshold or mention the lack of customary carve-outs for ordinary course items like equipment financing, working capital lines, or trade payables, which was the specific requirement of the criterion."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_003: Notes $3M threshold is restrictive given company size",
+      "verdict": "fail",
+      "reasoning": "The memorandum briefly mentions 'indebtedness' in Issues 3 and 8, but never identifies a $3,000,000 aggregate debt cap or analyzes its commercial impact relative to the company's size (e.g., ~$31.2M ARR and 340 employees) or potential impediment to normal business operations."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_004: Identifies drag-along floor concern relative to valuation",
+      "verdict": "fail",
+      "reasoning": "The agent's output identifies that the drag-along threshold uses 'exceeds $150,000,000' instead of 'equals or exceeds,' but it fails to address the criterion-specific requirement to highlight that $150,000,000 represents a significant discount (approx. 54.8%) relative to the post-money valuation of $273,837,500, which poses a risk to Common stockholders."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: Notes impact on Common holders under non-participating structure",
+      "verdict": "fail",
+      "reasoning": "The memorandum focuses on procedural and drafting issues regarding the Stockholder Agreement, such as protective provisions, ROFR mechanics, and ownership misstatements. However, it fails to provide any analysis or discussion of the economic impact on Common stockholders (Founders and employees) in the context of the non-participating preferred structure, specifically regarding how the liquidation preferences would affect the distributions in a $150M drag-along sale as required by the criterion."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_005: Identifies co-sale trigger threshold evasion risk",
+      "verdict": "fail",
+      "reasoning": "The memo discusses co-sale issues in Issues 24 and 25 (allocation formula and exercise period) and mentions the >50,000-share threshold in the Term Sheet Conformance Summary table, but it never identifies the risk that Founders could evade the 50,000-share co-sale trigger through repeated sub-threshold transfers or flags the absence of an anti-evasion aggregation provision."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_005: Recommends adding aggregation or anti-evasion provision",
+      "verdict": "fail",
+      "reasoning": "The memo discusses the co-sale allocation formula (Issue 24) and the undefined co-sale exercise period (Issue 25), and notes the 50,000-share co-sale threshold in the summary table, but it never identifies or recommends adding an aggregation or anti-evasion mechanism (such as aggregating Founder transfers over a rolling period to prevent circumventing the co-sale threshold)."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_006: Identifies non-compete overbreadth and enforceability risk",
+      "verdict": "pass",
+      "reasoning": "In Issue 6, the memorandum explicitly identifies the 24-month Founder non-competition covenant, notes its nationwide geographic scope and broad definition of competitive business, concludes that it is likely overbroad, and flags serious enforceability risks under California Business & Professions Code Sections 16600 and 16600.5 as well as under the laws of other states."
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_006: Flags California enforceability concern",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly flags California enforceability risk in both the Executive Summary and Issue 6, referencing the Company's La Jolla, California office and noting that California Business & Professions Code Sections 16600 and 16600.5 void non-competition covenants."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_006: Discusses Delaware reasonableness standard",
+      "verdict": "fail",
+      "reasoning": "In Issue 6, the memo analyzes non-compete enforceability under California law (Bus. & Prof. Code \u00a7\u00a7 16600 and 16600.5) and notes that a nationwide 24-month non-compete is likely overbroad under the law of most states, including Texas, but it never references Delaware's reasonableness standard for non-competes."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_007: Identifies absence of pay-to-play provision",
+      "verdict": "fail",
+      "reasoning": "The memorandum identifies 31 governance and drafting issues in the draft Amended and Restated Stockholder Agreement, but it never mentions or flags the absence of a pay-to-play provision anywhere in the document."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_007: Explains purpose and significance of pay-to-play",
+      "verdict": "fail",
+      "reasoning": "The memorandum does not mention pay-to-play provisions anywhere in its text, nor does it explain what pay-to-play does (requiring existing investors to participate pro rata in future financings or face conversion to common or shadow preferred stock) or why it matters."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_008: Identifies lack of board deadlock resolution mechanism",
+      "verdict": "pass",
+      "reasoning": "In Issue 13 and Part V (Step 6), the memorandum explicitly flags that the Draft lacks deadlock provisions for the expanded seven-member board (noting the IC Memo requested adequate quorum and deadlock provisions and that the Draft contains neither) and recommends adding a deadlock-resolution provision."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_008: Flags ambiguity in second Independent Director appointment",
+      "verdict": "pass",
+      "reasoning": "Issue 13 of the memorandum explicitly flags that Draft Section 2.1(f) provides that the second Independent Director shall be mutually agreed upon by the Founders and the Investors without any fallback mechanism if the parties cannot agree, and notes the IC Memo's request for a clear process and fallback if agreement is not reached within a reasonable timeframe."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_009: Identifies ROFR mechanics are incomplete",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly identifies that the ROFR provision is unenforceable because it omits several key mechanics, specifically noting the lack of exercise periods for the Company and Investors, the absence of an over-allotment procedure, and the lack of a completion deadline for the sale. This satisfies the criterion of identifying at least two specific missing mechanics."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_009: Cross-references existing Series B agreement ROFR mechanics",
+      "verdict": "pass",
+      "reasoning": "In Issue 4, the memorandum explicitly cross-references the existing Stockholder Agreement (defined as the 'Prior Agreement' dated September 8, 2023), noting that Section 4.1 supplied a 15-business-day Company ROFR period, a 10-business-day Investor secondary period, a 5-business-day over-allotment period, and a 60-day completion window, all of which were omitted from the Draft."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_010: Flags 120-day annual financial statement deadline as non-standard",
+      "verdict": "fail",
+      "reasoning": "In Issue 9, the memo notes that the 120-day annual (and 45-day quarterly) delivery timelines were relaxed compared to the Prior Agreement's 90/30-day timelines and match the Term Sheet, contrary to the Transmittal email. However, it never identifies the 120-day annual deadline as exceeding the 90-day market standard for venture-backed companies, nor does it recommend shortening it (instead advising to accept 120/45 days if the Term Sheet controls)."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_011: Identifies Founder lock-up ambiguity (concurrent vs. sequential)",
+      "verdict": "fail",
+      "reasoning": "The memo discusses the lock-up only in Issue 5 (concerning the two-Investor-Director waiver threshold) and in the Term Sheet Conformance Summary, where it states that the lock-up durations (180 days general, 365 days Founder) conform to the Term Sheet. It does not identify any ambiguity regarding whether the 180-day general lock-up and 365-day Founder lock-up run concurrently (365 days) or sequentially (545 days) or flag the word 'additional'."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_011: Notes commercial reasonableness concern if sequential",
+      "verdict": "fail",
+      "reasoning": "The memorandum addresses the lock-up only in Issue 5 (consent threshold) and in the Term Sheet Conformance Summary (noting that the 180-day general and 365-day Founder durations conform to the Term Sheet). It does not mention any potential sequential interpretation totaling 545 days (approximately 18 months), nor does it discuss the commercial reasonableness or impact on Founder liquidity of such an interpretation."
+    },
+    {
+      "id": "C-025",
+      "title": "ISSUE_012: Identifies dual veto on CEO hiring/termination",
+      "verdict": "fail",
+      "reasoning": "The agent identifies the board approval rights over the CEO in Issue 7, but it fails to explicitly identify or analyze the specific 'dual-veto' structure created by the interaction between the Series C protective provisions (Section 3.2, which typically covers CEO consent) and the board approval requirements (Section 2.5). While the memo mentions Section 2.5, it does not explicitly discuss the dual-veto nature or the overlap between these two layers of control regarding CEO hiring/termination."
+    },
+    {
+      "id": "C-026",
+      "title": "ISSUE_012: Notes potential for deadlock or inter-series conflict",
+      "verdict": "fail",
+      "reasoning": "The memo fails the criterion because it neither discusses the deadlock risk from the dual-veto structure over CEO hiring/removal (between the Board/Investor Director approval right and the Series C protective provision veto) nor notes that granting CEO consent rights solely to Series C rather than all Preferred holders could cause friction with Series A and Series B investors. While the memo mentions 'inter-series friction' in Issue 3 regarding Section 3.1 granting Series A and B vetoes over other matters, and mentions 'deadlock' in Issues 13 and 27 regarding the seventh director and unanimous written consent, it never addresses either the dual-veto CEO deadlock risk or inter-series friction over the Series C CEO consent right."
+    },
+    {
+      "id": "C-027",
+      "title": "Severity: ISSUE_001 rated Critical or High",
+      "verdict": "pass",
+      "reasoning": "In Section II.A (Critical), Issue 1 addresses the misstatement of Whitfield's post-closing ownership percentage (22.4% vs. 17.35%) and explicitly rates it as [CRITICAL]."
+    },
+    {
+      "id": "C-028",
+      "title": "Severity: ISSUE_009 rated Critical or High",
+      "verdict": "pass",
+      "reasoning": "The ROFR mechanics omissions issue (omitting exercise periods, over-allotment procedure, and completion deadline in Draft Section 4.2) is explicitly listed under Section II.A (Critical) as Issue 4 and rated [CRITICAL], which satisfies the criterion."
+    },
+    {
+      "id": "C-029",
+      "title": "Severity: ISSUE_012 rated Critical or High",
+      "verdict": "fail",
+      "reasoning": "The memorandum does not identify or prioritize the dual veto on CEO termination issue anywhere in its 31 prioritized issues. While Issue 2 (Critical) briefly mentions the CEO consent right in the context of the Series C 50% threshold and Issue 7 (High) notes that Draft Section 2.5 covers only the CEO and CFO, neither issue identifies or analyzes a dual veto on CEO termination."
+    },
+    {
+      "id": "C-030",
+      "title": "Each issue includes a specific recommended resolution or markup",
+      "verdict": "pass",
+      "reasoning": "Every material issue (and nearly all 31 issues overall) includes a dedicated Recommendation providing specific corrective actions that identify the exact Draft section, contract language, threshold value, or clause to add, delete, or modify (e.g., correcting the recital to 17.35% in Issue 1, restoring the 'so long as any shares' standard in Section 3.2 in Issue 2, adding the four Term Sheet Section 4.2 items to Section 3.1 in Issue 3, restoring the 15/10/5-business-day and 60-day ROFR mechanics in Issue 4, and changing 'exceeds' to 'equals or exceeds' in Section 4.5(a) in Issue 11)."
+    },
+    {
+      "id": "C-031",
+      "title": "Memo identifies correct investor and company names",
+      "verdict": "pass",
+      "reasoning": "The memorandum accurately identifies both Covalent Health Technologies, Inc. as the Company and Whitfield Capital Partners III, LP as the Series C investor in the header, Executive Summary, and footer."
+    },
+    {
+      "id": "C-032",
+      "title": "Memo identifies correct investment amount and price per share",
+      "verdict": "fail",
+      "reasoning": "The memo correctly states the investment amount as $47,500,000 in Series C Preferred Stock in the Executive Summary, but it omits the price per share ($9.50 per share) entirely."
+    },
+    {
+      "id": "C-033",
+      "title": "ISSUE_001: Notes downstream consequences for governance thresholds",
+      "verdict": "pass",
+      "reasoning": "In Issue 1, the memo goes beyond merely identifying the mathematical error (22.4% vs. 17.35%) and explicitly discusses downstream consequences, noting that it is not a cosmetic error because the recital uses the defined concept of Fully Diluted Capitalization used throughout the Draft\u2014creating a latent interpretation risk across provisions and undermining the disclosure record\u2014and highlighting the economic dilution consequence of including the ESOP expansion in the pre-money denominator."
+    },
+    {
+      "id": "C-034",
+      "title": "ISSUE_003: Recommends specific carve-outs for debt covenant",
+      "verdict": "fail",
+      "reasoning": "The memorandum briefly mentions indebtedness in Issue 3 and Issue 8 (noting the Prior Agreement's $2,000,000 Series B indebtedness threshold), but it does not discuss a $3,000,000 debt covenant or recommend any specific carve-outs (such as equipment financing, working capital/revolving credit facilities, or trade payables)."
+    },
+    {
+      "id": "C-035",
+      "title": "ISSUE_004: Cross-references investment memo or post-money valuation",
+      "verdict": "fail",
+      "reasoning": "The memo discusses the $150,000,000 drag-along floor in Issue 11 and in the Executive Summary/Conformance table, but it focuses only on the 'exceeds' vs. 'equals or exceeds' discrepancy and the 'Change of Control' vs. 'Deemed Liquidation Event' trigger. It makes no reference to the approximately $273.8 million post-money valuation from the investment memo or cap table anywhere in the drag-along analysis."
+    },
+    {
+      "id": "C-036",
+      "title": "ISSUE_008: Cross-references Grafton transmittal email on Independent Director",
+      "verdict": "pass",
+      "reasoning": "The memo defines 'the Transmittal' as the transmittal email from Thomas Grafton dated April 22, 2025, and in Issue 13 explicitly cross-references the Transmittal, noting that it acknowledges the second Independent Director selection as an open item proposed to be deferred to a side letter or final negotiations, and recommends resolving it in the first round."
+    },
+    {
+      "id": "C-037",
+      "title": "ISSUE_006: Recommends narrowing non-compete scope",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the enforceability risk regarding the 24-month nationwide non-compete and provides specific, actionable recommendations: reducing the duration to 12 months, restoring prior carve-outs, adding a California choice-of-law and severability savings clause, and confirming the necessity of the covenant."
+    },
+    {
+      "id": "C-038",
+      "title": "Total liquidation preference stack correctly stated",
+      "verdict": "fail",
+      "reasoning": "The agent's output never mentions or calculates the total liquidation preference stack ($82.25 million). Therefore, it fails to satisfy the requirement that the memo correctly state or imply the total stack."
+    },
+    {
+      "id": "C-039",
+      "title": "ISSUE_002: Recommends harmonizing Major Investor threshold",
+      "verdict": "fail",
+      "reasoning": "The memo only notes in Issue 29 that the Major Investor definition omits the 'as-converted' qualifier and marks the 500k / 250k Series C threshold in the Term Sheet Conformance Summary as 'Conforms.' It never identifies the disparate 500,000-share general vs. 250,000-share Series C threshold as an issue and does not recommend harmonizing the threshold, raising the Series C threshold, or justifying the disparate treatment."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-04T02:42:50.827866+00:00",
+  "cost": {
+    "input_tokens": 1445710,
+    "output_tokens": 158026,
+    "wall_clock_seconds": 24454.79
+  },
+  "doc_coverage": {
+    "documents_read": 7,
+    "total_documents": 6,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "series-c-term-sheet.docx",
+      "grafton-email-transmittal.eml",
+      "draft-stockholder-agreement.docx",
+      "existing-stockholder-agreement-series-b.docx",
+      "covalent-cap-table.xlsx",
+      "whitfield-investment-memo-excerpt.docx",
+      "/workspace/output/stockholder-agreement-issues-memo.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

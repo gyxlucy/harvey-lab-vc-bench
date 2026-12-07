@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output fails to identify the discrepancy regarding the equipment financing debt carve-out language. In Section 4.2, the agent describes the Term Sheet's debt provision as the 'Same' as the Stockholder Agreement's '>$5M aggregate, excluding up to $3M equipment financing' phrasing (aside from noting the dropped Series C Director vote), without noting that the Term Sheet uses 'in addition to' phrasing that differs from or contradicts the ambiguous language in the SHA.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Term sheet vs. agreement discrepancy on debt carve-out language",
+  "elapsed_seconds": 3.552276082977187,
+  "completed_at": "2026-12-03T08:53:58.830021+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 15665,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15665
+          }
+        ],
+        "thoughts_token_count": 365,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16162,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

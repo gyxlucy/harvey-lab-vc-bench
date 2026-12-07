@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The cover memo explicitly identifies in both Section 1 and Discrepancy Log Item 2 that the cap table overstates the remaining option pool at 800,000 shares instead of the correct 450,000 shares, and provides the exact calculation (3,000,000 reserve minus 2,200,000 outstanding minus 350,000 exercised = 450,000).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Option pool math error identified (800,000 vs. correct 450,000)",
+  "elapsed_seconds": 5.1555520839756355,
+  "completed_at": "2026-12-03T07:29:48.272573+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 131,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 131
+          }
+        ],
+        "prompt_token_count": 6788,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6788
+          }
+        ],
+        "thoughts_token_count": 503,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 7422,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

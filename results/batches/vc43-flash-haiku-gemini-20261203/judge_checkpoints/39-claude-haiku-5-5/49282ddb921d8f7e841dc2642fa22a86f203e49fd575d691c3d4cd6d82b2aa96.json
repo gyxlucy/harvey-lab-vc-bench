@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the inconsistency between Section 1.12 and Section 3.5 in issue S-3 ('Major Investor threshold and inconsistency with §3.5') and recommends resolving it by either conforming to the 500,000 share threshold from the TS or negotiating the 1,000,000 threshold and deleting the conflicting language in Section 3.5.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Recommends resolving internal inconsistency between Section 1.12 and Section 3.5",
+  "elapsed_seconds": 10.177203124971129,
+  "completed_at": "2026-12-03T09:17:40.854041+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 123,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 123
+          }
+        ],
+        "prompt_token_count": 26161,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 26161
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26284,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

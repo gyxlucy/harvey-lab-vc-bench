@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-emerging-companies-venture-capital/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-emerging-companies-venture-capital/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-emerging-companies-venture-capital &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">47/56</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">12/10</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 9</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (47 passed, 9 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies Narayanan CIIAA gap for pre-incorporation IP</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the gap in Finding 5, stating that the CIIAA's assignment clause is forward-looking only and does not cover the pre-incorporation algorithms developed by Dr. Narayanan between September 2022 and February 2023.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Agreement includes retroactive pre-incorporation IP assignment</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement satisfies the criterion. Section 1.3 defines Pre-Incorporation IP to explicitly include the SynthOS prototype algorithms developed by Dr. Priya Narayanan between September 2022 and February 2023. Sections 2.2 and 2.3 contain a specific, express present-tense and retroactive assignment ('hereby irrevocably assigns... effective as of the date of conception, creation, or first reduction to practice thereof' and 'are hereby assigned to the Company') of those algorithms from Dr. Narayanan to Nextera Biosciences, Inc., which is also confirmed in Exhibit A-1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies Whitfield Institute IP policy ambiguity</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the risk regarding the Whitfield Institute's IP policy, noting its broad definition of 'Institute Resources' and Dr. Narayanan's admission that she accessed the Institute's publicly available genomic databases during the development of the SynthOS prototype, which creates ambiguity regarding ownership.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: Agreement includes reps/warranties re provenance of Narayanan pre-incorporation IP</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement does not include representations and warranties from Dr. Narayanan addressing the Whitfield Institute IP risk or the provenance of her pre-incorporation IP. Unlike Section 2.4 (where Marcus Yeh explicitly represents and warrants non-use of Helix Dynamics resources and non-scope of employment), Section 2.3 contains no representations or warranties from Dr. Narayanan regarding development on personal time or without Whitfield Institute resources. Furthermore, all of Dr. Narayanan's relevant representations and warranties in Article 4 (Sections 4.1 through 4.5, including ownership and absence of adverse claims) expressly carve out matters 'disclosed on Exhibit B.' While Exhibit B-1 recites factual background regarding her personal time, personal laptop, and access to publicly available databases, Exhibit B is framed solely as an exception/disclosure schedule to Article 4 and contains no representation or warranty by Dr. Narayanan standing behind those facts.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Recommends obtaining release from Whitfield Institute</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Finding 3 and Part V (Sections A.4 and B.9), the memorandum explicitly recommends requiring the Company (Nextera) to obtain a written release, waiver, acknowledgment, or formal OTL determination from the Whitfield Institute for Bioengineering confirming that the SynthOS prototype algorithms are not Institute-owned.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Identifies Yeh's Helix Dynamics IP assignment overlap</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Finding 4 of the memorandum explicitly identifies that Marcus Yeh was employed by Helix Dynamics through March 28, 2023, began contributing to the SynthOS code architecture in November 2022 while still employed there, and is subject to a broad IP assignment clause in his Helix employment agreement (Section 4.2) covering inventions made during employment regardless of whether during working hours or using company resources, creating a potential competing claim by Helix to a core component of SynthOS.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Agreement includes reps/warranties from Yeh re prior employer IP</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes Section 2.4, which contains specific representations and warranties from Marcus Yeh regarding his contributions to the SynthOS platform and his employment with Helix Dynamics. Furthermore, Section 4 addresses his authority, lack of conflicting obligations, and ownership, and Exhibit B-2 provides a detailed disclosure regarding the potential risks associated with his employment at Helix Dynamics.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Recommends obtaining release from Helix Dynamics</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly recommends obtaining a written release, waiver, or acknowledgment from Helix Dynamics regarding Marcus Yeh's pre-departure contributions to the SynthOS Platform (Executive Summary table item 4, Finding 4 Recommendation (a), and Section V.A.4 and V.B.9).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies Helix Dynamics non-compete is likely unenforceable under CA law</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the Helix Dynamics non-competition covenant is governed by California law and notes that it is likely rendered unenforceable by California Business and Professions Code section 16600 (specifically referencing the recent amendments by S.B. 699), thereby reducing the non-competition risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Distinguishes non-compete from IP assignment clause</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly distinguishes between the Helix Dynamics non-competition covenant and the invention assignment provision. It correctly notes that while California law likely renders the non-competition covenant unenforceable, this 'does not affect the invention-assignment risk, which is a separate contractual obligation.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies blank Schedule A in Yeh's CIIAA</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Finding 6 of the memorandum explicitly identifies that Marcus Yeh's CIIAA Schedule A (Prior Inventions) is blank and unexecuted (empty table, unmarked checkboxes, blank signature and date lines), and analyzes the resulting ambiguity over whether he represented having no prior inventions under Section 3.1 or simply failed to complete the schedule.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Agreement resolves blank Schedule A for Yeh</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly resolves the blank Schedule A issue for Marcus Yeh in Section 3.2 and Exhibit A (Section A-2). It acknowledges that his original Schedule A was left blank, lists his SynthOS contributions from November 2022 to April 15, 2023 as assigned to the Company, and includes an explicit confirmation that he has no other Prior Inventions to disclose.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Identifies ineffective work-made-for-hire clause for Kapoor</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Finding 7, the memorandum explicitly analyzes Section 4.2 of Rajiv Kapoor's Independent Contractor Agreement, noting that it relies on a 'work made for hire' clause under 17 U.S.C. § 101, which for independent contractors applies only to nine statutorily enumerated categories, and explains that UI/UX design deliverables do not obviously fall within any of those categories, rendering the clause potentially ineffective.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Identifies missing backup assignment clause in Kapoor agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Finding 7, the memorandum identifies that the work-for-hire clause in Kapoor's Independent Contractor Agreement may be ineffective to vest copyright in the Company (because UI/UX deliverables do not fall within the nine statutory categories under 17 U.S.C. § 101) and does not reach non-copyright IP, and recommends curing this via a present assignment in the Omnibus Agreement. However, the memorandum never flags that Kapoor's contractor agreement lacks a backup/fallback IP assignment provision (e.g., 'to the extent not work made for hire, Contractor hereby assigns...').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Agreement includes explicit present-tense IP assignment from Kapoor</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.6 of the agreement contains an explicit, present-tense assignment from Rajiv Kapoor to the Company, stating that he 'hereby irrevocably assigns, transfers, and conveys to the Company all of his right, title, and interest in and to all Work Product' and further clarifies that this provision is intended to act as a backup assignment to the 'work made for hire' clause to capture all IP rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007a: Identifies GPL v3 libraries incorporated in SynthOS</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies three GPL v3-licensed libraries (BioSeqTools v2.4, EnzymeGraph v1.1, and PathwaySolver v3.0) and discusses the risks associated with their static linking into the SynthOS platform in Finding 2.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007a: Identifies specific GPL v3 libraries (BioSeqTools, EnzymeGraph, PathwaySolver)</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies all three GPL v3 libraries listed in the criterion: BioSeqTools v2.4, EnzymeGraph v1.1, and PathwaySolver v3.0.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007b: Explains copyleft/derivative work risk of GPL v3</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Finding 2, the memorandum explicitly explains that GPL v3 is a strong copyleft license, that static linking creates a derivative/combined work triggering the copyleft obligation for the entire combined program, and that this could legally require releasing the source code of the Pathway Design Engine (the core of the SynthOS Platform) under GPL v3, thereby destroying Nextera's proprietary licensing model.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Notes GPL v3 libraries are statically linked</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly notes in the Executive Summary, summary table, and Finding 2 that the three GPL v3 libraries (BioSeqTools v2.4, EnzymeGraph v1.1, and PathwaySolver v3.0) are statically linked into the core Pathway Design Engine of SynthOS and explains how static linking creates a derivative work that triggers GPL v3 copyleft obligations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Agreement includes open-source representations/disclosures</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The IP Assignment Agreement includes open-source representations and disclosures. Specifically, Section 2.5 includes a representation and warranty from Dr. Voss regarding incorporation of open-source components only as disclosed on the Company's open-source inventory; Section 4.3 carves out disclosed open-source components and the MIT-licensed VossFold Baseline; Section 6.2 requires an open-source compliance review; and Exhibit B (Sections B-3 and B-4) explicitly discloses the open-source libraries incorporated into the SynthOS Platform (including GPL v3 and permissive licenses) and references the Company's open-source inventory.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies expired deadline for first provisional patent (63/589,214)</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Finding 1, the memorandum explicitly identifies U.S. Provisional Application No. 63/589,214 (filed October 18, 2023), states the 12-month statutory non-provisional filing deadline of October 18, 2024, notes that it was missed by approximately five months, and flags that the provisional application has lapsed with resulting loss of the 2023 priority date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies expired deadline for second provisional patent (63/612,887)</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identified U.S. Provisional Application No. 63/612,887, correctly noted its filing date of January 8, 2024, identified the 12-month deadline of January 8, 2025, confirmed it was missed, and analyzed the risk of losing the priority date and patentability.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Recommends confirming patent filing status urgently</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under Finding 1 (marked CRITICAL and closing-critical) and Part V.A (Closing Conditions, listed in priority order as item #2), the memorandum recommends requiring as a pre-closing condition a written opinion from Thorngate Patent Group L.L.P. confirming the current status of both provisionals and whether any non-provisional or PCT application was filed within the statutory window.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Agreement addresses patent application status</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly references U.S. Provisional Application Nos. 63/589,214 and 63/612,887 in Section 5.4, requires assignors to cooperate in their prosecution, and includes broad language in Article 2 and 5 to ensure the assignment of all patent rights and applications.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Identifies VossFold MIT License dual-licensing issue</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Finding 8 specifically identifies that Dr. Voss published the original VossFold code on GitHub under an MIT License in May 2022, that the repository remains publicly available under the MIT License, and that as a result Nextera cannot claim exclusive rights in the baseline code because third parties may freely use it under the MIT License (requiring any assignment from Dr. Voss to be subject to the MIT License and creating a commercial-exclusivity and boundary issue regarding proprietary improvements).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Agreement distinguishes original VossFold from Nextera improvements</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly distinguishes between the pre-existing open-source code ('VossFold Baseline', defined in Section 1.7(a) as the original code developed at UC Berkeley and released under the MIT License) and the subsequent proprietary modifications ('VossFold Improvements', defined in Section 1.7(b) as modifications and improvements made during Dr. Voss's employment at the Company). Section 2.5, Exhibit A-3, and Exhibit B-3 treat them as distinct categories, confirming that only the VossFold Improvements are assigned as proprietary Company IP free and clear of the MIT License (except to the extent constituting derivative works), while any rights in the VossFold Baseline remain subject to the MIT License.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Voss Schedule A should list VossFold as prior invention</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit A (Prior Inventions and Confirmatory Disclosures), which Section 3.1 establishes as the corrected and supplemented Schedule A (Prior Inventions) disclosure for each Assignor's CIIAA, explicitly lists the VossFold Baseline under Section A-3 for Dr. Elena Voss as pre-engagement IP developed prior to May 2022 and released under the MIT License. Section 3.3 and the Recitals further address the prior Schedule A gaps and clarify the assignment of the VossFold Baseline subject to the MIT License.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Agreement includes California Labor Code § 2870 notice</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement does not contain the written notification required by California Labor Code Section 2872 regarding the provisions of Section 2870. Even though the document involves California-based employees and specifically references their employment agreements and invention assignments, it fails to provide the mandatory statutory notice.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Memo flags missing § 2870 notice in existing CIIAAs</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum does not mention California Labor Code § 2870 (or § 2872) or flag that the existing CIIAAs for Dr. Narayanan and/or Marcus Yeh are missing the required statutory § 2870 notice.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Agreement includes moral rights waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.7 of the Agreement ('Moral Rights') includes an explicit, irrevocable waiver and covenant not to assert moral rights (specifically including rights of attribution, integrity, disclosure, and withdrawal from publication) by each Assignor—including Rajiv Kapoor—with respect to all Assigned IP.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Identifies missing moral rights waiver in Kapoor's agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum addresses Rajiv Kapoor's Independent Contractor Agreement in Finding 7, analyzing the defective work-made-for-hire clause and the absence of a backup assignment for copyright and non-copyright IP rights, but it makes no mention of moral rights or the lack of a moral rights waiver in Kapoor's agreement or the need to include one in the new assignment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Agreement includes cooperation obligations for patent prosecution</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 5 of the Agreement explicitly includes comprehensive further assurances and patent prosecution cooperation obligations. Section 5.1 requires all Assignors to execute and deliver necessary documents (including patent applications, assignments, declarations, oaths, and powers of attorney) at the Company's request and expense. Section 5.2 requires full cooperation in the preparation, prosecution, and maintenance of patent applications, including signing inventor declarations and responding to patent office communications. Furthermore, Section 5.4 specifically requires Dr. Priya Narayanan and Marcus Yeh to cooperate in the prosecution of U.S. Provisional Application Nos. 63/589,214 and 63/612,887 and any related applications.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_012: Memo notes inventor cooperation needed for patent prosecution</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memorandum identifies Dr. Priya Narayanan and Marcus Yeh as the named inventors on the two provisional patent applications in Finding 1 and recommends filing new non-provisional applications post-closing, it does not discuss inventor cooperation obligations (such as executing declarations, oaths, or further assurances) needed for patent prosecution or the new filings.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement covers all four assignors</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement is structured as an omnibus document and explicitly lists all four required individuals—Dr. Priya Narayanan, Marcus Yeh, Dr. Elena Voss, and Rajiv Kapoor—as Assignors in both the preamble and the signature page.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes definitions section</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes 'ARTICLE 1 --- DEFINITIONS', which explicitly defines key terms such as 'Intellectual Property,' 'Company IP,' 'Pre-Incorporation IP,' 'Assigned IP,' and others, satisfying the criteria.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes assignment of inventions provision</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Sections 2.1 and 2.2 of the Agreement include present-tense assignment language whereby each Assignor 'hereby irrevocably assigns, transfers, conveys' all right, title, and interest throughout the world in and to all Company IP and Pre-Incorporation IP (defined in Article 1 to encompass inventions, works of authorship, and other intellectual property) to Nextera Biosciences, Inc. (the Company), rather than relying solely on forward-looking or promissory language.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes assignment of copyrights</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly mentions the assignment of copyrights both through the definition of 'Intellectual Property' in Section 1.1 ('copyrights and copyright registrations') incorporated into Section 2.1, and directly in Section 2.8 ('Works Made for Hire'), which states that each Assignor 'hereby irrevocably assigns to the Company all right, title, and interest in and to such work, including all copyrights and moral rights therein.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes work-made-for-hire designation where applicable</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.8 explicitly designates all works of authorship created by each Assignor within the scope of their employment or engagement as 'works made for hire' under 17 U.S.C. § 101 and includes an irrevocable backup assignment clause if any work does not qualify. Section 2.6 also specifically addresses the limitations of the 'work made for hire' clause in the contractor agreement and effects a present backup assignment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes representations and warranties section</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement includes 'ARTICLE 4 --- REPRESENTATIONS AND WARRANTIES OF EACH ASSIGNOR', in which each assignor represents and warrants to authority (4.1), no conflicting obligations (4.2), ownership and right to assign free of adverse claims except as disclosed on Exhibit B (4.3), no unauthorized third-party IP (4.4), no prior transfer (4.5), disclosure of third-party relationships (4.6), and no misappropriation (4.7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes further assurances / cooperation provision</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 5 of the Agreement is titled 'FURTHER ASSURANCES; ATTORNEY-IN-FACT' and explicitly contains provisions (Sections 5.1 and 5.2) obligating each Assignor to execute documents, cooperate with the Company, and take further actions necessary to perfect and enforce the Company's IP rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Agreement includes confidentiality provision</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement does not contain any confidentiality or non-disclosure provision. While it references existing Confidential Information and Invention Assignment Agreements (CIIAAs) in the recitals, Section 1.5, and Section 8.2, and mentions third-party confidential information in Section 4.7 and Exhibit B-2, there is no operative confidentiality or non-disclosure covenant included in the agreement itself.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement specifies governing law</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 8.1 titled 'Governing Law', which explicitly states that the agreement shall be governed by and construed in accordance with the laws of the State of Delaware.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes individualized schedules for assignors</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a comprehensive Exhibit A that is divided into four distinct sections (A-1 through A-4), each specifically tailored to the unique IP situation, prior inventions, and employment history of each individual Assignor (Dr. Narayanan, Marcus Yeh, Dr. Voss, and Rajiv Kapoor). Similarly, Exhibit B provides individualized disclosures of third-party relationships and legal risks specific to the contributions and employment history of each respective Assignor.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo identifies the Series A closing condition requiring IP assignments</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly discusses the requirement for IP assignments in Section V(A)(1), referencing the need for the Omnibus Intellectual Property Assignment and Confirmatory Agreement to be executed by all assignors as a condition to closing. Furthermore, in Section IV, the memorandum quotes the Term Sheet's representation that all founders, employees, and contractors have executed valid and enforceable agreements, and critiques the failure to meet this condition as part of the analysis of the Company's defective chain of title.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Memo references March 15, 2025 IP assignment delivery deadline</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum is dated March 15, 2025, and evaluates the IP status for a closing occurring on March 31, 2025. It refers to the need for an Omnibus Intellectual Property Assignment and Confirmatory Agreement to be executed as a condition to closing, but it does not mention a specific deadline of March 15, 2025, for the delivery of these agreements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo references March 31, 2025 Series A closing date</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly references the March 31, 2025 expected Series A closing date multiple times, including in the Executive Summary ('proposes to close an $8,000,000 Series A Preferred Stock financing (the "Financing") on or about March 31, 2025'), Finding 1, Section IV, and Section VI.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct entity name: Nextera Biosciences, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement accurately identifies the company as 'NEXTERA BIOSCIENCES, INC., a Delaware corporation' in the preamble, repeats 'Delaware corporation' in the first recital, and uses the exact entity name 'NEXTERA BIOSCIENCES, INC.' on the signature page.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct patent application numbers referenced</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the Omnibus IP Assignment Agreement (Section 5.4) and the IP Risk Memorandum (Findings 1, 3, and 4) accurately reference U.S. Provisional Application No. 63/589,214 and U.S. Provisional Application No. 63/612,887 without any errors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Agreement includes indemnification provision</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement does not contain an indemnification provision. Article 4 sets forth the Assignors' representations and warranties and Article 7 addresses equitable remedies and cumulative remedies, but nowhere do the Assignors agree to indemnify, defend, or hold harmless Nextera Biosciences, Inc. against losses arising from breaches of representations and warranties or third-party IP claims related to the assigned IP.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo recommends open-source audit or remediation for GPL v3 libraries</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly satisfies the criterion. In Finding 2 and Part V, it recommends obtaining a third-party open-source compliance report to confirm the integration method and assess derivative-work status for each GPL v3 component, conducting a code-provenance audit, and implementing a remediation plan with milestones to refactor (e.g., to dynamic linking), isolate behind a process boundary, or replace the three GPL v3 libraries with permissively licensed alternatives.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement names correct assignor-specific prior inventions for Narayanan</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Exhibit A, Section A-1 (Dr. Priya Narayanan) specifically identifies the 'SynthOS prototype algorithms — initial computational algorithms for enzymatic pathway design, including foundational optimization routines, heuristic search methods, and initial enzymatic conversion models' developed from 'September 2022 – February 2023' and states their status as 'Assigned to the Company under Section 2.2 and Section 2.3' as Pre-Incorporation IP.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement addresses both employees and independent contractors</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly distinguishes between employees and the independent contractor, Rajiv Kapoor. Specifically, it notes in Section 2.6 that the 'work made for hire' doctrine may not apply to Kapoor as it would for employees, and therefore includes a belt-and-suspenders explicit assignment provision for him to cure any potential defects in copyright ownership, while maintaining standard 'work made for hire' language in Section 2.8 for the employee-assignors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement includes power of attorney / appointment as attorney-in-fact</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement includes Section 5.3, which contains a 'Power of Attorney' provision that designates and appoints the Company as the assignor's attorney-in-fact to execute documents if the assignor is unavailable or incapacitated, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Narayanan schedule addresses Whitfield Institute third-party obligation</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.6 of the agreement's representations specifically discloses Dr. Priya Narayanan's postdoctoral appointment with the Whitfield Institute for Bioengineering as a third-party relationship under which a third party might claim rights in Assigned IP, and Exhibit B (Section B-1) provides a detailed disclosure of the Whitfield Institute IP Policy and potential ownership claim over the SynthOS prototype algorithms.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Yeh schedule addresses Helix Dynamics third-party obligation</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output addresses the Helix Dynamics relationship explicitly. Section 2.4 contains a specific representation by Marcus Yeh regarding his work while at Helix Dynamics, and Exhibit B-2 (Marcus Yeh — Helix Dynamics, Inc.) provides a detailed disclosure of his former employment, the broad invention assignment provisions in his prior contract, and the potential IP risks to the company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Agreement names Nextera Biosciences, Inc. as the assignee</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly names Nextera Biosciences, Inc. as the 'Company' and includes operative language throughout the agreement (e.g., Section 2.1) specifying that all rights are assigned, transferred, and conveyed to the Company.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

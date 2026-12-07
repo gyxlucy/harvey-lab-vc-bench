@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the pay-to-play provision in section 4.12/item 25 (incorrectly referenced as item 25 in the matrix, though the summary in section 5 discusses item 25), where it states: 'SPA § 6.8 sets a $5M trigger and makes conversion self-executing and irrevocable 1:1 into Common, with no notice, election period, cure, or oversubscription mechanics.' It flags this as highly aggressive and notes that it needs to be made 'workable' and requires 'notice' and 'oversubscription,' but it does not specifically characterize the conversion to Common (as opposed to Shadow Preferred) as the 'most punitive form' of pay-to-play as explicitly required by the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_015: Identifies pay-to-play conversion to Common as aggressive",
+  "elapsed_seconds": 3.77603533299407,
+  "completed_at": "2026-12-03T09:18:04.972308+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 200,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 200
+          }
+        ],
+        "prompt_token_count": 17399,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17399
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17599,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

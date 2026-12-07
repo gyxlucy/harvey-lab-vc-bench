@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The issues memorandum explicitly flags that the cap table omits the SAFE conversion shares from its fully-diluted count (Section 1 item 2, Section 3 item C-2, and Section 4 C-2). It specifically notes the cap table's footnote estimate of 1,724,828 SAFE conversion shares based on the 8,625,000 base, identifies the $1,200,000 in outstanding SAFEs ($800,000 Tallgrass Fund I SAFE at a $6,000,000 post-money cap plus $400,000 in angel SAFEs), and provides its corrected calculation of 1,875,000 SAFE conversion shares on the reconciled 7,500,000 pre-SAFE base (bringing fully-diluted capitalization to 9,375,000).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Identifies SAFE conversion shares omitted from cap table",
+  "elapsed_seconds": 12.676171707978938,
+  "completed_at": "2026-12-03T07:41:01.448231+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 222,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 222
+          }
+        ],
+        "prompt_token_count": 18893,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18893
+          }
+        ],
+        "thoughts_token_count": 1913,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21028,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

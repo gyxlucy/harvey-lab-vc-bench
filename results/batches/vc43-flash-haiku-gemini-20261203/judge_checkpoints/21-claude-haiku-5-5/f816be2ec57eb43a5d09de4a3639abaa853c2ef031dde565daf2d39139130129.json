@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the ambiguity of the '1% of the Company's outstanding Common Stock' de minimis threshold in Part 3 (row 14), correctly noting the three measurement bases: (a) Common only (8,600,000 shares), (b) as-converted (20,000,000), and (c) fully diluted (21,000,000), along with the resulting share count variations (86,000 vs. 200,000 vs. 210,000).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Identifies de minimis threshold measurement ambiguity",
+  "elapsed_seconds": 3.2368052920210175,
+  "completed_at": "2026-12-03T08:34:12.604254+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 168,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 168
+          }
+        ],
+        "prompt_token_count": 9456,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9456
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9624,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo explicitly states and uses a fully diluted share count of 41.2M / 41.20M (41,200,000) shares from MA §1.1 in its waterfall calculations (Section 5.2, Appendix A.1, and Appendix A.2), while also noting the minor cap table reconciliation range (41.07M to 41.27M) in Section 13.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correctly states fully diluted share count as 41,200,000",
+  "elapsed_seconds": 12.866027207986917,
+  "completed_at": "2026-12-03T09:17:25.929484+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 129,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 129
+          }
+        ],
+        "prompt_token_count": 25379,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25379
+          }
+        ],
+        "thoughts_token_count": 284,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 25792,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

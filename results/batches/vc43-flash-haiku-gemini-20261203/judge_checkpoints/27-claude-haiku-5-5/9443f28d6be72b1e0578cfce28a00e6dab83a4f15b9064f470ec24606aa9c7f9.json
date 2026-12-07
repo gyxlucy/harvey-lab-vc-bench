@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's draft document references the 'Series B Preferred Stock Purchase Agreement' in the Recitals (Section D) and includes it as 'Exhibit B'. In the signature page for the Exhibits section, it specifies: 'Exhibit B --- Series B Preferred Stock Purchase Agreement (final form) [NTD: Unsigned draft dated January 13, 2025; confirm status.]'. The document successfully references the correct agreement by name and includes the correct date within the internal notes/exhibit list.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Consent: References Series B Stock Purchase Agreement dated Jan 13, 2025",
+  "elapsed_seconds": 2.9221161250025034,
+  "completed_at": "2026-12-03T08:45:24.117172+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 143,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 143
+          }
+        ],
+        "prompt_token_count": 10814,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10814
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10957,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

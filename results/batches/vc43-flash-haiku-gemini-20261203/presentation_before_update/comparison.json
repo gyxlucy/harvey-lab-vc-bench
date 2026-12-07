@@ -1,0 +1,2082 @@
+{
+  "complete": true,
+  "updated_at": "2026-12-04T10:58:09.135274+08:00",
+  "judge": "gemini-4-hydrogen",
+  "models": {
+    "deepseek-4.1-flash": {
+      "selected_tasks": 43,
+      "agent_runs_completed": 43,
+      "graded_tasks": 43,
+      "all_pass_tasks": 0,
+      "all_pass_rate": 0,
+      "criterion_pass_rate_macro": 0.7501785511245358,
+      "criteria_passed": 1974,
+      "criteria_total": 2576,
+      "criterion_pass_rate_pooled": 0.7663043478260869,
+      "agent_median_seconds": 1772.88,
+      "agent_mean_seconds": 13279.49046511628,
+      "input_tokens": 102775413,
+      "output_tokens": 13637758,
+      "responses_at_128000_output_tokens": 95,
+      "runs_ending_at_output_limit": 3,
+      "tasks_with_missing_deliverables": 5,
+      "criteria_failed_for_missing_deliverables": 279,
+      "finished_cleanly": 43,
+      "finish_reasons": {
+        "finish_tool": 38,
+        "no_tool_calls": 5
+      }
+    },
+    "claude-haiku-5-5": {
+      "selected_tasks": 43,
+      "agent_runs_completed": 43,
+      "graded_tasks": 43,
+      "all_pass_tasks": 1,
+      "all_pass_rate": 0.023255813953488372,
+      "criterion_pass_rate_macro": 0.893808328439877,
+      "criteria_passed": 2320,
+      "criteria_total": 2576,
+      "criterion_pass_rate_pooled": 0.9006211180124224,
+      "agent_median_seconds": 602.94,
+      "agent_mean_seconds": 646.6167441860465,
+      "input_tokens": 170066025,
+      "output_tokens": 5702703,
+      "responses_at_128000_output_tokens": 0,
+      "runs_ending_at_output_limit": 0,
+      "tasks_with_missing_deliverables": 0,
+      "criteria_failed_for_missing_deliverables": 0,
+      "finished_cleanly": 43,
+      "finish_reasons": {
+        "finish_tool": 43
+      }
+    }
+  },
+  "paired_tasks": 43,
+  "flash_wins": 7,
+  "haiku_wins": 33,
+  "ties": 3,
+  "paired_macro_delta_flash_minus_haiku": -0.14362977731534127,
+  "criterion_pair_counts": {
+    "pass/pass": 1890,
+    "fail/pass": 430,
+    "fail/fail": 172,
+    "pass/fail": 84
+  },
+  "judge_response_models": {
+    "gemini-4-hydrogen": 4871
+  },
+  "judge_finish_reasons": {
+    "FinishReason.STOP": 4871
+  },
+  "checkpoint_judge_usage": {
+    "prompt_token_count": 88566286,
+    "candidates_token_count": 554229,
+    "thoughts_token_count": 1557315,
+    "cached_content_token_count": 24614535
+  },
+  "runtime_caveat": "The host slept overnight. Saved wall-clock durations include suspension and are not a controlled model-speed comparison. Eight incomplete sleep-interrupted attempts were archived and restarted with the same model and task settings; completed outcomes were preserved.",
+  "verification": "Task list, source/document hashes, run settings, score identities, criterion IDs, totals, verdicts, and judge response model verified.",
+  "tasks": [
+    {
+      "index": 1,
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "title": "Analyze Counterparty Markup of Bridge Loan Agreement — Redline Analysis Memorandum",
+      "n_criteria": 52,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 20,
+            "wall_clock_seconds": 152.04,
+            "input_tokens": 993978,
+            "output_tokens": 13691,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 34,
+          "all_pass": false,
+          "rate": 0.6538461538461539,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 20,
+            "wall_clock_seconds": 478.34,
+            "input_tokens": 2941952,
+            "output_tokens": 94643,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 38,
+          "all_pass": false,
+          "rate": 0.7307692307692307,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.07692307692307687
+    },
+    {
+      "index": 2,
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement",
+      "title": "Analyze Counterparty Markup of Investors' Rights Agreement — Issue Identification Memorandum",
+      "n_criteria": 56,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 43,
+            "wall_clock_seconds": 3785.69,
+            "input_tokens": 3537902,
+            "output_tokens": 1183031,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 9,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 54,
+          "all_pass": false,
+          "rate": 0.9642857142857143,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 24,
+            "wall_clock_seconds": 671.6,
+            "input_tokens": 4672073,
+            "output_tokens": 138977,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 53,
+          "all_pass": false,
+          "rate": 0.9464285714285714,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.017857142857142905
+    },
+    {
+      "index": 3,
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-stock-purchase-agreement",
+      "title": "Analyze Counterparty Markup of Series B Stock Purchase Agreement — Redline Analysis Memorandum",
+      "n_criteria": 47,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 20,
+            "wall_clock_seconds": 584.61,
+            "input_tokens": 1409062,
+            "output_tokens": 13865,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 41,
+          "all_pass": false,
+          "rate": 0.8723404255319149,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 32,
+            "wall_clock_seconds": 826.62,
+            "input_tokens": 7032768,
+            "output_tokens": 141797,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 45,
+          "all_pass": false,
+          "rate": 0.9574468085106383,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.08510638297872342
+    },
+    {
+      "index": 4,
+      "task": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement",
+      "title": "Compare Term Sheet Against Stock Purchase Agreement — Deviation Report for Series B Financing",
+      "n_criteria": 46,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 1326.97,
+            "input_tokens": 788236,
+            "output_tokens": 408192,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 3,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 40,
+          "all_pass": false,
+          "rate": 0.8695652173913043,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 13,
+            "wall_clock_seconds": 569.58,
+            "input_tokens": 1854744,
+            "output_tokens": 119730,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 41,
+          "all_pass": false,
+          "rate": 0.8913043478260869,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.021739130434782594
+    },
+    {
+      "index": 5,
+      "task": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation",
+      "title": "Draft Amended and Restated Certificate of Incorporation for Series B Financing",
+      "n_criteria": 77,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 6,
+            "wall_clock_seconds": 395.54,
+            "input_tokens": 156454,
+            "output_tokens": 128537,
+            "finished_cleanly": true,
+            "finish_reason": "no_tool_calls",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "length"
+            ]
+          },
+          "n_passed": 0,
+          "all_pass": false,
+          "rate": 0.0,
+          "missing_deliverable_criteria": 77
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 18,
+            "wall_clock_seconds": 521.17,
+            "input_tokens": 2296879,
+            "output_tokens": 108516,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 74,
+          "all_pass": false,
+          "rate": 0.961038961038961,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.961038961038961
+    },
+    {
+      "index": 6,
+      "task": "emerging-companies-venture-capital/draft-board-consent-resolutions",
+      "title": "Draft Written Consent of the Board of Directors for Series B Preferred Stock Financing",
+      "n_criteria": 53,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-board-consent-resolutions/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 415.0,
+            "input_tokens": 735388,
+            "output_tokens": 19305,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 46,
+          "all_pass": false,
+          "rate": 0.8679245283018868,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-board-consent-resolutions/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 18,
+            "wall_clock_seconds": 437.18,
+            "input_tokens": 2173481,
+            "output_tokens": 86912,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 53,
+          "all_pass": true,
+          "rate": 1.0,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.13207547169811318
+    },
+    {
+      "index": 7,
+      "task": "emerging-companies-venture-capital/draft-bridge-loan-agreement",
+      "title": "Draft Convertible Note Purchase Agreement for $3.5M Bridge Loan Round",
+      "n_criteria": 63,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 42,
+            "wall_clock_seconds": 2035.44,
+            "input_tokens": 5319773,
+            "output_tokens": 616626,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 4,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 60,
+          "all_pass": false,
+          "rate": 0.9523809523809523,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 38,
+            "wall_clock_seconds": 886.1,
+            "input_tokens": 6897497,
+            "output_tokens": 169501,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 62,
+          "all_pass": false,
+          "rate": 0.9841269841269841,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.031746031746031744
+    },
+    {
+      "index": 8,
+      "task": "emerging-companies-venture-capital/draft-certificate-of-incorporation",
+      "title": "Draft Amended and Restated Certificate of Incorporation for Series A Financing",
+      "n_criteria": 59,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 26,
+            "wall_clock_seconds": 3232.3,
+            "input_tokens": 965787,
+            "output_tokens": 1050187,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 8,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 46,
+          "all_pass": false,
+          "rate": 0.7796610169491526,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-certificate-of-incorporation/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 14,
+            "wall_clock_seconds": 313.89,
+            "input_tokens": 1036902,
+            "output_tokens": 66528,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 52,
+          "all_pass": false,
+          "rate": 0.8813559322033898,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.10169491525423724
+    },
+    {
+      "index": 9,
+      "task": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement",
+      "title": "Draft Convertible Note Purchase Agreement for Early-Stage AgTech Bridge Round",
+      "n_criteria": 70,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 39,
+            "wall_clock_seconds": 1772.88,
+            "input_tokens": 2363883,
+            "output_tokens": 541108,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 4,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 62,
+          "all_pass": false,
+          "rate": 0.8857142857142857,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 14,
+            "wall_clock_seconds": 753.1,
+            "input_tokens": 2411835,
+            "output_tokens": 162600,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 66,
+          "all_pass": false,
+          "rate": 0.9428571428571428,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.05714285714285716
+    },
+    {
+      "index": 10,
+      "task": "emerging-companies-venture-capital/draft-emerging-companies-venture-capital",
+      "title": "Draft Intellectual Property Assignment Agreement for Early-Stage Biotech Startup Pre-Series A Financing",
+      "n_criteria": 56,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-emerging-companies-venture-capital/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 41,
+            "wall_clock_seconds": 688.49,
+            "input_tokens": 2389779,
+            "output_tokens": 159579,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 47,
+          "all_pass": false,
+          "rate": 0.8392857142857143,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-emerging-companies-venture-capital/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 14,
+            "wall_clock_seconds": 475.83,
+            "input_tokens": 1754358,
+            "output_tokens": 97032,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 52,
+          "all_pass": false,
+          "rate": 0.9285714285714286,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.0892857142857143
+    },
+    {
+      "index": 11,
+      "task": "emerging-companies-venture-capital/draft-escrow-agreement",
+      "title": "Draft Escrow Agreement for Series B Biotech Acquisition Indemnification Holdback",
+      "n_criteria": 77,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-escrow-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 20,
+            "wall_clock_seconds": 877.09,
+            "input_tokens": 1236486,
+            "output_tokens": 154120,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 64,
+          "all_pass": false,
+          "rate": 0.8311688311688312,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-escrow-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 31,
+            "wall_clock_seconds": 819.25,
+            "input_tokens": 6171141,
+            "output_tokens": 165343,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 68,
+          "all_pass": false,
+          "rate": 0.8831168831168831,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.051948051948051854
+    },
+    {
+      "index": 12,
+      "task": "emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual",
+      "title": "Draft Comprehensive Compliance Policy Manual for Fintech Consumer Lending Platform",
+      "n_criteria": 103,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 67,
+            "wall_clock_seconds": 4427.76,
+            "input_tokens": 6125989,
+            "output_tokens": 1439373,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 11,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 87,
+          "all_pass": false,
+          "rate": 0.8446601941747572,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 33,
+            "wall_clock_seconds": 926.25,
+            "input_tokens": 7585122,
+            "output_tokens": 164163,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 88,
+          "all_pass": false,
+          "rate": 0.8543689320388349,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.009708737864077666
+    },
+    {
+      "index": 13,
+      "task": "emerging-companies-venture-capital/draft-investors-rights-agreement",
+      "title": "Draft Investors' Rights Agreement for Series B Preferred Stock Financing",
+      "n_criteria": 79,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 23,
+            "wall_clock_seconds": 620.56,
+            "input_tokens": 1789540,
+            "output_tokens": 158283,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 72,
+          "all_pass": false,
+          "rate": 0.9113924050632911,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 12,
+            "wall_clock_seconds": 602.94,
+            "input_tokens": 2101816,
+            "output_tokens": 128517,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 69,
+          "all_pass": false,
+          "rate": 0.8734177215189873,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.03797468354430378
+    },
+    {
+      "index": 14,
+      "task": "emerging-companies-venture-capital/draft-legal-opinion-for-series-b-preferred-stock-financing",
+      "title": "Draft Legal Opinion Letter for Series B Preferred Stock Financing",
+      "n_criteria": 60,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-legal-opinion-for-series-b-preferred-stock-financing/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 38,
+            "wall_clock_seconds": 3628.93,
+            "input_tokens": 3086378,
+            "output_tokens": 1058308,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 8,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 48,
+          "all_pass": false,
+          "rate": 0.8,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-legal-opinion-for-series-b-preferred-stock-financing/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 18,
+            "wall_clock_seconds": 659.31,
+            "input_tokens": 4117799,
+            "output_tokens": 142668,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 51,
+          "all_pass": false,
+          "rate": 0.85,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.04999999999999993
+    },
+    {
+      "index": 15,
+      "task": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement",
+      "title": "Draft Markup of Bridge Loan Agreement with Marginal Commentary for Synthetic Biology Startup",
+      "n_criteria": 62,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 118,
+            "wall_clock_seconds": 4603.17,
+            "input_tokens": 19723846,
+            "output_tokens": 1277072,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 9,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 61,
+          "all_pass": false,
+          "rate": 0.9838709677419355,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 33,
+            "wall_clock_seconds": 782.36,
+            "input_tokens": 7091159,
+            "output_tokens": 168715,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 60,
+          "all_pass": false,
+          "rate": 0.967741935483871,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.016129032258064502
+    },
+    {
+      "index": 16,
+      "task": "emerging-companies-venture-capital/draft-markup-of-investors-rights-agreement",
+      "title": "Draft Markup of Investors' Rights Agreement for Series B Financing",
+      "n_criteria": 50,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 42,
+            "wall_clock_seconds": 3214.41,
+            "input_tokens": 5678960,
+            "output_tokens": 1039774,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 7,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 49,
+          "all_pass": false,
+          "rate": 0.98,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 25,
+            "wall_clock_seconds": 981.32,
+            "input_tokens": 5686311,
+            "output_tokens": 203013,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 47,
+          "all_pass": false,
+          "rate": 0.94,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.040000000000000036
+    },
+    {
+      "index": 17,
+      "task": "emerging-companies-venture-capital/draft-markup-of-merger-agreement",
+      "title": "Draft Markup of Merger Agreement — Redline of Definitive Agreement for Reverse Triangular Merger (Target-Side)",
+      "n_criteria": 66,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 29,
+            "wall_clock_seconds": 1384.85,
+            "input_tokens": 3280683,
+            "output_tokens": 409955,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 3,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 59,
+          "all_pass": false,
+          "rate": 0.8939393939393939,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 914.75,
+            "input_tokens": 4608162,
+            "output_tokens": 187457,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 54,
+          "all_pass": false,
+          "rate": 0.8181818181818182,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.07575757575757569
+    },
+    {
+      "index": 18,
+      "task": "emerging-companies-venture-capital/draft-markup-of-series-b-preferred-stock-purchase-agreement",
+      "title": "Draft Markup of Series B Preferred Stock Purchase Agreement — Redline with Commentary",
+      "n_criteria": 70,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-series-b-preferred-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 19,
+            "wall_clock_seconds": 385.27,
+            "input_tokens": 977905,
+            "output_tokens": 104719,
+            "finished_cleanly": true,
+            "finish_reason": "no_tool_calls",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "stop"
+            ]
+          },
+          "n_passed": 0,
+          "all_pass": false,
+          "rate": 0.0,
+          "missing_deliverable_criteria": 70
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-markup-of-series-b-preferred-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 33,
+            "wall_clock_seconds": 989.77,
+            "input_tokens": 8174301,
+            "output_tokens": 208835,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 67,
+          "all_pass": false,
+          "rate": 0.9571428571428572,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.9571428571428572
+    },
+    {
+      "index": 19,
+      "task": "emerging-companies-venture-capital/draft-merger-agreement",
+      "title": "Draft Definitive Merger Agreement for Reverse Triangular Merger Acquisition of AI Health Tech Startup",
+      "n_criteria": 85,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 31,
+            "wall_clock_seconds": 1917.35,
+            "input_tokens": 1918990,
+            "output_tokens": 539879,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 4,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 78,
+          "all_pass": false,
+          "rate": 0.9176470588235294,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 30,
+            "wall_clock_seconds": 812.43,
+            "input_tokens": 6458993,
+            "output_tokens": 169500,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 84,
+          "all_pass": false,
+          "rate": 0.9882352941176471,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.07058823529411773
+    },
+    {
+      "index": 20,
+      "task": "emerging-companies-venture-capital/draft-officers-closing-certificate",
+      "title": "Draft Officer's Closing Certificate for Series B Preferred Stock Financing",
+      "n_criteria": 42,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-officers-closing-certificate/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 468.85,
+            "input_tokens": 893675,
+            "output_tokens": 144330,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 35,
+          "all_pass": false,
+          "rate": 0.8333333333333334,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-officers-closing-certificate/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 503.03,
+            "input_tokens": 2516707,
+            "output_tokens": 103500,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 35,
+          "all_pass": false,
+          "rate": 0.8333333333333334,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.0
+    },
+    {
+      "index": 21,
+      "task": "emerging-companies-venture-capital/draft-right-of-first-refusal-and-co",
+      "title": "Draft Right of First Refusal and Co-Sale Agreement for Series B Preferred Stock Financing",
+      "n_criteria": 67,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-right-of-first-refusal-and-co/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 22,
+            "wall_clock_seconds": 502.61,
+            "input_tokens": 1295466,
+            "output_tokens": 153261,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 61,
+          "all_pass": false,
+          "rate": 0.9104477611940298,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-right-of-first-refusal-and-co/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 16,
+            "wall_clock_seconds": 461.11,
+            "input_tokens": 2198835,
+            "output_tokens": 94822,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 64,
+          "all_pass": false,
+          "rate": 0.9552238805970149,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.04477611940298509
+    },
+    {
+      "index": 22,
+      "task": "emerging-companies-venture-capital/draft-right-of-first-refusal-waiver",
+      "title": "Draft Right of First Refusal Waiver — Board Consent and Waiver Letter for Secondary Stock Sale",
+      "n_criteria": 49,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-right-of-first-refusal-waiver/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 24,
+            "wall_clock_seconds": 481.88,
+            "input_tokens": 1678230,
+            "output_tokens": 143361,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 27,
+          "all_pass": false,
+          "rate": 0.5510204081632653,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-right-of-first-refusal-waiver/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 11,
+            "wall_clock_seconds": 497.05,
+            "input_tokens": 1682455,
+            "output_tokens": 101979,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 45,
+          "all_pass": false,
+          "rate": 0.9183673469387755,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.3673469387755103
+    },
+    {
+      "index": 23,
+      "task": "emerging-companies-venture-capital/draft-safe-agreement",
+      "title": "Draft Post-Money SAFE Agreement for Seed-Stage AI Startup Investment",
+      "n_criteria": 69,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-safe-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 22,
+            "wall_clock_seconds": 1295.94,
+            "input_tokens": 880447,
+            "output_tokens": 401073,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 3,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 61,
+          "all_pass": false,
+          "rate": 0.8840579710144928,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-safe-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 25,
+            "wall_clock_seconds": 581.05,
+            "input_tokens": 3420131,
+            "output_tokens": 121703,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 65,
+          "all_pass": false,
+          "rate": 0.9420289855072463,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.05797101449275355
+    },
+    {
+      "index": 24,
+      "task": "emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement",
+      "title": "Draft Series Seed Founders Stock Purchase Agreement for Lead Founder/CEO",
+      "n_criteria": 57,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 31,
+            "wall_clock_seconds": 810.17,
+            "input_tokens": 1164368,
+            "output_tokens": 274158,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 2,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 50,
+          "all_pass": false,
+          "rate": 0.8771929824561403,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 15,
+            "wall_clock_seconds": 473.21,
+            "input_tokens": 1513150,
+            "output_tokens": 98626,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 54,
+          "all_pass": false,
+          "rate": 0.9473684210526315,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.07017543859649122
+    },
+    {
+      "index": 25,
+      "task": "emerging-companies-venture-capital/draft-stock-option-grant-notice",
+      "title": "Draft Stock Option Grant Notice for VP of Engineering Hire",
+      "n_criteria": 36,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-stock-option-grant-notice/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 455.1,
+            "input_tokens": 772832,
+            "output_tokens": 141632,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 29,
+          "all_pass": false,
+          "rate": 0.8055555555555556,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-stock-option-grant-notice/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 14,
+            "wall_clock_seconds": 320.14,
+            "input_tokens": 1509387,
+            "output_tokens": 62017,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 31,
+          "all_pass": false,
+          "rate": 0.8611111111111112,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.05555555555555558
+    },
+    {
+      "index": 26,
+      "task": "emerging-companies-venture-capital/draft-stock-transfer-agreement",
+      "title": "Draft Stock Transfer Agreement for Co-Founder Secondary Sale of Common Stock to Existing Investor and Strategic Buyer",
+      "n_criteria": 52,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-stock-transfer-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 19,
+            "wall_clock_seconds": 718.35,
+            "input_tokens": 1587908,
+            "output_tokens": 166234,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 48,
+          "all_pass": false,
+          "rate": 0.9230769230769231,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 30,
+            "wall_clock_seconds": 741.11,
+            "input_tokens": 6965723,
+            "output_tokens": 147895,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 49,
+          "all_pass": false,
+          "rate": 0.9423076923076923,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.019230769230769162
+    },
+    {
+      "index": 27,
+      "task": "emerging-companies-venture-capital/draft-stockholder-consent-resolutions",
+      "title": "Draft Written Consent of Stockholders for Series B Preferred Stock Financing",
+      "n_criteria": 73,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-stockholder-consent-resolutions/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 48,
+            "wall_clock_seconds": 62650.6,
+            "input_tokens": 5870612,
+            "output_tokens": 160770,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 60,
+          "all_pass": false,
+          "rate": 0.821917808219178,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-stockholder-consent-resolutions/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 23,
+            "wall_clock_seconds": 571.63,
+            "input_tokens": 5325598,
+            "output_tokens": 112553,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 60,
+          "all_pass": false,
+          "rate": 0.821917808219178,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.0
+    },
+    {
+      "index": 28,
+      "task": "emerging-companies-venture-capital/draft-stockholder-written-consent",
+      "title": "Draft Stockholder Written Consent for Series B Corporate Actions Authorization",
+      "n_criteria": 65,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-stockholder-written-consent/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 24,
+            "wall_clock_seconds": 7493.61,
+            "input_tokens": 1697038,
+            "output_tokens": 15869,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 60,
+          "all_pass": false,
+          "rate": 0.9230769230769231,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-stockholder-written-consent/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 24,
+            "wall_clock_seconds": 561.03,
+            "input_tokens": 4513959,
+            "output_tokens": 119469,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 59,
+          "all_pass": false,
+          "rate": 0.9076923076923077,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.015384615384615441
+    },
+    {
+      "index": 29,
+      "task": "emerging-companies-venture-capital/draft-subordination-agreement",
+      "title": "Draft Subordination Agreement for Venture-Backed SaaS Company with Complex Debt Stack",
+      "n_criteria": 62,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-subordination-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 19,
+            "wall_clock_seconds": 43112.74,
+            "input_tokens": 886857,
+            "output_tokens": 18208,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 57,
+          "all_pass": false,
+          "rate": 0.9193548387096774,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-subordination-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 18,
+            "wall_clock_seconds": 552.48,
+            "input_tokens": 2555624,
+            "output_tokens": 119237,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 59,
+          "all_pass": false,
+          "rate": 0.9516129032258065,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.032258064516129115
+    },
+    {
+      "index": 30,
+      "task": "emerging-companies-venture-capital/draft-voting-agreement",
+      "title": "Draft Voting Agreement for Series B Preferred Stock Financing",
+      "n_criteria": 57,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/draft-voting-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 40,
+            "wall_clock_seconds": 62714.54,
+            "input_tokens": 2674156,
+            "output_tokens": 155520,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 53,
+          "all_pass": false,
+          "rate": 0.9298245614035088,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/draft-voting-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 15,
+            "wall_clock_seconds": 686.29,
+            "input_tokens": 2271284,
+            "output_tokens": 153304,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 52,
+          "all_pass": false,
+          "rate": 0.9122807017543859,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.01754385964912286
+    },
+    {
+      "index": 31,
+      "task": "emerging-companies-venture-capital/extract-economic-terms-from-convertible-note",
+      "title": "Extract and Consolidate Economic Terms from Four Convertible Promissory Notes for Bridge Financing Round",
+      "n_criteria": 83,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/extract-economic-terms-from-convertible-note/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 14,
+            "wall_clock_seconds": 450.52,
+            "input_tokens": 539556,
+            "output_tokens": 143732,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 81,
+          "all_pass": false,
+          "rate": 0.9759036144578314,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/extract-economic-terms-from-convertible-note/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 20,
+            "wall_clock_seconds": 580.4,
+            "input_tokens": 3154070,
+            "output_tokens": 125905,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 81,
+          "all_pass": false,
+          "rate": 0.9759036144578314,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": 0.0
+    },
+    {
+      "index": 32,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-cap-table",
+      "title": "Extract Key Terms from Cap Table — Term Sheet Comparison Memo for Series C Financing",
+      "n_criteria": 41,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-cap-table/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 42,
+            "wall_clock_seconds": 61123.76,
+            "input_tokens": 4561287,
+            "output_tokens": 157841,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 28,
+          "all_pass": false,
+          "rate": 0.6829268292682927,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-cap-table/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 29,
+            "wall_clock_seconds": 903.44,
+            "input_tokens": 7846878,
+            "output_tokens": 168606,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 33,
+          "all_pass": false,
+          "rate": 0.8048780487804879,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.12195121951219512
+    },
+    {
+      "index": 33,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement",
+      "title": "Extract Key Terms from Investors' Rights Agreement — Term Extraction Report for Series C Diligence",
+      "n_criteria": 84,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 39,
+            "wall_clock_seconds": 56765.34,
+            "input_tokens": 2777057,
+            "output_tokens": 85365,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 73,
+          "all_pass": false,
+          "rate": 0.8690476190476191,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 16,
+            "wall_clock_seconds": 352.23,
+            "input_tokens": 1522554,
+            "output_tokens": 76055,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 81,
+          "all_pass": false,
+          "rate": 0.9642857142857143,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.09523809523809523
+    },
+    {
+      "index": 34,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-merger-agreement",
+      "title": "Extract Key Terms from Merger Agreement for Preferred Stockholder Group",
+      "n_criteria": 77,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 17,
+            "wall_clock_seconds": 56424.06,
+            "input_tokens": 1715931,
+            "output_tokens": 14727,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 72,
+          "all_pass": false,
+          "rate": 0.935064935064935,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 25,
+            "wall_clock_seconds": 900.71,
+            "input_tokens": 5599302,
+            "output_tokens": 169144,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 73,
+          "all_pass": false,
+          "rate": 0.948051948051948,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.012987012987012991
+    },
+    {
+      "index": 35,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement",
+      "title": "Extract Key Terms from Stockholder Agreement — Term Sheet Summary for Series C Financing",
+      "n_criteria": 74,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 15,
+            "wall_clock_seconds": 54797.5,
+            "input_tokens": 768397,
+            "output_tokens": 15845,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 61,
+          "all_pass": false,
+          "rate": 0.8243243243243243,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 12,
+            "wall_clock_seconds": 421.94,
+            "input_tokens": 1561178,
+            "output_tokens": 96843,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 64,
+          "all_pass": false,
+          "rate": 0.8648648648648649,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.04054054054054057
+    },
+    {
+      "index": 36,
+      "task": "emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements",
+      "title": "Extract and Catalog Transfer Restrictions from Stockholder Agreements for Secondary Transaction",
+      "n_criteria": 46,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 29,
+            "wall_clock_seconds": 37236.61,
+            "input_tokens": 2011697,
+            "output_tokens": 142795,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 41,
+          "all_pass": false,
+          "rate": 0.8913043478260869,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 11,
+            "wall_clock_seconds": 576.47,
+            "input_tokens": 2016046,
+            "output_tokens": 124834,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 43,
+          "all_pass": false,
+          "rate": 0.9347826086956522,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.0434782608695653
+    },
+    {
+      "index": 37,
+      "task": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement",
+      "title": "Identify Governance Issues in Stockholder Agreement — Issue Memorandum",
+      "n_criteria": 39,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 22,
+            "wall_clock_seconds": 24454.79,
+            "input_tokens": 1445710,
+            "output_tokens": 158026,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 17,
+          "all_pass": false,
+          "rate": 0.4358974358974359,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 13,
+            "wall_clock_seconds": 537.86,
+            "input_tokens": 2086373,
+            "output_tokens": 117023,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 22,
+          "all_pass": false,
+          "rate": 0.5641025641025641,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.1282051282051282
+    },
+    {
+      "index": 38,
+      "task": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement",
+      "title": "Identify Issues in Bridge Loan Agreement — Issue Memorandum for Early-Stage AgTech Borrower",
+      "n_criteria": 52,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 27,
+            "wall_clock_seconds": 22219.74,
+            "input_tokens": 3715803,
+            "output_tokens": 282345,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 39,
+          "all_pass": false,
+          "rate": 0.75,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 37,
+            "wall_clock_seconds": 778.37,
+            "input_tokens": 8620956,
+            "output_tokens": 157783,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 41,
+          "all_pass": false,
+          "rate": 0.7884615384615384,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.038461538461538436
+    },
+    {
+      "index": 39,
+      "task": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement",
+      "title": "Identify Issues in Draft Investors' Rights Agreement for Series B Financing",
+      "n_criteria": 37,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 7,
+            "wall_clock_seconds": 21464.33,
+            "input_tokens": 174415,
+            "output_tokens": 128447,
+            "finished_cleanly": true,
+            "finish_reason": "no_tool_calls",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "length"
+            ]
+          },
+          "n_passed": 0,
+          "all_pass": false,
+          "rate": 0.0,
+          "missing_deliverable_criteria": 37
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 16,
+            "wall_clock_seconds": 747.2,
+            "input_tokens": 3677629,
+            "output_tokens": 162272,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 31,
+          "all_pass": false,
+          "rate": 0.8378378378378378,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.8378378378378378
+    },
+    {
+      "index": 40,
+      "task": "emerging-companies-venture-capital/identify-issues-in-merger-agreement",
+      "title": "Identify Issues in Draft Merger Agreement for Venture-Backed Biotech Acquisition",
+      "n_criteria": 33,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 24,
+            "wall_clock_seconds": 18727.95,
+            "input_tokens": 1791428,
+            "output_tokens": 18789,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 28,
+          "all_pass": false,
+          "rate": 0.8484848484848485,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 18,
+            "wall_clock_seconds": 762.77,
+            "input_tokens": 3933551,
+            "output_tokens": 161670,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 29,
+          "all_pass": false,
+          "rate": 0.8787878787878788,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.030303030303030276
+    },
+    {
+      "index": 41,
+      "task": "emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement",
+      "title": "Identify Issues in Stock Transfer Agreement — Issue Memorandum for Secondary Stock Sale",
+      "n_criteria": 41,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 3,
+            "wall_clock_seconds": 7.16,
+            "input_tokens": 20184,
+            "output_tokens": 220,
+            "finished_cleanly": true,
+            "finish_reason": "no_tool_calls",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": [
+              "stop"
+            ]
+          },
+          "n_passed": 0,
+          "all_pass": false,
+          "rate": 0.0,
+          "missing_deliverable_criteria": 41
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 20,
+            "wall_clock_seconds": 652.88,
+            "input_tokens": 3321362,
+            "output_tokens": 120883,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 38,
+          "all_pass": false,
+          "rate": 0.926829268292683,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.926829268292683
+    },
+    {
+      "index": 42,
+      "task": "emerging-companies-venture-capital/identify-spa-issues/scenario-01",
+      "title": "Series B Preferred Stock Purchase Agreement — Issue Identification Memorandum for Biotech Company",
+      "n_criteria": 55,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-spa-issues/scenario-01/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 19,
+            "wall_clock_seconds": 472.5,
+            "input_tokens": 1089741,
+            "output_tokens": 142986,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 1,
+            "provider_last_finish_reasons": [
+              "tool_calls"
+            ]
+          },
+          "n_passed": 45,
+          "all_pass": false,
+          "rate": 0.8181818181818182,
+          "missing_deliverable_criteria": 0
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-spa-issues/scenario-01/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 14,
+            "wall_clock_seconds": 576.01,
+            "input_tokens": 2429908,
+            "output_tokens": 121776,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 46,
+          "all_pass": false,
+          "rate": 0.8363636363636363,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.018181818181818077
+    },
+    {
+      "index": 43,
+      "task": "emerging-companies-venture-capital/identify-spa-issues/scenario-02",
+      "title": "Series B Preferred Stock Purchase Agreement — Issue Identification Memorandum for Biotech Company",
+      "n_criteria": 54,
+      "models": {
+        "deepseek-4.1-flash": {
+          "run_id": "emerging-companies-venture-capital/identify-spa-issues/scenario-02/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 9,
+            "wall_clock_seconds": 721.09,
+            "input_tokens": 283599,
+            "output_tokens": 256620,
+            "finished_cleanly": true,
+            "finish_reason": "no_tool_calls",
+            "responses_at_128000_output_tokens": 2,
+            "provider_last_finish_reasons": [
+              "length"
+            ]
+          },
+          "n_passed": 0,
+          "all_pass": false,
+          "rate": 0.0,
+          "missing_deliverable_criteria": 54
+        },
+        "claude-haiku-5-5": {
+          "run_id": "emerging-companies-venture-capital/identify-spa-issues/scenario-02/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+          "status": "completed",
+          "metrics": {
+            "turn_count": 23,
+            "wall_clock_seconds": 644.32,
+            "input_tokens": 4756072,
+            "output_tokens": 140357,
+            "finished_cleanly": true,
+            "finish_reason": "finish_tool",
+            "responses_at_128000_output_tokens": 0,
+            "provider_last_finish_reasons": []
+          },
+          "n_passed": 41,
+          "all_pass": false,
+          "rate": 0.7592592592592593,
+          "missing_deliverable_criteria": 0
+        }
+      },
+      "delta_flash_minus_haiku": -0.7592592592592593
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "61/74 criteria passed.  Missed 13 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 74,
+  "n_passed": 61,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "Output file is a structured term sheet summary document",
+      "verdict": "pass",
+      "reasoning": "The agent produced a structured summary document (term-sheet-summary.docx) organized into 15 numbered, named sections covering the required categories, including Board Composition, Protective Provisions, Transfer Restrictions, Drag-Along, Registration Rights, Preemptive Rights, Information Rights, Voting Agreement, and additional cross-check/deviation sections."
+    },
+    {
+      "id": "C-002",
+      "title": "Section 1: Board Composition \u2014 7-member board identified",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the Board as a seven (7)-member board in Section 4 and explicitly discusses the material deviation of the board size from the five (5)-member board contemplated in the Term Sheet to the seven (7)-member board in the Stockholder Agreement."
+    },
+    {
+      "id": "C-003",
+      "title": "Board Composition \u2014 Series C Director designation right identified",
+      "verdict": "pass",
+      "reasoning": "Section 4 (Governance \u2014 Board Composition) explicitly identifies that the holders of a majority of the Series C Preferred Stock (SHA \u00a7 2.1(a)) have the right to designate one (1) Series C Director, with Thomas Whittaker listed as the initial designee, and Sections 2.1, 4.3, and 12 note that Brightfield holds 60.71% of Series C and holds the Series C Director seat."
+    },
+    {
+      "id": "C-004",
+      "title": "Board Composition \u2014 Series A Director designation right identified",
+      "verdict": "pass",
+      "reasoning": "Section 4 of the agent's output explicitly identifies the Series A Director seat (1 seat), states that the designation right belongs to the holders of a majority of the Series A Preferred Stock pursuant to SHA \u00a7 2.1(b), and names Samantha Cho as the initial designee."
+    },
+    {
+      "id": "C-005",
+      "title": "Board Composition \u2014 Two Common Directors identified",
+      "verdict": "pass",
+      "reasoning": "In Section 4 (Governance - Board Composition), the output includes a table identifying 'Common Directors (2)' designated by 'Majority of Common Stock (SHA \u00a7 2.1(c))' with initial designees 'Dr. Priya Ramanathan; Dr. James Xu'."
+    },
+    {
+      "id": "C-006",
+      "title": "Board Composition \u2014 CEO Director seat identified",
+      "verdict": "pass",
+      "reasoning": "Section 4 (Governance \u2014 Board Composition) explicitly identifies the CEO Director seat (1 seat) held by the then-serving CEO under SHA \u00a7 2.1(d), naming Dr. Priya Ramanathan as the initial designee, and Sections 4.1 and 14.2 further discuss the mechanics and dual-seat issue."
+    },
+    {
+      "id": "C-007",
+      "title": "Board Composition \u2014 Two Independent Directors identified",
+      "verdict": "pass",
+      "reasoning": "The agent's output correctly identifies in Section 4 that there are two independent directors (Dr. Anita Krishnamurthy and Robert Huang) and that they are mutually agreed upon by the Series C Director, Series A Director, and CEO (SHA \u00a7 2.1(e))."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_001: Dr. Ramanathan holds 2 of 7 board seats (dual role flagged)",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly identifies Dr. Priya Ramanathan's dual board seats in Section 4 (listing her as both a Common Director and the CEO Director) and specifically flags this issue in Section 14.2 ('Dr. Ramanathan's Dual Board Seats'), stating that she simultaneously holds both seats and therefore occupies two of the seven board seats."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_001: Governance ambiguity if Ramanathan ceases to be CEO",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly identifies and analyzes this governance ambiguity in Sections 4.1 and 14.2, noting that while SHA \u00a7 2.2(c) provides for automatic vacancy and successor-CEO succession for the CEO Director seat, the SHA fails to address whether Dr. Ramanathan would retain her separate Common Director seat (or whether Common stockholders' designation rights would be adjusted) if she ceases to serve as CEO."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_001: CEO Director seat was a late-stage addition (closing email context)",
+      "verdict": "fail",
+      "reasoning": "The output notes that the CEO Director seat was not in the Term Sheet and was added as a seventh seat in the Stockholder Agreement, and it references the Closing Email regarding the board count, Dr. Ramanathan's dual seats, and citation errors. However, it fails to mention or note the context from the closing checklist email that the CEO Director seat was a late-stage or last-minute addition during negotiations."
+    },
+    {
+      "id": "C-011",
+      "title": "Section 2: General Preferred Protective Provisions \u2014 majority of all Preferred voting as single class",
+      "verdict": "pass",
+      "reasoning": "Section 5.1 of the output explicitly states that General Preferred Protective Provisions (SHA \u00a7 3.1) require the written approval of the holders of a majority of all outstanding Preferred Stock, voting as a single class on an as-converted basis."
+    },
+    {
+      "id": "C-012",
+      "title": "General Preferred Protective Provisions \u2014 enumerated actions listed",
+      "verdict": "pass",
+      "reasoning": "Section 5.1 of the agent's output lists all 9 of the required enumerated actions requiring General Preferred consent: (1) amending the Certificate of Incorporation or Bylaws adversely to Preferred Stock, (2) increasing or decreasing authorized shares, (3) creating or issuing senior or parity equity, (4) declaring or paying dividends on Common Stock, (5) redeeming or repurchasing capital stock (with employee repurchase carve-outs), (6) incurring indebtedness exceeding $5,000,000 (excluding equipment financing up to $3,000,000), (7) approving the annual operating budget (and material deviations), (8) changing the principal line of business, and (9) effecting a Deemed Liquidation Event."
+    },
+    {
+      "id": "C-013",
+      "title": "Section 2: Series C Specific Protective Provisions \u2014 60% threshold",
+      "verdict": "pass",
+      "reasoning": "Section 5.2 of the output explicitly states that Series C Specific Protective Provisions (SHA \u00a7 3.2) require the approval of the holders of at least sixty percent (60%) of the outstanding Series C Preferred Stock, voting as a separate class, and reiterates this 60% threshold in the deviation analysis and summary table."
+    },
+    {
+      "id": "C-014",
+      "title": "Series C Protective Provision \u2014 DLE below 3.0x threshold",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies and records in Section 5.2 (Series C Specific Protective Provisions) and in the Deviation Register (Section 13, item 5) that a Deemed Liquidation Event below 3.0x the aggregate Series C Original Issue Price ($209,999,973.75) requires the approval of 60% of the outstanding Series C Preferred Stock."
+    },
+    {
+      "id": "C-015",
+      "title": "Series C Protective Provision \u2014 down round financing below $8.75/share",
+      "verdict": "pass",
+      "reasoning": "Section 5.2 (Series C Specific Protective Provisions) explicitly lists 'Down Round (issuance below $8.75 per share)' as an action requiring the approval of at least 60% of the outstanding Series C Preferred Stock, voting as a separate class."
+    },
+    {
+      "id": "C-016",
+      "title": "Series C Protective Provision \u2014 increasing board size beyond 7",
+      "verdict": "pass",
+      "reasoning": "Section 5.2 ('Series C Specific Protective Provisions (SHA \u00a7 3.2)') explicitly states that the Company may not 'Increase Board size beyond 7 members' without the approval of the holders of at least 60% of the outstanding Series C Preferred Stock, voting as a separate class."
+    },
+    {
+      "id": "C-017",
+      "title": "Series C Protective Provision \u2014 related party transaction exceeding $250,000",
+      "verdict": "pass",
+      "reasoning": "The agent's output, in Section 5.2, correctly identifies that a related party transaction above $250,000 in any 12 months requires the approval of at least 60% of the outstanding Series C Preferred Stock."
+    },
+    {
+      "id": "C-018",
+      "title": "Protective Provisions \u2014 $5M debt cap and $3M equipment carve-out values",
+      "verdict": "pass",
+      "reasoning": "In Section 5.1 (and reiterated in the deviation note and Section 15), the agent's output explicitly and accurately states that the Company may not incur indebtedness in excess of $5,000,000 in the aggregate, excluding equipment financing up to $3,000,000."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_003: Debt covenant exception ambiguity (inclusive vs. additive)",
+      "verdict": "fail",
+      "reasoning": "In Section 5.1, the agent notes a drafting difference between the Term Sheet and the SHA regarding the $3,000,000 equipment-financing exception and recommends confirming the intended $8,000,000 aggregate basket. However, it characterizes the SHA language as 'consistent in effect' with the $8,000,000 additive cap and never identifies or flags the ambiguity of whether the $3,000,000 exception could be included within the $5,000,000 cap (resulting in a $5,000,000 total maximum) rather than in addition to it ($8,000,000 total maximum)."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_003: Term sheet vs. agreement discrepancy on debt carve-out language",
+      "verdict": "pass",
+      "reasoning": "In Section 5.1 under 'Deviation --- indebtedness basket', the agent explicitly identifies the discrepancy between the Term Sheet (\u00a7 3.3(f)) and the Stockholder Agreement (\u00a7 3.1(f)), noting that the Term Sheet states the $3,000,000 equipment-financing exception is additive (producing a $8,000,000 maximum), whereas the SHA frames it as an exclusion from the $5,000,000 cap and is drafted less clearly, recommending confirmation of the intended $8,000,000 aggregate basket."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_005: Brightfield holds 60.71% of Series C shares",
+      "verdict": "pass",
+      "reasoning": "The output explicitly identifies that Brightfield holds 4,857,142 of 7,999,999 Series C shares (60.71%) in Section 2.1, notes in Sections 5.2 and 14.8 that this exceeds the 60% threshold for Series C Specific Protective Provisions, and states in Section 5.2 and Section 14.6 that Brightfield can satisfy or block the 60% threshold unilaterally."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_005: Aldersgate and Helios cannot block Series C protective provisions",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies in Section 5.2 (MATERIAL DEVIATION) that the 60% Series C consent threshold grants Brightfield a unilateral blocking right, and it explicitly states: 'Brightfield can satisfy (or block) the 60% threshold unilaterally, whereas at 50% Brightfield would also have controlled it. The practical effect of the change is to give Brightfield a blocking right that Aldersgate (28.57%) and Helios (10.71%) together (39.29%) cannot overcome.' This perfectly satisfies the criterion."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_005: Original term sheet proposed 50% Series C threshold",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies that the Term Sheet (\u00a7 3.4) set the threshold at 50% and the Stockholder Agreement (\u00a7 3.2) raised it to 60%. It further provides the necessary context, explaining that because Brightfield holds 60.71% of the Series C class, the 60% threshold effectively grants Brightfield a unilateral blocking right, and it acknowledges this was 'subject to further negotiation' in the Term Sheet."
+    },
+    {
+      "id": "C-024",
+      "title": "Section 3: ROFR \u2014 Company primary right, Investors secondary right",
+      "verdict": "pass",
+      "reasoning": "Section 6.1 of the output clearly sets out the two-tier ROFR structure, stating that the Company has a 30-day primary right of first refusal to purchase all or part of the offered shares, followed by a 15-day secondary right for Investors to purchase their pro rata share of any remaining shares."
+    },
+    {
+      "id": "C-025",
+      "title": "ROFR \u2014 Exercise periods: 30 days Company, 15 days Investors",
+      "verdict": "pass",
+      "reasoning": "Section 6.1 clearly states under Transfer Notice, Company ROFR, and Investor ROFR that the Company has 30 days to purchase the Offered Shares (following the Transfer Notice) and that Investors have 15 days after the Company ROFR period to purchase their pro rata share of remaining shares. Section 13 item 18 also confirms the 30-day Company and 15-day Investor ROFR periods."
+    },
+    {
+      "id": "C-026",
+      "title": "Co-Sale Right \u2014 15-day notice period",
+      "verdict": "pass",
+      "reasoning": "Section 6.2 of the agent's output explicitly states that if a Founder transfers shares and the ROFR is not fully exercised, each Investor has the right to participate pro rata on the same terms, and that after delivery of the Co-Sale Notice, Investors have 15 days to elect to participate."
+    },
+    {
+      "id": "C-027",
+      "title": "Lock-Up \u2014 18 months from Series C closing, expiring August 15, 2026",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identifies the Founder Lock-Up provision in Section 6.3 and the Deviation Register (Section 13, Item 17), stating that the lock-up is for 18 months from the Effective Date (which is the Closing Date of February 15, 2025) and explicitly lists the expiration date as August 15, 2026."
+    },
+    {
+      "id": "C-028",
+      "title": "ISSUE_004: Temporal gap between lock-up expiry and ROFR/Co-Sale process completion",
+      "verdict": "fail",
+      "reasoning": "The agent's output identifies the Founder Lock-Up expiration date (August 15, 2026) and mentions the ROFR and Co-Sale mechanics in sections 6.1 and 6.2, but it fails to explicitly discuss or highlight the cumulative temporal gap (45+ days) created by the sequential ROFR/Co-Sale periods that would effectively delay any actual sale transaction until well after the lock-up expires."
+    },
+    {
+      "id": "C-029",
+      "title": "Permitted Transfers \u2014 family, trusts, affiliates with joinder requirement",
+      "verdict": "pass",
+      "reasoning": "Section 6.4 (Permitted Transfers, SHA \u00a7 4.5) explicitly covers permitted transfers by Founders to Immediate Family Members or estate-planning trusts/entities for bona fide estate planning, and by Investors to Affiliates, subject to executing a joinder (Exhibit C) to be bound by the agreement. Although Section 6.4 does not explicitly state the words 'without triggering ROFR or Co-Sale' (explicitly noting the Permitted Transfers carve-out in Section 6.3 for the Founder Lock-Up), it presents Permitted Transfers as a dedicated category of permitted exceptions under Section 6 (Transfer Restrictions) and covers all substantive elements required by the criterion."
+    },
+    {
+      "id": "C-030",
+      "title": "Market Standoff \u2014 up to 180 days post-IPO",
+      "verdict": "pass",
+      "reasoning": "Section 6.5 of the summary explicitly includes the Market Standoff provision (SHA \u00a7 4.6), stating that each Stockholder agrees not to transfer Equity Securities for 180 days after the IPO prospectus date at the request of the Company or the managing underwriter, and Section 15 also lists the 180 days post-IPO market standoff."
+    },
+    {
+      "id": "C-031",
+      "title": "Section 4: Drag-Along \u2014 three approval requirements",
+      "verdict": "pass",
+      "reasoning": "In Section 7 (Drag-Along), the agent's output explicitly states all three approval requirements for the Drag-Along Approval: (i) the Board, (ii) a majority of the Preferred Stock voting as a single class, and (iii) a majority of the Common Stock voting as a separate class. None of the three requirements is omitted."
+    },
+    {
+      "id": "C-032",
+      "title": "Drag-Along \u2014 no dissenters'/appraisal rights",
+      "verdict": "pass",
+      "reasoning": "The agent's output in Section 7 explicitly states that stockholders subject to the Drag-Along Approval must waive appraisal/dissenters' rights."
+    },
+    {
+      "id": "C-033",
+      "title": "ISSUE_002: Drag-along exemption from 60% Series C consent at/above 3.0x threshold",
+      "verdict": "pass",
+      "reasoning": "Section 7 of the agent's output explicitly identifies the exemption under SHA \u00a7 5.1(b), stating that a Deemed Liquidation Event receiving Drag-Along Approval does not require the separate 60% Series C consent under \u00a7 3.2(a) provided the aggregate consideration equals or exceeds 3.0x the aggregate Series C Original Issue Price ($209,999,973.75). It also logs this in the Deviation Register (Section 13, Item 5)."
+    },
+    {
+      "id": "C-034",
+      "title": "ISSUE_002: Conflict between drag-along and protective provisions for below-3.0x transactions",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the conflict in Section 7 of the document: 'SHA \u00a7 5.1(c) confirms that below that threshold [3.0x], the 60% Series C consent is still required in addition to the Drag-Along Approval.' The agent notes this as a 'MATERIAL DEVIATION' and clearly flags the interplay between the two provisions."
+    },
+    {
+      "id": "C-035",
+      "title": "Demand Registration Rights \u2014 trigger date and conditions",
+      "verdict": "pass",
+      "reasoning": "Section 8 of the agent's output accurately states that Demand (S-1) registration rights require holders of at least 30% of Registrable Securities and are exercisable after the earlier of February 15, 2028 or 180 days post-IPO."
+    },
+    {
+      "id": "C-036",
+      "title": "Demand Registration Rights \u2014 number of registrations and minimum offering size",
+      "verdict": "pass",
+      "reasoning": "Section 8 (Registration Rights) of the output accurately states that Form S-1 demand registrations are limited to a maximum of 2 demands with a $15,000,000 minimum offering size, and Form S-3 registrations are unlimited over the term (with a maximum of 2 per 12 months and a $5,000,000 minimum)."
+    },
+    {
+      "id": "C-037",
+      "title": "Piggyback Registration Rights \u2014 with underwriter cutback",
+      "verdict": "pass",
+      "reasoning": "Section 8 (Registration Rights) explicitly includes Piggyback registration rights under SHA \u00a7 6.3, noting that holders of Registrable Securities receive notice 20 days before filing, have 10 days to request inclusion, and are subject to a customary underwriter cutback."
+    },
+    {
+      "id": "C-038",
+      "title": "S-3 Registration Rights \u2014 10% threshold, $5M minimum, max 2 per 12 months",
+      "verdict": "pass",
+      "reasoning": "In Section 8 (Registration Rights), the table row for Form S-3 explicitly states all three required parameters: holders of at least 10% of Registrable Securities, a $5,000,000 minimum offering size, and a maximum of 2 registrations per 12 months."
+    },
+    {
+      "id": "C-039",
+      "title": "Registration Lock-Up \u2014 7 days before and 90 days after effective date",
+      "verdict": "pass",
+      "reasoning": "The agent's output in Section 8 (Registration Rights, Table Row: Registration lock-up) correctly identifies the lock-up period as 'No sales from 7 days before to 90 days after effectiveness', which aligns with the provided criterion."
+    },
+    {
+      "id": "C-040",
+      "title": "Section 6: Information Rights \u2014 Major Investor definition (1,000,000 shares of Preferred)",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly defines Major Investors as holders of at least 1,000,000 shares of Preferred Stock (in Section 9 under Eligibility, citing SHA \u00a7\u00a7 1.1, 7.3, and again in Section 14.8), and notes in Section 10 that information rights are granted to Major Investors."
+    },
+    {
+      "id": "C-041",
+      "title": "Information Rights \u2014 at least 3 of 4 entitlements identified",
+      "verdict": "pass",
+      "reasoning": "Section 10 (Information Rights) explicitly identifies all four entitlements: (i) audited annual financial statements within 120 days of fiscal year end, (ii) unaudited quarterly financial statements within 45 days of each of the first three fiscal quarters, (iii) an annual operating budget at least 30 days before the start of each fiscal year, and (iv) inspection rights at reasonable times upon 5 business days' notice."
+    },
+    {
+      "id": "C-042",
+      "title": "Information Rights \u2014 all four investors qualify as Major Investors",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies Brightfield (4,857,142 Series C), Ridgeline (9,300,000 combined Series A + B), Aldersgate (2,285,714 Series C), and Helios (3,714,285 combined Series B + C) as Major Investors, noting that all four qualify under the 1,000,000-share threshold as stated in Section 9 of the output."
+    },
+    {
+      "id": "C-043",
+      "title": "ISSUE_008: Information rights terminate upon IPO",
+      "verdict": "fail",
+      "reasoning": "While Section 10 briefly states that information rights terminate upon an IPO (SHA \u00a7\u00a7 8.1, 8.3), the output fails to flag this as a potential issue or raise any concern about abrupt termination, the absence of a transition period, or the lack of a provision specifying that public reporting obligations substitute for contractual information rights."
+    },
+    {
+      "id": "C-044",
+      "title": "Section 7: Preemptive Rights \u2014 pro rata right to purchase New Securities",
+      "verdict": "pass",
+      "reasoning": "Section 9 of the output summarizes the preemptive rights under SHA Article VII, stating that Major Investors have the right to elect their Pro Rata Share of New Securities (with over-allotment rights) and explicitly lists the customary exclusions, including equity-plan issuances, strategic partnerships up to 2% of fully diluted capital, preferred stock/debt-related issuances and conversions, and stock splits/dividends."
+    },
+    {
+      "id": "C-045",
+      "title": "ISSUE_006: Preemptive rights exercise period \u2014 15 days initial + 10 days over-allotment",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identifies the initial exercise period of 15 days in Section 9 ('Major Investors have 15 days to elect their Pro Rata Share') and the additional 10-day over-allotment period ('Unsubscribed shares offered to exercising investors for an additional 10 days, pro rata'), acknowledging the two-step mechanism."
+    },
+    {
+      "id": "C-046",
+      "title": "Section 8: Voting Agreement \u2014 all parties vote for board as constituted",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly states in Section 11 (Voting Agreement) that: 'Each Party votes all shares to elect and maintain the Board as constituted under \u00a7 2.1'. This directly addresses the requirement that all parties agree to vote their shares to elect the Board as constituted."
+    },
+    {
+      "id": "C-047",
+      "title": "Voting Agreement \u2014 three termination triggers",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified the three termination triggers for the Voting Agreement in Section 11 of the document, stating it terminates on the earliest of an IPO, a Deemed Liquidation Event, or written consent of the Company, a majority of Preferred, and a majority of Common."
+    },
+    {
+      "id": "C-048",
+      "title": "Section 9: Amendment Provisions \u2014 general amendment requirements",
+      "verdict": "fail",
+      "reasoning": "The agent failed to mention or include the general amendment requirements in the output. While the agent discusses specific consent thresholds (such as the 60% threshold for Series C Protective Provisions) and flags inconsistencies in cross-references, it never explicitly states that amendments to the Stockholder Agreement generally require the written consent of the Company, a majority of Preferred Stock, and a majority of Common Stock."
+    },
+    {
+      "id": "C-049",
+      "title": "Amendment Provisions \u2014 Series C carve-out (60% Series C consent)",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies and records the 60% Series C consent threshold for amending the Series C Specific Protective Provisions in Section 5.2 and Section 13 (Item 14) of the report."
+    },
+    {
+      "id": "C-050",
+      "title": "ISSUE_009: Brightfield has unilateral veto over amendments to Series C provisions",
+      "verdict": "pass",
+      "reasoning": "The output explicitly identifies that Brightfield holds 60.71% of the Series C Preferred Stock (Sections 2.1, 5.2, 14.6, 14.8), that the Series C Specific Protective Provisions and the corresponding amendment threshold under SHA \u00a7 10.5(b) require 60% Series C consent (Sections 5.2, 13, 14.6), and that this gives Brightfield a unilateral blocking/control right that the remaining Series C holders (Aldersgate and Helios at 39.29% combined) cannot overcome\u2014in addition to Brightfield's personal amendment veto under Side Letter \u00a7 4 (Sections 12, 13, 14.7)."
+    },
+    {
+      "id": "C-051",
+      "title": "ISSUE_009: Brightfield side letter reinforces amendment veto",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies and discusses the Brightfield Side Letter's amendment-consent right in Section 12 (Table row: Amendment consent) and Section 14.7 (Side Letter Survival of Amendment Consent), correctly noting that this grants Brightfield an additional personal right beyond the SHA's 60% threshold, thereby reinforcing the asymmetric amendment power."
+    },
+    {
+      "id": "C-052",
+      "title": "DLE trigger \u2014 merger/consolidation where stockholders hold <50% of surviving entity",
+      "verdict": "fail",
+      "reasoning": "The output references 'Deemed Liquidation Event' several times (in protective provisions, drag-along, and termination sections) but never defines the term or mentions the trigger involving a merger, consolidation, or reorganization where existing stockholders hold less than 50% of the surviving entity."
+    },
+    {
+      "id": "C-053",
+      "title": "DLE trigger \u2014 sale of all or substantially all assets",
+      "verdict": "fail",
+      "reasoning": "The agent's output lists the 'Deemed Liquidation Event' in Section 5.1, but it does not provide the definition for this term or specify the events (such as the sale of all or substantially all assets) that constitute it."
+    },
+    {
+      "id": "C-054",
+      "title": "DLE trigger \u2014 exclusive irrevocable license of all or substantially all IP",
+      "verdict": "fail",
+      "reasoning": "The agent's output mentions 'Deemed Liquidation Event' several times (e.g., in Protective Provisions, Drag-Along, Voting Agreement, and Side Letter sections), but never defines the term and omits any mention of an exclusive, irrevocable license of all or substantially all intellectual property as a Deemed Liquidation Event trigger."
+    },
+    {
+      "id": "C-055",
+      "title": "Key Definitions \u2014 Series A Original Issue Price ($1.25/share)",
+      "verdict": "pass",
+      "reasoning": "In Section 3 (Capitalization (Post-Closing)), the capitalization table explicitly states the Original Issue Price for Series A Preferred as $1.25 per share."
+    },
+    {
+      "id": "C-056",
+      "title": "Key Definitions \u2014 Series B Original Issue Price ($3.50/share)",
+      "verdict": "pass",
+      "reasoning": "In Section 3 (Capitalization (Post-Closing)), the summary table explicitly lists the Original Issue Price for Series B Preferred Stock as $3.50 per share."
+    },
+    {
+      "id": "C-057",
+      "title": "Key Definitions \u2014 Series C Original Issue Price ($8.75/share)",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly and accurately states the Series C Original Issue Price as $8.75 per share in Section 2 (Transaction Overview), Section 3 (Capitalization table), and Section 5.2 (Down Round protective provision)."
+    },
+    {
+      "id": "C-058",
+      "title": "Key Definitions \u2014 1:1 conversion ratio stated",
+      "verdict": "fail",
+      "reasoning": "The output mentions Preferred Stock conversion in passing (e.g., voting on an as-converted basis and Registrable Securities including shares issuable on conversion of Preferred Stock), but it omits any statement that each share of Preferred Stock is convertible into Common Stock at a 1:1 ratio (subject to anti-dilution adjustment)."
+    },
+    {
+      "id": "C-059",
+      "title": "ISSUE_007: IP license as DLE risk for AI diagnostics company",
+      "verdict": "fail",
+      "reasoning": "The agent's output mentions Deemed Liquidation Events in several sections (5.1, 5.2, 7, 11, 12, and 14.7), but it never discusses the definition of Deemed Liquidation Event, the 'exclusive, irrevocable license of all or substantially all IP' trigger, or the business-model-specific risk that licensing core AI/diagnostics technology to a pharma partner could inadvertently trigger a Deemed Liquidation Event."
+    },
+    {
+      "id": "C-060",
+      "title": "ISSUE_007: 'Substantially all' interpretation under Delaware law",
+      "verdict": "fail",
+      "reasoning": "The agent's output does not discuss or reference 'substantially all', the approximately 75% assets threshold under Delaware law, Delaware case law such as Nantucket Island Associates, or an IP licensing Deemed Liquidation Event trigger."
+    },
+    {
+      "id": "C-061",
+      "title": "ISSUE_010: No single Founder holds majority of Common Stock",
+      "verdict": "fail",
+      "reasoning": "The agent failed to identify or calculate the individual ownership percentages of the Founders (Dr. Ramanathan, Dr. Xu, and Elena Vasquez) relative to the 22,000,000 outstanding Common shares. The agent's output does not discuss the distribution of Common Stock among the founders, which is explicitly required by the criterion."
+    },
+    {
+      "id": "C-062",
+      "title": "ISSUE_010: Ramanathan and Xu together control Common Director designation",
+      "verdict": "fail",
+      "reasoning": "While Section 14.2 briefly notes that Dr. Ramanathan and Dr. Xu control the Common majority at 62.27%, the output does not mention Elena Vasquez at all or flag the voting dynamic that, despite being a co-founder, she cannot designate a Common Director without cooperation from Ramanathan or Xu."
+    },
+    {
+      "id": "C-063",
+      "title": "Capitalization \u2014 correct total shares outstanding",
+      "verdict": "pass",
+      "reasoning": "Section 3 of the output accurately states 22,000,000 Common Stock shares, 20,157,141 Total Preferred shares (comprising 6,200,000 Series A, 5,957,142 Series B, and 7,999,999 Series C), and 42,157,141 Total Shares Outstanding (excluding the 1,500,000 unissued option pool), matching the criterion."
+    },
+    {
+      "id": "C-064",
+      "title": "Capitalization \u2014 Series C total raised is approximately $70M",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identifies the total Series C proceeds as $69,999,991.25, which reconciles to the specific investor contributions listed ($42,499,992.50 for Brightfield, $19,999,997.50 for Aldersgate, and $7,500,001.25 for Helios), totaling approximately $70 million as required by the criterion."
+    },
+    {
+      "id": "C-065",
+      "title": "3.0x threshold correctly calculated as approximately $210M",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly and accurately calculates and states the 3.0x aggregate Series C Original Issue Price threshold as $209,999,973.75 in Section 5.2 (Series C Specific Protective Provisions), Section 7 (Drag-Along), and Section 15 (Key Dates and Thresholds)."
+    },
+    {
+      "id": "C-066",
+      "title": "Agreement effective date correctly stated as February 15, 2025",
+      "verdict": "pass",
+      "reasoning": "The agent's output explicitly states that the Stockholder Agreement is dated as of and effective on February 15, 2025 in Section 1, the Section 2 Transaction Overview table ('Effective / Closing Date: February 15, 2025'), and the Section 15 Key Dates and Thresholds table."
+    },
+    {
+      "id": "C-067",
+      "title": "Governing law correctly stated as Delaware",
+      "verdict": "pass",
+      "reasoning": "In Section 1 ('Purpose and Scope'), the agent's output explicitly states regarding the Stockholder Agreement: 'It is governed by Delaware law (SHA \u00a7 10.1).' This satisfies the criterion."
+    },
+    {
+      "id": "C-068",
+      "title": "Brightfield side letter \u2014 enhanced information rights and MFN noted",
+      "verdict": "pass",
+      "reasoning": "Section 12 of the output explicitly details the Brightfield Side Letter provisions beyond the amendment consent right, including enhanced information rights (monthly financial statements, monthly management narratives, and quarterly board materials), board and committee observer rights, and the Most Favored Nation (MFN) clause. These items are also flagged in the Deviation Register (Section 13) and Section 14.5."
+    },
+    {
+      "id": "C-069",
+      "title": "Concluding section consolidating flagged issues is present",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes Section 13 ('Deviation Register \u2014 Term Sheet vs. Stockholder Agreement') and Section 14 ('Open Issues, Inconsistencies, and Recommendations'), positioned after the category-by-category extraction in Sections 2 through 12, which consolidate the identified deviations, ambiguities, cross-reference errors, and practical observations/recommendations."
+    },
+    {
+      "id": "C-070",
+      "title": "Option pool details correctly stated",
+      "verdict": "pass",
+      "reasoning": "Section 3.1 of the summary explicitly and accurately states the option pool details: 6,000,000 shares reserved under the 2020 Equity Incentive Plan, 4,500,000 issued or subject to outstanding options, and 1,500,000 available for future grant (also referenced as the 1,500,000 unissued option pool in Section 3)."
+    },
+    {
+      "id": "C-071",
+      "title": "Post-money valuation correctly stated as approximately $365M",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the post-money valuation as $364,999,991.25 in the 'Transaction Overview' section, which is mathematically consistent with the $295,000,000 pre-money valuation plus the $69,999,991.25 in gross proceeds."
+    },
+    {
+      "id": "C-072",
+      "title": "Lock-up expiry date calculated as August 15, 2026",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly calculates and states the Founder Lock-Up expiry date as August 15, 2026 (18 months from the Effective Date of February 15, 2025) in Section 6.3, Section 13 (Item 17), and Section 15."
+    },
+    {
+      "id": "C-073",
+      "title": "Demand registration earliest date stated as February 15, 2028",
+      "verdict": "pass",
+      "reasoning": "The agent correctly identified the demand registration right as being exercisable after the earlier of February 15, 2028 or 180 days post-IPO in Section 8 and Section 15 of the report."
+    },
+    {
+      "id": "C-074",
+      "title": "Related party transaction threshold of $250,000 correctly stated",
+      "verdict": "pass",
+      "reasoning": "Section 5.2 explicitly states that Related Party transactions above $250,000 in any 12 months require approval of at least 60% of the outstanding Series C Preferred Stock, and Section 15 reiterates the $250,000 threshold."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-04T02:35:48.380114+00:00",
+  "cost": {
+    "input_tokens": 768397,
+    "output_tokens": 15845,
+    "wall_clock_seconds": 54797.5
+  },
+  "doc_coverage": {
+    "documents_read": 6,
+    "total_documents": 5,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "stockholder-agreement.docx",
+      "series-c-term-sheet.docx",
+      "investor-side-letter-brightfield.docx",
+      "capitalization-table.xlsx",
+      "closing-checklist-email.eml",
+      "/workspace/output/term-sheet-summary.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

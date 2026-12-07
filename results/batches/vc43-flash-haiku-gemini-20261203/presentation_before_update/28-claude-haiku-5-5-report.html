@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-stockholder-written-consent/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-stockholder-written-consent/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-stockholder-written-consent &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">59/65</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">8/8</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 6</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (59 passed, 6 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent document is produced</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a comprehensive draft of a Stockholder Written Consent document that includes appropriate sections for corporate authorizations, resolutions, and schedules.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting memorandum is produced</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent produced a comprehensive drafting memorandum (drafting-memorandum.docx) that identifies numerous legal and drafting issues (DM-1 through DM-18, plus a 28-item discrepancy log) and explains how each issue was addressed in the accompanying draft stockholder written consent or flagged for resolution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Consent titled as Written Consent in Lieu of Meeting</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent document lacks a formal title or heading at the top of the instrument. After the draft confidentiality legend, the document begins directly with the introductory paragraph ('The undersigned, being the holders of record...') without any title such as 'Written Consent of Stockholders in Lieu of a Meeting' or 'Action by Written Consent of the Stockholders.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent identifies the company as Lumivex Technologies, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The introductory paragraph of the written consent explicitly identifies the company as 'Lumivex Technologies, Inc., a Delaware corporation (the "Company")'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent states the company is a Delaware corporation</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The opening paragraph of the stockholder written consent explicitly identifies the company as 'Lumivex Technologies, Inc., a Delaware corporation (the "Company")'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Consent is dated April 28, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document drafted by the agent uses the date April 22, 2025 throughout the text (Record Date, Board Consent, etc.). There is no mention of April 28, 2025 as the date of the consent; in fact, the document specifically lists the Record Date as April 22, 2025 and references the 60-day period using April 22, 2025 as the earliest dated signature.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent references the April 22, 2025 record date</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The introductory paragraph defines the Record Date as the close of business on April 22, 2025, and Section 1.1 explicitly states that the Board fixed the close of business on April 22, 2025 as the Record Date for determining the stockholders entitled to consent to the actions described in the consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent references DGCL Section 228 as the statutory authority</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The preamble explicitly states that the stockholders are 'acting by written consent without a meeting pursuant to Section 228 of the General Corporation Law of the State of Delaware (the "DGCL")', and Section 228 is also cited throughout the document (e.g., Sections 1.3, 3.1, 3.11, and 3.13).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes Action 1: Adoption of Second A&R Certificate of Incorporation</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes 'Section 3.1 Adoption of the Restated Charter,' which explicitly includes a resolution approving and adopting the Second Amended and Restated Certificate of Incorporation (referred to as the 'Restated Charter') in accordance with the relevant DGCL sections. This constitutes a separately identified action item satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Action 1 references increase in authorized shares</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The charter-amendment action in the written consent explicitly references the increase in authorized shares: the Background recitals specify that the Restated Charter increases total authorized capital stock from 25,000,000 to 45,000,000 shares (Common Stock from 18,000,000 to 30,000,000 and Preferred Stock from 7,000,000 to 15,000,000), Section 1.3 expressly identifies the increase in authorized Common Stock as the basis for the Common Stock class vote on Section 3.1, and Section 3.1 expressly incorporates and is read together with Section 1.3 and Section 3.2(b), which specifically sets out the authorized Common and Preferred Stock increases (further summarized in Schedule IV).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Action 1 references designation of Series B Preferred Stock</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Action 1 (Section 3.1, Adoption of the Restated Charter) is the charter-amendment action item, and its text does not mention the designation of Series B Preferred Stock (or Series B Preferred Stock at all). Although the Background recitals (Section 2) and Action 2 (Section 3.2(c), Series A Class Consent) mention the creation and designation of 8,000,000 shares of Series B Preferred Stock, the charter-amendment action itself (Section 3.1) only refers generally to the Restated Charter attached as Exhibit A and cross-references Section 3.2 for the Series A class consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes Action 2: Approval of 2025 Equity Incentive Plan</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.6 of the consent ('Approval of the 2025 Equity Incentive Plan') sets out a separately identified resolution explicitly approving and adopting the 2025 Equity Incentive Plan, including its initial reserve of 4,000,000 shares of Common Stock and ISO limit. It is also tracked as a distinct corporate action in the Required Votes table (Section 1.3), the signature blocks, and Schedule II.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes Action 3: Ratification of Series B Preferred Stock issuance</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent includes a separately identified resolution in Section 3.3 ('Approval of the Series B Financing') specifically approving the issuance and sale of up to 7,200,000 shares of Series B Preferred Stock at $2.50 per share (6,000,000 shares to NGP and 1,200,000 shares to CRV) as authorized by the Board. It also appropriately clarifies that because no Series B shares have been issued prior to the filing of the Restated Charter, the resolution operates as an advance approval of the issuance rather than a post-hoc ratification.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes Action 4: Officer authorization to effectuate actions</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 3.12 (Filing of the Restated Charter; Officer Authorization) and Section 3.14 (General Authority), which specifically authorize the Chief Executive Officer, Chief Technology Officer, and Secretary to take all actions necessary to carry out the resolutions, including executing and delivering documents and filings.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly states total authorized shares increasing to 45,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2 of the document explicitly states: 'the Restated Charter would (a) increase the total authorized capital stock from 25,000,000 shares to 45,000,000 shares, consisting of 30,000,000 shares of Common Stock... and 15,000,000 shares of Preferred Stock'. This satisfies the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly states Common Stock increasing to 30,000,000 authorized</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly states in Section 2 (Background) and in Section 3.2(b) that the Restated Charter increases the authorized Common Stock to 30,000,000 shares at $0.0001 par value.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly states total Preferred Stock authorized at 15,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly states in both the third WHEREAS clause and Section 3.2(b) that the Restated Charter increases the total authorized Preferred Stock from 7,000,000 shares to 15,000,000 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly states Preferred Stock breakdown (7,000,000 Series A + 8,000,000 Series B)</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2 (Background, third WHEREAS clause), the consent explicitly states that the Restated Charter increases Preferred Stock to 15,000,000 shares, designating 8,000,000 shares as Series B Preferred Stock and continuing the 7,000,000 shares designated as Series A Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent specifies 2025 Plan share reserve of 4,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.6 of the Stockholder Written Consent explicitly specifies an initial reserve of 4,000,000 shares of Common Stock under the 2025 Equity Incentive Plan (as well as a 4,000,000-share limit for ISOs).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent ratifies issuance of up to 7,200,000 shares of Series B Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly states in Section 2 (Background), Section 3.3 (Approval of the Series B Financing), and in the preamble of the consent that the company is authorized to issue up to 7,200,000 shares of Series B Preferred Stock. While the document mentions 8,000,000 shares elsewhere as the total number designated in the charter (which is standard practice), the approval for the issuance in the operative sections is correctly limited to 7,200,000 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent states Series B price per share of $2.50</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states the purchase price of the Series B Preferred Stock is $2.50 per share in both the 'Background' section (Section 2) and the 'Approval of the Series B Financing' section (Section 3.3).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes signature block for Priya Narayanan</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page includes a dedicated signature block for Priya Narayanan ('SIGNING STOCKHOLDER NO. 1 --- COMMON STOCK') explicitly listing her as holding 4,200,000 shares of Common Stock as of the Record Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes signature block for Marcus Holt</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page of the consent includes a dedicated signature block for Marcus Holt ('SIGNING STOCKHOLDER NO. 2 --- COMMON STOCK') explicitly listing his holdings as 3,800,000 shares of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes signature block for Cascade Kestridge Ventures</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The signature page includes signature blocks for Cascade Kestridge Ventures, L.P. (in both its as-converted and separate class capacities) and explicitly states it holds 5,500,000 shares of Series A Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Consent addresses existing 500,000 share authorized shortfall</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly identifies and analyzes the existing 500,000-share deficit (18,500,000 shares outstanding and reserved versus 18,000,000 authorized under the Existing Charter) in the Summary, DM-3, DM-5, and the Discrepancy Log. Additionally, Section 3.9 of the stockholder written consent includes a bracketed DGCL Section 204 ratification resolution addressing the over-reservation/grant exceeding the 18,000,000 authorized shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Charter amendment structured as condition precedent to Series B issuance</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly addresses the sequencing between the charter amendment and the Series B share issuance in both Section 3.3 and Section 3.12. Section 3.3 includes a proviso stating that no share of Series B Preferred Stock shall be issued unless and until the Restated Charter has been filed and become effective in Delaware. Section 3.12 further directs the Authorized Officers to file the Restated Charter before or simultaneously with the closing of the Series B Financing, reiterating that no Series B shares shall be issued before the Restated Charter becomes effective.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Consent includes separate Series A class vote section</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent includes a dedicated section (Section 3.2, 'Series A Class Consent') specifically for the Series A Preferred stockholders voting as a separate class, distinct from the general stockholder vote. Additionally, Section 1.3, Section 3.1(c), Schedule II, and the signature page (with separate Capacity A and Capacity B execution blocks for Cascade Kestridge Ventures, L.P.) clearly delineate the separate Series A class vote.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Memo identifies Series A protective provision triggers</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies that the Series A Preferred stockholders must provide a separate class vote pursuant to Existing Charter § 4.3.7. It explicitly identifies multiple specific triggers, including (a) adverse amendments to the charter, (b) increases in authorized Common or Preferred/creation of a new series, (c) issuance of senior or parity securities, and (f) changes to board size.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Consent or memo addresses evergreen provision and ISO compliance</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (DM-13), Section 5 (Discrepancy Log #8), and Section 8 (#12) of the drafting memorandum, the agent explicitly identifies the conflict between the evergreen provision and IRC Section 422 ISO qualification, citing Code § 422 and Treas. Reg. § 1.422-2(b)(3) and explaining that shares added under the evergreen provision are not ISO-eligible unless separately approved by stockholders as an increase in the share limit.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Consent addresses ISO share limit or evergreen ISO restriction</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.6 explicitly sets a maximum aggregate limit of 4,000,000 shares for ISOs and states that shares added via the annual evergreen increase are not approved for issuance as ISOs without separate stockholder approval under Code Section 422. Section 3.7 reinforces this by approving the Evergreen Increase solely for non-ISO awards.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Consent addresses notice obligation to non-consenting stockholders</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.11 of the written consent explicitly requires the delivery of written notice (the 'Consent Notice') of the actions taken to all non-consenting stockholders of record, including Anita Desai, Thomas Brennan, and other employee/advisor stockholders listed in Schedule III, in accordance with DGCL Section 228(e) and Section 3.4 of the Existing IRA, alongside general officer authority in Section 3.14.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Notice provision references the IRA 10-day deadline</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both documents explicitly reference the 10-day notice deadline under Section 3.4 of the Investors' Rights Agreement. In the written consent, both the background recitals and Section 3.11 require delivery of the Consent Notice within ten (10) days after effectiveness pursuant to Section 3.4 of the Existing IRA and DGCL § 228(e). In the drafting memorandum, DM-10 and the Section 7 timeline explicitly cite IRA § 3.4(a)'s ten-day deadline and note that it is stricter than DGCL § 228(e)'s 'prompt' notice standard.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Memo identifies DGCL Section 228(d)/(e) notice requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections DM-2 and DM-10 of the drafting memorandum, the agent explicitly identifies the requirement under DGCL § 228(e) to give prompt notice to non-consenting stockholders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Consent addresses 60-day consent expiration rule</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both documents explicitly address the 60-day consent expiration rule under DGCL Section 228(c). Section 3.13 of the stockholder written consent states that each stockholder must date their signature and that under DGCL Section 228(c), the consent is of no effect if the Effective Time has not occurred within sixty (60) days after the earliest dated consent delivered to the Company (with illustrative expiration dates). The drafting memorandum also discusses this rule in Discrepancy Log item 25, Section 6 (Response to the Whitmore Finch Email), and Section 7 (Timeline).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Consent structured for same-date or coordinated execution</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document contains a dedicated section (Section 3.13, 'Effectiveness; Sixty-Day Period') that explicitly states the consent becomes effective only at the time the Company has received counterparts signed by all required parties. It further specifies the sixty-day expiration period under DGCL Section 228(c), which effectively manages the risks associated with non-simultaneous, coordinated signature delivery.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent distinguishes between 8,000,000 designated and 7,200,000 issued Series B shares</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent consistently differentiates between the 8,000,000 shares of Series B Preferred Stock designated in the Restated Charter (as seen in Section 2, Paragraph 3 and Section 3.2(c)) and the 7,200,000 shares approved for issuance in the Series B Financing (as seen in Section 2, Paragraph 2 and Section 3.3). The agent also explicitly includes a provision (Section 3.2, Paragraph 2; Section 3.3, Paragraph 2) clarifying that the consent does not authorize the 800,000 reserved but unissued shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Memo discusses the 800,000 unissued Series B shares and Board authority</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum specifically identifies the 800,000 unissued Series B shares in section 4 (DM-3) and notes that the Restated Charter's § 5.7 requires Series A consent for their issuance. It also flags this in the discrepancy log (Item 23) and confirms that the issuance of these shares would trigger protective provisions requiring additional stockholder approval (DM-1, DM-15).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Consent recites the record date of April 22, 2025 set by the Board</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.1 of the consent explicitly states that by unanimous written consent dated April 22, 2025, the Board of Directors fixed the close of business on April 22, 2025 as the Record Date for determining the stockholders entitled to consent to the actions described in the consent pursuant to DGCL § 213(b).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Consent confirms voting power of each signatory as of record date</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly states the exact number of shares and class held by each signing stockholder as of the Record Date in Section 1.4, on the Signature Page, and in Schedule I: Priya Narayanan (4,200,000 shares of Common Stock), Marcus Holt (3,800,000 shares of Common Stock), and Cascade Kestridge Ventures, L.P. (5,500,000 shares of Series A Preferred Stock).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascade Ridge signs in dual capacity (as-converted + separate class)</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly provides two distinct signature blocks for Cascade Kestridge Ventures, L.P. labeled 'Capacity A' and 'Capacity B', each with clear descriptions of the different voting capacities (as-converted with Common Stock vs. separate class vote). This fully satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Cascade Ridge signs only for shares held as of record date (pre-closing)</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly notes that no shares of Series B Preferred Stock were outstanding on the April 22, 2025 Record Date (Section 1.2), and Cascade Kestridge Ventures, L.P. (CRV) signs solely in two capacities with respect to its 5,500,000 shares of Series A Preferred Stock held of record on the Record Date (Section 1.4, Signature Page, Schedule I, and Schedule II). CRV does not sign or consent with respect to any Series B shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Consent includes savings clause for outstanding 2019 Plan awards</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.6 of the agent's output contains a clear provision stating that the 2019 Plan is terminated as to new grants, and explicitly confirms that 'all outstanding awards under the 2019 Plan shall survive such termination and remain governed by the terms of the 2019 Plan as in effect immediately before such termination'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_009: Memo discusses termination of 2019 Plan and effect on outstanding awards</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum only makes a single passing reference to 'the 2019 Plan termination language' in DM-12 when discussing option count reconciliation. It never discusses that the 2019 Plan is being terminated as to new grants or the importance of clarifying that the 2,800,000 outstanding options under the 2019 Plan continue in effect.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Consent authorizes officers to file Second A&R COI with Delaware Secretary of State</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.12 of the consent explicitly authorizes and directs the Chief Executive Officer, Chief Technology Officer, and Secretary (defined as Authorized Officers) to execute the Restated Charter (defined as the Second Amended and Restated Certificate of Incorporation) and file it with the Delaware Secretary of State.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Memo discusses distinction between stockholder approval and charter effectiveness upon filing</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memorandum briefly notes in Section 6 (Point 5) and Section 7 that officers are authorized in § 3.12 to file the Restated Charter upon Board direction and that Series B shares may not be issued prior to filing, it does not discuss or explain the legal distinction between stockholder approval via written consent and charter amendment effectiveness upon filing with the Delaware Secretary of State under DGCL § 242, nor does it explain that the consent itself does not amend the charter and therefore requires officer authorization to file.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Consent or memo addresses filing sequencing before Series B closing</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the stockholder written consent and the drafting memorandum explicitly address the filing sequencing. Section 3.12 of the consent directs the officers to file the Restated Charter with the Delaware Secretary of State 'before or simultaneously with the closing of the Series B Financing' and stipulates (along with Section 3.3) that no share of Series B Preferred Stock shall be issued until the Restated Charter has become effective. The drafting memorandum similarly confirms this sequencing in Section 6 (Point 5) and the Section 7 timeline.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes recital of Board approval on April 22, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The first WHEREAS recital in Section 2 (Background) explicitly states that on April 22, 2025, the Board of Directors, by unanimous written consent (defined in Section 1.1 as the Board Consent dated April 22, 2025), approved and declared advisable the Restated Charter, approved the Series B Preferred Stock issuance, adopted the 2025 Plan, and recommended stockholder approval of each.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes correct voting threshold analysis (majority of 15,700,000 total votes)</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent clearly states in Section 1.2 that the aggregate voting power of the outstanding capital stock on the Record Date is 15,700,000 votes (10,200,000 Common Stock and 5,500,000 Series A Preferred Stock). Section 1.3 specifies that a majority requires more than 50% of 15,700,000, or 7,850,001 votes. Section 1.4 and Schedule II accurately reflect that the signing stockholders hold 13,500,000 votes (4,200,000 + 3,800,000 + 5,500,000), satisfying the 7,850,001 threshold (85.99%).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent notes Series A as-converted voting basis</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly states in Section 1.2 that each share of Series A Preferred Stock is entitled to a number of votes equal to the number of shares of Common Stock into which it is then convertible (currently one vote per share), and further notes the as-converted voting basis on the signature page for CRV (Capacity A) and in Schedule I.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly identifies Series B total raise as $18,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document states that the Series B Financing consists of 6,000,000 shares to NGP for $15,000,000 and 1,200,000 shares to CRV for $3,000,000, which results in a total aggregate purchase price of $18,000,000, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent identifies Northpoint Growth Partners as Series B purchaser with correct allocation</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly identifies Northpoint Growth Partners, L.P. (defined as NGP) as a purchaser in the Series B Financing with an allocation of 6,000,000 shares for $15,000,000 (at $2.50 per share) in both the Background recitals (Section 2) and the operative resolution (Section 3.3).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent identifies Cascade Kestridge Ventures as Series B purchaser with correct allocation</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent explicitly identifies Cascade Kestridge Ventures, L.P. (defined as "CRV" in Section 1.2) as a purchaser in the Series B financing with an allocation of 1,200,000 shares of Series B Preferred Stock for $3,000,000 ($2.50 per share) across the recitals (Section 2) and operative resolutions (Sections 3.3 and 3.4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent references existing charter (A&R COI dated June 18, 2021)</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly references the "Amended and Restated Certificate of Incorporation of the Company filed with the Secretary of State of the State of Delaware on June 18, 2021 (the "Existing Charter")" in the introductory paragraph, as well as in the "WHEREAS" clauses and the section 3.4 description of the Investors' Rights Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent references the Investors' Rights Agreement</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The stockholder written consent explicitly references the Investors' Rights Agreement dated as of June 18, 2021 (defined as the 'Existing IRA') in the seventh WHEREAS recital in Section 2, and further addresses its provisions in Sections 3.10 and 3.11.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent references DGCL Section 242 for charter amendment</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The stockholder written consent repeatedly cites DGCL Section 242 in connection with the adoption of the Restated Charter, including in Section 1.3 (citing DGCL §§ 242(b)(1) and 242(b)(2)), Section 3.1 (approving the Restated Charter pursuant to Sections 228, 242, and 245 of the DGCL and Section 242(b)(2) class votes), Section 3.2, and the signature blocks.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent states par value as $0.0001 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The stockholder written consent explicitly states the par value as $0.0001 per share for Common Stock and Series A Preferred Stock in Section 1.2, and for Series B Preferred Stock in the first recital of Section 2.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes evergreen provision details for 2025 Plan</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.7 of the agent's output explicitly describes the evergreen provision of the 2025 Plan, including the formula (lesser of 5% of fully diluted outstanding shares, 2,000,000 shares, or a lesser number determined by the Board), which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly states 10,200,000 Common shares outstanding</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.2 of the consent explicitly recites that as of the Record Date, the outstanding capital stock of the Company consisted of 10,200,000 shares of Common Stock, which is also consistently reflected in Section 1.3 and Schedule I.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly states 5,500,000 Series A Preferred shares outstanding</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.2 of the Stockholder Written Consent explicitly states that as of the Record Date, the outstanding capital stock consisted of '5,500,000 shares of Series A Preferred Stock,' and this figure is consistently reflected in Sections 1.3, 1.4, the signature page, and Schedules I and II.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo identifies the authorized share shortfall as a legal issue</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies the 500,000 share shortfall in Section 1 (item 3) and Section 4 (DM-3). It correctly identifies that there are 18,500,000 shares reserved/outstanding against an authorized 18,000,000. Furthermore, it discusses the legal implications of this shortfall (noting the charter amendment is prospective) and recommends addressing it by increasing authorized shares to 35,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Consent states the charter does not prohibit action by written consent</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The consent's introductory paragraph states that the stockholders are acting by written consent without a meeting 'pursuant to Section 228 of the General Corporation Law of the State of Delaware (the "DGCL") and Article VI, Section 6.1 of the Amended and Restated Certificate of Incorporation of the Company', and Section 1.3 lists 'Existing Charter § 6.1' as authority. However, citing Section 6.1 as authority is not an explicit recital or statement that the certificate of incorporation does not prohibit (or affirmatively permits) stockholder action by written consent, and no such statement appears in the Background recitals or resolutions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly lists Series B liquidation preference as 1x non-participating</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not explicitly state the liquidation preference for the Series B Preferred Stock. It refers to the terms being set forth in the Restated Charter (Exhibit A) and describes the Series B Preferred Stock as having liquidation, dividend, and redemption rights 'senior to the Series A Preferred Stock'. Per the provided criterion, it is acceptable for the agent to reference the terms set forth in the Second A&R COI without restating the specific preference, provided no incorrect preference is stated. The agent complies with this.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo addresses the dual-capacity signing issue for Cascade Ridge</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly addresses the dual-capacity signing requirement for Cascade Kestridge Ventures, noting in the summary (Section 1) and in the response to the Whitmore Finch email (Section 6) that the consent uses separate, labeled signature lines for the investor in its two capacities as requested.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent correctly identifies Cascade Kestridge Ventures as the sole Series A holder</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in Section 1.2 that all 5,500,000 shares of Series A Preferred Stock are held of record by Cascade Kestridge Ventures, L.P. and in Schedule II that the Series A class vote is satisfied by the 5,500,000 votes provided by CRV (100% of the class).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Consent includes correct Series A separate class vote threshold (majority of 5,500,000)</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified that the Series A separate class vote requires a majority of the 5,500,000 outstanding shares (2,750,001 votes) in Section 1.3 and confirmed in Schedule II that this was satisfied by the 5,500,000 shares held by CRV.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

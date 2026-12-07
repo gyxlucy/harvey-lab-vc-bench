@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo does not calculate the Series C price per share as approximately $7.77 (acceptable range $7.76 to $7.78). Instead, it calculates corrected prices of $8.06, $7.98, $7.18, and $7.14 across its reconciliation scenarios, none of which fall within the required range or use the 23,170,616 denominator.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Calculates correct Series C price per share (~$7.77)",
+  "elapsed_seconds": 3.86849133297801,
+  "completed_at": "2026-12-04T02:40:53.116545+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 124,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 124
+          }
+        ],
+        "prompt_token_count": 14654,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14654
+          }
+        ],
+        "thoughts_token_count": 398,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15176,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

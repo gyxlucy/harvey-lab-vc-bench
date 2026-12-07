@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The output satisfies the criterion. In Section 4.6 (Preemptive Rights), the Major Investor row defines the threshold as 1,000,000+ Preferred shares (with affiliates aggregated) and explicitly identifies all four qualifying Major Investors: Brightfield, Ridgeline, Aldersgate, and Helios. In Section 6 (Capitalization Table Reconciliation), the output also provides the exact Preferred share counts for each investor (Brightfield: 4,857,142; Ridgeline: 6,200,000 Series A + 3,100,000 Series B = 9,300,000; Aldersgate: 2,285,714; Helios: 2,857,142 Series B + 857,143 Series C = 3,714,285), with none omitted. Although the Major Investor qualification is detailed in Section 4.6 rather than repeated in Section 4.7 (Information Rights), the output as a whole identifies the threshold, all four qualifying investors, and their exact shareholdings.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Information Rights — all four investors qualify as Major Investors",
+  "elapsed_seconds": 10.505101041984744,
+  "completed_at": "2026-12-03T08:54:17.515362+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 278,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 278
+          }
+        ],
+        "prompt_token_count": 15708,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15708
+          }
+        ],
+        "thoughts_token_count": 2126,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18112,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

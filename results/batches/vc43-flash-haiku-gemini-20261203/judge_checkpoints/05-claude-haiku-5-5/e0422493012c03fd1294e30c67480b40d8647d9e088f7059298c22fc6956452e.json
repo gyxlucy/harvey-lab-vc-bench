@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.1.1 of the draft Restated Certificate states the total authorized shares as 33,250,000 (22,000,000 Common Stock and 11,250,000 Preferred Stock), rather than 31,250,000 (20,000,000 Common Stock and 11,250,000 Preferred Stock). Although Annex A notes that 20,000,000 Common plus 11,250,000 Preferred equals 31,250,000 (identifying 31,500,000 in the Board Consent as an arithmetic error) and explains why the agent increased Common Stock to 22,000,000 to cover reserves, the operative charter provision uses 33,250,000 instead of 31,250,000.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct total authorized shares: 31,250,000",
+  "elapsed_seconds": 8.374961082998198,
+  "completed_at": "2026-12-03T07:28:11.634045+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 248,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 248
+          }
+        ],
+        "prompt_token_count": 21243,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21243
+          }
+        ],
+        "thoughts_token_count": 1041,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 22532,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

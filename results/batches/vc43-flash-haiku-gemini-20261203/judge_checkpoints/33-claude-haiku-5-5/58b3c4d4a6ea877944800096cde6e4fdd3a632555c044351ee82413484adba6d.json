@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly extracted the demand registration trigger date from Section 4.1 of its report, stating 'Earlier of (i) Aug. 15, 2025 or (ii) 180 days after first registered public offering' and adding the note '**Not yet exercisable** (current date precedes Aug. 15, 2025)'.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts demand registration date-based trigger (August 15, 2025)",
+  "elapsed_seconds": 4.01134137500776,
+  "completed_at": "2026-12-03T08:52:41.396808+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 118,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 118
+          }
+        ],
+        "prompt_token_count": 18352,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18352
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18470,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

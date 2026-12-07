@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 4 (Item 1.1), the memo explicitly identifies the root cause of the discrepancy, stating that 22.4% equals 5,000,000 divided by 22,325,000 (instead of the correct 28,825,000 post-closing fully diluted denominator) because it uses the pre-expansion, pre-closing count, omitting both the 1,500,000-share ESOP pool increase and Whitfield's own shares.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Explains ESOP expansion omission caused the error",
+  "elapsed_seconds": 6.3343415829585865,
+  "completed_at": "2026-12-03T08:58:16.270696+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 147,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 147
+          }
+        ],
+        "prompt_token_count": 14952,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14952
+          }
+        ],
+        "thoughts_token_count": 271,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15370,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

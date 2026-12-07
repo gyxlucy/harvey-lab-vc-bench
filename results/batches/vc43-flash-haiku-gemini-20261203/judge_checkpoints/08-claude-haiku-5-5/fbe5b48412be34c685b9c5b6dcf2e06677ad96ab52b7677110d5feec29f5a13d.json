@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the conflict between the 2,000,000 share pool in the Term Sheet and the 1,500,000 share pool in the Board Minutes. It provides a detailed analysis of why the 2,000,000 figure is consistent with the Term Sheet and the Cap table (noting that the 1,500,000 figure is incorrect based on the deal terms), and it advises that the Board should align on the correct pool size, implicitly favoring the Term Sheet's structure while noting the arithmetic error in the Board Minutes' approach.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Recommends using 2,000,000 share pool figure from term sheet",
+  "elapsed_seconds": 3.2947122500045225,
+  "completed_at": "2026-12-03T07:32:54.117972+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 166,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 166
+          }
+        ],
+        "prompt_token_count": 9729,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9729
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9895,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

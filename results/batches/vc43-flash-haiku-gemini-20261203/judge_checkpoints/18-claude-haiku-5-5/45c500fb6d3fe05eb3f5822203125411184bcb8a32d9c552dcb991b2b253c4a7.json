@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output includes multiple clearly identifiable sections and notes addressing the share count reconciliation—specifically Section 1 (Bottom line), Section 3 (Issue 17), Section 4 (Source discrepancies, Items 1 and 2), Appendix A1 (Series B allocations recalculation table), and margin comments on Section 2.2(b) and Schedule A. It explicitly identifies and reconciles the mathematical inconsistencies among the Schedule A individual allocation sum (5,228,775 shares), the aggregate figure cited in the Memo and cap table (5,228,279 shares), and the actual commitment-divided-by-price calculation (5,227,781.9 total / 5,227,778 rounded down per purchaser).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Output contains Share Count Reconciliation Note",
+  "elapsed_seconds": 7.226881582988426,
+  "completed_at": "2026-12-03T08:37:46.368000+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 82665
+          }
+        ],
+        "cached_content_token_count": 82665,
+        "candidates_token_count": 198,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 198
+          }
+        ],
+        "prompt_token_count": 84718,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 84718
+          }
+        ],
+        "thoughts_token_count": 1150,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 86066,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

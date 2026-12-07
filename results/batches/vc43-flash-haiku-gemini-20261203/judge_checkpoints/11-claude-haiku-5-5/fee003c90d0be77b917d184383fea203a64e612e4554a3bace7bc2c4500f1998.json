@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Neither the draft Escrow Agreement nor the Cover Memo addresses whether the principal amount of the convertible notes (such as Northstar Convertible Note, LLC) has been satisfied through conversion or confirms that note holders have no separate creditor claim against the escrow fund. The output only mentions the convertible note holder in Schedule A and notes that Schedule 3.4(d) is missing to verify the note conversion count.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: No separate creditor claim for note principal against escrow",
+  "elapsed_seconds": 5.366010958969127,
+  "completed_at": "2026-12-03T07:52:18.912002+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 103,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 103
+          }
+        ],
+        "prompt_token_count": 36609,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 36609
+          }
+        ],
+        "thoughts_token_count": 700,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 37412,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

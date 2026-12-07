@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the stale California good standing certificate in Section 5 of the memo, noting that it is dated July 10, 2025, which is six business days before the July 18, 2025 closing date, thereby failing the 5-business-day requirement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Identifies stale California good standing certificate",
+  "elapsed_seconds": 3.5074599579675123,
+  "completed_at": "2026-12-03T08:31:59.104769+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 101,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 101
+          }
+        ],
+        "prompt_token_count": 11447,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11447
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11548,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

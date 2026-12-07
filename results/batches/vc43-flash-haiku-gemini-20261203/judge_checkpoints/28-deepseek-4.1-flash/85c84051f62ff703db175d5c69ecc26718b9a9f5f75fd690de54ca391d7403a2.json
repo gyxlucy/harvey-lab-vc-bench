@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output does not explicitly state that the liquidation preference is 1x non-participating. However, the agent's output incorporates the Second Amended and Restated Certificate of Incorporation by reference ('in substantially the form approved by the Board... and attached... as Exhibit A'). The criterion states it is acceptable to pass if the consent references the terms being set forth in the Second A&R COI without restating the specific preference, provided no incorrect preference is stated. The output does not state an incorrect preference.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Consent correctly lists Series B liquidation preference as 1x non-participating",
+  "elapsed_seconds": 6.657178333029151,
+  "completed_at": "2026-12-03T17:44:31.316103+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 142,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 142
+          }
+        ],
+        "prompt_token_count": 5112,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5112
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5254,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

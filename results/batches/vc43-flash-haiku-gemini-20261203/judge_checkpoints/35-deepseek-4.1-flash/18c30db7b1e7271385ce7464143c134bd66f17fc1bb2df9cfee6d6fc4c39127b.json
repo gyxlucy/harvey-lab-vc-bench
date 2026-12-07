@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 5.1, the agent notes a drafting difference between the Term Sheet and the SHA regarding the $3,000,000 equipment-financing exception and recommends confirming the intended $8,000,000 aggregate basket. However, it characterizes the SHA language as 'consistent in effect' with the $8,000,000 additive cap and never identifies or flags the ambiguity of whether the $3,000,000 exception could be included within the $5,000,000 cap (resulting in a $5,000,000 total maximum) rather than in addition to it ($8,000,000 total maximum).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Debt covenant exception ambiguity (inclusive vs. additive)",
+  "elapsed_seconds": 10.751750583993271,
+  "completed_at": "2026-12-04T02:35:32.151440+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 185,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 185
+          }
+        ],
+        "prompt_token_count": 9162,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9162
+          }
+        ],
+        "thoughts_token_count": 2065,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11412,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

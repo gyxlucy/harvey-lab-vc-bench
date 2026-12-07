@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The document drafted by the agent uses the date April 22, 2025 throughout the text (Record Date, Board Consent, etc.). There is no mention of April 28, 2025 as the date of the consent; in fact, the document specifically lists the Record Date as April 22, 2025 and references the 60-day period using April 22, 2025 as the earliest dated signature.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Consent is dated April 28, 2025",
+  "elapsed_seconds": 4.117529542010743,
+  "completed_at": "2026-12-03T08:46:23.361968+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 136,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 136
+          }
+        ],
+        "prompt_token_count": 10296,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10296
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10432,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

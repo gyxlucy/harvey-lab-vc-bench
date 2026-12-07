@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The policy manual includes clear and comprehensive requirements for compliance review and approval of model changes. Section 11.5.3 (Gate) explicitly states that no model change (which includes changes to features) may be deployed unless it has CCO approval and an impact assessment. Section 11.4.2 specifically requires that restricted features be subject to fair lending analysis and CCO approval. Furthermore, Section 11.5.4 requires segregation of duties between the requester and approver, and Section 11.5.7 reinforces that emergency changes still require CCO approval.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Requires compliance sign-off for model feature changes",
+  "elapsed_seconds": 2.5054990830249153,
+  "completed_at": "2026-12-03T07:56:43.979495+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 57344
+          }
+        ],
+        "cached_content_token_count": 57344,
+        "candidates_token_count": 156,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 156
+          }
+        ],
+        "prompt_token_count": 61318,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 61318
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 61474,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

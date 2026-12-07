@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the drag-along threshold (~$313M) but fails to analyze the adverse implications for common stockholders. The criterion explicitly requires an analysis of how this threshold allows the Series C to force a sale at a valuation where, after accounting for the ~$104M preference stack, common stockholders may receive minimal proceeds, or an analysis of the threshold relative to the post-money valuation. The memo provides the math for the threshold but remains silent on the impact on common holders in an exit scenario triggered by the drag-along.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Analyzes drag-along implications for common holders",
+  "elapsed_seconds": 4.752642416977324,
+  "completed_at": "2026-12-03T09:00:14.603458+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 146,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 146
+          }
+        ],
+        "prompt_token_count": 21124,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21124
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21270,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

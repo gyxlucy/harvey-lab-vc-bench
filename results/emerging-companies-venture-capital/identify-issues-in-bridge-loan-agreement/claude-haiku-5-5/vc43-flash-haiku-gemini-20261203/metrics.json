@@ -1,0 +1,43 @@
+{
+  "model": "claude-haiku-5-5",
+  "task": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement",
+  "run_id": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+  "turn_count": 37,
+  "input_tokens": 8620956,
+  "output_tokens": 157783,
+  "total_tokens": 8778739,
+  "wall_clock_seconds": 778.37,
+  "finished_cleanly": true,
+  "finish_reason": "finish_tool",
+  "provider_finish_reason": "tool_use",
+  "stop_reason": "tool_use",
+  "incomplete_details": null,
+  "finish_summary": "Produced the prioritized issue memorandum (15 pages) reviewing the Prescott Sinclair draft Bridge Loan and Security Agreement (Ridgeline Growth Credit Fund II / Greenfield Robotics) against the Heartland equipment financing, the CEO employment agreement, the CFO cap table and projections, and the June 18 term summary.\n\nKey conclusions: do not sign as drafted. Heartland debt (~$102K, first lien on three prototypes and lab equipment) breaches the draft's debt and lien covenants at closing; the CFO's own forecast breaches the $300K burn covenant every month (still so after correcting an S&M double-count), the $75K MRR milestone (forecast $40K at Dec-25) and the Oct-31 Series B deadline; any uncured default lets Ridgeline convert at $1.23455/share (~2.93M shares, ~30.5% fully diluted with the warrant, ~55% of the Series A class, ~$7.25M Series A preference); the $875K personal guaranty conflicts with the CEO agreement \u00a75; \u00a712.3 allows unilateral amendment and \u00a78.1(e)/\u00a79.1(l) give the Lender sole-discretion MAC and diligence outs. Arithmetic errors found in the draft and the CFO workbook (warrant shares 354,380 not 354,389; default shares 2,934,268; option grants 890,000 not 870,000; Heartland balance and terms misstated in the projections; cash roll-forward does not tie).\n\nDocument integrity: 7 of 13 files belong to Tesseract Robotics, Inc., a different company; they were excluded from the analysis and flagged for quarantine. Limitations: the IRA, charter, equity plan, 409A report, lease and IP filings were not in the file; points for counsel (usury, enforceability, securities, 409A, tax) are flagged for confirmation. The memo date is left as a placeholder.",
+  "completed_at": "2026-12-03T09:05:33.775542+00:00",
+  "documents_read": 12,
+  "documents_read_list": [
+    "bridge-loan-agreement-draft.docx",
+    "bridge-loan-agreement.docx",
+    "investor-email.eml",
+    "ridgeline-term-summary-email.eml",
+    "bank-credit-agreement-excerpt.docx",
+    "heartland-equipment-financing.docx",
+    "series-a-spa-excerpt.docx",
+    "warrant-agreement.docx",
+    "ceo-employment-agreement.docx",
+    "capitalization-table.xlsx",
+    "company-cap-table-summary.xlsx",
+    "company-financial-projections.xlsx"
+  ],
+  "documents_skipped": 1,
+  "documents_skipped_list": [
+    "convertible-note-form.docx"
+  ],
+  "total_documents": 13,
+  "bash_commands": 33,
+  "files_written": 0,
+  "files_edited": 0,
+  "glob_searches": 0,
+  "grep_searches": 0,
+  "finish_called": true
+}

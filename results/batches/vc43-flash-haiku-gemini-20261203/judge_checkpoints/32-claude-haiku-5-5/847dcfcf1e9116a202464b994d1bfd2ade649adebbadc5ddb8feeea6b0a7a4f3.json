@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the 320,616 shares (based on the discount conversion price of $2.40) in Table 4.1 and Section 5.3, and explicitly confirms the math in Appendix D (Section 5.1/5.2) as 769,479.45 / 2.40 = 320,616. This aligns perfectly with the criterion requirement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Calculates correct note conversion share count",
+  "elapsed_seconds": 5.028999666974414,
+  "completed_at": "2026-12-03T09:00:04.467383+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 21128,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21128
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21261,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

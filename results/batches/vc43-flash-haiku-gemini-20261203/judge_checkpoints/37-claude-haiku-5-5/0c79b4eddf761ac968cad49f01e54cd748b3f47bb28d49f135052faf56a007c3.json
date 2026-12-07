@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the ownership error in section 1.1 and 4.1.1, explicitly stating that Meridian's post-money tab (the cap table) shows Whitfield's post-closing ownership as 17.35% and that 'Draft Schedule B's 28,825,000 total confirms the denominator,' which contradicts the 22.4% figure cited in the recital and the term sheet. The memo consistently relies on the cap table data (Meridian workbook) to identify discrepancies throughout the document.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Cross-references cap table as contradicting the draft",
+  "elapsed_seconds": 4.985365875007119,
+  "completed_at": "2026-12-03T08:58:14.964304+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 154,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 154
+          }
+        ],
+        "prompt_token_count": 15353,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15353
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15507,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

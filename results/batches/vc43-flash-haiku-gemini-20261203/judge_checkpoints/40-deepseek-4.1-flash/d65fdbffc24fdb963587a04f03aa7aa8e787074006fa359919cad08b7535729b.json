@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the reverse termination fee as an issue but fails to explicitly connect the inadequacy of the fee to the specific biotech context where a buyer might develop 'buyer's remorse' due to pending adverse clinical trial results or data. While the agent notes the fee is 'materially below market' and discusses clinical trial risks elsewhere, it does not explicitly link the RTF amount to the risk of the buyer using an RTF to walk away specifically because of negative clinical outcomes.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_005: Identifies buyer's remorse risk in biotech context",
+  "elapsed_seconds": 2.4026971249841154,
+  "completed_at": "2026-12-04T02:34:12.053675+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 134,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 134
+          }
+        ],
+        "prompt_token_count": 13309,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13309
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13443,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo fails to quantify or illustrate the impact of SAFE inclusion on the Valuation Cap Price. In Issue 4, it compares the Valuation Cap Price using 7,500,000 shares ($2.40/share) versus the erroneous 8,850,000 shares ($2.03/share) due to option double-counting, and while it mentions the 10,349,828 figure in passing, it never calculates the corresponding ~$1.74/share price or the percentage difference. In Issue 10, it discusses SAFE dilution conceptually without quantifying the Valuation Cap Price with SAFEs included (and erroneously states that a smaller denominator produces a lower Valuation Cap Price).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Correctly calculates impact on Valuation Cap Price",
+  "elapsed_seconds": 6.472205166006461,
+  "completed_at": "2026-12-03T07:57:30.060334+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 183,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 183
+          }
+        ],
+        "prompt_token_count": 10383,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10383
+          }
+        ],
+        "thoughts_token_count": 750,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11316,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

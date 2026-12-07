@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly references 'Delaware' as the choice of law in the 'Key Holder non-compete' section (4.10) where it states: '...regardless of Delaware choice of law, §8.1'. Additionally, the company is identified as a Delaware corporation in the report's header.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts governing law as Delaware",
+  "elapsed_seconds": 2.770822082995437,
+  "completed_at": "2026-12-03T08:52:59.095580+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 104,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 104
+          }
+        ],
+        "prompt_token_count": 18325,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18325
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18429,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

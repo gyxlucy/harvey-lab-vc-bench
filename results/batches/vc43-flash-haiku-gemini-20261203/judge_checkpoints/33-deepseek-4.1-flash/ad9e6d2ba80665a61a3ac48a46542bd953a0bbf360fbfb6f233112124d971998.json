@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly extracted the lock-up/market standoff provisions in Section 2.5 of the report, specifically stating 'Managing underwriter may extend by up to 34 additional days (maximum 214 days) to comply with FINRA Rule 2711'.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts lock-up extension provision (up to 214 days total)",
+  "elapsed_seconds": 2.719987291027792,
+  "completed_at": "2026-12-04T02:39:33.424053+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 98,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 98
+          }
+        ],
+        "prompt_token_count": 23535,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23535
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23633,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

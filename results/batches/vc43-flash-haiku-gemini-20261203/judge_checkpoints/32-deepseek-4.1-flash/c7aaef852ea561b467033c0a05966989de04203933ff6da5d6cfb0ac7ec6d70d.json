@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly calculated the corrected drag-along threshold of $312,440,544. Crucially, in Part VI.B and Part VII.F, the agent explicitly analyzes the adverse implications for common holders, noting that below the total liquidation preference amount of approximately $104.1 million, common stockholders receive nothing, and that the new drag-along trigger significantly alters the rights of existing stockholders while allowing the Series C to force a sale at a valuation where common equity proceeds are significantly impacted.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Analyzes drag-along implications for common holders",
+  "elapsed_seconds": 2.2735848750453442,
+  "completed_at": "2026-12-04T02:40:56.262990+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 142,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 142
+          }
+        ],
+        "prompt_token_count": 15029,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15029
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15171,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

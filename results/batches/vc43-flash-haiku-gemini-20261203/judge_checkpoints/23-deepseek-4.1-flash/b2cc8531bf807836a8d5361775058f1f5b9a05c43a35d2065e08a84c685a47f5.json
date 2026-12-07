@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output (specifically the drafting-issues-memo.docx) explicitly states: 'At the $10,000,000 post-money cap, the Fund would receive shares representing 15.0% of Company Capitalization upon conversion ($1,500,000 ÷ $10,000,000).'",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "SAFE: Correct Canopy conversion ownership percentage at cap (15.0%)",
+  "elapsed_seconds": 5.660578625043854,
+  "completed_at": "2026-12-03T09:17:45.649849+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 116,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 116
+          }
+        ],
+        "prompt_token_count": 11546,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11546
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11662,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

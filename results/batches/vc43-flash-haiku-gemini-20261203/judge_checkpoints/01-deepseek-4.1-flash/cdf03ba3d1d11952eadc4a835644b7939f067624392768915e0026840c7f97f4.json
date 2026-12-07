@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo explicitly identifies the $100,000 cross-default threshold in both the summary table (Item 23) and Issue 4 (Section 6.1, clause (f)). It flags the threshold as problematically low, stating that 'CFV's $100,000 threshold is low relative to the Company's operations and, given the Greystone facilities' own cross-default structure, could create a cascade,' and recommends rejecting the cross-default trigger. Elsewhere, the memo establishes the Company's $620,000 monthly burn rate and routine operating expenses. This satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies $100K cross-default threshold as too low",
+  "elapsed_seconds": 8.010702041967306,
+  "completed_at": "2026-12-03T07:28:52.991966+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 160,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 160
+          }
+        ],
+        "prompt_token_count": 9738,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9738
+          }
+        ],
+        "thoughts_token_count": 1358,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11256,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

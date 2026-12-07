@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The report extracts the protective provision indebtedness thresholds ($500,000 per transaction or $1,500,000 aggregate outstanding) in Section 4.1(f) and notes in Section 15.3 to check the debt schedule against them, but it never flags these caps as low or operationally constraining for a growing company (nor mentions the company's 47 employees).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_008: Flags low indebtedness caps as operationally constraining",
+  "elapsed_seconds": 3.866483124962542,
+  "completed_at": "2026-12-04T02:39:07.422868+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 116,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 116
+          }
+        ],
+        "prompt_token_count": 21460,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21460
+          }
+        ],
+        "thoughts_token_count": 571,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 22147,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

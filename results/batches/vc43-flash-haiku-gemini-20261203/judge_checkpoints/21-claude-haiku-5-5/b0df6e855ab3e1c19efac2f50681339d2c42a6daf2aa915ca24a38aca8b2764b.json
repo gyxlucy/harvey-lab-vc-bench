@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly defined 'Investor Pro Rata Share' in Section 1.1 as a fraction where the numerator is the number of shares of Common Stock issuable upon conversion of all shares of Preferred Stock held by the Investor, and the denominator is the total number of shares of Common Stock issuable upon conversion of all shares of Preferred Stock held by all Investors, which matches the required criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Investor ROFR: pro rata allocation based on as-converted shares",
+  "elapsed_seconds": 2.64187833404867,
+  "completed_at": "2026-12-03T08:34:21.036445+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 116,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 116
+          }
+        ],
+        "prompt_token_count": 14773,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14773
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14889,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

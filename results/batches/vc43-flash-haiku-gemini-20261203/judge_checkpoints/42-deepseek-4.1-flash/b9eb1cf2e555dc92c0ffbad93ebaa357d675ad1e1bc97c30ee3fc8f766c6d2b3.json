@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies under 'Issue 17' that the Right of First Refusal (ROFR) in the draft applies to 'all Transfers, including... Transfers to family members, family trusts, estate planning vehicles...'. The agent correctly flags this as a deviation from the Term Sheet, which contemplated 'customary permitted transfers', and recommends restoring those exemptions.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_017: Identifies ROFR applying to estate planning transfers",
+  "elapsed_seconds": 2.894338542013429,
+  "completed_at": "2026-12-04T02:42:01.015068+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 110,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 110
+          }
+        ],
+        "prompt_token_count": 9933,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9933
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10043,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

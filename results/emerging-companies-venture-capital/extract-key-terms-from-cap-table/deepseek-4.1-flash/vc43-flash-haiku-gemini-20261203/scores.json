@@ -1,0 +1,284 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "28/41 criteria passed.  Missed 13 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 41,
+  "n_passed": 28,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Identifies option pool available shares miscalculation",
+      "verdict": "pass",
+      "reasoning": "In Section III.B.2, the memo explicitly identifies that the Cap Table (and 409A Report) state an available option pool of 1,275,000 shares by calculating 5,000,000 minus 3,725,000 granted options without adding back the 175,000 forfeited/cancelled options, whereas Section 2.3 of the 2019 EIP requires adding those 175,000 shares back to yield the correct figure of 1,450,000 available shares. The memo uses 1,450,000 as the corrected pre-increase available pool throughout its reconciliation and recommendations."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: States correct available pool figure of 1,450,000",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly calculates and states in Sections III.B.2, III.C, VIII.F.1, and IX.A that the correct pre-increase available option pool is 1,450,000 shares (5,000,000 reserve minus 3,725,000 granted plus 175,000 forfeited under Section 2.3 of the 2019 EIP), explaining why the 1,275,000 and 1,204,000 figures are erroneous."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_002: Identifies missing convertible note conversion shares for Firstvale",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies the omission of 320,616 shares of Series A Preferred Stock issued to Firstvale Ventures upon the conversion of the January 15, 2021 convertible note, correctly noting that the Term Sheet recites 3,500,000 shares instead of the actual 3,820,616 shares."
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_002: Calculates correct note conversion share count",
+      "verdict": "pass",
+      "reasoning": "In Section III.B.1 and Section VIII.D, the memo explicitly calculates and confirms the convertible note conversion share count of 320,616 shares, derived from $750,000 principal plus $19,479.45 accrued interest ($769,479.45 total) divided by the $2.40 conversion price (the 20% discount price)."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_002: States Firstvale correct total of 3,820,616 Series A shares",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly states in the Executive Summary, Section III.B.1, and the corrected capitalization tables (Section V) that Firstvale Ventures holds 3,820,616 shares of Series A Preferred Stock, consisting of 3,500,000 shares issued for cash and 320,616 shares issued upon conversion of the convertible note."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_003: Identifies Series B pre-money valuation inconsistency",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the inconsistency in Section VIII.A, noting that the Term Sheet, Cap Table, and 409A Report list an $84,000,000 pre-money valuation (based on 14,000,000 shares), while the Restated Charter correctly identifies the Series B pre-money valuation as $81,000,000 (based on 13,500,000 shares)."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: States correct Series B pre-money as $81,000,000",
+      "verdict": "pass",
+      "reasoning": "In Section VIII.A ('Series B Pre-Money Valuation and Share Count'), the memo explicitly identifies the discrepancy between the $84,000,000 (14,000,000 shares) figure used in the Term Sheet, Cap Table, and 409A Report and the $81,000,000 (13,500,000 shares) figure in Restated Charter \u00a75B.1 and Exhibit B, and correctly concludes that 'The Restated Charter's $81,000,000 figure is the operative one for the Series B round.'"
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_004: Identifies term sheet price per share based on wrong share count",
+      "verdict": "fail",
+      "reasoning": "While the memo identifies that the Series C term sheet's $8.18 price per share is based on an incorrect fully diluted share count of 22,004,000 shares, it never identifies the correct fully diluted share count of 23,170,616 shares. In its main reconciliation (Parts III\u2013V), the memo omits the 450,000 shares of Common Stock from exercised options (using 10,000,000 Common shares instead of 10,450,000) and reports corrected counts of 22,570,616 (pre-increase, ex-warrant), 25,070,616 (post-increase, ex-warrant), and 25,220,616 (post-increase, incl. warrant). Even in Section VIII.F.1 when adjusting the 409A Report's share count (which uses 10,450,000 Common shares), the memo miscalculates the corrected figure as 23,220,616 shares rather than 23,170,616 shares."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_004: Calculates correct Series C price per share (~$7.77)",
+      "verdict": "fail",
+      "reasoning": "The memo does not calculate the Series C price per share as approximately $7.77 (acceptable range $7.76 to $7.78). Instead, it calculates corrected prices of $8.06, $7.98, $7.18, and $7.14 across its reconciliation scenarios, none of which fall within the required range or use the 23,170,616 denominator."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: States correct fully diluted share count of 23,170,616",
+      "verdict": "fail",
+      "reasoning": "The memo never states the fully diluted share count of 23,170,616. In its main capitalization and reconciliation tables (Sections III.C and V), the memo omits the 450,000 shares of exercised common stock, listing only 10,000,000 founders' common shares and arriving at 22,570,616 pre-pool-increase (25,220,616 post-increase with the warrant). Even in Section VIII.F.1 where it notes the 10,450,000 common shares from the 409A Report, it miscalculates the corrected total as 23,070,616 or 23,220,616 rather than 23,170,616."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_004: Discusses implications of $0.41/share price difference",
+      "verdict": "fail",
+      "reasoning": "The memo does not identify the approximately $0.41/share price difference between $8.18 and ~$7.77. Instead, the memo calculates corrected Original Issue Prices of $8.06, $7.98, $7.18, and $7.14 per share (identifying a ~$1.00 to $1.04/share difference from $8.18). Because it never identifies the ~$7.77 figure or the ~$0.41/share discrepancy, it fails the criterion."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_005: Flags inconsistent anti-dilution mechanisms across series",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies and analyzes the inconsistency in anti-dilution mechanisms in Part VII.H of the memo, noting that the Series C term sheet proposes a full ratchet mechanism while the existing Series A and Series B preferred stock are protected by broad-based weighted average anti-dilution provisions."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_005: Explains full ratchet vs. BBWA impact in down round",
+      "verdict": "pass",
+      "reasoning": "In Section VII.H, the memo explicitly compares the Term Sheet's full ratchet anti-dilution protection for Series C against the broad-based weighted average protection held by Series A and Series B. It explains the practical mechanism\u2014that upon any down-round issuance, the Series C conversion price resets to the lowest price of any non-excluded equity issuance regardless of size\u2014and notes that this creates a significant overhang and is materially more dilutive to common and existing preferred holders than the weighted average formula."
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_005: Notes mixed anti-dilution regimes across preferred series",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the different anti-dilution mechanisms (Full Ratchet for Series C vs. Broad-Based Weighted Average for Series A and B) in Part VII.H. It notes that this is 'materially more aggressive,' creates a 'significant overhang,' and explains the interaction effects ('materially more dilutive to the common and existing preferred holders'). This analysis satisfies the requirement to address the complex interaction effects and the non-standard nature of the mixed regime."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_006: Identifies Series B consent required for 1.5x preference",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies in Sections I, VII.A, IX.B, and X that the Investors' Rights Agreement (specifically IRA Section 6.2(a), alongside Restated Charter Section 5B.7(c)) requires the separate class consent of a majority of the Series B Preferred Stock for issuances with a liquidation preference senior to or exceeding Series B's 1x ($6.00/share) preference, and concludes that the proposed Series C 1.5x ($12.27/share) senior liquidation preference triggers this consent requirement."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_006: Notes term sheet fails to address Series B consent",
+      "verdict": "fail",
+      "reasoning": "While the memo identifies that Series B separate class consent is required under Restated Charter \u00a75B.7(c), IRA \u00a76.2(a), and Voting Agreement \u00a76.1 and lists it among consents to obtain before closing, it never notes that the Series C Term Sheet itself fails to mention or address the need to obtain Series B consent (unlike Section VII.D, where it explicitly notes the Term Sheet's omission of the Preferred Director consent requirement for the option pool increase). Because the gap between the Term Sheet and the Series B consent requirement is not highlighted, the criterion is not satisfied."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_007: Computes drag-along threshold of ~$312.4M",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly calculates the drag-along threshold in Section VII.F. It uses the formula of 3x the aggregate liquidation preferences, identifying the aggregate components as approximately $11.46M (Series A), $25.2M (Series B), and $67.49M (Series C), totaling approximately $104.15M. The resulting 3x threshold is correctly computed as $312,440,544, which aligns with the criterion."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_007: Analyzes drag-along implications for common holders",
+      "verdict": "pass",
+      "reasoning": "The agent correctly calculated the corrected drag-along threshold of $312,440,544. Crucially, in Part VI.B and Part VII.F, the agent explicitly analyzes the adverse implications for common holders, noting that below the total liquidation preference amount of approximately $104.1 million, common stockholders receive nothing, and that the new drag-along trigger significantly alters the rights of existing stockholders while allowing the Series C to force a sale at a valuation where common equity proceeds are significantly impacted."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_008: Flags board reduction requires Series A consent",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies in Part VII.B and VII.C that the proposed reduction of the Board from five to three members and the elimination of the Series A director seat requires the separate class consent of the Series A Preferred under IRA Section 6.3(c) and Voting Agreement Section 6.1."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_008: Notes elimination of independent director seats",
+      "verdict": "fail",
+      "reasoning": "The agent identifies the elimination of the two independent director seats in Section I, Section VII.B, and Section VII.C of the memorandum. However, the agent's output fails to name the individuals holding those seats (Dr. Samuel Otieno and Karen Lindqvist), which is a specific detail required by the prompt's criterion."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_009: Flags Series C veto over routine option grants",
+      "verdict": "pass",
+      "reasoning": "In Section VII.E (and Section IX.C.5), the memo explicitly flags that Section 2.5(b) of the Term Sheet requires Series C separate class consent for any equity issuance including options or equity awards under the equity incentive plan, noting that this gives Series C investors a veto over every routine option grant under the 2019 EIP and conflicts with 2019 EIP \u00a7\u00a73.2 and 6.1."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_009: Notes blanket option veto differs from standard NVCA terms and discusses operational impact",
+      "verdict": "fail",
+      "reasoning": "While Section VII.E of the memorandum flags the Series C blanket veto over option grants in Section 2.5(b) of the Term Sheet and notes that it would affect routine grants to new hires and compensation decisions, it only compares the provision to the Company's 2019 EIP and Section 2.3.3 Excluded Issuances. It does not explain that the blanket veto differs from standard NVCA protective provisions or market practice regarding carve-outs for board-approved equity incentive plans."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_010: Identifies pay-to-play conversion-to-common risk",
+      "verdict": "fail",
+      "reasoning": "While the memo identifies the pay-to-play provision in Section 4.4 and notes that it applies to Series A and Series B, requires their consent, and has an aggressive 'all or nothing' structure, it does not analyze the coercive implications or substantive risks to existing investors\u2014such as smaller or older funds like Firstvale being unable to fund their full pro rata share in a future down round and consequently losing all preferred rights, including liquidation preference and anti-dilution protection."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_010: Notes conversion to common is harsh end of spectrum",
+      "verdict": "fail",
+      "reasoning": "In Section VII.G, the memo discusses the pay-to-play provision and notes that its 'all or nothing' partial-participation structure is aggressive, but it does not address the severity of automatic conversion into common stock as compared to shadow preferred or other less punitive alternatives on the pay-to-play spectrum."
+    },
+    {
+      "id": "C-025",
+      "title": "Correct common stock outstanding count",
+      "verdict": "fail",
+      "reasoning": "Although the memo acknowledges in Section III.B.2 that 450,000 options have been exercised and notes in Section VIII.F.1 that the 409A Report uses 10,450,000 common shares, the memo's own corrected capitalization analysis and tables (Sections III.C, V.A, and V.B) use only 10,000,000 shares of Common Stock (Maya Chen 5,000,000 + Raj Venkatesh 3,500,000 + Lena Ostrowski 1,500,000) and omit the 450,000 shares from exercised options, resulting in an incorrect pre-money fully diluted total of 25,220,616 instead of 25,670,616."
+    },
+    {
+      "id": "C-026",
+      "title": "Correct unexercised options count of 3,100,000",
+      "verdict": "pass",
+      "reasoning": "The memorandum consistently states the unexercised outstanding options count as 3,100,000 across the Term Sheet breakdown (Section III.A), the reconciliation table (Section III.C), the corrected pre-money and post-money capitalization tables (Section V.A and V.B), and Section VIII.C, while also accurately detailing the underlying figures of 3,725,000 granted, 450,000 exercised, and 175,000 forfeited (Sections III.B.2 and VIII.C)."
+    },
+    {
+      "id": "C-027",
+      "title": "Includes warrant in fully diluted calculation",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly includes the 150,000-share Pinnacle National Bank warrant in its corrected pre-money fully diluted share count (25,220,616 shares) and post-money fully diluted share count (31,525,770 shares), as well as in the resulting Original Issue Price ($7.14) and Series C share issuance calculations in Parts III.C, IV.A, IV.B, IV.D, V, and IX."
+    },
+    {
+      "id": "C-028",
+      "title": "Correct Series A aggregate liquidation preference (~$11.46M)",
+      "verdict": "pass",
+      "reasoning": "In Sections VI.A, VI.B, and VII.F of the memo, the agent correctly calculates and states the Series A aggregate liquidation preference as $11,461,848 based on 3,820,616 shares at $3.00 per share (1x), and explicitly notes that the Term Sheet's 3,500,000-share figure would understate it at $10,500,000."
+    },
+    {
+      "id": "C-029",
+      "title": "Notes Series C 1.5x preference vs. 1x for prior series",
+      "verdict": "pass",
+      "reasoning": "Section VI of the memo explicitly identifies that the Series C Preferred is non-participating with a 1.5x liquidation preference, whereas Series A and Series B Preferred have a 1x liquidation preference (and models Series A and B as non-participating with conversion indifference points in the waterfall)."
+    },
+    {
+      "id": "C-030",
+      "title": "Corrected pre-money ownership table includes Firstvale's corrected Series A shares (3,820,616)",
+      "verdict": "pass",
+      "reasoning": "The agent provided a corrected pre-money fully diluted capitalization table in section V.A. This table correctly lists Firstvale Ventures (Series A) as holding 3,820,616 shares, which matches the corrected figure required by the criterion."
+    },
+    {
+      "id": "C-031",
+      "title": "Corrected pre-money ownership table includes corrected available option pool (1,450,000)",
+      "verdict": "pass",
+      "reasoning": "The memo provides a corrected pre-money capitalization reconciliation table in Section III.C that explicitly lists the pre-increase Available Option Pool as 1,450,000 shares (reconciled from the 1,204,000 Term Sheet figure and the 1,275,000 Cap Table/409A figure by adding back 175,000 forfeited shares under Section 2.3 of the 2019 EIP). In Section V.A, the memo provides a corrected pre-money fully diluted ownership summary table with share counts and ownership percentages that uses this corrected 1,450,000-share base plus the Term Sheet Section 1.10 pre-closing pool increase of 2,500,000 shares (yielding 3,950,000 shares, with the accompanying note explicitly reflecting the 175,000 forfeited-share add-back rather than the uncorrected 1,275,000 figure)."
+    },
+    {
+      "id": "C-032",
+      "title": "Corrected pre-money ownership table uses fully diluted basis of 23,170,616 shares",
+      "verdict": "fail",
+      "reasoning": "The criterion requires the memo to provide a corrected pre-money ownership table using a fully diluted basis of 23,170,616 shares. The agent's output provides a corrected pre-money fully diluted capitalization table in section V.A, but it uses 25,220,616 shares, not 23,170,616."
+    },
+    {
+      "id": "C-033",
+      "title": "Provides pro forma post-money ownership table",
+      "verdict": "pass",
+      "reasoning": "Section V.B of the memorandum provides a complete pro forma post-money fully diluted capitalization table showing each stockholder group, the Series C shares issued to Ridgeline Growth Partners and existing preferred holders, the expanded available option pool (3,950,000 shares / 12.53%), and the resulting post-Series C ownership percentages totaling 100.00%."
+    },
+    {
+      "id": "C-034",
+      "title": "Notes option pool increase to 7,500,000 shares pre-money",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies that the Term Sheet requires a pre-closing increase of the option pool to 7,500,000 shares from the current 5,000,000, noting the addition of 2,500,000 shares and that this should be included in the pre-money fully diluted capitalization."
+    },
+    {
+      "id": "C-035",
+      "title": "Identifies convertible note conversion price as $2.40 (discount)",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the conversion price in Part III, Section B.1, noting that the $750,000 principal plus accrued interest was divided by the $2.40 conversion price, which it identifies as the '20% discount price' and notes that it was lower than the cap price."
+    },
+    {
+      "id": "C-036",
+      "title": "Provides actionable recommendation on anti-dilution negotiation",
+      "verdict": "fail",
+      "reasoning": "While Section VII.H identifies that the Series C full ratchet anti-dilution provision is materially more aggressive and dilutive than the existing broad-based weighted average provisions, it only states that the provision 'should be carefully modeled.' Neither Section VII.H nor Section IX (Recommendations) recommends negotiating the anti-dilution mechanism from full ratchet to broad-based weighted average or resisting the full ratchet provision."
+    },
+    {
+      "id": "C-037",
+      "title": "Provides actionable recommendation on option grant veto carve-out",
+      "verdict": "pass",
+      "reasoning": "In Section VII.E and Section IX.C(5), the memo explicitly recommends revising Section 2.5(b) of the Term Sheet to narrow the Series C protective provision over equity issuances by carving out routine option grants made within the approved reserve under the 2019 EIP."
+    },
+    {
+      "id": "C-038",
+      "title": "Provides recommendation on obtaining Series B consent",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies that the Series C's 1.5x liquidation preference triggers Section 5B.7(c) of the Restated Charter and Section 6.2(a) of the IRA, requiring Summit Arc Capital's (Series B) separate class consent. The agent then includes this as a formal requirement in the 'Consents to Obtain Before Closing' table (Section IX.B) and reinforces this recommendation in the concluding section."
+    },
+    {
+      "id": "C-039",
+      "title": "Provides recommendation on board composition/Series A consent",
+      "verdict": "pass",
+      "reasoning": "The memorandum repeatedly identifies the conflict with the Voting Agreement and IRA regarding the elimination of the Series A board seat and explicitly recommends obtaining Firstvale Ventures' separate class consent under IRA \u00a7\u00a75.5(c), 6.3(c) and Voting Agreement \u00a76.1 (as well as Summit Arc Capital's consent under Voting Agreement \u00a76.1 for the board restructuring) before closing and before filing the Restated Charter (Sections I, VII.B, VII.C, IX.B, and X)."
+    },
+    {
+      "id": "C-040",
+      "title": "Correct Series B post-money valuation of $106,200,000",
+      "verdict": "pass",
+      "reasoning": "In Section VIII.A, the memo explicitly identifies the Restated Charter's $81,000,000 Series B pre-money valuation as the operative figure and states that the corresponding Series B post-money valuation is $106,200,000 (contrasting it with the $109,200,000 figure derived from the $84,000,000 pre-money valuation in the other documents)."
+    },
+    {
+      "id": "C-041",
+      "title": "IPO conversion threshold correctly noted as $16.36/share",
+      "verdict": "fail",
+      "reasoning": "The memorandum does not mention the IPO mandatory conversion threshold or the $16.36/share price anywhere in the document."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/extract-key-terms-from-cap-table/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/extract-key-terms-from-cap-table",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-04T02:41:30.039746+00:00",
+  "cost": {
+    "input_tokens": 4561287,
+    "output_tokens": 157841,
+    "wall_clock_seconds": 61123.76
+  },
+  "doc_coverage": {
+    "documents_read": 9,
+    "total_documents": 8,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "series-c-term-sheet.docx",
+      "cap-table-spreadsheet.xlsx",
+      "convertible-note-purchase-agreement.docx",
+      "amended-restated-coi.docx",
+      "equity-incentive-plan.docx",
+      "409a-valuation-summary.docx",
+      "investors-rights-agreement.docx",
+      "voting-agreement.docx",
+      "/workspace/output/cap-table-analysis-memo.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

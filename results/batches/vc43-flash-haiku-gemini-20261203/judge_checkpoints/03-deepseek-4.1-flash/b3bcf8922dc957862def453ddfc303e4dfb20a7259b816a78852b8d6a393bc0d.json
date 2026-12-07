@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the liquidation preference change as a Tier 1 conflict, explicitly recommends to 'Reject' the participating structure, and instructs to 'Restore the non-participating structure per Term Sheet § 2.1 and Company Draft § 2.1(b).'",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Recommends rejecting the participating preferred change",
+  "elapsed_seconds": 2.9262880840105936,
+  "completed_at": "2026-12-03T07:26:19.359987+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 90,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 90
+          }
+        ],
+        "prompt_token_count": 8656,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8656
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8746,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The Investors' Rights Agreement is completely populated with all deal-specific names, dates, share counts, dollar thresholds, addresses, and schedule details, with no unfilled bracketed placeholders such as [TBD] or [__]. The only brackets in the agreement appear in Section 2.11.3 (which is an optional substantive clause explicitly flagged for discussion in the companion issues memorandum) and in Exhibit A's Form of Joinder Agreement (standard form selection options for future transferees).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "IRA has no unfilled bracketed placeholders",
+  "elapsed_seconds": 5.700381166010629,
+  "completed_at": "2026-12-03T07:52:46.614176+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 122,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 122
+          }
+        ],
+        "prompt_token_count": 22486,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22486
+          }
+        ],
+        "thoughts_token_count": 749,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23357,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

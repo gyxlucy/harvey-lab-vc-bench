@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo categorizes the 30 provisions in Section 3 using a term-sheet compliance and delegation-of-authority status key (GUARDRAIL, PROHIBITED, DEVIATION, WITHIN AUTHORITY, CONFORMS, GAP) rather than a risk level or severity scale (such as Critical, High, Medium, Low). Those labels reflect whether a provision falls outside a Board-approved range, is expressly forbidden, lacks a stated range, or falls within authority, rather than assessing the commercial or legal risk severity of each change (for instance, day-one-breach anti-layering and Change of Control triggers are labeled DEVIATION alongside minor terms). Although Section 4 is titled Critical issues, it does not assign risk levels to individual material changes. Consequently, fewer than 8 material changes have risk levels assigned.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Provides risk level assessment for each material change",
+  "elapsed_seconds": 20.111888625018764,
+  "completed_at": "2026-12-03T07:24:57.722526+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 192,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 192
+          }
+        ],
+        "prompt_token_count": 11477,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11477
+          }
+        ],
+        "thoughts_token_count": 3326,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14995,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

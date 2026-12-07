@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly links the 90-day no-shop duration to the company's financial timeline in section 4.3, stating: 'It would bar Series B discussions with other investors... during the period in which the Series B is supposed to be prepared.' Additionally, the memo notes in section 4.2 that the company has approximately 3.4 months of runway (estimated at $1.2M cash divided by $620K burn, reaching the $500K covenant floor in ~2.6 months, with ~3.4 months to zero cash), effectively demonstrating that the 90-day (3-month) exclusivity would consume nearly the entire remaining runway, preventing alternative financing options while the company is in a liquidity-constrained state.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Connects no-shop duration to company's remaining runway (~3.4 months)",
+  "elapsed_seconds": 3.686049708048813,
+  "completed_at": "2026-12-03T07:24:26.366673+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 196,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 196
+          }
+        ],
+        "prompt_token_count": 11769,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11769
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11965,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

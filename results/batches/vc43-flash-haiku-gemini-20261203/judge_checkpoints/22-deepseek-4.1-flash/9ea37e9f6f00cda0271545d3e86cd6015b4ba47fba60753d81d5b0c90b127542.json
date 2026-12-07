@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly states in section III.B that the total of Registrable Securities held by all Investors is 13,000,000, failing to include the additional 1,200,000 shares of common stock mentioned in the criterion's definition of the correct 14,200,000 total. The agent acknowledges the Heliograph email mentioned 14,200,000 but dismisses it as incorrect.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Correctly calculates total Registrable Securities as 14,200,000",
+  "elapsed_seconds": 2.215983124973718,
+  "completed_at": "2026-12-04T02:52:18.644638+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 138,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 138
+          }
+        ],
+        "prompt_token_count": 5431,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5431
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5569,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

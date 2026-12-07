@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While Section VII notes that authorized Common Stock is 20,000,000 shares (alongside 10,000,000 Common outstanding and 3,333,333 Series A shares) and Sections III.C and V.C-D reference the 2,000,000-share option pool, the memorandum never performs the calculation (10,000,000 + 2,000,000 + 3,333,333 = 15,333,333) or provides any verification or analysis confirming that 20,000,000 authorized Common Stock shares is sufficient.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Verifies 20,000,000 authorized Common is sufficient",
+  "elapsed_seconds": 4.588736250007059,
+  "completed_at": "2026-12-03T08:20:06.995005+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 189,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 189
+          }
+        ],
+        "prompt_token_count": 6126,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6126
+          }
+        ],
+        "thoughts_token_count": 450,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 6765,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

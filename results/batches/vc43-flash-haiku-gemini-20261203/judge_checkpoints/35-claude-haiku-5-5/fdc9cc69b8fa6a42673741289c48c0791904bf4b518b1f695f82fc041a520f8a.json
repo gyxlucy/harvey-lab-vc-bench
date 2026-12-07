@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While Section 3 includes $3.50 as an unlabeled multiplier when verifying the Series B aggregate invested amount (5,957,142 x $3.50 = $20,849,997.00), the output omits Original Issue Price from Section 4.9 (Key Definitions) and never identifies or states $3.50 per share as the Original Issue Price for Series B.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Key Definitions — Series B Original Issue Price ($3.50/share)",
+  "elapsed_seconds": 17.97784170898376,
+  "completed_at": "2026-12-03T08:54:35.199800+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 122,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 122
+          }
+        ],
+        "prompt_token_count": 15638,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15638
+          }
+        ],
+        "thoughts_token_count": 3624,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19384,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output correctly identifies the tax-free reorganization risk in the \"Summary of Principal Positions\" table (item 14) and the \"Section-by-Section Commentary\" (Section III.C). Specifically, the agent notes the risk of § 368(a)(2)(E) qualification due to the 30% stock component falling below the 40% continuity of interest (COI) threshold historically required by the IRS under Rev. Proc. 77-37, and suggests potential remedies including a tax opinion condition or increasing the stock component to 40%.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies tax-free reorganization risk with 70/30 cash/stock split (ISSUE_014)",
+  "elapsed_seconds": 4.122361042012926,
+  "completed_at": "2026-12-03T08:26:58.053925+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 161,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 161
+          }
+        ],
+        "prompt_token_count": 23447,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23447
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23608,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

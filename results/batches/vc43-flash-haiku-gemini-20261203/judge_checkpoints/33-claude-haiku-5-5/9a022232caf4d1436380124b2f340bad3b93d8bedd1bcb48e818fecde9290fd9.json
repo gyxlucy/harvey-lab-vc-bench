@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 4.11 under Founder vesting (§6.5), the report states a '4-year vest with 1-year cliff' and explicitly references monthly vesting via its arithmetic check ('41 monthly installments elapsed at Aug. 15, 2022 give 3,843,750 (Rao) and 2,562,500 (Delgado), which match §6.5').",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts founder vesting monthly schedule after cliff",
+  "elapsed_seconds": 4.442285333992913,
+  "completed_at": "2026-12-03T08:53:03.714021+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 127,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 127
+          }
+        ],
+        "prompt_token_count": 17565,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17565
+          }
+        ],
+        "thoughts_token_count": 567,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18259,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

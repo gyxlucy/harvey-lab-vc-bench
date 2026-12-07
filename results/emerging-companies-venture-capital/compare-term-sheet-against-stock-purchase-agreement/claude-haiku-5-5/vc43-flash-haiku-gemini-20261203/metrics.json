@@ -1,0 +1,33 @@
+{
+  "model": "claude-haiku-5-5",
+  "task": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement",
+  "run_id": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203",
+  "turn_count": 13,
+  "input_tokens": 1854744,
+  "output_tokens": 119730,
+  "total_tokens": 1974474,
+  "wall_clock_seconds": 569.58,
+  "finished_cleanly": true,
+  "finish_reason": "finish_tool",
+  "provider_finish_reason": "tool_use",
+  "stop_reason": "tool_use",
+  "incomplete_details": null,
+  "finish_summary": "Built the deviation report comparing the draft Series B SPA (with Exhibits A\u2013H) against the January 15, 2025 term sheet, cross-checked against the W&C transmittal and the cap-table workbook. It is written from the investor side, as the transmittal is addressed to Pemberton Stone. The report logs 81 items (6 Critical, 26 High, 25 Medium, 24 Low), each with the TS reference, the draft reference, the deviation, a direction, and a recommended action.\n\nThe most important findings:\n- Pricing: the $4.1818 price is computed on a 22.0M share count that excludes the 3,454,286-share pool expansion the TS says is pre-money. On the draft's own numbers, Series B ends at 20.8% (not 23.3%) and the pool at 13.4% (not 15%). A consistent price would be about $3.4988 (about 1.31M more Series B shares). This needs a client decision.\n- Liquidation: the Restated Certificate makes Series B pari passu with Series A (the TS says senior) and gives Series B a 3x-capped participation (the TS says non-participating).\n- Qualified IPO threshold lowered from 3x/$75M to 2x/$50M.\n- Protective provisions: the threshold drops from 60% to majority, the DLE consent right is carved out whenever Series B is paid its preference, the debt basket doubles to $4M, and the related-party covenant is omitted.\n- Board is 6 seats with one independent (TS: 7 with two). Drag-along drops the separate Common approval.\n- Exclusivity lapses March 1, before the March 14 closing. The SPA has no interim no-shop, and SPA \u00a79.3 supersedes the binding TS provisions on signing.\n- Lead expense cap is $125,000 against $75,000 in the TS.\n- Founder vesting: no single-trigger, double-trigger window 24 months (TS: 12), cliff reading differs, and the monthly period is stated as 24 months when it runs 36.\n- Investor rights: Company lock-up replaced with an investor lock-up, five-year delay on demand rights, and no preemptive exercise period.\n- Missing items: Disclosure Schedule, form of legal opinion, and Series A consents for a senior Series B.\n\nThe report also includes the cap-table workbook errors (three different post-money totals, the Series A holder conflict with the TS, and missing seed instruments), a list of conforming provisions, open questions for W&C, a timetable keyed to the February 21 comment deadline, and calculation appendices.\n\nLimitations: the current charter, Series A documents, seed documents, Disclosure Schedule, and audit reports were not produced. Findings that depend on them are marked open. Delaware survival-period, DGCL class-vote, and ERISA VCOC points are flagged for specialist confirmation, not concluded.",
+  "completed_at": "2026-12-03T07:25:42.437218+00:00",
+  "documents_read": 4,
+  "documents_read_list": [
+    "series-b-term-sheet.docx",
+    "draft-spa.docx",
+    "company-counsel-email.eml",
+    "cap-table.xlsx"
+  ],
+  "documents_skipped": 0,
+  "documents_skipped_list": [],
+  "total_documents": 4,
+  "bash_commands": 11,
+  "files_written": 0,
+  "files_edited": 0,
+  "glob_searches": 1,
+  "grep_searches": 0,
+  "finish_called": true
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identifies that Helix Automation Holdings, LLC is purchasing two tranches of 200,000 shares each (totaling 400,000 shares) at a price of $5.25 per share. The aggregate purchase price for Helix is listed as $1,050,000 + $1,050,000 = $2,100,000 in Section 2.2 and Exhibit A, satisfying all elements of the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Agreement specifies 400,000 shares to Helix at $5.25/share",
+  "elapsed_seconds": 2.778244540968444,
+  "completed_at": "2026-12-04T02:56:19.804235+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 148,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 148
+          }
+        ],
+        "prompt_token_count": 13262,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13262
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13410,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

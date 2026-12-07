@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Item 6, the memo analyzes Apex Meridian's ESOP anti-dilution top-up provision triggered by pool increases above 1,000,000 shares without Apex's consent, flagging corporate law (DGCL §§ 152, 153, 157) issues, deviation from the term sheet, dilution to other holders, circular calculation, authorized share count/reserve issues, and a plan name discrepancy. However, it nowhere flags that the obligation to issue top-up shares is uncapped (i.e., has no ceiling or limit on the number of shares issuable).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_005: Flags ESOP anti-dilution top-up as uncapped obligation",
+  "elapsed_seconds": 8.164045665995218,
+  "completed_at": "2026-12-03T07:58:07.031835+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 160,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 160
+          }
+        ],
+        "prompt_token_count": 14474,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14474
+          }
+        ],
+        "thoughts_token_count": 1362,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15996,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

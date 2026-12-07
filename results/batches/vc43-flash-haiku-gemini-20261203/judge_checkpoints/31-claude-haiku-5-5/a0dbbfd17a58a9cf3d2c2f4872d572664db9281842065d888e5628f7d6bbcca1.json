@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified and extracted the maturity conversion provision for the Cascadia note in section 2A of the document: 'Maturity: Aug 15, 2026 (§1.9, §5.1)' and 'Maturity treatment: Cash, unless holder elects conversion at cap on 10 BD notice (§3.3)'. This confirms the Cascadia note has an optional conversion at the Valuation Cap price at maturity if no Qualified Financing has occurred.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Cascadia maturity conversion option extracted",
+  "elapsed_seconds": 4.147983457951341,
+  "completed_at": "2026-12-03T08:48:15.034589+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 135,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 135
+          }
+        ],
+        "prompt_token_count": 20986,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20986
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21121,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

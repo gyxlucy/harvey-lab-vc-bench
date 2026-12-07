@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 3.4, the agent explicitly explains that because Apex's Qualified Financing threshold is $1,000,000 compared to $2,000,000 for the other notes, raising a smaller round (using a $1.5M round as an example) would cause Apex's note to automatically convert while Cascadia, Northstar, and Okafor do not, resulting in a partial conversion and a messy cap table.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Explains that some notes may trigger while others don't",
+  "elapsed_seconds": 2.7025099170277826,
+  "completed_at": "2026-12-04T02:51:58.738121+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 129,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 129
+          }
+        ],
+        "prompt_token_count": 9874,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9874
+          }
+        ],
+        "thoughts_token_count": 199,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10202,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

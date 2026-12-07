@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The output identifies all three valuation caps ($10M for Apex, $12M for Cascadia and Northstar, and $15M for Okafor) in Sections 1, 2.1, and 5.1. It explicitly flags the differing terms—including the $10M–$15M valuation caps—as a diligence exposure and MFN issue (Sections 1, 3.3, and 4.2), and discusses the implication that the notes convert at different effective cap prices ($1.3889, $1.4634, and $1.8293 per share), giving Apex more shares per dollar invested than Cascadia or Northstar (Section 6) and triggering potential MFN repricing.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags inconsistent valuation caps across notes",
+  "elapsed_seconds": 6.074164875026327,
+  "completed_at": "2026-12-04T02:52:00.720316+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 193,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 193
+          }
+        ],
+        "prompt_token_count": 9882,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9882
+          }
+        ],
+        "thoughts_token_count": 1171,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11246,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

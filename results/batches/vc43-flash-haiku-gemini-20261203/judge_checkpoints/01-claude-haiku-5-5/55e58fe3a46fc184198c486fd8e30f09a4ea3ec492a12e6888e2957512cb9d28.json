@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo identifies that markup §6.1(g) adds a key-person Event of Default triggered if the CEO (Dr. Priya Nagarajan, to whom the memo is addressed) ceases to serve for any reason. However, it never identifies that this Event of Default has no cure period, mentioning only a 15-day cure period in relation to §6.1(d) and in the summary table of Events of Default.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies CEO departure as Event of Default with no cure period",
+  "elapsed_seconds": 9.10235250002006,
+  "completed_at": "2026-12-03T07:24:25.724582+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 121,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 121
+          }
+        ],
+        "prompt_token_count": 11469,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11469
+          }
+        ],
+        "thoughts_token_count": 1037,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 12627,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

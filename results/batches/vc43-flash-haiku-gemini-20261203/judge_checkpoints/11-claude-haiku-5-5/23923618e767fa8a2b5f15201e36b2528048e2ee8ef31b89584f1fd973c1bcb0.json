@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The escrow agreement uses 23,300,000 as the Fully Diluted Company Shares count throughout (including in the Per Share Escrow Contribution calculation, Section 2.4(d) NTD, and Schedule A) and does not include the 500,000 unallocated option pool shares in either the share count or the escrow allocation.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "DISTRACTOR_003: Unallocated option pool shares not included in escrow",
+  "elapsed_seconds": 3.7532597910030745,
+  "completed_at": "2026-12-03T07:52:20.035275+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 107,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 107
+          }
+        ],
+        "prompt_token_count": 25536,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25536
+          }
+        ],
+        "thoughts_token_count": 373,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26016,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

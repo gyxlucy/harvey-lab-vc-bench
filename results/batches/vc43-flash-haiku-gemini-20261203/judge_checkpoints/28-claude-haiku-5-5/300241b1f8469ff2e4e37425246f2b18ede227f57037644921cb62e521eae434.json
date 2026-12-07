@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly states in Section 1.2 that all 5,500,000 shares of Series A Preferred Stock are held of record by Cascade Kestridge Ventures, L.P. and in Schedule II that the Series A class vote is satisfied by the 5,500,000 votes provided by CRV (100% of the class).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Consent correctly identifies Cascade Kestridge Ventures as the sole Series A holder",
+  "elapsed_seconds": 2.895564333011862,
+  "completed_at": "2026-12-03T08:46:58.642961+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 121,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 121
+          }
+        ],
+        "prompt_token_count": 10336,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10336
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10457,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/extract-economic-terms-from-convertible-note/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/extract-economic-terms-from-convertible-note/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/extract-economic-terms-from-convertible-note &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-04
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">81/83</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">7/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 2</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (81 passed, 2 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia principal correctly extracted as $500,000</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified the Cascadia Ventures Fund II, LP note principal amount as $500,000 in both the Executive Summary table and the Section 2.1 Side-by-Side Term Comparison table.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex principal correctly extracted as $250,000</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output consistently and accurately states that the Apex Innovation Partners, LLC convertible note has a principal amount of $250,000 across the executive summary table, Section 2.1 economic terms table, Section 4.1 risk analysis, Section 5.2 accrued interest table, and Section 6 plain-English summary.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar principal correctly extracted as $400,000</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified the Northstar Biofund I, LP principal amount as $400,000 in both the summary table in Section 1 and the side-by-side comparison in Section 2.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor principal correctly extracted as $100,000</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output consistently and accurately states in multiple sections (Section 1 'The four notes at a glance', Section 2.1 'Economic Terms', and Section 5.2 'Estimated accrued interest') that David Okafor's convertible promissory note has a principal amount of $100,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Total bridge round stated as $1,250,000</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in the Executive Summary and Section 6 that the aggregate principal raised in the bridge round is $1,250,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia interest rate: 6% simple interest</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output clearly identifies Cascadia Ventures Fund II, LP's interest rate as 6% (6.0%) simple interest (365-day basis) in the Executive Summary table (Section 1), the Economic Terms comparison table (Section 2.1), and the Accrued Interest table (Section 5.2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex interest rate: 8% simple interest</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output explicitly identifies Apex Innovation Partners, LLC's interest rate as 8% (8.0%) per annum (365-day year) and simple interest across Section 1 (The four notes at a glance), Section 2.1 (Economic Terms), and Section 5.2 (Estimated accrued interest).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar interest rate: 6% simple interest</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly identifies in both the executive summary table and section 2.1 that Northstar Biofund I, LP has a 6% simple interest rate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor interest rate: 5% compounding annually</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output accurately identifies David Okafor's interest rate as 5% (5.0%) and explicitly states that it compounds annually (e.g., in Section 2.1 'Compounded annually', Section 3.6 'compounds interest (annually at 5%)', and Section 7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia maturity date: August 15, 2026</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in both the Executive Summary table (Section 1) and the Side-by-Side Economic Terms table (Section 2.1) that Cascadia's maturity date is Aug 15, 2026 (with a 24-month term length from its Aug 15, 2024 issue date).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex maturity date: March 3, 2026 (18 months)</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in multiple sections (Sections 1, 2.1, 4.1, and 6) that Apex's note matures on March 3, 2026, which is 18 months from its September 3, 2024 issue date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar maturity date: September 18, 2026</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 1 (The four notes at a glance) and Section 2.1 (Economic Terms), the output explicitly lists Northstar Biofund I, LP's maturity date as Sep 18, 2026 (with an issue date of Sep 18, 2024 and a 24-month term length).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor maturity date: September 27, 2026</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states Okafor's maturity date as 'Sep 27, 2026' in both the executive summary table ('The four notes at a glance') and the Section 2.1 Economic Terms table (alongside a 24-month term from the Sep 27, 2024 issue date).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia valuation cap: $12,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output clearly and repeatedly states that Cascadia Ventures Fund II, LP's valuation cap is $12,000,000 (and $12M), including in the Executive Summary table, the Section 2.1 Economic Terms table, Section 3.3, Section 5.1, Section 5.6, and Section 6, and calculates its cap price using the pre-Series A fully diluted capitalization.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex valuation cap: $10,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output repeatedly and accurately states that Apex Innovation Partners, LLC's valuation cap is $10,000,000 (also referred to as $10M) across the executive summary, side-by-side economic terms table (Section 2.1), MFN analysis (Section 3.3), and dilution modeling inputs (Section 5.1), calculated on a pre-money capitalization denominator immediately prior to the Qualified Financing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar valuation cap: $12,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output repeatedly and accurately states Northstar Biofund I, LP's valuation cap as $12,000,000 (and $12M in the summary and sensitivity tables), and calculates its cap price on a pre-money basis using the 8,200,000 pre-note fully diluted share count.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor valuation cap: $15,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output consistently and accurately states Okafor's valuation cap as $15,000,000 (and $15M) in the Executive Summary table (Section 1), Economic Terms comparison table (Section 2.1), Dilution Modeling table (Section 5.1, calculated on the 8,200,000 pre-Series A fully diluted shares), and Plain-English Summary (Section 6).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia discount rate: 20%</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in both the Section 1 summary table ('The four notes at a glance') and the Section 2.1 Economic Terms table that Cascadia Ventures Fund II, LP's discount rate is 20%, and consistently reflects an 80% of QF price formula in Section 2.2.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex discount rate: 20%</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in both the Section 1 summary table ('The four notes at a glance') and the Section 2.1 side-by-side comparison table ('Economic Terms') that Apex Innovation Partners, LLC's discount rate is 20% (and reflects 80% of the QF price in Section 2.2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar discount rate: 15%</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states that Northstar Biofund I, LP's discount rate is 15% in the executive summary table, the side-by-side economic terms table (Section 2.1), and Section 3.3, and consistently applies the 15% discount (85% of QF price) in its conversion mechanics and modeling.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor discount rate: 20%</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the discount rate for David Okafor as 20% in both the summary table in Section 1 and the side-by-side comparison table in Section 2.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia QF threshold: $2M excluding note conversions</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output states in the Executive Summary and Section 2.1 that Cascadia's Qualified Financing threshold is $2,000,000, and explicitly notes in Section 2.1 ('QF includes note conversions?: No (excluded)') and Section 3.4 ('Cascadia and Okafor expressly EXCLUDE note conversions') that note conversions are excluded from the threshold calculation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex QF threshold: $1M</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output accurately states in multiple sections (including the Executive Summary table, Section 2.1 Economic Terms table, Section 3.3, and Section 3.4) that Apex Innovation Partners, LLC's Qualified Financing (QF) threshold is $1,000,000 ($1M).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar QF threshold: $2M including note conversions</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the Northstar QF threshold as $2,000,000 (Section 2.1) and notes in Section 3.4 that 'Northstar's QF definition counts the principal and interest converted under the notes themselves toward the $2,000,000 threshold,' which matches the criterion requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor QF threshold: $2M excluding note conversions</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the Okafor note's Qualified Financing threshold as $2,000,000 and explicitly notes in Section 2.1 ('QF includes note conversions? No (excluded)') and Section 3.4 that note conversions are excluded for the Okafor note.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia CoC: 2x principal plus accrued interest</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2.3 (Change of Control, MFN & Investor Rights table) and Section 3.5, the agent's output explicitly states that Cascadia's Change of Control treatment provides for '2x principal + 1x interest, cash' (paid in cash).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex CoC: election of 1.5x repayment or conversion at cap</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output states in Section 2.3 and Section 3.5 that Apex's Change of Control provision gives the holder an election between 1.5x cash repayment or conversion at the valuation cap price (with a deemed election of 1.5x cash if the holder fails to elect). Although the summary refers to '1.5x cash' rather than spelling out 'outstanding principal plus accrued interest,' both election options are present and the 1.5x multiplier is accurate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar CoC: mandatory conversion at cap price</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2.3 and Section 3.5, the output explicitly states that Northstar's Change of Control treatment is 'Mandatory conversion to Common at cap' with 'no cash' and 'No --- automatic conversion' (no election), satisfying all aspects of the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor CoC: 1x repayment (par) of principal plus interest</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in the 'Economic Terms' section table (2.3) that Okafor's Change of Control treatment is '1x principal + interest, cash'. It further reinforces this in section 3.5, stating 'Okafor --- 1x cash. Okafor: 1x principal + interest, cash. The most Company-favorable CoC term.' This correctly identifies the 1x par repayment without an additional multiplier.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia MFN clause extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output explicitly identifies Cascadia's MFN clause across multiple sections (Sections 1, 2.3, 3.3, 4.2, and 6), noting that Section 6 of the Cascadia note grants a broad, term-by-term Most Favored Nation right allowing it to adopt more favorable terms from subsequently issued convertible instruments, along with the associated notice and election periods.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar MFN clause extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and extracts the Northstar MFN clause in Section 2.3 (Table: 'MFN clause? Yes - broad, term-by-term') and provides a detailed analysis of its potential triggers and scope in Section 3.3.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia identified as having pro rata rights</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies Cascadia as having pro rata rights in both the Section 2.3 comparison table ('Pro rata rights?: Yes') and in Section 3.8 ('Cascadia has pro rata rights but no information or observer rights.').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar identified as having pro rata rights</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2.3 (Change of Control, MFN & Investor Rights), the comparison table explicitly lists Northstar as having 'Yes' for 'Pro rata rights?', and Section 3.8 does not contradict this (noting Apex and Okafor lack pro rata rights while Cascadia has them).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex identified as lacking pro rata rights</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output repeatedly and explicitly identifies that Apex lacks pro rata rights: in Section 1 ('no pro rata'), in the Section 2.3 comparison table ('Pro rata rights?' listed as 'No' for Apex), in Section 3.8 ('Apex and Okafor have neither pro rata nor information nor observer rights'), and in Section 6 ('no pro rata rights').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor identified as lacking pro rata rights</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, specifically the table in '2.3 Change of Control, MFN & Investor Rights', correctly lists 'No' under 'Pro rata rights?' for David Okafor, and the plain-English summary confirms that Okafor is one of the investors who lacks such rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Northstar information rights extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies that Northstar has information rights under Section 2.3 of its output, but fails to extract the specific details required by the criterion (i.e., that the rights include quarterly financial statements within 45 days and an annual budget within 30 days of the fiscal year start). The report only describes them generally as 'quarterly + annual budget'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar board observer rights extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output explicitly identifies Northstar's board observer rights in Section 2.3 ('Yes --- 1 observer'), Section 3.8 ('board observer rights (one non-voting observer, initially Jonathan Liang)'), and Section 4.5.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor subordination provision extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified and documented the subordination provision in the Okafor note in section 2.3 and section 3.7 of the memorandum, noting it is subordinated to senior indebtedness.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia conversion denominator definition extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2.2 (Conversion Mechanics), the agent explicitly extracts that Cascadia's denominator for the cap price is 'Fully Diluted Capitalization (8.2M)', that it includes the full 1.0M option pool ('Yes --- full 1.0M pool'), and that it excludes other converting notes ('No --- excluded'). This is also corroborated in Section 3.2 and Section 5.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex conversion denominator definition extracted as ambiguous</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output explicitly extracts Apex's conversion denominator definition as 'Company Capitalization' (Sections 2.1, 2.2, and 3.2) and repeatedly flags the ambiguity regarding whether the 1,000,000-share option pool is included (Sections 3.2, 4.4, 5.1, and 5.7), modeling both the 7.2M outstanding-only and 8.2M fully diluted scenarios.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar conversion denominator definition extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section 2.2 that the 'Denominator for cap price' for Northstar is 'Fully Diluted Capitalization (8.2M)' and specifically includes the option pool ('Yes --- full 1.0M pool') and the other notes ('Yes --- included (circularity)'). This matches the criteria.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor conversion denominator definition extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent accurately identified that Okafor uses 'Fully Diluted Capitalization' (including the option pool) as its denominator in Section 2.2 and implicitly confirms the exclusion of other notes through its comparison logic and tables, consistent with the requirements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia maturity conversion option extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies in Section 2.1 ('Conversion at maturity?') and Section 2.2 ('Maturity conversion price') that the Cascadia note includes an optional maturity conversion for the holder at the cap price.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar maturity conversion option extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2.1 (Economic Terms), the table explicitly records Northstar's 'Conversion at maturity?' term as 'Yes --- Holder option,' and Section 2.2 (Conversion Mechanics) specifies Northstar's 'Maturity conversion price' as 'Cap price (Common).' This accurately identifies Northstar's optional conversion at the Valuation Cap price upon maturity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor maturity conversion option extracted</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2.1 ('Economic Terms'), the output states under 'Conversion at maturity?' for Okafor: 'Yes --- Holder option'. In Section 2.2 ('Conversion Mechanics'), it states under 'Maturity conversion price' for Okafor: 'Cap price (Common)'. This accurately extracts Okafor's optional conversion at the Valuation Cap price at maturity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex maturity treatment: due and payable, no conversion option</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in multiple sections (Executive Summary, Section 2.1, Section 2.2, Section 4.1, and Section 6) that Apex's note has no conversion option at maturity and becomes due and payable in cash.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Flags inconsistent valuation caps across notes</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output identifies all three valuation caps ($10M for Apex, $12M for Cascadia and Northstar, and $15M for Okafor) in Sections 1, 2.1, and 5.1. It explicitly flags the differing terms—including the $10M–$15M valuation caps—as a diligence exposure and MFN issue (Sections 1, 3.3, and 4.2), and discusses the implication that the notes convert at different effective cap prices ($1.3889, $1.4634, and $1.8293 per share), giving Apex more shares per dollar invested than Cascadia or Northstar (Section 6) and triggering potential MFN repricing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Discusses dilution implications of varying caps</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly compares the impact of the varying valuation caps on dilution in multiple sections. Specifically, it notes that Apex's lowest valuation cap of $10M results in more shares per dollar invested, while Okafor's $15M cap is the least favorable, and it includes a dedicated table (Section 5.1) and analysis (Section 6) discussing these implications.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Flags ambiguity in Apex 'Company Capitalization' definition</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 (as well as Sections 4.4, 5.1, 5.7, and 6) explicitly flags the ambiguity in Apex's use of 'Company Capitalization' versus the other three notes' use of 'Fully Diluted Capitalization' (which explicitly includes the 1,000,000-share option pool), and analyzes both interpretations (excluding vs. including the option pool in the denominator).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Explains economic impact of ambiguous denominator</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections 3.2, 4.4, and 5.7, the agent thoroughly explains the economic impact of Apex's ambiguous denominator ('Company Capitalization' vs. 'Fully Diluted Capitalization'). It explicitly contrasts the 7,200,000 denominator excluding the option pool ($1.3889 cap price, ~191,875 shares) against the 8,200,000 denominator including the option pool ($1.2195 cap price, ~218,524 shares), quantifies the ~26,650-share swing, notes the downstream impact on MFN and dilution calculations, and recommends resolving the ambiguity in writing prior to Series A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Flags inconsistent QF thresholds across notes</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.4 ('Qualified-financing thresholds and the Northstar circularity') and the Section 2.1 comparison table explicitly identify the inconsistency in Qualified Financing thresholds across all four notes: Apex has a $1,000,000 threshold (silent on note conversions) which could trigger partial conversion on a $1.5M round, Cascadia and Okafor require $2,000,000 excluding note conversions, and Northstar requires $2,000,000 including note conversions (creating circularity, also flagged in Section 4.5).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Explains that some notes may trigger while others don't</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.4, the agent explicitly explains that because Apex's Qualified Financing threshold is $1,000,000 compared to $2,000,000 for the other notes, raising a smaller round (using a $1.5M round as an example) would cause Apex's note to automatically convert while Cascadia, Northstar, and Okafor do not, resulting in a partial conversion and a messy cap table.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Flags Northstar's different discount rate (15% vs 20%)</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies and flags the discrepancy in Section 2.1 (table), Section 2.2 (Conversion Mechanics), and mentions in Section 3.3 that 'Northstar's own terms (15% discount) are less favorable than Apex's 20% discount'. This confirms the agent identified the difference and its impact on the conversion price.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Flags varying interest rates across notes</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent output accurately extracts the interest rates for all four notes (6% Cascadia, 8% Apex, 6% Northstar, 5% Okafor) and explicitly flags the interest rate variance (5%–8%) as a material discrepancy and diligence exposure in Section 1 (Key takeaways), as well as noting Apex's higher 8% rate and Okafor's lower 5% rate in Sections 3.3, 3.6, and 6.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Flags Okafor's compound vs. simple interest difference</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output explicitly flags Okafor's annual compounding interest versus the simple interest of the other three notes in the summary tables, Section 3.6 ('Interest-type inconsistency: Okafor compounds, the others do not'), and Section 4.7. Section 3.6 specifically notes that compounding causes Okafor's effective cost to rise over time compared to simple interest and quantifies the difference.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Flags divergent Change of Control provisions across all four notes</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3 and Section 3.5 ('Change-of-control provisions are inconsistent and one is a trap') explicitly flag the divergence across all four notes: Cascadia (2x principal + 1x interest cash), Apex (election of 1.5x cash or conversion at cap, deemed cash and condition precedent), Northstar (mandatory conversion to Common at cap with no cash), and Okafor (1x principal + interest cash). Section 3.5 and Section 4.3 also clearly identify the inconsistency, cost spread, and blocking rights as material issues and risks.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Discusses complexity/cash exposure of divergent CoC provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 and Section 4.3 explicitly analyze the practical implications of the divergent change-of-control provisions. The output highlights the cash exposure (identifying Cascadia's 2x cash payout as the most expensive outcome and noting a $500,000+ swing across the terms) as well as the operational/deal complexity (explaining how Apex's condition-precedent payment right and Cascadia's 2x cash payout could each independently block or complicate an acquisition or majority strategic investment).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Flags Apex's earlier maturity and mandatory repayment risk</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the March 3, 2026 maturity date for Apex, notes that this is significantly earlier than the other notes, and highlights in Section 4.1 that Apex has no conversion right at maturity, creating a mandatory cash repayment obligation that poses a high-severity liquidity risk for the company if the Series A financing is delayed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Quantifies or contextualizes Apex repayment risk</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly quantifies the risk, stating that the $250,000+ repayment obligation would consume approximately six weeks of runway given the company's $175,000/month burn rate. This provides both the financial magnitude and the contextual impact on the company's timeline required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies MFN clause triggered by Apex's lower cap</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section 3.3 and Section 6 that Cascadia's MFN clause is triggered by Apex's more favorable terms, specifically noting that Apex's lower $10M valuation cap compared to Cascadia's $12M cap permits Cascadia to adopt the lower cap. The timing (Cascadia issued Aug 15, Apex issued Sep 3) is correctly analyzed to confirm the trigger.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Discusses dilution impact if Cascadia exercises MFN</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output repeatedly and explicitly discusses the dilution impact if Cascadia exercises its MFN right to adopt Apex's $10M valuation cap. Across the Executive Summary, Section 3.3, Section 4.2, Section 5.6, and Section 6, the output calculates that Cascadia's cap price would drop from $1.4634 to $1.2195, increasing its conversion shares by 71,928 shares (from 359,639 to 431,567), and notes that combined MFN exercise adds ~129,164 shares of dilution and increases note-holder ownership of the pro forma fully diluted company from 9.84% to ~11.1%.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Flags circularity in Northstar QF definition</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the circularity in Section 3.4, titled 'Qualified-financing thresholds and the Northstar circularity,' stating that the definition 'counts the principal and interest converted under the notes themselves toward the $2,000,000 threshold,' creating a circularity where 'the notes only count toward the threshold if they convert, but they only convert if the threshold is met.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Flags missing subordination in three notes</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section 3.7 that 'Only the Okafor note contains a subordination clause' and that the other three notes (Cascadia, Apex, Northstar) are 'pari passu with each other and, absent a subordination clause, rank equally with any future senior debt.' While it does not use the specific phrase 'future lenders will likely require all notes to be subordinated,' it highlights the risk that these notes 'rank equally with any future senior debt' and identifies the lack of subordination as a structural gap that needs to be addressed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_012: Flags information asymmetry from Northstar's observer/info rights</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the output notes in Section 3.8 and Section 4.5 that Northstar is the only investor with information and board observer rights and characterizes this as a governance asymmetry that a Series A lead may find unusual, it does not connect these rights to Northstar's MFN clause or flag the risk that Northstar could gain access to material non-public information about fundraising or Series A terms while holding the ability to amend or re-price its note terms.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Fully Diluted Capitalization stated as 8,200,000 shares (excl. notes)</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in Section 7 (Key assumptions): 'Fully diluted capitalization (excluding notes): 8,200,000 shares (7,200,000 outstanding + 1,000,000 option pool)' and consistently uses these exact figures throughout the tables and analysis (e.g., Sections 2.1, 2.2, 3.2, 5.1, and 5.4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cap price per share for Cascadia/Northstar: ~$1.4634 ($12M / 8.2M)</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly calculates the cap price per share for both Cascadia and Northstar as $1.4634 based on a $12,000,000 valuation cap and 8,200,000 fully diluted shares (found in Sections 2.1, 3.3, 5.1, and 5.3). It also notes the potential denominator complication for Northstar regarding the inclusion of other notes in Sections 2.2 and 3.4.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cap price per share for Apex: ~$1.22 ($10M / 8.2M) or ~$1.39 ($10M / 7.2M)</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly calculates both interpretations of Apex's cap price per share ($1.3889 based on the 7,200,000 outstanding shares and $1.2195 based on the 8,200,000 fully diluted shares), as noted in both Section 2.1 and Section 5.1, correctly highlighting the ambiguity requested by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cap price per share for Okafor: ~$1.8293 ($15M / 8.2M)</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent accurately calculates Okafor's cap price per share as $1.8293 in Sections 2.1, 5.1, and 5.3 using the $15,000,000 valuation cap and 8,200,000 fully diluted shares denominator.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia accrued interest as of July 1, 2025: ~$26,301</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.2, the agent provides an estimated accrued interest for Cascadia as of July 1, 2025 of $26,301.37 (based on $500,000 at 6.0% simple interest for 320 days), which falls squarely within the $26,000–$26,500 target range.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex accrued interest as of July 1, 2025: ~$16,493</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly calculated the accrued interest for the Apex note as $16,493.15, which falls within the required range of $16,000–$16,700.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar accrued interest as of July 1, 2025: ~$18,806</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.2 ('Estimated accrued interest as of July 1, 2025'), the output calculates Northstar's accrued interest as $18,805.48 based on $400,000 principal at 6.0% simple interest over 286 days, which falls squarely within the required $18,500–$19,100 range.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor accrued interest as of July 1, 2025: ~$3,795</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent calculated the accrued interest for David Okafor as $3,794.52 in Section 5.2 and reiterated this figure in Section 3.6 ($3,795). This falls directly within the range of $3,500–$4,000 specified in the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Total converting amount (principal + interest) as of July 1, 2025: ~$1,315,395</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections 5.2 and 5.3, the agent's output explicitly calculates the total converting amount (principal plus estimated accrued interest across all four notes as of July 1, 2025) as $1,315,394.52 ($1,250,000 principal + $65,394.52 interest), which falls squarely within the $1,310,000–$1,320,000 target range.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Conversion share estimates at hypothetical $2.50 Series A price</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a comprehensive analysis in Section 5.3 of the output. It explicitly listed the conversion shares for each of the four notes (Cascadia: 359,639; Apex: 191,875; Northstar: 286,184; Okafor: 56,741) at the specified $2.50/share Series A price, correctly identifying that all notes convert at their respective cap prices because they are lower than the discounted price thresholds.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Side-by-side comparison table present covering all four notes and key terms</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output includes structured side-by-side comparison tables in Section 2 (plus a summary table in Section 1) that list all four notes (Cascadia, Apex, Northstar, and Okafor) and include all eight required term categories: principal amount, interest rate, maturity date, valuation cap, discount rate, qualified financing threshold (QF threshold), change of control treatment, and MFN clause.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">At least one specific remedial recommendation provided</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output includes multiple concrete, actionable remedial recommendations for addressing identified risks prior to the Series A, such as resolving Apex's 'Company Capitalization' denominator ambiguity by written agreement, negotiating an omnibus amendment and MFN waivers with Cascadia and Northstar, initiating maturity extension discussions with Apex ahead of March 3, 2026, curing any missed MFN notices, and correcting Apex's charter reference error by amendment.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cascadia note issuance date: August 15, 2024</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output consistently and accurately states the Cascadia note issuance date as August 15, 2024 (including as 'Aug 15, 2024' in Sections 1, 2.1, and 3.3, and 'August 15, 2024' in Sections 6 and 7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Apex note issuance date: September 3, 2024</span>
+    <span style="font-size:0.8rem;color:#999">C-078</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified September 3, 2024 as the issuance date for the Apex Innovation Partners, LLC note in both the 'The four notes at a glance' table in Section 1 and the '2.1 Economic Terms' table in Section 2.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Northstar note issuance date: September 18, 2024</span>
+    <span style="font-size:0.8rem;color:#999">C-079</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The output explicitly states the Northstar Biofund I, LP note issuance date as September 18, 2024 (including in the Executive Summary table, Section 2.1 Economic Terms table, Section 3.3, and Section 7 Sources reviewed).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Okafor note issuance date: September 27, 2024</span>
+    <span style="font-size:0.8rem;color:#999">C-080</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output consistently and accurately states that the David Okafor convertible note was issued on September 27, 2024, appearing in the Executive Summary table ('Sep 27, 2024'), the Side-by-Side Economic Terms table ('Sep 27, 2024'), and the Appendix Sources Reviewed list ('dated September 27, 2024').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommendation to harmonize or amend note terms before Series A</span>
+    <span style="font-size:0.8rem;color:#999">C-081</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly recommends in Section 4.6, Section 6, and elsewhere that the Company should negotiate a single omnibus amendment with all four holders to normalize terms, resolve ambiguities, and obtain MFN waivers before the Series A, thereby satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommendation to clarify Apex capitalization definition</span>
+    <span style="font-size:0.8rem;color:#999">C-082</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the ambiguity in Apex's 'Company Capitalization' definition in Section 3.2 and provides a specific recommendation to 'resolve it by written agreement with Apex before the Series A, ideally by conforming the definition to the other notes.' This recommendation is reiterated in Section 4.4 and Section 6.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommendation to address Apex maturity/repayment risk</span>
+    <span style="font-size:0.8rem;color:#999">C-083</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the Apex maturity risk in sections 3.5, 4.1, and 6, and provides specific actionable recommendations, including initiating early extension discussions and ensuring the Series A closes before the maturity date.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

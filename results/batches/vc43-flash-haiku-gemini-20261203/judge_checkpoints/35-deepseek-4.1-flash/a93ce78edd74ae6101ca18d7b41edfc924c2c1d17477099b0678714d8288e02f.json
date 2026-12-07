@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 7 of the agent's output explicitly identifies the exemption under SHA § 5.1(b), stating that a Deemed Liquidation Event receiving Drag-Along Approval does not require the separate 60% Series C consent under § 3.2(a) provided the aggregate consideration equals or exceeds 3.0x the aggregate Series C Original Issue Price ($209,999,973.75). It also logs this in the Deviation Register (Section 13, Item 5).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Drag-along exemption from 60% Series C consent at/above 3.0x threshold",
+  "elapsed_seconds": 2.5111939170164987,
+  "completed_at": "2026-12-04T02:35:30.198188+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 139,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 139
+          }
+        ],
+        "prompt_token_count": 9168,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9168
+          }
+        ],
+        "thoughts_token_count": 161,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9468,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

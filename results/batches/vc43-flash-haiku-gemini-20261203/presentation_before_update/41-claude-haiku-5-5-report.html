@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">38/41</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">9/9</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 3</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (38 passed, 3 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies untimely company ROFR waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (Key Timeline), Section 5 (Issue Register, ROFR-4), Section 6.2 (ROFR-4), and Appendix A, the memorandum explicitly identifies that the 15-day Company Notice Period from the December 20, 2024 Transfer Notice ended on January 4, 2025, and that the Company's ROFR waiver letter is dated January 6, 2025—after the 15-day exercise window had expired and the Company was deemed to have declined.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Cites correct documents for ROFR timing issue</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly cites the Transfer Notice dated December 20, 2024, the Company ROFR waiver letter dated January 6, 2025, and the ROFR Agreement's 15-day exercise period provisions (ROFR §§2.1(b) and 2.2(a)) in its analysis of the ROFR timing defects (specifically in ROFR-4, ROFR-6, Section 4 Key Timeline, and Appendix A).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Explains risk of untimely ROFR waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 6.2 (ROFR-4), the memorandum notes that the 15-day Company Notice Period ended on January 4, 2025 and that the Company waiver is dated January 6, 2025, but it characterizes the January 4 expiration as a 'deemed declination' and states that '[t]he January 6 waiver is consistent with a deemed declination, but it does not cure a missed forwarding obligation.' It never explains any risk that the late waiver (January 6 vs. January 4) could be interpreted as a deemed exercise of the ROFR or as a procedural defect that could invalidate the waiver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Recommends action for ROFR timing defect</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly recommends multiple corrective actions for the ROFR timing and waiver defects, including having the Board ratify the January 6 waiver or adopt a new resolution (GOV-4, Section 8 item 7), re-issuing the Company waiver and obtaining formal Investor waivers after serving an amended Transfer Notice with corrected dates and terms (GOV-4, ROFR-3, ROFR-4, ROFR-5), and moving the closing date and extending the Outside Date to re-run or accommodate the ROFR notice and over-allotment periods (ROFR-6, Section 8 items 1, 4, 18).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies that Ridgeline Ventures was not notified of co-sale right</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under ROFR-1 (in both the Executive Summary and Section 6.2), the memorandum explicitly identifies that Ridgeline Ventures, L.P. (the Series A investor) was never served with or forwarded the Transfer Notice required under ROFR §2.1(b) to trigger its 15-day exercise period for its Secondary ROFR and its co-sale right under §3.1, and recommends delivering notice and obtaining a written waiver of Ridgeline's co-sale right before closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies that no co-sale waiver from Ridgeline has been obtained</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies in Section 1 and Section 6.2 (ROFR-1) that Ridgeline Ventures has neither been served nor provided a waiver, specifically noting its unwaived co-sale right and recommending obtaining Ridgeline's written waiver of its co-sale right before closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Distinguishes Ridgeline's rights from Verdana's</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly distinguishes Ridgeline's rights from Verdana's. In ROFR-1, it notes that the Company must forward the Transfer Notice to each Investor, that the only Investor waiver is Verdana's email (which covers only Verdana's own Secondary ROFR), and that Ridgeline has neither been served nor waived its separate Secondary ROFR, over-allotment right, and co-sale right. It also explicitly warns in STA-3 and ROFR-1 that STA statements claiming all ROFR waivers have been obtained are inaccurate on this record.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Recommends obtaining Ridgeline co-sale waiver</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that Ridgeline Ventures' co-sale rights need to be addressed in ROFR-1 and explicitly recommends in the 'Recommended action' section that the company 'Obtain Ridgeline's written waiver of its Secondary ROFR, its over-allotment right, and its co-sale right for the corrected transaction' or alternatively allow the periods to expire.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Identifies interested director conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under issue GOV-3 in both the Issue Register and Section 6.1, the memorandum explicitly identifies that two of the five directors—Marcus Hale (the Seller and Common Director) and Priya Chandrasekaran (Series B Director and Managing Director of Verdana's general partner)—are interested directors with conflicts of interest regarding the Board's approval of the transfer, noting that the remaining three disinterested directors must approve if both interested directors abstain.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: References DGCL §144 or interested-director law</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly references DGCL §144 in Section 6.1 (GOV-3), noting that it was amended in 2025 and requires safe-harbor compliance for interested-director transactions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Recommends disinterested director approval</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies that Hale and Chandrasekaran are interested directors and explicitly recommends that they recuse themselves from deliberations and voting (GOV-3, page 7). Furthermore, it notes that if those two abstain, the three disinterested directors (Nakamura, Fong, and Dominguez) must vote in favor to reach the required majority under the Bylaws, and it recommends that the resolution record these recusals.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies bylaw requirement for preferred stockholder consent for transfers exceeding 5% of outstanding common</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies in GOV-2 (Sections 1, 5, and 6.1) that Bylaws §7.3 requires the prior written consent of holders of a majority of the outstanding Preferred Stock for transfers exceeding 5% of outstanding Common Stock (noting that the 425,000 shares represent 5.18%, above the 5% threshold).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies that the 425,000-share transfer exceeds the 5% threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies in Section 1 (GOV-2), Section 6.1 (GOV-2), and Appendix A that the proposed transfer of 425,000 shares equals 5.18% of the 8,200,000 outstanding shares of Common Stock, which exceeds the 5% (410,000-share) threshold under Bylaws §7.3.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies that preferred stockholder consent has not been obtained</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies in GOV-2, STA-3, and STA-4 that Preferred Stock majority consent is required under Bylaws §7.3 (as the transfer exceeds the 5% Common Stock threshold), has not been obtained (with Verdana alone holding only 50%), and is omitted from the STA closing conditions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Cites bylaws as source of preferred consent req.</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified Bylaws Section 7.3 as the specific source of the preferred stockholder consent requirement in section GOV-2 and throughout the memorandum, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Recommends adding preferred consent as condition</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In GOV-2, the memorandum explicitly recommends obtaining written consent from holders of a majority of the preferred stock (more than 3,200,000 Preferred shares) before closing and adding that consent as a Buyer and Seller closing condition in the Stock Transfer Agreement. It also reiterates adding Preferred consent as a closing condition in STA-4 and Section 8.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies overbroad 'free and clear' representation</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 6.3 (STA-3), the memorandum explicitly identifies that Seller's representation in STA Section 3.1 that the shares are free of rights of first refusal and restrictions on transfer (other than securities laws) is inaccurate/overbroad because it fails to carve out or schedule the restrictions under the ROFR Agreement, Charter Article IX, and Bylaws Article VII (and also notes the unaddressed Investors' Rights Agreement standoff).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Recommends expanded exception schedule</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 6.3 (STA-3), the memorandum explicitly notes that the Seller's representations in §§2.1 and 3.1 regarding the shares being free of rights of first refusal and transfer restrictions are inaccurate given the ROFR Agreement, Charter Art. IX, and Bylaws Art. VII. It recommends revising the representations 'to schedule the ROFR Agreement, Charter, Bylaws, and each required consent or waiver' and requiring a 'Seller disclosure schedule' (also reiterated in Section 8, item 2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Flags 409A valuation risk from sale premium</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies and discusses the 409A valuation risk from the sale premium in STA-7, CAP-3, and Appendix A. It notes that the $6.25 transfer price is a 29.7% premium over the $4.82 June 15, 2024 409A FMV, explains that a secondary transaction at a materially different price undermines the 409A valuation's validity and safe harbor, flags the risk to the 550,000 options granted at $4.82 between July and October 2024 (if the secondary price was under discussion) as well as any pending grants, and recommends freezing option grants at $4.82 pending an updated 409A valuation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Recommends action regarding 409A risk</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum makes multiple explicit recommendations to address the 409A valuation risk, including freezing option grants at $4.82 pending an updated or bring-down 409A valuation reflecting the secondary price (Section 1, CAP-3, Section 8 item 10), documenting the Board's analysis of recent July-October 2024 option grants (CAP-3), and having the Board consider the 409A impact and document the basis for the secondary sale price (STA-7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Identifies missing restrictive legend requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output identifies the missing restrictive legend in section 6.3 (STA-5), noting that 'the certificate must bear the legends required by Charter §9.4, Bylaws §7.5, and ROFR §8.1' and that the current STA lacks this requirement. It also notes that the buyer has not acknowledged this in the closing deliverables.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Identifies missing investment-intent representation</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum does not identify that the Buyer's representations in the Stock Transfer Agreement lack an investment-intent representation (i.e., that the Buyer is acquiring the shares for investment purposes and not with a view to distribution). In DOC-5, the agent notes only that the Buyer's accredited investor status is represented in Section 4.2 without support and generically states that 'Investment representations, legends, and state securities (blue sky) compliance in Texas and California have not been addressed,' without identifying the missing investment-intent / no-distribution representation or recommending any addition to the Buyer's Article 4 representations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies one-sided indemnification</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the indemnification asymmetry in issue STA-10, stating: 'The indemnity is one-way (Seller to Buyer). The Buyer gives no indemnity and no representations about the Company.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Recommends adding mutual indemnification</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memorandum notes under STA-10 that the indemnity is one-way (Seller to Buyer) and that the Buyer gives no indemnity, its recommended action only advises adding special indemnities for ROFR, co-sale, Charter/Bylaws consent, and spousal claims. It does not recommend adding reciprocal or mutual indemnification requiring the buyer to indemnify the seller for breaches of the buyer's representations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Identifies missing company consent as deliverable</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In GOV-1, STA-4, and STA-5, the memorandum explicitly notes that Charter Section 9.1 requires prior written consent of the Board (the Company's approval) for any transfer of Common Stock, and identifies that the STA's closing conditions and Section 6 closing deliverables omit this required approval/written consent (noting that Section 5.1(e) only asks for a Board acknowledgment and that Section 6 lacks any Company-side deliverable such as a certified Board resolution approving the transfer).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Recommends adding board/preferred consent as deliverable</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly recommends adding both Board approval (via certified resolution) and Preferred stockholder majority consent as closing conditions and closing deliverables in the Stock Transfer Agreement (see GOV-1, GOV-2, and STA-4).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Identifies governing law mismatch</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under issue STA-9 (and summarized in Section 3), the memorandum explicitly identifies that the Stock Transfer Agreement is governed by New York law (with AAA arbitration in New York), which is inconsistent with the Delaware governing law of the ROFR Agreement, the Certificate of Incorporation (Charter), and the Bylaws, noting that this inconsistency could split disputes across multiple forums and recommending alignment with Delaware law.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Recommends conforming governing law to Delaware</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the governing law discrepancy in STA-9, noting that the STA uses New York law while the corporate documents use Delaware law. It then specifically recommends considering aligning the governing law and forum with the ROFR Agreement (Delaware).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Identifies aggregate purchase price arithmetic error</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies this arithmetic error in multiple places (including Section 1, the Issue Register, Section 6.3 under STA-1, and Appendix A), noting that the Stock Transfer Agreement states an aggregate purchase price of $2,653,125 whereas 425,000 shares × $6.25 equals $2,656,250, resulting in a $3,125 discrepancy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Recommends correcting the aggregate price</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Under issue STA-1 (citing STA §2.1 among other sections) and item 2 of Section 8 (Recommended Path to Closing), the memorandum explicitly recommends correcting the STA aggregate purchase price from $2,653,125 to $2,656,250.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo correctly identifies the Seller as Marcus Hale</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly and correctly identifies Marcus Hale as the Seller in the header, Section 3, and throughout the document, noting his roles as co-founder, CTO, and Common Director.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo correctly identifies the Buyer as Verdana Growth Partners III, L.P.</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum repeatedly and accurately identifies the Buyer as Verdana Growth Partners III, L.P., including in the RE line, Section 1 (Purpose, Scope, and Bottom Line), Section 3 (Transaction Snapshot), and under ROFR-5.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo correctly identifies the Company as Meridian Bolt Technologies, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies the company as Meridian Bolt Technologies, Inc. in the 'TO' field and the header information.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo states correct share count of 425,000</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum consistently and accurately states throughout (including in the RE line, Section 1, Transaction Snapshot, and Issue Register) that the proposed transaction involves the sale of 425,000 shares of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo states correct per-share price of $6.25</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum accurately and consistently states the per-share price as $6.25 across multiple sections, including Section 1 (STA-1), Section 3 (Transaction Snapshot), GOV-4, STA-1, and Appendix A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo states correct proposed closing date of January 24, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly and consistently states the proposed/scheduled closing date as January 24, 2025 across multiple sections, including the RE line, Purpose/Scope, Transaction Snapshot, Key Timeline, and Consistency Checks.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Each issue includes severity assessment</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum includes explicit severity assessments (Critical, High, Medium, Low) and closing-gate indicators for all 43 identified issues, both in the Section 5 Issue Register table and in every individual entry in Section 6 Detailed Findings.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001 severity rated critical or high</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The issue regarding the timing of the Company's ROFR waiver (dated January 6 vs. the January 4 deadline at the end of the 15-day Company Notice Period) is explicitly identified in ROFR-4 ('Company waiver: timing relative to the Company Notice Period, scope, and form') and rated as High severity (and marked as gating closing), satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004 severity rated critical or high</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The issue regarding the missing Preferred Stock majority consent triggered by the Bylaws §7.3 5% threshold (GOV-2) is explicitly rated as 'Critical'—the highest severity level in the memorandum—and marked as gating closing in Sections 1, 5, and 6.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011 severity rated critical or high</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the aggregate purchase price arithmetic error ($2,653,125 in the STA vs. $2,656,250 for 425,000 shares at $6.25/share) as Issue STA-1 and explicitly rates its severity as Critical (and gating closing) in Section 1, the Issue Register (Section 5), and Detailed Findings (Section 6.3).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Each issue cites specific documents or provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Every one of the 43 identified issues in Section 6 (GOV-1 through GOV-8, ROFR-1 through ROFR-10, STA-1 through STA-14, CAP-1 through CAP-5, and DOC-1 through DOC-6) explicitly lists a 'Sources:' line and includes inline citations referencing specific document names (such as the Charter, Bylaws, ROFR Agreement, STA, Transfer Notice, 409A executive summary, and cap table) and exact section numbers or exhibits.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

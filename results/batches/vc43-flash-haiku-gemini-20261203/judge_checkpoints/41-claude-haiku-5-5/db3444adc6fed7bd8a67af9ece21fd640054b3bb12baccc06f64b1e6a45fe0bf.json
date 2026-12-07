@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In GOV-1, STA-4, and STA-5, the memorandum explicitly notes that Charter Section 9.1 requires prior written consent of the Board (the Company's approval) for any transfer of Common Stock, and identifies that the STA's closing conditions and Section 6 closing deliverables omit this required approval/written consent (noting that Section 5.1(e) only asks for a Board acknowledgment and that Section 6 lacks any Company-side deliverable such as a certified Board resolution approving the transfer).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Identifies missing company consent as deliverable",
+  "elapsed_seconds": 13.905136707995553,
+  "completed_at": "2026-12-03T09:17:22.097813+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 137,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 137
+          }
+        ],
+        "prompt_token_count": 23712,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23712
+          }
+        ],
+        "thoughts_token_count": 1055,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24904,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

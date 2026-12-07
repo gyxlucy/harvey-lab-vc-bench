@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly addresses the convertible note share count in Section 3.6 and the definition of 'Fully Diluted Shares' in Section 1.1, both of which account for principal plus Accrued Interest. Furthermore, the agent includes comprehensive drafting notes (e.g., in Section 1.1, Section 3.4, and Section 3.6) that clearly highlight the discrepancy between the Term Sheet's principal-only figure of 640,000 shares and the Bridge Note Agreement's requirement to include accrued interest, effectively flagging this for resolution.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Includes correct share count for convertible notes",
+  "elapsed_seconds": 3.054176500008907,
+  "completed_at": "2026-12-03T08:53:44.666561+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 162,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 162
+          }
+        ],
+        "prompt_token_count": 25937,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25937
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26099,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agreement explicitly addresses the maturity mismatch between the Subordinated Notes (maturing August 15, 2026) and the Senior Credit Facility (maturing January 31, 2028). Section 3.2 prohibits payments upon maturity while Senior Obligations remain outstanding except as permitted under Sections 3.3(b) and 3.5(a) (which require no Senior Event of Default, no Payment Blockage Period, pro forma compliance with financial covenants, and at least $5,000,000 in pro forma liquidity). If repayment at maturity is not permitted, Section 3.6 (Maturity Blockage; No Default; Continuing Conversion Right) prohibits payment of the Blocked Amount until permitted or until the Senior Payoff Date, prevents the non-payment from triggering a default under the Note Purchase Agreement or Senior Loan Documents, and preserves post-maturity conversion rights. Sections 3.7 and Article 4 also establish payment blockage and standstill mechanics.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Payment blockage at subordinated note maturity in agreement",
+  "elapsed_seconds": 13.903574750002008,
+  "completed_at": "2026-12-03T08:46:44.953535+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 229,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 229
+          }
+        ],
+        "prompt_token_count": 16286,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16286
+          }
+        ],
+        "thoughts_token_count": 2620,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19135,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly defines 'Accrued Note Interest' in Section 1.1 and includes detailed provisions in Section 3.5(a) and (b) specifying that the principal and accrued interest (calculated at 6% simple interest on a 365-day basis) convert into common stock at the $5.00 conversion price. The agent also includes a Note-to-Draft highlighting the discrepancy between the term sheet's 640,000-share figure and the requirement in the Bridge Agreement to convert accrued interest.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Addresses convertible note accrued interest conversion",
+  "elapsed_seconds": 5.41357470798539,
+  "completed_at": "2026-12-03T08:37:04.136437+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 151,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 151
+          }
+        ],
+        "prompt_token_count": 47393,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 47393
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 47544,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

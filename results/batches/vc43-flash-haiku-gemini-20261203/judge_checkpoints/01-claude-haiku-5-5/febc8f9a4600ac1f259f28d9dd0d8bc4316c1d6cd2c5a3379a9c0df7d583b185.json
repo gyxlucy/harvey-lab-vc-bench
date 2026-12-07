@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly compares the $150K spending consent right to the burn rate, but it fails to quantify the $100K cross-default threshold relative to the monthly burn rate or other operational spending, as specifically requested by the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Quantifies $100K cross-default as ~16% of monthly burn",
+  "elapsed_seconds": 3.5152153750532307,
+  "completed_at": "2026-12-03T07:24:33.182366+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 87,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 87
+          }
+        ],
+        "prompt_token_count": 11774,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11774
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11861,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

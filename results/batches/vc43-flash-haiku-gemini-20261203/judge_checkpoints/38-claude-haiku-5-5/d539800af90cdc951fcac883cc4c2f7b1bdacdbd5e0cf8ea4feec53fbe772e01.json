@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the mismatch in Section 4 under M-1 (Tier 3 items). Specifically, it notes that the draft specifies New York governing law and JAMS arbitration in San Francisco, while the borrower is headquartered in Iowa and its existing agreements are governed by Iowa law. The agent explicitly discusses the potential usury concerns under New York law and implies the inconvenience and legal issues created by this split.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_015: Identifies governing law / arbitration venue mismatch",
+  "elapsed_seconds": 12.43403354199836,
+  "completed_at": "2026-12-03T09:17:26.011899+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 116,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 116
+          }
+        ],
+        "prompt_token_count": 24846,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 24846
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24962,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

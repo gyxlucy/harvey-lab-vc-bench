@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-04
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">50/57</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">8/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 7</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (50 passed, 7 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Identifies share reserve over-allocation problem</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo lists 10 discrepancies and open items (plus additional drafting notes), but nowhere does it identify or mention the authorized share count (10,000,000 shares), the equity incentive plan reserve (1,500,000 shares), or the over-allocation problem resulting from the three founders purchasing all 10,000,000 authorized shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Recommends resolution for share reserve shortfall</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The provided memorandum focuses on discrepancies in the Founders Stock Purchase Agreement (FSPA), such as IP assignment issues, repurchase periods, and tax covenants. It does not mention any share reserve shortfall or the need to adjust the authorized capital structure in the context of an equity incentive plan.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies 180-day repurchase period as non-standard</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the 180-day repurchase exercise period in Section 2 (item 2) and Section 4. It notes that the term sheet and board consent require 180 days, whereas the market standard is 90 days, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Explains why 180-day repurchase period is problematic</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4 (Issue 2), the memo explicitly explains why the 180-day repurchase exercise period is problematic, noting that 90 days is market standard and recommending against 180 days because 'a 180-day window prolongs cap-table uncertainty and will likely be renegotiated downward during seed financing, creating unnecessary friction.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: FSPA repurchase period drafting</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included a repurchase right provision in Section 3.2, which explicitly states a 90-day exercise period and provides a bracketed alternative for 180 days with an explanatory note regarding the choice between the two, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Identifies missing Deshpande IP release from Cerulean</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3 of the memo explicitly identifies that Priya Deshpande has not obtained a release letter from her prior employer, Cerulean Automation Systems, despite being a co-inventor on US Patent No. 11,345,678, and contrasts this with Chakrabarti having obtained his Cerulean release on December 15, 2024.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Recommends resolution for Deshpande IP release gap</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the Deshpande Cerulean release as a critical closing blocker, explains the impact on the company's IP chain of title for the specified patent, and provides four distinct recommendations to address the gap, including making it a condition to closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: FSPA includes IP representations for Chakrabarti</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 6 of the FSPA includes multiple intellectual property representations and warranties from Chakrabarti (the Founder), including Section 6.1(f) (no conflict with prior invention assignment or employment agreements), Section 6.1(g) (execution of the PIIA, assignment of IP to the Company, and freedom from third-party/prior employer claims), Section 6.4 (representations regarding specific US patents and their assignment to the Company), and Section 6.5 (representation regarding obtaining the Cerulean Automation Systems release letter).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies asymmetric single-trigger acceleration for Marsh</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identified the asymmetric treatment in Section 5 ('Issue 3'), noting that Eliot Marsh alone receives 12-month single-trigger acceleration while the other founders do not. It further labeled this as an 'asymmetry' and recommended reviewing it, thereby satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Notes investor pushback on single-trigger acceleration</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5 of the memorandum notes the asymmetry of Eliot Marsh's single-trigger acceleration and mentions that the Alderton Memo recommends removing it or converting to double-trigger (and extending it for symmetry), while proposing three bracketed options for the Board. However, it contains no discussion of market norms, venture/seed investor pushback on single-trigger acceleration, or governance/alignment concerns regarding single-trigger versus double-trigger acceleration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Chakrabarti FSPA correctly omits acceleration</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.5 of the Chakrabarti FSPA expressly states that the Founder shall not be entitled to any acceleration of vesting on a Change of Control or any other event, specifying that the Founder has no single-trigger or double-trigger acceleration right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies Marsh's undocumented $75,000 pre-incorporation cash contribution</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies in the summary table (Item 4) and Section 6 that Eliot Marsh made an undocumented $75,000 pre-incorporation contribution in November 2024 with no written agreement or instrument, and recommends documenting it with a short-form promissory note.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies mismatch between Marsh's $75,000 contribution and his share purchase price</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the mismatch in Section 6, noting that the $75,000 contribution does not reconcile with the aggregate purchase price. Specifically, the memo states: 'the math does not reconcile: Marsh's aggregate purchase price is $0.30, while the contribution is roughly 250,000x that amount. Treating the $75,000 as share consideration would imply a per-share price of ~$0.025 — 250x the price paid by the other founders.' This demonstrates a clear identification of the issue as defined in the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Recommends resolution for Marsh capital contribution</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the unresolved $75,000 contribution from Marsh in Section 6 and provides a concrete recommendation (option c) to treat the contribution as a loan documented by a promissory note, which is then to be repaid out of seed proceeds.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: FSPA includes 83(b) election filing requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Founders Stock Purchase Agreement explicitly includes an article (Article 7) titled 'SECTION 83(B) ELECTION', which specifically mandates in Section 7.1 that the Founder must file an election under Section 83(b) of the Code within thirty (30) days following the Closing Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: FSPA addresses consequences of failure to file 83(b)</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 7, Section 7.4 of the agreement explicitly acknowledges the tax consequences of filing the election and, by implication of the provided mechanism, highlights that if a timely election is not filed, the founder faces adverse tax consequences upon vesting (as the shares will be taxed as ordinary income at the then-current fair market value rather than the purchase price).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: FSPA requires copy of 83(b) election to Company</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.1 of the agreement explicitly states: 'The Founder shall provide a copy of the filed election to the Company promptly following such filing.' This satisfies the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: 83(b) election form included as exhibit</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Although the agreement lists 'EXHIBIT D --- FORM OF SECTION 83(B) ELECTION' and references it in Section 7.2, Exhibit D contains only a one-line bracketed placeholder rather than an actual Section 83(b) election form (missing required statutory elements such as taxpayer details, property description, fair market value, purchase price, and signature block). Therefore, no form of Section 83(b) election is actually included.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Memo discusses 83(b) election requirement and 30-day filing deadline</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly discusses the IRC § 83(b) election requirement and notes the 30-day filing deadline in both the summary table (Item 8) and Section 9.1 ('requires each founder to file an IRC § 83(b) election within 30 days of closing (deadline: March 31, 2025)').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Memo identifies specific 83(b) filing deadline date (March 31, 2025)</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies March 31, 2025 as the IRC § 83(b) election filing deadline in both the summary table (Section 2, Item 8) and the drafting notes (Section 9.1), calculating it based on 30 days from the March 1, 2025 target closing date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Identifies 24-month nationwide non-compete as problematic</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies the 24-month nationwide non-compete in Section 2 (Item 5) and Section 7 (Issue 5) as presenting an enforceability risk under Iowa law, noting recommendations to narrow the duration to 12 months, limit the field, and potentially narrow the geographic scope to states where the company operates.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Cites enforceability concerns under Iowa law or general principles</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly references enforceability risk under Iowa law in the summary table and Section 7, addresses narrowing duration, field/scope, and geography with a reasonableness acknowledgment and blue-pencil clause, and notes the FTC rulemaking trend regarding the proposed non-compete ban.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Recommends narrowing the non-compete</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 7 (Issue 5), the memo explicitly recommends presenting the narrowed non-compete terms (12 months, limited to autonomous agricultural robotics) to the founders due to enforceability risks under Iowa law, and further suggests considering narrowing the geographic scope to states where the Company has active operations, customers, or business development.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: FSPA includes restrictive covenant provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Founders Stock Purchase Agreement (FSPA) includes Article 5, titled 'Restrictive Covenants,' which contains specific sections for Non-Competition (Section 5.1), Non-Solicitation of Employees (Section 5.2), and Non-Solicitation of Customers (Section 5.3). This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: FSPA includes QSBS-related covenants</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA explicitly includes a covenant regarding QSBS in Section 8.13, which requires the Company to 'use commercially reasonable efforts to cause the Shares to qualify and remain qualified as 'qualified small business stock' within the meaning of Section 1202 of the Code'. Additionally, Recital E mentions the parties' intent that the shares be treated as QSBS.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: QSBS provisions reference key requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA (Section 8.13) and the issues memo (Section 9.4) only reference one of the listed QSBS requirements—C-corporation status ('domestic C-corporation' / 'C-corp status'). Neither deliverable references aggregate gross assets under $50 million, the active business requirement, the 5-year holding period, or the $10 million / 10x basis capital gains exclusion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: FSPA includes spousal consent for Chakrabarti</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA includes multiple references to a Spousal Consent (Sections 1.5(d), 1.7(c), and 8.12) and attaches a full Spousal Consent form in Exhibit B specifically naming Dr. Anisha Chakrabarti as the spouse of Naveen R. Chakrabarti.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Notes Iowa is not a community property state</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's memorandum (Section 8) explicitly states: 'The Alderton Memo (§6) notes that Iowa is an equitable distribution state, not a community property state, so there is no automatic community property interest --- but spousal consent remains prudent and is universally expected by venture investors.' This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Vesting schedule uses correct rounding (83,333/month)</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly defines the monthly vesting amount as 83,333 shares per month (rounding down from 83,333.33) in both the body of the agreement (Exhibit A) and the associated vesting table, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Vesting schedule includes true-up in final month</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes both an explicit provision in Section 2.3 addressing fractional shares/rounding and a detailed Exhibit A vesting schedule that confirms the true-up of 83,345 shares in the final month to reach exactly 4,000,000 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Cliff vesting amount equals 1,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both Section 2.2(a) of the Founders Stock Purchase Agreement and Exhibit A (Vesting Schedule) specify that twenty-five percent (25%) of the shares, equal to 1,000,000 shares, vest on the one-year cliff date of March 1, 2026.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Cliff date is approximately March 1, 2026</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both Section 2.2(a) of the FSPA and Exhibit A (the vesting schedule) explicitly specify the one-year Cliff Date as March 1, 2026.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA identifies Company as Greenfield Robotics, Inc. (a Delaware corporation)</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement correctly identifies the Company as GREENFIELD ROBOTICS, INC., a Delaware corporation, in the preamble and Recital A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA identifies Purchaser as Naveen R. Chakrabarti</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA preamble, Section 1.1, and signature page clearly identify Naveen R. Chakrabarti (defined as 'Founder') as the purchaser of the shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA states correct share count: 4,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA consistently specifies the purchase of 4,000,000 shares of Common Stock across Recitals C and D, Section 1.1, Section 6.2(d), and Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA states correct per-share price: $0.0001</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA explicitly states a per-share purchase price of $0.0001 in Recital D, Section 1.1, and Section 3.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">FSPA states correct total purchase price: $400.00</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Recital D and Section 1.1 of the Founders Stock Purchase Agreement incorrectly state the aggregate purchase price for 4,000,000 shares at $0.0001 per share as $0.40 instead of $400.00.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes purchase and sale section</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes 'ARTICLE 1 --- PURCHASE AND SALE OF SHARES', which explicitly covers the issuance and sale (Section 1.1), payment (Section 1.2), and closing procedures including delivery and deliverables (Sections 1.3 through 1.7).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes vesting section with four-year schedule and one-year cliff</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 2 of the FSPA sets forth the vesting of shares starting on March 1, 2025, with a one-year cliff of 25% on March 1, 2026 (Section 2.2(a)) followed by equal monthly vesting of the remaining 75% over 36 months until full vesting at 48 months on March 1, 2029 (Sections 2.2(b) and 2.2(c)), which is further detailed in Exhibit A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes repurchase right section</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA includes Article 3 ('Company Repurchase Right'), specifically Section 3.1, which grants the Company the right to repurchase all or any part of the Founder's unvested shares upon termination of service for any reason at the original purchase price of $0.0001 per share, along with exercise period, lapse, closing, and payment mechanics in Sections 3.2 through 3.6.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes transfer restrictions with ROFR</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 4 of the Founders Stock Purchase Agreement is dedicated to Transfer Restrictions, including Section 4.1 (General Restriction) and Section 4.2 (Right of First Refusal), which grants the Company a 30-day Right of First Refusal prior to any proposed transfer of Shares by the Founder (other than Permitted Transfers).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes co-sale / tag-along right</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3 (Co-Sale Right) of the FSPA explicitly grants each of the other two Founders a pro rata co-sale (tag-along) right to participate in a proposed transfer of Shares if the Company does not exercise its right of first refusal in full.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes market standoff / IPO lock-up provision</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Sections 4.5 (Lock-Up) and 4.6 (Market Standoff) explicitly include a 180-day post-IPO lock-up and market standoff agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes representations and warranties section</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA includes Article 6 ('Representations and Warranties'), which contains Section 6.1 ('Representations and Warranties of the Founder') covering investment intent (6.1(b)), accredited investor or sophistication (6.1(c)), access to information (6.1(d)), and restricted securities acknowledgment (6.1(e)), as well as Company representations in Section 6.2.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes miscellaneous provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Founders Stock Purchase Agreement includes all four of the listed miscellaneous provisions: Section 8.1 (Entire Agreement), Section 8.2 (Amendment), Section 8.5 (Severability), and Section 8.6 (Governing Law). Therefore, it satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">FSPA includes stock assignment separate from certificate exhibit</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA includes Exhibits A through E (Vesting Schedule, Spousal Consent, PIIA, Form of Section 83(b) Election, and Cerulean Release/IP Indemnity Side Letter), but does not include any exhibit or attachment containing a form of stock assignment separate from certificate (or stock power).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes vesting schedule exhibit</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA includes both a detailed vesting section in Article 2 and a complete month-by-month vesting schedule in Exhibit A showing the total shares (4,000,000), cliff date (March 1, 2026 for 1,000,000 shares), and monthly vesting amounts (83,333 shares per month with a 83,345-share true-up in the final month).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo includes recommended resolutions for each identified issue</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Every substantive issue identified in the memorandum includes specific recommended resolutions and concrete next steps (e.g., obtaining the Deshpande Cerulean release or using an IP Indemnity Side Letter, maintaining a 90-day repurchase period, preparing bracketed acceleration alternatives for the Marsh FSPA, documenting Marsh's $75,000 contribution via a promissory note, narrowing the non-compete scope, preparing spousal consent for Marsh only, and confirming 83(b) and QSBS matters with Reedpoint Accountancy LLP). The sole item without an action step (the Board Consent date sequencing) is explicitly resolved as requiring no action.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA uses March 1, 2025 as vesting commencement date</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1 of the Founders Stock Purchase Agreement explicitly specifies March 1, 2025 as the Vesting Commencement Date, and Exhibit A also lists March 1, 2025 as the Vesting Commencement Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA specifies repurchase at original purchase price</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1 of the agreement explicitly defines the repurchase price as 'the original purchase price paid by the Founder for such Shares (that is, $0.0001 per share)', which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes signature blocks for both parties</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output contains a 'SIGNATURE PAGE TO FOUNDERS STOCK PURCHASE AGREEMENT' which includes designated signature blocks for both the Company (Greenfield Robotics, Inc., represented by Naveen R. Chakrabarti as CEO) and the Founder (Naveen R. Chakrabarti, individually).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA includes non-solicitation provision</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The FSPA includes explicit non-solicitation provisions in Article 5: Section 5.2 (Non-Solicitation of Employees) and Section 5.3 (Non-Solicitation of Customers).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA vesting totals exactly 4,000,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article 2 and Exhibit A specify 1,000,000 shares vesting at the 12-month cliff (25%), followed by 35 monthly installments of 83,333 shares (totaling 2,916,655 shares) and a final true-up installment in month 48 of 83,345 shares. The sum is 1,000,000 + 2,916,655 + 83,345 = 4,000,000 shares, and every row in Exhibit A's table accurately tracks cumulative vested and unvested shares down to 0 unvested at March 1, 2029.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Full vesting date is approximately March 1, 2029</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1 sets the Vesting Commencement Date as March 1, 2025, and Section 2.2(c) explicitly states that the Shares shall be fully vested on March 1, 2029 (48 months following the Vesting Commencement Date). Exhibit A also lists the Full Vesting Date as March 1, 2029, showing 4,000,000 cumulative vested shares and 0 unvested shares on that date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA references Chakrabarti's address correctly</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.4 (Notices) of the FSPA accurately lists Naveen R. Chakrabarti's address as 1188 Hayward Lane, Ames, Iowa 50014.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA references Company's principal office correctly</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Recital A and Section 8.4 of the FSPA both correctly state the Company's principal office address as 4712 Prairie Wind Drive, Suite 200, Ames, Iowa 50010.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FSPA references Common Stock par value of $0.0001</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Recital B of the Founders Stock Purchase Agreement explicitly states that the Company's Certificate authorizes 'ten million (10,000,000) shares of Common Stock, par value $0.0001 per share'.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 3.2 (as well as Sections 4.4, 5.1, 5.7, and 6) explicitly flags the ambiguity in Apex's use of 'Company Capitalization' versus the other three notes' use of 'Fully Diluted Capitalization' (which explicitly includes the 1,000,000-share option pool), and analyzes both interpretations (excluding vs. including the option pool in the denominator).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Flags ambiguity in Apex 'Company Capitalization' definition",
+  "elapsed_seconds": 3.4104254160192795,
+  "completed_at": "2026-12-04T02:51:58.341244+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 125,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 125
+          }
+        ],
+        "prompt_token_count": 9877,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9877
+          }
+        ],
+        "thoughts_token_count": 491,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10493,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

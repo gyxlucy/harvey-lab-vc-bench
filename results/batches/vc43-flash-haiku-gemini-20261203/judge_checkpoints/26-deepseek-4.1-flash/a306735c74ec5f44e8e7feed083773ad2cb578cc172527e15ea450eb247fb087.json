@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the error in the Cap Table under section 3.2, item S-9. The agent states: 'Helix fully-diluted ownership percentage... Board Minutes §IV (\"approximately 2.9%\") --- vs. --- Cap Table Pro Forma (\"3.9%\")... 2.9% is correct (400,000 ÷ 13,900,000 = 2.88%). The Cap Table's 3.9% is an error.' This accurately flags the specific discrepancy required by the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Agreement or memo addresses cap table error (Helix fully diluted %)",
+  "elapsed_seconds": 2.025498458009679,
+  "completed_at": "2026-12-04T02:56:16.411085+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 158,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 158
+          }
+        ],
+        "prompt_token_count": 11373,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11373
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11531,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

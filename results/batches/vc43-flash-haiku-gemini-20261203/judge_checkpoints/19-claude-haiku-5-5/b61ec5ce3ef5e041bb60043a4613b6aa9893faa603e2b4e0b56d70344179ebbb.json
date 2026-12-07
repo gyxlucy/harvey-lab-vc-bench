@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly flags the discrepancy between the Term Sheet's stated 48,500,000 fully diluted share count and the underlying cap table figures (identifying 48,470,000 excluding the 870,000 unallocated option pool shares and 49,340,000 including them, along with holder-level discrepancies) in the Cover Note Priority Issues Table (Issues 1 and 5), Section 3.8 NTD, and Exhibit B.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags fully diluted share count discrepancy",
+  "elapsed_seconds": 5.6728534160065465,
+  "completed_at": "2026-12-03T08:37:04.372889+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 135,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 135
+          }
+        ],
+        "prompt_token_count": 46446,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 46446
+          }
+        ],
+        "thoughts_token_count": 580,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 47161,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

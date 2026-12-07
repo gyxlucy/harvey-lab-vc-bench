@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output identifies the Founder Lock-Up expiration date (August 15, 2026) and mentions the ROFR and Co-Sale mechanics in sections 6.1 and 6.2, but it fails to explicitly discuss or highlight the cumulative temporal gap (45+ days) created by the sequential ROFR/Co-Sale periods that would effectively delay any actual sale transaction until well after the lock-up expires.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Temporal gap between lock-up expiry and ROFR/Co-Sale process completion",
+  "elapsed_seconds": 2.4061411659931764,
+  "completed_at": "2026-12-04T02:35:27.714354+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 131,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 131
+          }
+        ],
+        "prompt_token_count": 9455,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9455
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9586,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

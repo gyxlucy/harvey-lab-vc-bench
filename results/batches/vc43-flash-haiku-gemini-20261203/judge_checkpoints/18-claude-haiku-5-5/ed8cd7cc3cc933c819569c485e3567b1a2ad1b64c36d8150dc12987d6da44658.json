@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The output does not contain an identifiable Priority Summary section ranking the top 5 (or more) issues by strategic importance. Part A includes a '1. Bottom line' section (which highlights three gating items rather than a top 5 priority ranking), a '2. Decisions required before circulation' table (D1-D10), and a comprehensive '3. Issues table' covering all 35 issues. While Issues 1-5 in the 35-row Issues table are labeled 'Critical', the table is an exhaustive issues log rather than a priority summary, and the remaining rows are not ranked by strategic importance (for example, 'GATING' and 'High' issues appear at rows 15-18, 22, 26-28, 30, and 33 below 'Moderate' issues at rows 13-14).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Output contains Priority Summary with top 5 issues",
+  "elapsed_seconds": 20.866334832971916,
+  "completed_at": "2026-12-03T08:38:00.041556+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 215,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 215
+          }
+        ],
+        "prompt_token_count": 84692,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 84692
+          }
+        ],
+        "thoughts_token_count": 3439,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 88346,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

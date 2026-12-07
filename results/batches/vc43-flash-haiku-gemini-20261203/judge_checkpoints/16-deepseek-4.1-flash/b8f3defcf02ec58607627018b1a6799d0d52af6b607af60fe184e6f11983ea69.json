@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the 360-day lock-up in the Draft IRA and critiques it, stating 'A 360-day lock-up is extremely aggressive and virtually unheard of in venture-backed IPOs. Underwriters customarily request 180-day lock-ups... going beyond 180 days is investor overreach.' This correctly identifies the duration and flags it as double the standard.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Flags 360-day IPO lock-up as double the NVCA standard of 180 days",
+  "elapsed_seconds": 2.8100147080258466,
+  "completed_at": "2026-12-03T08:52:03.452165+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 126,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 126
+          }
+        ],
+        "prompt_token_count": 9674,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9674
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9800,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

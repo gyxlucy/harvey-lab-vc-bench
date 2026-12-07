@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the non-compete clause in Section 11.2, which explicitly states the restriction applies within a 50-mile radius of the Company's principal place of business (Palo Alto, CA).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts non-compete 50-mile geographic restriction around Palo Alto",
+  "elapsed_seconds": 2.888737457979005,
+  "completed_at": "2026-12-04T02:39:32.511292+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 86,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 86
+          }
+        ],
+        "prompt_token_count": 23529,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23529
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23615,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

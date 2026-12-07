@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The Escrow Agreement includes Option Holders as Stockholders for escrow allocation and distribution purposes (Sections 1.1, 2.4(a), 8.3, and Schedule A) and uses the Merger Agreement's 23,300,000 Fully Diluted Company Shares—which includes the 1,400,000 gross in-the-money option shares per the Merger Agreement—as the fully diluted count for calculating each Stockholder's Pro Rata Share (Schedule A) and the Per Share Escrow Contribution ($18,700,000 / 23,300,000 ≈ $0.8026 per share in Section 1.1). Schedule A also explicitly notes the 1,400,000 Merger Agreement option count and flags the unallocated/discrepant cap table rows for pre-closing reconciliation rather than altering the 23,300,000 fully diluted count.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "In-the-money options: 1,400,000 shares included in escrow allocation",
+  "elapsed_seconds": 15.829232792020775,
+  "completed_at": "2026-12-03T07:52:59.566334+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 231,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 231
+          }
+        ],
+        "prompt_token_count": 25516,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25516
+          }
+        ],
+        "thoughts_token_count": 3193,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 28940,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

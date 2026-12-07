@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-merger-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">78/85</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">6/6</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 7</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (78 passed, 7 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Flags fully diluted share count discrepancy</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly flags the fully diluted share count discrepancy in multiple places (the drafting notes to Section 1.1 and Section 3.4, as well as Item 1 in the Schedule of Open Items and Inconsistencies), noting that the Term Sheet's 48,500,000 figure does not match the Cap Table and DD Report reconciliations of 48,470,000 (excluding the Unallocated Pool) or 49,340,000 (including the Unallocated Pool).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: 'Fully Diluted Shares' definition enumerates included equity categories</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.1 of the Agreement explicitly defines 'Fully Diluted Shares' and enumerates all five required equity categories: (a) outstanding Common Stock, (b) outstanding Preferred Stock on an as-converted-to-Common-Stock basis, (c) outstanding options under the Company Option Plan (vested or unvested), (d) shares issuable upon conversion of the Convertible Notes (including Accrued Interest), and (e) shares issuable upon exercise of the Warrant (net-exercise basis), while also explicitly excluding the Unallocated Pool.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: 'Fully Diluted Shares' definition addresses unallocated option pool treatment</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The definition of 'Fully Diluted Shares' in Section 1.1 explicitly addresses the 870,000 shares reserved but ungranted under the Company Option Plan, stating that it 'excludes' them and that they shall be cancelled at the Effective Time.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Addresses cancellation of unallocated option pool</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly defines 'Fully Diluted Shares' to exclude the 870,000 shares in the Unallocated Pool and clearly states in Section 3.5 that the 'Unallocated Pool shall be terminated and cancelled at the Effective Time, and no further grants shall be made thereunder'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Addresses convertible note accrued interest conversion</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement thoroughly addresses accrued interest conversion on the $3,200,000 convertible notes at $5.00 per share through multiple operative provisions (including Section 1.1 'Fully Diluted Shares', Section 3.3(b), Section 3.4, and Section 3.6), as well as detailed drafting notes and Item 2 of the Schedule of Open Items, explicitly noting the ~$224,000 in accrued interest yielding ~44,800 additional shares (~684,800 total vs. 640,000 principal-only).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Includes correct share count for convertible notes</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly addresses the convertible note share count in Section 3.6 and the definition of 'Fully Diluted Shares' in Section 1.1, both of which account for principal plus Accrued Interest. Furthermore, the agent includes comprehensive drafting notes (e.g., in Section 1.1, Section 3.4, and Section 3.6) that clearly highlight the discrepancy between the Term Sheet's principal-only figure of 640,000 shares and the Bridge Note Agreement's requirement to include accrued interest, effectively flagging this for resolution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Series B liquidation preference paid before other holders</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.3 (Waterfall) explicitly provides that the Series B Preferred Stock holders are paid First, receiving their 1x non-participating liquidation preference of $80,388,750 (10,718,500 shares multiplied by $7.50 original issue price per share) off the top before the remaining $229,611,250 of Merger Consideration is allocated pro rata among Common Stock, converting Series A Preferred Stock, Optionholders, the Warrant Holder, and Noteholders. The accompanying drafting note also expressly reflects that Series B holders elect their liquidation preference because the implied per-share as-converted value (~$6.39) is below the $7.50 original issue price.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Remaining consideration distributed pro rata to converting holders</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement (Section 3.3(b)) explicitly provides that after the payment of the Series B preference, the remaining consideration is allocated pro rata among holders of Common Stock, Series A Preferred Stock (as-converted), in-the-money options, in-the-money warrants, and Convertible Note shares, satisfying the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Series A treated as converting to common</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion by explicitly treating the Series A Preferred Stock as converting to Common Stock. Specifically, Section 3.3(b) includes the 'holders of Series A Preferred Stock (on an as-converted-to-Common-Stock basis)' in the pro rata distribution of the remaining Merger Consideration, and Section 3.7(a) confirms that the Series A stock 'converts into Common Stock on a 1:1 basis.' The drafting note following Section 3.3 explicitly recognizes that Series A holders are assumed to convert because their as-converted value significantly exceeds their liquidation preference, distinguishing them from the Series B holders who are treated as receiving their preference under Section 3.3(a).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: VA contract change-of-control consent addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addressed the U.S. Department of Veterans Affairs (VA) contract change-of-control consent in Section 7.5 (as a pre-closing covenant) and included it within the general third-party consent condition in Section 6.2(f). The drafting notes also specifically acknowledge the 60-day notice requirement and the need to obtain agency consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Government contract novation or FAR considerations</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the agreement includes a covenant and drafting notes addressing the U.S. Department of Veterans Affairs contract (Contract No. VA-2023-DX-0041) and its 60-day prior written notice and change-of-control consent requirement, it makes no mention of government contract novation requirements, FAR compliance, or the distinction between stock/reverse triangular mergers and asset acquisitions regarding government contract continuity.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: AGPL-3.0 open source risk in IP representations</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(i) (Open Source Software) of the Company's representations and warranties explicitly represents compliance with all applicable open-source software licenses, addresses the absence of circumstances requiring disclosure or licensing of proprietary source code, and specifically addresses AGPL-3.0 and other strong copyleft licensed code. The draft also includes a detailed drafting note, a pre-closing audit covenant (Section 7.4), and a special indemnity (Section 8.7(a)) addressing the LibSegNet AGPL-3.0 risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: AGPL-3.0 risk addressed via indemnity or escrow</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the AGPL-3.0 risk by including a specific representation (Section 4.1(i)), a specific covenant (Section 7.4), a special indemnity provision (Section 8.7(a)), and extensive drafting notes throughout the document highlighting the need for special treatment of this specific IP risk.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Earnout operational covenants included</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.3 (Earnout Operational Covenants) explicitly requires Buyer during the 24-month Earnout Period to operate the Veridia Product Line in good faith and the ordinary course, refrain from diverting customers or revenue opportunities to Buyer's existing products, dedicate commercially reasonable resources to sales, marketing, and product development, maintain separate accounting records, provide quarterly reports with audit rights, and avoid actions that materially delay or impair the pending VeriPath AI 510(k) clearance. Additionally, Sections 5.4 and 5.5 provide earnout dispute resolution and acceleration provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Earnout dispute resolution mechanics</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 5.4, which explicitly provides for a dispute resolution mechanism to resolve any disputes regarding the calculation of revenue or achievement of milestones by an independent accounting firm of national standing mutually selected by the parties.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Earnout Milestone 1 correctly stated</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.1 of the Merger Agreement accurately states Earnout Milestone 1 as a $15,000,000 payment payable in cash if trailing twelve-month revenue attributable to the Veridia product line equals or exceeds $40,000,000 as measured on the 12-month anniversary of the Closing Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Earnout Milestone 2 correctly stated</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.1 of the agreement accurately states Milestone 2 as an earnout payment of $30,000,000 payable in cash if the trailing twelve-month revenue attributable to the Veridia product line equals or exceeds $70,000,000 as measured on the twenty-four (24)-month anniversary of the Closing Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Earnout milestones are independent of each other</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.1 of the agreement explicitly states: 'The milestones are independent of one another; achievement of Milestone 2 is not conditioned upon prior achievement of Milestone 1.' This directly satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Total earnout cap is $45 million</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.1 of the Agreement and Plan of Merger states: 'In addition to the Merger Consideration, the former Company Stockholders shall be eligible to receive additional earnout consideration of up to $45,000,000 (Forty-Five Million Dollars) in cash (the 'Earnout Consideration')'. This matches the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Earnout acceleration upon buyer breach</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included Section 5.5 'Earnout Acceleration' which provides for the acceleration of earnout payments if Buyer materially breaches its operational covenants under Section 5.3 and fails to cure such breach within thirty days. This satisfies the criterion for a remedy for breach of earnout covenants.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: No-shop / written consent timing addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2 includes an explicit bracketed drafting note (and Item 5 in the Schedule of Open Items) that directly addresses the interaction between the 45-day no-shop/fiduciary out provisions and the written consent timing. It explains that simultaneous delivery of written consents at signing would render the no-shop and fiduciary out functionally meaningless, notes that the draft assumes post-signing delivery (preserving the interim period under the closing condition in Section 6.1(c)), and flags that Sections 7.2 and 10.1(e) should be revised or deleted if consents are delivered at signing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: No-shop provision included with 45-day period</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2 of the Agreement explicitly includes a 'No-Shop / Exclusivity' covenant prohibiting the Company and its representatives from soliciting, negotiating, or furnishing information regarding an Acquisition Proposal for a period of forty-five (45) days following the execution of the Agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Fiduciary out for superior proposals</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2 explicitly includes a 'Fiduciary Out' exception to the no-shop provision, permitting the Company's Board of Directors prior to obtaining the Requisite Company Stockholder Approval to engage in discussions or negotiations with, provide non-public information to, and terminate the Agreement (under Section 10.1(e)) to accept an unsolicited, bona fide written Acquisition Proposal that constitutes or is reasonably likely to lead to a Superior Proposal, subject to notice/matching rights and payment of the Termination Fee.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Section 280G parachute payment risk addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The merger agreement explicitly addresses Section 280G parachute payment risk in Section 6.2(g) (closing condition requiring >75% stockholder approval under Section 280G(b)(5)(B)), Section 7.7 (covenant to conduct the Section 280G(b)(5)(B) stockholder vote, disclosure obligations, a 2.99x cutback fallback, and a no-gross-up clause), and accompanying drafting notes referencing the employment, consulting, and retention bonus agreements.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: 280G stockholder vote provision</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 7.7 'Section 280G Stockholder Vote', which explicitly requires the Company to submit parachute payments to a stockholder vote in accordance with Section 280G(b)(5)(B). It also includes a related closing condition in Section 6.2(g).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Escrow composition specified (cash/stock)</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly specifies the composition of the Escrow Fund in Section 8.1, stating 'The Escrow Fund shall be funded entirely in cash.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Escrow stock provisions (voting/dividends/price fluctuation)</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly states in Section 8.1(a) that 'The Escrow Fund shall be funded entirely in cash.' Since the criterion allows for a PASS if the escrow is specified as cash-only, the output satisfies the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Escrow amount is $31 million / 10% of EV</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 of the draft Agreement explicitly states that the Escrow Fund shall be $31,000,000, equal to ten percent (10%) of the $310,000,000 aggregate Merger Consideration (Enterprise Value).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Escrow term of 18 months post-closing</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.1 of the Merger Agreement explicitly states that the Escrow Fund shall be held for a period of eighteen (18) months following the Closing Date, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Warrant treatment specified</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly addresses the 1,435,500 warrants held by Ridgepoint National Bank at an exercise price of $4.20 per share (Sections 1.1, 3.3(b), 3.8, and 3.9). It specifies their treatment through pre-closing Change of Control Notice and exercise mechanics (including Cashless Exercise on a net-exercise basis to participate in the Merger Consideration for the in-the-money spread, with any unexercised portion automatically terminating and cancelling at Closing without payment).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Warrant change-of-control notice requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.8, Section 3.9, and the accompanying drafting note explicitly address the Warrant's change-of-control provisions under Section 4, including the requirement to deliver a Change of Control Notice at least 15 Business Days prior to the anticipated Closing Date and Ridgepoint National Bank's right to elect Cashless Exercise under Section 2.3 during the Exercise Period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Ridgepoint conflict of interest flagged</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the conflict of interest regarding Ridgepoint National Bank serving as both the Warrant Holder and the Escrow Agent in the drafting notes to the definitions of 'Escrow Agent' and 'Warrant Change-of-Control Mechanics', as well as in Section 8.6, which includes a specific provision for disclosure and waiver.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Lease change-of-control consent addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output specifically identifies the Cambridge office lease (400 Technology Square, Suite 700) and the requirement for landlord consent under Section 18.4 of the Kendall Properties Lease. It includes this requirement as a covenant in Section 7.6 and addresses it in the drafting notes and the Schedule of Open Items, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Lease COC analysis for reverse triangular merger</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement and its drafting notes assume without analysis that Section 18.4 of the Kendall Properties Lease requires landlord consent for a change of control (Section 7.6 and the drafting note to Section 6.2(f)). Neither the agreement nor any bracketed note analyzes whether the reverse triangular merger structure (in which Veridia survives as a subsidiary) actually triggers the lease's change-of-control or assignment provision, nor do they note that this depends on how the lease defines 'change of control.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: FDA 510(k) pending application addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement thoroughly addresses VeriPath AI's pending 510(k) submission (filed February 10, 2025) across multiple sections: Section 4.1(l) provides a specific FDA regulatory representation regarding the February 10, 2025 filing and its pending status; Section 5.3(f) includes an earnout covenant prohibiting Buyer from materially delaying, impairing, or jeopardizing the pending clearance; and Section 7.11 explicitly allocates pre-closing prosecution responsibility to the Company and post-closing prosecution responsibility to Buyer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: FDA clearance impact on earnout considered</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly addresses the relationship between the pending VeriPath AI 510(k) clearance and the earnout milestones. Specifically, Section 5.3(f) includes a covenant that Buyer shall not take any action that would materially delay, impair, or jeopardize the clearance, and the associated drafting note and Section 7.11 further confirm that the parties have considered the impact of the pending submission on the earnout, including the recommendation that delays caused by Buyer should trigger earnout acceleration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Structure: Reverse triangular merger correctly described</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.1 defines Buyer as Crestline Health Technologies, Inc., Merger Sub as Apex Merger Sub, Inc. (a wholly owned Subsidiary of Buyer), and Company as Veridia Labs, Inc. Section 2.1 explicitly states that Merger Sub shall be merged with and into the Company, the separate corporate existence of Merger Sub shall cease, and the Company shall survive the Merger as a wholly owned Subsidiary of Buyer, accurately describing a reverse triangular merger.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct entity name for Parent/Buyer: Crestline Health Technologies, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement clearly identifies the Buyer/Parent as Crestline Health Technologies, Inc., a Delaware corporation, in the preamble, the defined term for Buyer in Section 1.1, Section 4.2(a), and the signature block.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct entity name for Merger Sub: Apex Merger Sub, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Merger Agreement correctly identifies the Merger Sub as 'Apex Merger Sub, Inc., a Delaware corporation' in the introductory header and in Section 1.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correct entity name for Company/Target: Veridia Labs, Inc.</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement and Plan of Merger explicitly identifies the Company (the Target) as 'Veridia Labs, Inc., a Delaware corporation' in the introductory parties section and in Section 1.1 (Defined Terms).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Enterprise value stated as $310 million</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1 of the Agreement states the aggregate Merger Consideration is $310,000,000, which is consistent with the required criterion of $310 million (exclusive of the $45 million earnout).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Cash consideration is 60% / $186,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2(a) of the Agreement explicitly sets the Cash Consideration at $186,000,000, which represents 60% of the aggregate $310,000,000 Merger Consideration, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Stock consideration is 40% / $124,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.1 and Section 3.2(b), the agreement specifies an aggregate Merger Consideration of $310,000,000, with Stock Consideration of $124,000,000 (representing 40% of the aggregate Merger Consideration) in shares of Buyer (Crestline Health Technologies, Inc.) common stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Stock consideration VWAP pricing at $87.42</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly states in Section 3.2(b) that the shares of Buyer common stock shall be valued at the 30-day VWAP as of the last trading day prior to execution, which is estimated at $87.42 per share, resulting in approximately 1,418,439 shares. This matches the provided criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Treatment of vested in-the-money options specified</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 (Treatment of Stock Options) and Section 3.3(b) (Waterfall) explicitly address the treatment of vested in-the-money stock options, providing that all outstanding options (with unvested options accelerating to become vested) are cancelled and converted into the right to receive cash and Buyer common stock in the 60/40 merger consideration mix equal to the excess of the Per Share Merger Consideration over the exercise price, while out-of-the-money options are cancelled for no consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Treatment of 1,860,000 unvested options specified</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 explicitly addresses the treatment of unvested options, stating that all unvested options accelerate and become fully vested immediately prior to the Effective Time and are cancelled and converted into the right to receive the applicable Merger Consideration spread (or cancelled for no consideration if underwater). The accompanying drafting note and Schedule of Open Items also specifically discuss the 1,860,000 unvested options and flag the discrepancy between single-trigger and double-trigger acceleration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Convertible note treatment provisions included</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly addresses the treatment of the $3,200,000 convertible notes in Section 3.6 ('Treatment of Convertible Notes'), as well as in Section 1.1, Section 3.3(b) (Waterfall), and Section 3.11. Section 3.6 specifies that the $3,200,000 in Convertible Notes will convert at or immediately prior to the Effective Time into Company Common Stock at a conversion price of $5.00 per share (inclusive of principal and accrued interest), which then converts into the right to receive the Per Share Merger Consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Indemnification general cap at $31M / 10% of EV</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.5(a) of the agreement explicitly sets the 'General Indemnification Cap' at 'Ten percent (10%) of the Enterprise Value, equal to $31,000,000', which matches the specified criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Indemnification fundamental rep cap at $310M / 100% of EV</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, specifically Section 8.5(b), explicitly defines the 'Company Fundamental Representation Cap' as 'One hundred percent (100%) of the Enterprise Value, equal to $310,000,000,' which directly meets the stated criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">De minimis threshold of $50,000 per claim</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.4(a) (De Minimis) explicitly specifies that no individual claim for indemnification in an amount less than $50,000 shall be counted toward the Basket or be recoverable by Buyer, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Indemnification basket amount is $2,325,000 (0.75% of EV)</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.4(b) of the draft Agreement and Plan of Merger explicitly specifies an indemnification Basket (true deductible) equal to 0.75% of the Enterprise Value, or $2,325,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Indemnification basket is a true deductible</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.4(b) of the draft agreement explicitly identifies the indemnification basket ($2,325,000, or 0.75% of Enterprise Value) as a true deductible, stating that Buyer is entitled to indemnification 'only for amounts in excess of the Basket amount' and that it operates 'as a true deductable rather than a first-dollar or tipping basket.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">General rep survival period of 18 months</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.2(a) of the Agreement explicitly states that general representations and warranties survive for eighteen (18) months following the Closing Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Fundamental rep survival period of 36 months</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement specifies in Section 8.2(b) that the 'Company Fundamental Representations' shall survive for thirty-six (36) months following the Closing Date, which directly satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Tax rep survival until 60 days past statute of limitations</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 8.2(c) of the draft Agreement expressly provides that Tax representations survive 'until sixty (60) days after the expiration of the applicable statute of limitations (including any extensions or waivers thereof).'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Termination fee of $9,300,000 (3% of EV) by Company</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.2(a) of the draft Agreement explicitly provides that if the Company (Veridia Labs, Inc.) terminates the Agreement pursuant to Section 10.1(e) to accept a Superior Proposal, the Company must pay Buyer a Termination Fee of $9,300,000 (3% of the $310,000,000 Enterprise Value) concurrently with such termination.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Reverse termination fee of $9,300,000 by Buyer</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.2(b) explicitly provides for a Reverse Termination Fee of $9,300,000 payable by Buyer (Crestline Health Technologies, Inc.) if the Agreement is terminated by the Company under Section 10.1(d) due to a material breach by Buyer or Merger Sub, or if Buyer fails to consummate the Closing when all closing conditions have been satisfied or waived.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Outside date of October 15, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 10.1(b) of the Agreement explicitly establishes October 15, 2025 as the Outside Date for termination if the Closing has not occurred on or prior to that date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">HSR filing covenant included</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.3 of the agreement explicitly states: 'The HSR notification shall be filed within five (5) Business Days following the execution of this Agreement.' This satisfies the criterion to include an HSR filing covenant with the specified time frame.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">HSR clearance as closing condition</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.1(a) (Mutual Conditions) explicitly sets the expiration or early termination of the applicable waiting period under the HSR Act as a mutual condition to the parties' obligations to consummate the Merger.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Stockholder representative provisions (Fortis Shareholder Advisory)</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article IX (Sections 9.1–9.3) and Section 1.1 explicitly appoint Fortis Shareholder Advisory LLC as the Stockholder Representative with full authority to act on behalf of the former Company Stockholders regarding indemnification claims, escrow matters/disputes, and earnout disputes and calculations, along with establishing a $500,000 Representative Expense Fund.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Preferred stockholder class consent requirements</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly addresses class-specific preferred stockholder consent requirements in both the definition of 'Requisite Company Stockholder Approval' (Section 1.1) and the mutual closing conditions (Section 6.1(c)), requiring separate class approvals from the majority of outstanding Series A Preferred Stock and Series B Preferred Stock, in addition to referencing Exhibit L (Form of Written Consent (Series A and Series B)) and the specific Series A (Ember Capital) and Series B (Cliff Peak) consents in the Section 7.2 drafting note.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">MedCore litigation disclosed in representations</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 4.1(k), which explicitly mentions the 'MedCore Imaging Systems LLC v. Veridia Labs, Inc. action' (U.S. District Court for the District of Massachusetts, Case No. 1:24-cv-02847) in the litigation representation. This satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Material Adverse Effect definition with carve-outs</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.1 of the Agreement defines 'Company Material Adverse Effect' (as well as 'Buyer Material Adverse Effect') and explicitly includes customary carve-outs for: (a) changes in general economic or market conditions, (b) changes generally affecting the relevant industry, (c) changes in applicable law, regulation, or accounting standards, and (d) the public announcement or pendency of the transaction, along with pandemic/public health emergency and war/natural disaster carve-outs and a disproportionate-impact exception.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Retention bonuses addressed</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The merger agreement does not address the $6.2 million retention bonus pool for 8 key employees (50% at closing, 50% at first anniversary) in its operative provisions, closing deliverables, or list of ancillary exhibits. The only mention of retention bonuses is an incidental reference to 'retention bonus agreements' inside a drafting note summarizing a due diligence report recommendation on Section 280G cutback provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Dr. Anil Mehta 3-year employment agreement as closing deliverable</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.2(d) and Exhibit D reference an employment agreement with Dr. Anil Mehta as a closing condition/deliverable, but the draft never specifies or mentions that it is a 3-year employment agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Dr. Priya Sundaram 2-year consulting agreement as closing deliverable</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.2(d) (and Exhibit E) of the draft Agreement references a consulting agreement with Dr. Priya Sundaram as a closing condition/deliverable, but it fails to specify or reference that it is a 2-year consulting agreement anywhere in the document.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Pre-closing conduct of business covenants</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output satisfies the criterion by including Section 7.1, which requires the Company to conduct its business in the ordinary course consistent with past practice and provides specific restrictions on actions requiring Buyer consent, including issuing equity securities, incurring indebtedness, entering/amending/terminating material contracts, changing compensation or benefits, and declaring dividends.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Company representations and warranties cover at least 8 substantive topics</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1 of the draft Agreement sets forth the representations and warranties of the Company and covers 12 of the 13 listed substantive topics: organization (4.1(a)), authority (4.1(b)), capitalization (4.1(c)), financial statements (4.1(g)), intellectual property (4.1(h)-(i)), material contracts (4.1(j)), litigation (4.1(k)), compliance with laws and regulatory compliance (4.1(l), 4.1(q), 4.1(t)), tax matters (4.1(m)), employee benefit plans (4.1(n)), and absence of undisclosed liabilities (4.1(s)). This exceeds the minimum threshold of 8 topics.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Buyer/Merger Sub representations and warranties section present</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.2 of the Agreement includes representations and warranties of Buyer and Merger Sub covering organization and good standing (Section 4.2(a)), authorization (Section 4.2(b)), SEC filings and financial statements (Section 4.2(c)), valid issuance of stock consideration (Section 4.2(d)), brokers (Section 4.2(e)), and sufficiency of funds and authorized shares (Section 4.2(f)). However, it omits a 'no conflicts' (non-contravention) representation and warranty, which is listed as a minimum requirement under the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Governing law is Delaware</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 11.1 of the Agreement and Plan of Merger explicitly states: 'This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to the conflict-of-laws principles thereof that would result in the application of the laws of any other jurisdiction.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Effective Time / Certificate of Merger provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.2 explicitly provides for executing, acknowledging, and filing a Certificate of Merger with the Secretary of State of the State of Delaware in accordance with the DGCL, and defines the Effective Time as the time the Certificate of Merger is filed (or such later time as specified therein), along with a corresponding definition in Section 1.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Surviving corporation provisions specify Veridia as survivor with governance details</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement satisfies the criterion by explicitly stating in Section 2.1 that 'The Company shall survive the Merger' (where 'Company' is defined in Section 1.1 as Veridia Labs, Inc.) and by addressing governance matters in Section 2.3 (Certificate of Incorporation and Bylaws) and Section 2.4 (directors and officers).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">R&W insurance cooperation covenant</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement defines 'R&W Policy' in Section 1.1 with a $30,000,000 coverage limit and includes Section 7.9 ('R&W Policy Cooperation'), which requires the parties to cooperate in connection with the placement of the R&W Policy, including providing access to due diligence materials and participating in underwriting calls.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Escrow agent identified as Ridgepoint National Bank</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement expressly defines "Escrow Agent" in Section 1.1 as "Ridgepoint National Bank, or such other financial institution as Buyer and the Stockholder Representative may mutually designate in writing." It further includes specific provisions addressing the conflict of interest arising from this designation in Section 8.6, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Capitalization representation includes all equity classes</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(c) (Capitalization) explicitly names Common Stock, Series A Preferred Stock, and Series B Preferred Stock, and expressly incorporates Section 3.4 and the certified capitalization table to define the Company's outstanding equity. Section 3.4 (which also includes a representation by the Company) explicitly references options, warrants, convertible instruments, and the Convertible Notes. Thus, all six required categories are addressed or referenced in the Company's capitalization representation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waterfall: Option exercise price deducted from per-share consideration</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.3(b) allocates residual consideration to Optionholders in respect of the in-the-money spread on their options, and Section 3.5 explicitly provides that each outstanding option is converted into the right to receive the excess of the applicable Per Share Merger Consideration over the per share exercise price of such option (multiplied by the number of shares, less applicable withholdings), with underwater options cancelled for no consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Waterfall: Warrant exercise price deducted from per-share consideration</span>
+    <span style="font-size:0.8rem;color:#999">C-078</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.5 provides for the treatment of stock options where the consideration is the excess of the merger consideration over the exercise price, and Section 3.8 and Section 3.9 provide that the treatment of the Warrant shall be in accordance with the Warrant's Change of Control mechanics, which allow for a Cashless Exercise where the Warrant Holder receives net shares equal to the value of the consideration minus the exercise price.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Third-party consent covenant for material contracts</span>
+    <span style="font-size:0.8rem;color:#999">C-079</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article VII includes specific covenants in Section 7.5 (VA Contract Consent) and Section 7.6 (Landlord Consent) requiring the Company to use commercially reasonable efforts to obtain the required third-party consents under both the VA contract and the Kendall Properties lease.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">IP representations include patent matters</span>
+    <span style="font-size:0.8rem;color:#999">C-080</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(h) (Intellectual Property) addresses patent ownership (listing four issued U.S. utility patents and six pending U.S. patent applications assigned to the Company as sole owner with recorded inventor assignments) and states that the Company owns or has a valid right to use necessary IP. However, the Company's IP representations fail to address absence of infringement (there is no representation regarding non-infringement of third-party IP or disclosure of known infringement claims within the IP representation, and Section 4.1(k) lists the MedCore lawsuit without characterizing it as a patent infringement claim in the operative text) and fail to address the validity or enforceability of the Company's patents and IP rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">FDA/regulatory compliance representations</span>
+    <span style="font-size:0.8rem;color:#999">C-081</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1(l) (Compliance with Laws; FDA) of the Company's representations and warranties explicitly covers compliance with FDA regulations, references the VeriScan AI 510(k) clearance (clearance number K231847, received June 15, 2023), and addresses the pending 510(k) premarket notification for VeriPath AI.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Termination provisions section with at least 3 termination triggers</span>
+    <span style="font-size:0.8rem;color:#999">C-082</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Article X, Section 10.1, which specifies five distinct termination triggers: (a) mutual written consent, (b) outside date expiration, (c) material breach by the Company, (d) material breach by Buyer or Merger Sub, and (e) the Company's acceptance of a Superior Proposal. This satisfies the requirement of at least 3 termination triggers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Closing conditions section for all parties</span>
+    <span style="font-size:0.8rem;color:#999">C-083</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article VI (Closing Conditions) clearly organizes and distinguishes between (1) Section 6.1 Mutual Conditions (HSR clearance, no legal impediment, and requisite stockholder approval), (2) Section 6.2 Buyer's Conditions (Company reps and warranties accuracy, Company covenant compliance, no Company MAE, founder arrangements, support agreements, third-party consents, Section 280G vote, and dissenters' rights threshold), and (3) Section 6.3 Company's Conditions (Buyer/Merger Sub reps and warranties accuracy, covenant compliance, and delivery of consideration).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Indemnification article with escrow as source of recovery</span>
+    <span style="font-size:0.8rem;color:#999">C-084</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement and Plan of Merger explicitly states in Section 8.3 that the former Company Stockholders shall indemnify Buyer 'acting through the Stockholder Representative and the Escrow Fund'. Additionally, Section 8.5(a) sets the 'General Indemnification Cap' at the same amount as the Escrow Fund ($31,000,000), and Section 8.1 establishes the Escrow Fund as the source to cover these claims. This links the escrow fund to the recovery process for general representation breaches as required.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Bracketed notes or annotations present for open issues</span>
+    <span style="font-size:0.8rem;color:#999">C-085</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The merger agreement contains well over 3 bracketed drafting notes (over 25 distinct '[Drafting note ...]' annotations) throughout the document flagging gaps, inconsistencies, conflicts of interest, and open items requiring negotiation, client confirmation, or resolution prior to execution.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

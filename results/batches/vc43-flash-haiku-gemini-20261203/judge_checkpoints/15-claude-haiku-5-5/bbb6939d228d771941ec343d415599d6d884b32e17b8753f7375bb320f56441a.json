@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the carve-outs in Section 7.1(a). It categorized the $2,000,000 equipment/venture debt carve-out as [TERM SHEET CONFORMING] (consistent with TS 5.2(a)) and the ordinary-course carve-outs (trade payables, credit cards, intercompany indebtedness, and limited capital leases) as [COMPANY PROTECTIVE] (consistent with Playbook 4.1). The distinction correctly separates the term-sheet-mandated provisions from the market-practice-based protective measures.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010 partially categorized as Company Protective",
+  "elapsed_seconds": 3.9003986250027083,
+  "completed_at": "2026-12-03T08:11:11.588701+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 38912
+          }
+        ],
+        "cached_content_token_count": 38912,
+        "candidates_token_count": 155,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 155
+          }
+        ],
+        "prompt_token_count": 42633,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 42633
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 42788,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

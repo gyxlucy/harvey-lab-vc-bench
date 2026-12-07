@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the authorized share shortfall in section 3, subsection B-1. It states: 'The Restated Charter (Art. IV § 4.1) authorizes 12,246,666 shares of Series B Preferred. SPA § 2.1 and Schedule A call for 12,250,643 Series B shares... The shortfall is 3,977 shares.' This matches the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Identifies authorized share shortfall (12,246,666 vs. 12,250,643)",
+  "elapsed_seconds": 5.942162250052206,
+  "completed_at": "2026-12-03T08:32:00.152819+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 11491,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11491
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11623,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

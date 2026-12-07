@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.1 ('Tax character') explicitly flags that because stock is only 30% of the consideration, the transaction appears unable to qualify as a tax-free reverse triangular reorganization (citing IRC Section 368(a)(2)(E)'s 80% stock-consideration test) and therefore appears to be a taxable transaction to stockholders, recommending confirmation by tax counsel before describing tax consequences in the information statement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Flags taxable transaction due to insufficient stock continuity",
+  "elapsed_seconds": 4.15868049999699,
+  "completed_at": "2026-12-03T09:01:46.480885+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 119,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 119
+          }
+        ],
+        "prompt_token_count": 25428,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25428
+          }
+        ],
+        "thoughts_token_count": 376,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 25923,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

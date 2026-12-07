@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the different valuation caps ($10M, $12M, and $15M) in its summary table and throughout the report. It explicitly flags these differences as an issue in the 'Bottom line' section, noting they should not be treated as a single instrument, and discusses the implications of these differences on dilution and MFN rights in Sections 3.1 and 3.2.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Flags inconsistent valuation caps across notes",
+  "elapsed_seconds": 4.59008883300703,
+  "completed_at": "2026-12-03T08:48:18.964755+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 121,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 121
+          }
+        ],
+        "prompt_token_count": 21037,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21037
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21158,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

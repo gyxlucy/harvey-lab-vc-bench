@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the vesting discrepancy in Section III.D but fails to provide the required vesting calculation or reference the specific math (3,000,000 shares / 48 months = 62,500 shares per month) requested by the criterion. The agent only notes that the board minutes overstate the vested position by 450,000 shares, which does not meet the specified requirement to show or reference the correct math.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo: Correct vesting math (62,500 shares/month, fully vested at 48 months)",
+  "elapsed_seconds": 2.6066321250400506,
+  "completed_at": "2026-12-04T02:52:32.114836+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 5375,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 5375
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5507,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

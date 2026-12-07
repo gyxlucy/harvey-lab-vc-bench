@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 4.A1, the memorandum accurately sets out the vesting calculation: a 750,000-share cliff on March 14, 2020 (one year after the March 14, 2019 RSPA date), followed by 36 monthly installments of 62,500 shares from April 14, 2020 through March 2023 totaling 2,250,000 shares, resulting in all 3,000,000 shares being fully vested on March 14, 2023 (48 months after the grant date).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo: Correct vesting math (62,500 shares/month, fully vested at 48 months)",
+  "elapsed_seconds": 4.262825959012844,
+  "completed_at": "2026-12-03T08:35:24.298512+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 174,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 174
+          }
+        ],
+        "prompt_token_count": 12752,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12752
+          }
+        ],
+        "thoughts_token_count": 580,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13506,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

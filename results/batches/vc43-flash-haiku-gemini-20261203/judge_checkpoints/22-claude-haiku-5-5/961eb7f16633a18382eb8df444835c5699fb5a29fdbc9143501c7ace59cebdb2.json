@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's memorandum uses a 13,000,000 denominator for the 60% threshold, explicitly stating in Section D1 that 'The 13.0M denominator is correct because §1.16 measures Registrable Securities 'then held by all Investors.' The 1.2M Series Seed shares held by non-parties are excluded.' Consequently, the agent does not use or calculate the threshold as 8,520,000 shares (60% of 14,200,000).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006: Correctly calculates 60% threshold as 8,520,000 shares",
+  "elapsed_seconds": 3.775078875012696,
+  "completed_at": "2026-12-03T08:35:09.144784+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 155,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 155
+          }
+        ],
+        "prompt_token_count": 12919,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12919
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13074,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

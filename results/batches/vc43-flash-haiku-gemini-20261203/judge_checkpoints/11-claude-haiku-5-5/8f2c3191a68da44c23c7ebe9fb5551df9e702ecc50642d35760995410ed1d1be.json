@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Neither the Escrow Agreement nor the Cover Memo addresses the relationship between investment losses and the $18,700,000 indemnification cap. Section 3.5 of the Escrow Agreement and Section 4.8 of the Cover Memo state that investment losses are charged to the relevant Account, that no Stockholder is required to restore or replenish any investment loss, and that no investment loss increases any Stockholder's liability under the Merger Agreement (or exposes a Stockholder to principal loss beyond the Escrow Fund). However, the output never addresses whether investment losses reduce only the available escrow funds without affecting the $18,700,000 General Cap (or Fundamental Cap) under the Merger Agreement, or whether such losses reduce the indemnification cap itself.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_012: Clarifies whether investment losses reduce indemnification cap",
+  "elapsed_seconds": 21.691214083053637,
+  "completed_at": "2026-12-03T07:52:38.049973+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 186,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 186
+          }
+        ],
+        "prompt_token_count": 36621,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 36621
+          }
+        ],
+        "thoughts_token_count": 4250,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 41057,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output repeatedly and explicitly discusses the dilution impact if Cascadia exercises its MFN right to adopt Apex's $10M valuation cap. Across the Executive Summary, Section 3.3, Section 4.2, Section 5.6, and Section 6, the output calculates that Cascadia's cap price would drop from $1.4634 to $1.2195, increasing its conversion shares by 71,928 shares (from 359,639 to 431,567), and notes that combined MFN exercise adds ~129,164 shares of dilution and increases note-holder ownership of the pro forma fully diluted company from 9.84% to ~11.1%.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_008: Discusses dilution impact if Cascadia exercises MFN",
+  "elapsed_seconds": 4.351779250020627,
+  "completed_at": "2026-12-04T02:52:05.250735+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 200,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 200
+          }
+        ],
+        "prompt_token_count": 9853,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9853
+          }
+        ],
+        "thoughts_token_count": 675,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10728,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

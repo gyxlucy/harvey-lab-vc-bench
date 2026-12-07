@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo explicitly identifies that CFV reduced the subordination cap from the Board-approved $2.0M floor to $1.0M (Sections 1, 3, and 4.2) and connects this directly to the Company's $2.0M in existing Greystone debt ($1.5M term loan and $0.5M equipment line). It flags that the $1.0M cap leaves $1.0M of the Greystone facilities outside the subordination carve-out, conflicts with Greystone's subordination requirement, and causes an immediate day-one breach under the markup's anti-layering covenant.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies $1M subordination cap conflict with existing $2M Greystone debt",
+  "elapsed_seconds": 6.0668900000164285,
+  "completed_at": "2026-12-03T07:24:34.756395+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 167,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 167
+          }
+        ],
+        "prompt_token_count": 11526,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11526
+          }
+        ],
+        "thoughts_token_count": 596,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 12289,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

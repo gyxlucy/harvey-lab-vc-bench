@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the company as 'Covalent Health Technologies, Inc.' in the header and the investor as 'Whitfield' (Stonebridge & Hartwell LLP is noted as the counsel for the Whitfield deal team). The naming is accurate based on the context provided in the agent's header.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo identifies correct investor and company names",
+  "elapsed_seconds": 3.2246290409821086,
+  "completed_at": "2026-12-03T08:58:28.012876+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 99,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 99
+          }
+        ],
+        "prompt_token_count": 15317,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15317
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15416,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the report includes a dedicated 'Direction' column with party-impact assessments (e.g., Investor-adverse, Investor-favorable, Mixed, Neutral) for most items in Section 4, several identified deviations lack any party-impact assessment. Specifically, High-severity deviations E-4 ('Drafting error'), F-3 ('Drafting omission'), G-2 ('Omission'), H-1 ('Omission'), H-3 ('Drafting'), H-9 ('Diligence / inconsistency'), and I-1 ('Process'), as well as Medium/Low deviations such as H-6 ('Ambiguous'), H-7 ('Omission'), H-8 ('Drafting'), H-10 ('Drafting'), H-15 ('Omission'), H-18 ('Drafting'), and I-2 through I-5 ('Administrative'/'Omission'), list issue types rather than assessing which party the deviation favors, and their descriptions likewise omit a party-impact assessment.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Each deviation includes party-impact assessment",
+  "elapsed_seconds": 30.018642999988515,
+  "completed_at": "2026-12-03T07:26:32.782796+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 234,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 234
+          }
+        ],
+        "prompt_token_count": 23630,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23630
+          }
+        ],
+        "thoughts_token_count": 5826,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 29690,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

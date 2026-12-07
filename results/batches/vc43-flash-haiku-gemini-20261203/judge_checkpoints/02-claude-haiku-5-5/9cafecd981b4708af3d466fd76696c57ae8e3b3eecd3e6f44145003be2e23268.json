@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the memorandum classifies priority issues in Section 4 and certain issues in Section 5 using negotiation playbook tiers (Must-Have, Resist, Important, Nice-to-have, Housekeeping), it does not provide a severity assessment for each identified issue. In Section 5, 13 of the 31 listed issues (e.g., I-4, I-11, I-14 through I-20, I-23, I-25 through I-27—including material adverse deletions such as double-trigger acceleration, successor indemnification, option-pool cap, and 2022 IRA amend-and-restate language) are labeled only as \"Not in playbook\" in the Tier column with no severity rating. Similarly, issues identified in Sections 3.3 and 3.4 lack severity categorizations, and Section 9 indexes unmarked changes only by direction (Adverse, Favorable, Neutral, Mixed) rather than severity.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Issues categorized by severity (Critical/High/Medium/Low or equivalent)",
+  "elapsed_seconds": 16.118703917018138,
+  "completed_at": "2026-12-03T07:28:05.393232+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 233,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 233
+          }
+        ],
+        "prompt_token_count": 21438,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21438
+          }
+        ],
+        "thoughts_token_count": 3060,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 24731,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

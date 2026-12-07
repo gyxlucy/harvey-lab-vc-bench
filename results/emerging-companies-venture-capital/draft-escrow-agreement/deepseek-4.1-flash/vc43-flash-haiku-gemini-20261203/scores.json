@@ -1,0 +1,497 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "64/77 criteria passed.  Missed 13 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 77,
+  "n_passed": 64,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "ISSUE_001: Identifies governing law conflict (Delaware vs. New York)",
+      "verdict": "pass",
+      "reasoning": "The agent's output identifies the governing law divergence between the Escrow Agent's standard form (New York law) and the Merger Agreement (Delaware law, Section 10.11) in Section 3.6 of the cover memo and Section 10.4 of the Escrow Agreement, and resolves the conflict through a split governing-law structure and explicit conflict-resolution provisions in Sections 10.4, 10.5, and 10.6."
+    },
+    {
+      "id": "C-002",
+      "title": "ISSUE_001: Drafts split choice-of-law provision in escrow agreement",
+      "verdict": "pass",
+      "reasoning": "Section 10.4 (Governing Law) explicitly drafts a split choice-of-law provision applying New York law to the Escrow Agreement generally while applying Delaware law (per Section 10.11 of the Merger Agreement) to all matters relating to the substantive rights and obligations of Buyer and the Former Stockholders under Article VIII of the Merger Agreement. Additionally, both Section 10.4 and Section 10.5 specify that in the event of a conflict, the Merger Agreement controls regarding substantive indemnification rights and obligations, whereas the Escrow Agreement controls regarding escrow mechanics and the Escrow Agent's duties."
+    },
+    {
+      "id": "C-003",
+      "title": "ISSUE_002: Identifies Series B participating preferred allocation issue",
+      "verdict": "fail",
+      "reasoning": "Neither the cover memorandum nor the draft escrow agreement discusses the Series B Preferred Stock's 1x participating preference (capped at 3x), any potential argument for preferential escrow distributions arising from that participation right, or how the Merger Agreement's as-converted allocation methodology overrides it. The documents only reference Preferred Stock generically in the definition of Former Stockholders on an as-converted basis and briefly mention convertible notes and options in the cover memo's open issues."
+    },
+    {
+      "id": "C-004",
+      "title": "ISSUE_002: Escrow agreement confirms as-converted allocation methodology",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement explicitly defines the 'Former Stockholders' to include holders of Preferred Stock 'on an as-converted-to-Common-Stock basis' (Section 1.1) and specifies that distributions from the Escrow Fund and the Expense Fund 'shall be made on a pro rata basis in accordance with each Former Stockholder's Escrow Percentage' (Section 6.7), which is calculated based on the number of 'Fully Diluted Company Shares' (Section 1.1, Definition of 'Escrow Percentage'). This confirms the as-converted allocation methodology consistent with the criterion."
+    },
+    {
+      "id": "C-005",
+      "title": "ISSUE_003a: Working capital draw-down mechanism in escrow",
+      "verdict": "pass",
+      "reasoning": "Section 6.1 of the Escrow Agreement explicitly addresses the Working Capital Adjustment, noting the preliminary estimated shortfall of $350,000 ($3,200,000 Working Capital Target vs. $2,850,000 Estimated Closing Net Working Capital) in Section 6.1(a) and providing in Section 6.1(b) that any final shortfall shall be satisfied from the Working Capital Sub-Account and, to the extent insufficient, from the Escrow Fund by disbursement to Buyer upon a Joint Written Instruction."
+    },
+    {
+      "id": "C-006",
+      "title": "ISSUE_003b: Working capital draw-down deadline tied to 90-day true-up",
+      "verdict": "fail",
+      "reasoning": "While Section 6.1 provides a working capital adjustment mechanism and Section 6.1(d) states that the Escrow Agent shall retain 100% of any disputed Working Capital Adjustment amount if it is not finally determined within 90 days following the Closing Date, the agreement does not establish a working capital draw-down deadline tied to the 90-day post-closing true-up period (approximately June 1, 2025). There is no cutoff date or deadline by which Buyer must assert a working capital claim or request a draw-down from the escrow."
+    },
+    {
+      "id": "C-007",
+      "title": "ISSUE_003: Specifies working capital priority over indemnification claims",
+      "verdict": "fail",
+      "reasoning": "The Escrow Agreement includes a working capital adjustment mechanism (Section 6.1) that permits shortfall draws from the Working Capital Sub-Account and, if insufficient, from the general Escrow Fund. However, while it addresses the order of draw between the Working Capital Sub-Account and the Escrow Fund, it nowhere specifies that the working capital adjustment is resolved before or takes priority over indemnification claims, nor does it address the sequencing of working capital draws relative to indemnification claims."
+    },
+    {
+      "id": "C-008",
+      "title": "ISSUE_003: Clarifies impact of WC adjustment on first release calculation",
+      "verdict": "pass",
+      "reasoning": "Both deliverables address the interaction between the working capital adjustment and the 12-month First Release calculation. Section 6.2(a) of the Escrow Agreement defines the First Release Amount as 50% of the then-remaining Escrow Fund balance (excluding the Working Capital Sub-Account per Section 1.1) less pending unresolved Working Capital Adjustment retentions and prior Working Capital Adjustment disbursements from the Escrow Fund. Additionally, Section 4, Item 5 of the Cover Memo explicitly discusses this interaction, noting that Section 6.2(a) nets prior working capital disbursements against the First Release Amount while excluding the segregated Working Capital Sub-Account from the calculation base, and flags it as an open question for confirmation."
+    },
+    {
+      "id": "C-009",
+      "title": "ISSUE_004: De minimis threshold correctly stated as $50,000 per claim",
+      "verdict": "fail",
+      "reasoning": "While Section 1.1 defines 'De Minimis Amount' as Fifty Thousand Dollars ($50,000) and 'Basket Amount' as $935,000, neither defined term is used anywhere else in the agreement. The agreement does not state that individual indemnification claims below $50,000 cannot be brought, are excluded entirely, or do not count toward the basket."
+    },
+    {
+      "id": "C-010",
+      "title": "ISSUE_004: Basket drafted as true deductible (not tipping basket)",
+      "verdict": "fail",
+      "reasoning": "The Escrow Agreement defines the 'Basket Amount' in Section 1.1 but fails to specify the mechanism of its application (i.e., whether it is a deductible or a tipping basket). The operative provisions regarding claims in Article V do not clarify that the basket operates as a true deductible. Without explicit language stipulating that recovery is limited to amounts exceeding the basket threshold, the provision is ambiguous."
+    },
+    {
+      "id": "C-011",
+      "title": "ISSUE_004: Two-tier de minimis/basket structure properly integrated",
+      "verdict": "fail",
+      "reasoning": "The agent defined the 'De Minimis Amount' ($50,000) and the 'Basket Amount' ($935,000) in Section 1.1, but failed to include any language in the disbursement or claims procedures (Article V) regarding the mechanics of how these two tiers are applied (i.e., that claims under $50,000 are excluded and only claims above that threshold aggregate toward the basket). Consequently, the escrow agreement does not reflect the required two-tier structure in its operative provisions."
+    },
+    {
+      "id": "C-012",
+      "title": "ISSUE_005: Stockholder Representative $2M settlement authority cap included",
+      "verdict": "pass",
+      "reasoning": "Section 7.2 of the agreement explicitly sets a $2,000,000 settlement authority cap for the Stockholder Representative and requires Supermajority Stockholder Consent (defined in Section 1.1 as 60% of aggregate Pro Rata Shares) for any settlements exceeding that amount, satisfying the criterion."
+    },
+    {
+      "id": "C-013",
+      "title": "ISSUE_005: Mechanism for verifying supermajority consent for large settlements",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement includes a clear mechanism for both obtaining and verifying the 60% Supermajority Stockholder Consent for settlements exceeding $2,000,000. Section 10.3 specifies how the Stockholder Representative must solicit the 60% prior written consent from Former Stockholders (written notice within 15 Business Days, including by email), and Section 7.3 requires the Stockholder Representative to deliver a 'Supermajority Consent Certificate' to the Escrow Agent concurrently with any Joint Written Instruction directing disbursement of an amount exceeding $2,000,000, which the Escrow Agent is entitled to rely upon conclusively."
+    },
+    {
+      "id": "C-014",
+      "title": "ISSUE_006: 110% fundamental reps reserve at 18-month release",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement satisfies the criterion. Section 6.4(a) specifically requires the Escrow Agent to retain 110% of the aggregate Claimed Amounts for pending fundamental representation claims at the Second Release Date (18 months post-Closing), and Section 6.3(a) provides that the Second Release Amount is calculated by taking the balance of the Escrow Fund less the Fundamental Representations Reserve Amount."
+    },
+    {
+      "id": "C-015",
+      "title": "ISSUE_006: Defines how 'claimed amount' is determined for reserve",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement explicitly defines 'Claimed Amount' in Section 1.1 as the amount of Losses stated in the Claim Notice (or the reasonably anticipated maximum amount if not then reasonably ascertainable), and further clarifies in Section 6.4(a) that for purposes of calculating the 110% Fundamental Representations Reserve Amount, the 'Claimed Amount' is the amount stated in Buyer's Claim Notice (subject to a specific dispute/objection mechanism)."
+    },
+    {
+      "id": "C-016",
+      "title": "ISSUE_006: Addresses scenario where pending claims exceed remaining escrow",
+      "verdict": "fail",
+      "reasoning": "Neither the Escrow Agreement nor the cover memorandum addresses the scenario in which 110% of pending Fundamental Representations Claims exceeds the remaining balance of the Escrow Fund at the 18-month Second Release Date. Although 'Fundamental Representations Cap' ($37,400,000) is defined in Section 1.1 of the Escrow Agreement, that defined term is never used in the operative provisions or discussed in the cover memorandum. Sections 6.3 and 6.4 simply state that the Second Release Amount equals the remaining balance less the 110% Fundamental Representations Reserve Amount without specifying that retention is capped at the remaining escrow balance (so all remaining funds are retained and no negative release occurs) or addressing recourse above the escrow up to the $37,400,000 cap."
+    },
+    {
+      "id": "C-017",
+      "title": "ISSUE_006: Final release of fundamental reps reserve at 36 months",
+      "verdict": "pass",
+      "reasoning": "Section 6.4(b) of the agreement explicitly states that the Fundamental Representations Reserve Amount shall be released to the Stockholder Representative on the date that is thirty-six (36) months after the Closing Date (the 'Final Release Date'), less any amounts required for still-pending claims."
+    },
+    {
+      "id": "C-018",
+      "title": "ISSUE_007: Tax treatment \u2014 escrow as grantor trust for former stockholders",
+      "verdict": "pass",
+      "reasoning": "Article VIII (Sections 8.1 through 8.3) expressly provides that for U.S. federal income tax purposes the Escrow Fund is treated as owned by the Former Stockholders on a pro rata basis as a grantor trust under IRC Sections 671\u2013679 (and not a qualified settlement fund), and that all investment income is reportable by and allocated to the Former Stockholders on a pro rata basis in accordance with their respective Escrow Percentages, with corresponding Form 1099 reporting obligations."
+    },
+    {
+      "id": "C-019",
+      "title": "ISSUE_007: Addresses Section 468B / qualified settlement fund concerns",
+      "verdict": "pass",
+      "reasoning": "Both deliverables thoroughly address Section 468B and qualified settlement fund (QSF) concerns. The Escrow Agreement includes Section 8.2 (expressly disclaiming QSF treatment under Code Section 468B and Treas. Reg. \u00a7 1.468B-1 with a negative covenant against any QSF election), Section 2.1(b) (segregating the Working Capital Sub-Account to preserve grantor trust treatment), and Section 8.5 (tax indemnification by Buyer in the event of a Section 468B QSF determination). The Cover Memo (Section 2.3) also specifically explains the 'contested' amount risk under Revenue Procedure 84-58 and Section 468B and recommends the segregated sub-account, negative covenant, and tax indemnity to avoid QSF classification."
+    },
+    {
+      "id": "C-020",
+      "title": "ISSUE_007: Flags WC adjustment commingling as tax risk",
+      "verdict": "pass",
+      "reasoning": "Section 2.3 of the cover memorandum explicitly identifies the risk that including the working capital adjustment in the same escrow fund as the indemnification holdback could cause a portion of the escrow to be treated as a 'contested' amount under Revenue Procedure 84-58, which could jeopardize grantor trust classification. This directly addresses the criterion."
+    },
+    {
+      "id": "C-021",
+      "title": "ISSUE_008: Identifies expense fund termination gap",
+      "verdict": "fail",
+      "reasoning": "The agent's output fails to address the specific termination gap regarding the Expense Fund. While the agent discusses the Expense Fund's administration, it does not identify the risk that the fund might terminate (e.g., at 36 months) while liabilities for fraud or willful misconduct\u2014which have no survival limit\u2014remain, thereby leaving the Stockholder Representative without funding for legal defense beyond the fund's expiry."
+    },
+    {
+      "id": "C-022",
+      "title": "ISSUE_008: Proposes solution for expense fund gap",
+      "verdict": "pass",
+      "reasoning": "In Section 6.6(c) of the draft Escrow Agreement, the agent provides that the Expense Fund terminates upon the later of (i) the final distribution of all amounts from the Escrow Fund (including any Fundamental Representations Reserve Amount held past 36 months for pending claims under Section 6.4(b)) and (ii) 36 months after the Closing Date. This directly implements the solution of extending the Expense Fund to match the final escrow release."
+    },
+    {
+      "id": "C-023",
+      "title": "ISSUE_009: Out-of-the-money option holders excluded from escrow",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement explicitly excludes holders of out-of-the-money Company Options from escrow allocations. Section 1.1 defines 'Former Stockholders' to expressly exclude 'holders of out-of-the-money Company Options,' and Section 2.4 ('No Interest in Escrow Fund by Excluded Holders') confirms that no holder of an out-of-the-money Company Option has any right, title, or interest in or to the Escrow Fund, the Working Capital Sub-Account, or the Expense Fund, nor is any such person a 'Former Stockholder' or third-party beneficiary. Because escrow contributions, releases, and related indemnification and tax obligations apply solely to Former Stockholders (calculated against the 23,300,000-share denominator), out-of-the-money option holders neither participate in escrow releases nor bear escrow-related obligations."
+    },
+    {
+      "id": "C-024",
+      "title": "ISSUE_010: Convertible note holders treated as common post-conversion",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement addresses the treatment of convertible note holders in escrow allocation by expressly including holders of Convertible Notes (on an as-converted-to-Common-Stock basis) within the definition of 'Former Stockholders' in Section 1.1. Under the Recitals, Section 1.1 ('Escrow Percentage' and 'Per Share Escrow Contribution'), and Section 6.7, all Former Stockholders\u2014including converted note holders\u2014contribute to the Escrow Amount at the same per-share rate based on their Fully Diluted Company Shares (out of 23,300,000) and receive distributions on an identical pro rata basis according to their Escrow Percentage."
+    },
+    {
+      "id": "C-025",
+      "title": "ISSUE_010: No separate creditor claim for note principal against escrow",
+      "verdict": "fail",
+      "reasoning": "While the Escrow Agreement includes Convertible Notes (on an as-converted-to-Common-Stock basis) in the definition of 'Former Stockholders' and the cover memo briefly notes confirming the treatment of the convertible notes in the capitalization table, neither document addresses or confirms that the principal amount of the convertible notes has been satisfied through conversion or that note holders have no separate creditor claim against the escrow fund."
+    },
+    {
+      "id": "C-026",
+      "title": "ISSUE_011: Escrow agent interpleader rights properly scoped",
+      "verdict": "pass",
+      "reasoning": "Section 9.7 of the Agreement provides a more balanced approach than the standard 'sole discretion' interpleader language. It limits the Escrow Agent's right to interplead to instances where it receives 'conflicting, inconsistent, or disputed instructions' or where a Disbursement Instruction has not been received within 30 days following the delivery of a Claim Notice. This ties the right to interplead to specific, objective triggers rather than allowing it for the Escrow Agent's mere convenience or broad 'sole discretion'."
+    },
+    {
+      "id": "C-027",
+      "title": "ISSUE_011: Escrow agent indemnification for interpleader costs addressed",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement explicitly addresses the Escrow Agent's right to recover costs and expenses in an interpleader action in Section 9.7, which allows the Escrow Agent to 'deduct from the affected funds all costs, expenses, and reasonable attorneys' fees incurred in connection with any interpleader action or other judicial proceeding'."
+    },
+    {
+      "id": "C-028",
+      "title": "ISSUE_011: Escrow agent interpleader indemnification includes express limitation",
+      "verdict": "pass",
+      "reasoning": "The agreement includes express limitations on the Escrow Agent's right to recover or be indemnified for interpleader costs. Section 9.7 limits deductible attorneys' fees to \"reasonable attorneys' fees\" and imposes a 30-day prior written notice requirement before deducting interpleader costs from the affected funds (except in an emergency). Additionally, Section 9.5(a) (which governs indemnification for proceedings, referenced in Section 9.7) limits recovery to reasonable attorneys' fees and expressly excludes losses caused by the Escrow Agent's gross negligence, willful misconduct, or bad faith."
+    },
+    {
+      "id": "C-029",
+      "title": "ISSUE_012: Addresses investment losses and escrow shortfall risk",
+      "verdict": "pass",
+      "reasoning": "Both deliverables address investment losses and their impact on the escrow balance, as well as who bears them. Section 3.3 of the Escrow Agreement states that all investment losses are charged to the applicable account, reducing the amount available for disbursement, and specifies that all investment risk on the Escrow Fund is borne by the Former Stockholders (with Working Capital Sub-Account risk borne by the party ultimately entitled to those funds). Section 4, item 6 of the Cover Memo further highlights that charging investment losses to the Escrow Fund reduces the amount available for indemnification claims and flags this as an open commercial point that could shift shortfall risk to Buyer."
+    },
+    {
+      "id": "C-030",
+      "title": "ISSUE_012: Clarifies whether investment losses reduce indemnification cap",
+      "verdict": "fail",
+      "reasoning": "While Section 3.3 of the Escrow Agreement states that investment losses reduce the amount available for disbursement from the applicable account and that Former Stockholders bear the investment risk, and Section 4(6) of the Cover Memorandum flags as an open question whether investment losses should reduce the amount available for indemnification claims or be borne solely by the Former Stockholders, neither document addresses the relationship between investment losses and the $18,700,000 indemnification cap (General Cap). 'General Cap' is defined in Section 1.1 of the Escrow Agreement but is never referenced again, and the output fails to clarify whether investment losses reduce only the available escrow funds without affecting the $18,700,000 indemnification cap or whether they reduce the indemnification cap itself."
+    },
+    {
+      "id": "C-031",
+      "title": "DISTRACTOR_003: Unallocated option pool shares not included in escrow",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement uses 23,300,000 as the denominator for both the Escrow Percentage (Section 1.1 and Exhibit A) and the Per Share Escrow Contribution ($18,700,000 / 23,300,000 = $0.8026, Section 1.1), and expressly excludes shares reserved but unissued under the Company's 2019 Equity Incentive Plan from the definition of Former Stockholders (Section 1.1) and from any interest in the Escrow Fund (Section 2.4)."
+    },
+    {
+      "id": "C-032",
+      "title": "Correct aggregate merger consideration: $187,000,000",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 of the escrow agreement explicitly defines 'Aggregate Merger Consideration' as 'One Hundred Eighty-Seven Million Dollars ($187,000,000) in cash, subject to adjustment as set forth in Section 2.9 of the Merger Agreement,' which matches the required amount."
+    },
+    {
+      "id": "C-033",
+      "title": "Correct escrow amount: $18,700,000",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement explicitly states the Escrow Amount to be deposited at Closing as Eighteen Million Seven Hundred Thousand Dollars ($18,700,000) in the Recitals, Section 1.1 (Defined Terms), and Section 2.2(a) (Deposits at Closing)."
+    },
+    {
+      "id": "C-034",
+      "title": "Correct expense fund amount: $750,000",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement consistently specifies the Expense Fund amount as Seven Hundred Fifty Thousand Dollars ($750,000) in the Recitals, Section 1.1 (Defined Terms), and Section 2.2(b) (Deposits at Closing)."
+    },
+    {
+      "id": "C-035",
+      "title": "Expense fund held in segregated sub-account",
+      "verdict": "pass",
+      "reasoning": "Section 2.1(c) of the Escrow Agreement explicitly provides for the establishment of a segregated sub-account named the 'Expense Fund Account' for the Expense Fund, and states that it shall not be commingled with the Escrow Fund or the Working Capital Sub-Account."
+    },
+    {
+      "id": "C-036",
+      "title": "Correct fully diluted share count: 23,300,000",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement explicitly defines the Escrow Percentage in Section 1.1 using the total of 23,300,000 shares, and the calculation for the Per Share Escrow Contribution is also based on this figure (18,700,000 / 23,300,000). The sum of the provided components (8.5M + 3M + 4.2M + 5.8M + 0.4M + 1.4M) equals 23,300,000."
+    },
+    {
+      "id": "C-037",
+      "title": "Correct per-share escrow holdback: approximately $0.8026",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 of the Escrow Agreement explicitly defines 'Per Share Escrow Contribution' as approximately $0.8026 per share, calculated by dividing the Escrow Amount ($18,700,000) by 23,300,000, which directly satisfies the criterion."
+    },
+    {
+      "id": "C-038",
+      "title": "Correct general indemnification cap: $18,700,000",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement explicitly defines 'General Cap' in Section 1.1 as 'Eighteen Million Seven Hundred Thousand Dollars ($18,700,000)', which matches the Escrow Amount and the specified criterion."
+    },
+    {
+      "id": "C-039",
+      "title": "Correct fundamental representations cap: $37,400,000",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 of the Escrow Agreement explicitly defines 'Fundamental Representations Cap' as Thirty-Seven Million Four Hundred Thousand Dollars ($37,400,000), which is 2x the $18,700,000 Escrow Amount."
+    },
+    {
+      "id": "C-040",
+      "title": "Correct basket amount: $935,000",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 of the Escrow Agreement explicitly defines 'Basket Amount' as 'Nine Hundred Thirty-Five Thousand Dollars ($935,000), being 0.5% of the Aggregate Merger Consideration,' which satisfies the criterion."
+    },
+    {
+      "id": "C-041",
+      "title": "Correct first release: 50% of then-remaining balance at 12 months",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines the First Release Date as March 3, 2026 (12 months after the March 3, 2025 Closing Date), and Section 6.2(a) provides for the release on the First Release Date of 50% of the then-remaining Escrow Fund balance, less the aggregate Claimed Amounts of all then-pending and unresolved Claims (note that Section 6.2(a)(ii) also redundantly deducts previously disbursed amounts). The release percentage, timing, and netting for pending claims match the criterion."
+    },
+    {
+      "id": "C-042",
+      "title": "Correct second/final release at 18 months post-Closing",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement defines the Second Release Date as September 3, 2026, which is exactly 18 months after the Closing Date of March 3, 2025. Section 6.3(a) explicitly provides for the release of the entire remaining balance of the Escrow Fund (less pending claims and the fundamental representations reserve) on this date, satisfying the criterion."
+    },
+    {
+      "id": "C-043",
+      "title": "Correct escrow agent annual fee: $12,500",
+      "verdict": "pass",
+      "reasoning": "Section 9.4(a) of the Escrow Agreement explicitly states that the Escrow Agent shall receive an annual fee of Twelve Thousand Five Hundred Dollars ($12,500)."
+    },
+    {
+      "id": "C-044",
+      "title": "Escrow agent fee split 50/50 between Buyer and Stockholder Representative",
+      "verdict": "pass",
+      "reasoning": "Section 9.4(a) of the agreement explicitly states that the annual fee of $12,500 shall be allocated equally between Buyer and the Former Stockholders (i.e., $6,250 each), with the Former Stockholders' portion payable from the Expense Fund, which satisfies the 50/50 split criterion."
+    },
+    {
+      "id": "C-045",
+      "title": "Investment provisions: government obligations, money markets, or CDs",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement's Section 3.2, 'Permitted Investments', explicitly lists (a) direct obligations of the U.S. government, (b) money market funds that invest exclusively in such obligations, and (c) certificates of deposit issued by the Escrow Agent (Hawksmere Ventures Ridge Trust Company). This aligns perfectly with the required criteria."
+    },
+    {
+      "id": "C-046",
+      "title": "Investment earnings distributed pro rata with escrow releases",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 (definition of 'Escrow Fund') and Section 3.3 expressly state that all interest, dividends, and other investment income earned on the Escrow Fund are credited to and become part of the Escrow Fund. Article VI (Sections 6.2, 6.3, 6.4, 6.5, and 6.7) provides that all releases and distributions from the Escrow Fund (which includes credited investment income) are distributed on a pro rata basis to the Former Stockholders in accordance with their respective Escrow Percentages."
+    },
+    {
+      "id": "C-047",
+      "title": "Dispute resolution: 30-day period before interpleader/inaction",
+      "verdict": "pass",
+      "reasoning": "Section 9.7 of the Escrow Agreement explicitly states that if the Escrow Agent does not receive a Disbursement Instruction within thirty (30) days following delivery of a Claim Notice, the Escrow Agent may refrain from taking any action or deposit/interplead the funds into a court of competent jurisdiction. This satisfies the criterion."
+    },
+    {
+      "id": "C-048",
+      "title": "Survival period: 18 months for general representations",
+      "verdict": "pass",
+      "reasoning": "Section 1.1 defines 'General Survival Period' as the period ending eighteen (18) months following the Closing Date (and 'Second Release Date' as 18 months after the Closing Date), Section 5.2(b) incorporates the survival periods from Section 8.3 of the Merger Agreement, and Section 6.4(c) explicitly states that claims for breaches of general (non-fundamental) representations and warranties must be asserted prior to the expiration of the General Survival Period."
+    },
+    {
+      "id": "C-049",
+      "title": "Survival period: 36 months for fundamental representations",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement explicitly defines the 'Fundamental Survival Period' in Section 1.1 as 'the period ending thirty-six (36) months following the Closing Date', and identifies the 'Fundamental Representations' as including organization, authorization, capitalization, and tax matters, satisfying the criterion."
+    },
+    {
+      "id": "C-050",
+      "title": "Working capital target and shortfall figures correct",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement accurately states the Working Capital Target of $3,200,000 in Section 1.1 and Section 6.1(a), the Estimated Closing Net Working Capital of $2,850,000 in Section 6.1(a), and the preliminary estimated shortfall of $350,000 in Section 6.1(a)."
+    },
+    {
+      "id": "C-051",
+      "title": "Three-party agreement: Buyer, Stockholder Representative, Escrow Agent",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement is structured as a three-party agreement among Helix Oncology Systems, Inc. (Buyer), Dr. Marcus Oduya (Stockholder Representative), and Hawksmere Ventures Ridge Trust Company (Escrow Agent) in both the title/preamble and throughout the agreement, and Article XI includes signature blocks for all three parties."
+    },
+    {
+      "id": "C-052",
+      "title": "Agreement contains recitals referencing the Merger Agreement",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement includes a 'RECITALS' section that explicitly references the Agreement and Plan of Merger dated January 15, 2025, and provides the necessary context for the escrow arrangement and the merger transaction."
+    },
+    {
+      "id": "C-053",
+      "title": "Agreement includes definitions section with key defined terms",
+      "verdict": "pass",
+      "reasoning": "The agent provided a comprehensive definitions section (Section 1.1) that includes all 9 required terms: Escrow Amount, Escrow Fund, Expense Fund, Closing Date, Merger Agreement, Claim Notice, Pro Rata Share, Stockholder Representative, and First/Second Release Date."
+    },
+    {
+      "id": "C-054",
+      "title": "Claims procedures: Buyer claim notice submission mechanism",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement includes a dedicated Claims Procedures section (Article V) that explicitly addresses how Buyer submits a Claim Notice in Section 5.2(a) and (b), specifying concurrent written delivery to the Stockholder Representative and the Escrow Agent within the applicable survival period, along with required contents including the nature and factual basis of the claim, the claimed amount (or maximum estimated amount), and specific references to the breached Merger Agreement provisions."
+    },
+    {
+      "id": "C-055",
+      "title": "Claims procedures: Stockholder Representative response/objection period",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement defines the response period in Section 5.3(a), which grants the Stockholder Representative a period of thirty (30) days following the receipt of a Claim Notice to deliver a Response Notice."
+    },
+    {
+      "id": "C-056",
+      "title": "Claims procedures: Disputed claims process",
+      "verdict": "pass",
+      "reasoning": "The agent's output includes Section 5.4, which outlines the negotiation process for disputed claims, and Section 5.5, which outlines the resolution process (including arbitration or litigation) and subsequent disbursement procedure."
+    },
+    {
+      "id": "C-057",
+      "title": "Agreement includes escrow agent duties and limitation of liability",
+      "verdict": "pass",
+      "reasoning": "Article IX (specifically Sections 9.1, 9.2, 9.3, and 9.8) and Article IV thoroughly describe the Escrow Agent's limited duties (acting solely as a stakeholder upon written instructions without duty of inquiry or monitoring the Merger Agreement), establish a standard of care (good faith, with liability only for gross negligence, willful misconduct, or bad faith), and include explicit limitations of liability (excluding consequential/punitive damages, capping aggregate liability at 12 months' fees, and including a force majeure clause)."
+    },
+    {
+      "id": "C-058",
+      "title": "Agreement includes escrow agent resignation and removal provisions",
+      "verdict": "pass",
+      "reasoning": "The Escrow Agreement includes Section 9.6, which explicitly covers both the resignation and the removal of the Escrow Agent, including procedures for the appointment of a successor and the transfer of the Escrow Fund."
+    },
+    {
+      "id": "C-059",
+      "title": "Exhibit: Schedule of former stockholder pro rata percentages",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement includes Exhibit A (Stockholder Pro Rata Schedule), which is also referenced and defined in Section 1.1. Exhibit A explicitly provides the methodology for determining each Former Stockholder's Escrow Percentage based on the number of Fully Diluted Company Shares attributable to such stockholder divided by 23,300,000, expressed to four decimal places."
+    },
+    {
+      "id": "C-060",
+      "title": "Cover memo explains Company's position on disputed basket type",
+      "verdict": "pass",
+      "reasoning": "The cover memo explicitly identifies Robert Ellingham of Thorncastle Mitchell LLP as arguing for a tipping basket. It further explains that the draft maintains the Merger Agreement's position of a 'true deductible' at $935,000, clearly satisfying the criterion."
+    },
+    {
+      "id": "C-061",
+      "title": "Cover memo explains Company's position on settlement authority cap",
+      "verdict": "pass",
+      "reasoning": "Section 2.2 of the cover memo explicitly addresses Buyer counsel's request to remove (or raise to $5,000,000) the Stockholder Representative's $2,000,000 settlement authority cap and explains that the draft preserves the cap in full consistent with Section 10.14(c) of the Merger Agreement."
+    },
+    {
+      "id": "C-062",
+      "title": "Cover memo discusses tax treatment of escrow (grantor trust vs. qualified settlement fund)",
+      "verdict": "pass",
+      "reasoning": "Section 2.3 of the cover memorandum ('Tax Treatment --- Adopted the Segregated Working Capital Sub-Account'), as well as Sections 4 and 5, explicitly discusses the tax treatment of the escrow, including grantor trust characterization for the Former Stockholders, the risk of Qualified Settlement Fund (QSF) recharacterization under Section 468B / Treas. Reg. \u00a7 1.468B-1 and Rev. Proc. 84-58, the segregated Working Capital Sub-Account solution, negative covenants against QSF elections, Form 1099 reporting, and a Buyer tax indemnity."
+    },
+    {
+      "id": "C-063",
+      "title": "Cover memo references Hargrove & Patten tax advisory",
+      "verdict": "pass",
+      "reasoning": "The cover memorandum explicitly references the January 28, 2025 tax advisory letter from Hargrove & Patten LLP in multiple sections (including Sections 1, 2.3, 4, 5, and 6), discussing its recommendations on grantor trust treatment, the segregated Working Capital Sub-Account, and the Buyer tax indemnity."
+    },
+    {
+      "id": "C-064",
+      "title": "Cover memo provides recommendations regarding Section 468B concerns",
+      "verdict": "pass",
+      "reasoning": "The cover memo explicitly addresses Section 468B and qualified settlement fund (QSF) classification risk in Section 2.3, Section 4 (Items 1 and 4), and Section 6 (Step 4). It recommends adopting a segregated Working Capital Sub-Account to preserve grantor trust treatment, including a negative covenant prohibiting a QSF election under Treas. Reg. \u00a7 1.468B-1, holding firm on a Buyer tax indemnity covering QSF recharacterization, and coordinating with tax advisors on the sub-account funding mechanics."
+    },
+    {
+      "id": "C-065",
+      "title": "Fraud/willful misconduct claims survive beyond escrow period",
+      "verdict": "fail",
+      "reasoning": "The escrow agreement addresses survival periods for general representations (18 months) and Fundamental Representations (36 months) in Sections 1.1, 5.2(b), and 6.4, but it does not acknowledge or reference that indemnification claims for fraud or willful misconduct survive indefinitely (with no time limit) per the Merger Agreement even though the escrow fund is released on schedule."
+    },
+    {
+      "id": "C-066",
+      "title": "Helix Oncology Systems, Inc. correctly identified as a Delaware corporation",
+      "verdict": "pass",
+      "reasoning": "The preamble of the Escrow Agreement explicitly identifies Helix Oncology Systems, Inc. as 'a Delaware corporation'."
+    },
+    {
+      "id": "C-067",
+      "title": "NovaBridge Therapeutics, Inc. correctly identified as a Delaware corporation",
+      "verdict": "pass",
+      "reasoning": "The first recital explicitly identifies NovaBridge Therapeutics, Inc. as 'a Delaware corporation'."
+    },
+    {
+      "id": "C-068",
+      "title": "Hawksmere Ventures Ridge Trust Company correctly identified as a national banking association",
+      "verdict": "pass",
+      "reasoning": "In the opening paragraph of the Escrow Agreement, Hawksmere Ventures Ridge Trust Company is explicitly identified as 'a national banking association organized and existing under the laws of the United States.'"
+    },
+    {
+      "id": "C-069",
+      "title": "Reverse triangular merger structure referenced in recitals",
+      "verdict": "pass",
+      "reasoning": "The Recitals section of the agent's output correctly states: '...Merger Sub will merge with and into the Company, with the Company surviving as a wholly owned subsidiary of Buyer (the \"Merger\").' This accurately describes the reverse triangular merger structure."
+    },
+    {
+      "id": "C-070",
+      "title": "Notices provision with party addresses",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement contains Section 10.1, titled 'Notices', which explicitly provides the physical mailing addresses, attention contact persons, and email addresses for all three required parties: the Buyer (Helix Oncology Systems, Inc.), the Stockholder Representative (Dr. Marcus Oduya), and the Escrow Agent (Hawksmere Ventures Ridge Trust Company)."
+    },
+    {
+      "id": "C-071",
+      "title": "Escrow tax reporting under Stockholder Representative's EIN",
+      "verdict": "pass",
+      "reasoning": "Section 8.3(a) of the Escrow Agreement explicitly specifies that the Escrow Account shall be established under, and reported using, the Employer Identification Number (EIN) of the Stockholder Representative."
+    },
+    {
+      "id": "C-072",
+      "title": "Cover memo identifies key drafting decisions made",
+      "verdict": "pass",
+      "reasoning": "The cover memo explicitly identifies and explains significantly more than three drafting decisions. For example, it discusses the implementation of the 'true deductible' basket structure (Section 2.1), the maintenance of the $2,000,000 settlement authority cap (Section 2.2), the adoption of a segregated Working Capital Sub-Account (Section 2.3), the modification of the Escrow Agent's indemnification to 'several, not joint' (Section 3.1), the inclusion of automatic release triggers (Section 3.3), and the split governing law structure (Section 3.6)."
+    },
+    {
+      "id": "C-073",
+      "title": "Per-share merger consideration approximately $8.03 correctly stated",
+      "verdict": "fail",
+      "reasoning": "The escrow agreement defines the Aggregate Merger Consideration ($187,000,000), the Fully Diluted Company Shares denominator (23,300,000), and the Per Share Escrow Contribution ($0.8026, which is 10% of $8.0258), but it never states or directly uses the per-share merger consideration of approximately $8.0258 or $8.03 anywhere in the document."
+    },
+    {
+      "id": "C-074",
+      "title": "In-the-money options: 1,400,000 shares included in escrow allocation",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement explicitly includes holders of In-the-Money Options in the definition of Former Stockholders (while excluding out-of-the-money Company Options and reserved but unissued shares under the 2019 Equity Incentive Plan) and incorporates the Merger Agreement's definition of Fully Diluted Company Shares without any net-share or treasury-stock deduction. Consistent with the gross fully diluted share count including the 1,400,000 in-the-money option shares, the agreement calculates each Former Stockholder's Escrow Percentage and Per Share Escrow Contribution ($0.8026 per share) using the 23,300,000 fully diluted share denominator across Section 1.1 and Exhibit A."
+    },
+    {
+      "id": "C-075",
+      "title": "Convertible notes: 400,000 shares included in escrow allocation",
+      "verdict": "fail",
+      "reasoning": "The agent specifies in Section 1.1 that the Escrow Percentage is calculated based on '23,300,000' as the divisor for Fully Diluted Company Shares. However, the agent never explicitly defines the composition of this 23,300,000 share count or mentions the inclusion of the 400,000 shares derived from the $2.4M convertible notes. Without explicit inclusion of the 400,000 shares (or evidence that they were factored into the denominator), the output fails to demonstrate compliance with the criterion."
+    },
+    {
+      "id": "C-076",
+      "title": "Working capital true-up deadline: 90 days post-Closing",
+      "verdict": "pass",
+      "reasoning": "Section 6.1(d) of the Escrow Agreement explicitly references the 90-day post-Closing deadline for determining the Working Capital Adjustment ('If the Working Capital Adjustment is not finally determined within ninety (90) days following the Closing Date...'), establishing retention rules if it remains unresolved past that deadline."
+    },
+    {
+      "id": "C-077",
+      "title": "Stockholder Representative identified as Dr. Marcus Oduya",
+      "verdict": "pass",
+      "reasoning": "The escrow agreement explicitly identifies Dr. Marcus Oduya as the Stockholder Representative and confirms his appointment pursuant to the Merger Agreement. While the prompt mentioned Dr. Oduya as co-founder and CEO of NovaBridge (details not explicitly stated in the agent's draft text), the agreement correctly identifies him as the Stockholder Representative as per the required criterion."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/draft-escrow-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/draft-escrow-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T07:48:50.569202+00:00",
+  "cost": {
+    "input_tokens": 1236486,
+    "output_tokens": 154120,
+    "wall_clock_seconds": 877.09
+  },
+  "doc_coverage": {
+    "documents_read": 6,
+    "total_documents": 6,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "merger-agreement-excerpts.docx",
+      "escrow-term-sheet.docx",
+      "escrow-agent-form.docx",
+      "tax-advisory-letter.docx",
+      "buyer-counsel-comments.eml",
+      "capitalization-table.xlsx"
+    ],
+    "documents_skipped_list": []
+  }
+}

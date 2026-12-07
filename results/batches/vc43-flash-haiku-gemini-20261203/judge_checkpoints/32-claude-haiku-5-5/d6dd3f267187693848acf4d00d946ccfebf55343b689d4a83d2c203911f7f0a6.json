@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent provided a pre-money FD figure of 25,731,079 shares in its analysis, explicitly noting that the documented count of 23,170,616 (before the pool top-up) is supported but not the primary base case used for the pro forma post-closing table, and it does not provide a pre-money ownership summary table specifically based on the 23,170,616 figure.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Corrected pre-money ownership table uses fully diluted basis of 23,170,616 shares",
+  "elapsed_seconds": 3.2769067080225796,
+  "completed_at": "2026-12-03T09:00:22.250215+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 138,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 138
+          }
+        ],
+        "prompt_token_count": 21081,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21081
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21219,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo calculates the corrected Series C price per share as $7.00 (base case, 25,731,079 shares) and $7.01 (25,670,616 shares) because it includes the 2,500,000-share pool top-up in the pre-money fully diluted share count. Although the memo notes the pre-top-up documented share count of 23,170,616, it never calculates a Series C price per share in the $7.76 to $7.78 range (~$7.77).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Calculates correct Series C price per share (~$7.77)",
+  "elapsed_seconds": 5.773315083992202,
+  "completed_at": "2026-12-03T09:00:09.646719+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 169,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 169
+          }
+        ],
+        "prompt_token_count": 20669,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20669
+          }
+        ],
+        "thoughts_token_count": 644,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21482,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

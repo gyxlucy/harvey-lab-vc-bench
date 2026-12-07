@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the narrow scope of the fraud definition in Section 9.6 in Issue 12. Specifically, the agent points out that the definition limits knowledge to three specific officers, thereby excluding other officers, directors, and the Company itself from the scope of fraudulent conduct, which directly matches the criterion's requirement to flag the narrowness concerning officers and other parties.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_013: Identifies narrow fraud carve-out scope",
+  "elapsed_seconds": 2.4221193330013193,
+  "completed_at": "2026-12-04T02:34:11.023934+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 111,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 111
+          }
+        ],
+        "prompt_token_count": 13279,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13279
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13390,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

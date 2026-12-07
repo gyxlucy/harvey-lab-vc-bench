@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies in Section 6.1, Finding #6, and Appendix A (#5 and #6) that the spreadsheet's available pool figure of 1,275,000 is incorrect because it ignores the 175,000 forfeited shares that return to the pool under Plan §2.3. The agent correctly calculates the available pool as 1,450,000 (5,000,000 - 3,550,000 used shares).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Identifies option pool available shares miscalculation",
+  "elapsed_seconds": 5.649180208041798,
+  "completed_at": "2026-12-03T09:00:04.994551+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 152,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 152
+          }
+        ],
+        "prompt_token_count": 21162,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21162
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21314,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

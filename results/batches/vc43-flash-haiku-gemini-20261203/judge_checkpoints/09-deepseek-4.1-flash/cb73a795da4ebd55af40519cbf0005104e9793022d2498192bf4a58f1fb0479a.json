@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the capitalization error in Issue 4, but fails to identify the specific 225,000 share discrepancy or the specific error described in the criterion. The agent notes that 8,850,000 double-counts 450,000 options, stating that the correct number should be 8,625,000 per the Cap Table's own note, but the criterion required identifying a 225,000 discrepancy between 8,850,000 and 8,625,000. While the agent identifies the double-counting, it attributes the discrepancy to the 450,000 figure, failing to clearly match the 225,000 discrepancy mentioned in the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Identifies cap table arithmetic error (8,850,000 vs 8,625,000)",
+  "elapsed_seconds": 3.172811708995141,
+  "completed_at": "2026-12-03T07:57:26.738112+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 207,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 207
+          }
+        ],
+        "prompt_token_count": 10519,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10519
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10726,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

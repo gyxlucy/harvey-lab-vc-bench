@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Sections 5.1(b) and 5.2, as well as Exhibit A, explicitly address the fractional share rounding issue by rounding down the first 35 monthly installments to 83,333 shares and including a true-up in the 36th and final monthly installment (March 1, 2029) of 83,345 shares so that the total vests to exactly 4,000,000 shares.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Vesting schedule includes true-up in final month",
+  "elapsed_seconds": 3.3635160829871893,
+  "completed_at": "2026-12-03T08:38:12.975353+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 132,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 132
+          }
+        ],
+        "prompt_token_count": 16515,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16515
+          }
+        ],
+        "thoughts_token_count": 372,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17019,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the common stock outstanding as 10,450,000 shares in 'Table 4.1: Source comparison', 'Table 10.1', and Section 4. This figure is composed of 10,000,000 founders' shares and 450,000 shares from option exercises, consistent with the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct common stock outstanding count",
+  "elapsed_seconds": 3.4143004160141572,
+  "completed_at": "2026-12-03T09:00:18.654434+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 119,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 119
+          }
+        ],
+        "prompt_token_count": 21107,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21107
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21226,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

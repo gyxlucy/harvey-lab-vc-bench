@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly lists the Cascadia interest rate as '6% simple, actual/365' in both the summary table (Section 2A) and the conversion inputs (Section 7.2), which satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Cascadia interest rate: 6% simple interest",
+  "elapsed_seconds": 4.8131322910194285,
+  "completed_at": "2026-12-03T08:47:53.179866+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 89,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 89
+          }
+        ],
+        "prompt_token_count": 20998,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20998
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21087,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

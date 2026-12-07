@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's memo explicitly states, 'Because the Company is not an Exchange Act reporting company, the information requirement is practical' (Section V.I). Furthermore, in Section V.I, the agent references Rule 144 as applicable to a 'non-reporting issuer.' While the specific phrase 'never filed a registration statement' is not used verbatim, the memo confirms the company is a non-reporting, non-Exchange Act company, which satisfies the criterion's requirement to identify this status.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_008b: Company has never filed a registration statement with the SEC",
+  "elapsed_seconds": 2.7362683749524876,
+  "completed_at": "2026-12-03T08:57:53.636502+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 141,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 141
+          }
+        ],
+        "prompt_token_count": 18476,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18476
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18617,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

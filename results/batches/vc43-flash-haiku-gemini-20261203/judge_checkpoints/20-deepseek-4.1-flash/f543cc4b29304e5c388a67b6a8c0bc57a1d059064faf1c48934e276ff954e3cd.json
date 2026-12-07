@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's certificate states: 'The representations and warranties of the Company set forth in Article 3 of the Purchase Agreement are true and correct in all respects as of the Signing Date, and are true and correct in all respects as of the Closing Date... except where the failure... would not... have a Material Adverse Effect.' This construction applies the materiality qualifier to the Closing Date bring-down, but it is explicitly unqualified as of the Signing Date ('true and correct in all respects as of the Signing Date'). Thus, it meets the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Correct dual bring-down — unqualified as of Signing Date",
+  "elapsed_seconds": 2.998169375001453,
+  "completed_at": "2026-12-04T02:52:07.604331+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 148,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 148
+          }
+        ],
+        "prompt_token_count": 2758,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 2758
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 2906,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

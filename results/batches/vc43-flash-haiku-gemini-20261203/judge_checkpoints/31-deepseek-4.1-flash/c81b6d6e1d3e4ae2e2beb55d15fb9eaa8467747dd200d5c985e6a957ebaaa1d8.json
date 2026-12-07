@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly states in Section 7 (Key assumptions): 'Fully diluted capitalization (excluding notes): 8,200,000 shares (7,200,000 outstanding + 1,000,000 option pool)' and consistently uses these exact figures throughout the tables and analysis (e.g., Sections 2.1, 2.2, 3.2, 5.1, and 5.4).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Fully Diluted Capitalization stated as 8,200,000 shares (excl. notes)",
+  "elapsed_seconds": 2.678723999997601,
+  "completed_at": "2026-12-04T02:52:04.630014+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 9868,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9868
+          }
+        ],
+        "thoughts_token_count": 255,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10256,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

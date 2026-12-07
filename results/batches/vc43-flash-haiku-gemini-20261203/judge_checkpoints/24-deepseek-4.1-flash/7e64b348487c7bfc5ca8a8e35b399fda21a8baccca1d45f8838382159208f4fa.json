@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly defines the monthly vesting amount as 83,333 shares per month (rounding down from 83,333.33) in both the body of the agreement (Exhibit A) and the associated vesting table, which satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Vesting schedule uses correct rounding (83,333/month)",
+  "elapsed_seconds": 2.428981958015356,
+  "completed_at": "2026-12-04T02:57:47.605574+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 96,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 96
+          }
+        ],
+        "prompt_token_count": 10334,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10334
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10430,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

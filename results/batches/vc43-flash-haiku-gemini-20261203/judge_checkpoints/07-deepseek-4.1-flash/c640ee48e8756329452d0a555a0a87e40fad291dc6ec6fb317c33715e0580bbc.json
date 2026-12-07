@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Both documents satisfy the criterion. Exhibit D, Part 1 of the Convertible Note Purchase Agreement calculates the illustrative Cap Price as $45,000,000 / 11,800,000 = approximately $3.8136 per share (excluding the unallocated pool). Furthermore, Section A-1 of the drafting cover memo explicitly compares both denominator choices: $45,000,000 / 12,400,000 = $3.6290/share (if the 600,000 unallocated pool shares are included) versus $45,000,000 / 11,800,000 = $3.8136/share (if excluded), noting the ~$0.185/share spread and resulting dilution impact.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Provides or references correct cap price calculations",
+  "elapsed_seconds": 4.854501624999102,
+  "completed_at": "2026-12-03T07:58:23.840011+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 218,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 218
+          }
+        ],
+        "prompt_token_count": 14614,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14614
+          }
+        ],
+        "thoughts_token_count": 425,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15257,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

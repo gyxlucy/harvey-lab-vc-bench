@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1.1 defines the First Release Date as March 3, 2026 (12 months after the March 3, 2025 Closing Date), and Section 6.2(a) provides for the release on the First Release Date of 50% of the then-remaining Escrow Fund balance, less the aggregate Claimed Amounts of all then-pending and unresolved Claims (note that Section 6.2(a)(ii) also redundantly deducts previously disbursed amounts). The release percentage, timing, and netting for pending claims match the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct first release: 50% of then-remaining balance at 12 months",
+  "elapsed_seconds": 7.3814787499723025,
+  "completed_at": "2026-12-03T07:48:19.238612+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 152,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 152
+          }
+        ],
+        "prompt_token_count": 17577,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17577
+          }
+        ],
+        "thoughts_token_count": 721,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18450,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

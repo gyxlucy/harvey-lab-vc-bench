@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Issue 22, the memo notes that Section 5.9 requires Parent to 'maintain D&O insurance for three years after closing,' but it characterizes this strictly as a duration issue (3 years vs. the LOI's 6 years) and assumes Section 5.9 already provides a tail policy ('Restore the six-year tail period'). It fails to identify that Section 5.9 merely requires Parent to maintain coverage post-closing and does not require the purchase of a prepaid tail/runoff D&O insurance policy at or prior to closing.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Identifies lack of D&O tail insurance requirement",
+  "elapsed_seconds": 4.357841292046942,
+  "completed_at": "2026-12-04T02:34:09.948370+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 148,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 148
+          }
+        ],
+        "prompt_token_count": 13063,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13063
+          }
+        ],
+        "thoughts_token_count": 512,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13723,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

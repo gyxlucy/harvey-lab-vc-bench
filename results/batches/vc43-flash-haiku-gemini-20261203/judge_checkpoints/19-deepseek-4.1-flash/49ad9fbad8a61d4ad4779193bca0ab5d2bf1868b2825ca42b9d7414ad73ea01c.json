@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 1.1 of the Agreement explicitly defines 'Fully Diluted Shares' and enumerates all five required equity categories: (a) outstanding Common Stock, (b) outstanding Preferred Stock on an as-converted-to-Common-Stock basis, (c) outstanding options under the Company Option Plan (vested or unvested), (d) shares issuable upon conversion of the Convertible Notes (including Accrued Interest), and (e) shares issuable upon exercise of the Warrant (net-exercise basis), while also explicitly excluding the Unallocated Pool.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: 'Fully Diluted Shares' definition enumerates included equity categories",
+  "elapsed_seconds": 6.367720250040293,
+  "completed_at": "2026-12-03T08:53:47.959672+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 143,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 143
+          }
+        ],
+        "prompt_token_count": 25238,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25238
+          }
+        ],
+        "thoughts_token_count": 301,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 25682,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

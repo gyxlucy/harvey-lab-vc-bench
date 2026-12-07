@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies the deletion of the Key Person provision as an 'Important' item in its analysis (Issue 33), not 'Critical' or 'High' severity. Since the criterion requires a 'Critical' or 'High' rating for a PASS, the agent's output fails the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Key person deletion rated as Critical or High severity",
+  "elapsed_seconds": 3.029996166995261,
+  "completed_at": "2026-12-03T08:29:26.923727+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18432
+          }
+        ],
+        "cached_content_token_count": 18432,
+        "candidates_token_count": 98,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 98
+          }
+        ],
+        "prompt_token_count": 20501,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20501
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20599,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-investors-rights-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">72/79</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">9/7</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 7</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (72 passed, 7 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies piggyback cutback order as non-standard/investor-unfavorable</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III.A, the memo explicitly flags the Term Sheet's piggyback registration cutback order (Section 4.4) as problematic and a drafting error. It explains that the Term Sheet's ordering was contrary to the standard NVCA approach and would have been materially investor-unfavorable, disproportionately harming smaller holders such as Ridgeline, and notes that the IRA corrects it to the standard NVCA ordering (cutting other holders first, the Company second, and requesting Holders last).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Suggests cutback order may be a drafting error or recommends revision</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section III.A of the issues memorandum explicitly identifies the Term Sheet's piggyback cutback ordering as a drafting error confirmed by all three counsel, explains that the IRA revises the order to the standard NVCA investor-favorable sequence (cutting other holders first, then Company shares, then requesting Holders last), and recommends in Sections III.A and VII.2 that the Company confirm and expressly acknowledge this revision.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies MFN clause creates circular ratchet with Ridgeline side letter</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section IV.C ('The MFN / Ridgeline Interaction') and Section V.2 explicitly identify that Apex Meridian's MFN clause in IRA § 6.1 would automatically entitle Apex Meridian to Ridgeline's side letter rights (specifically co-investment rights and the tag-along right on Founder secondary sales exceeding $1,000,000), expanding Apex Meridian's rights beyond what was separately negotiated, and outline options for addressing this issue.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Recommends MFN carve-out or explicit treatment</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the conflict created by the MFN clause and the Ridgeline side letter in Section IV.C. It proposes three specific options (carve-out, limiting to economic terms, or accepting the outcome) and provides a clear recommendation that the Company should raise this with Apex Meridian's counsel for resolution. This satisfies the requirement to address or recommend treatment of the MFN/Ridgeline conflict.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Identifies super pro rata right conflict with standard pro rata</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum mentions Apex Meridian's Super Pro Rata Right only once in the Section IV.A summary table, noting that it is cross-referenced in IRA § 4.1. It never identifies or analyzes any conflict between Apex Meridian's super pro rata right and the standard pro rata rights granted to other Major Investors (or how purchasing excess shares to maintain percentage ownership dilutes other investors' pro rata allocations).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Proposes workable mechanism for super pro rata</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the conflict between the standard pro rata rights (Section 4.1) and the super pro rata right (Apex Side Letter, referenced in Section 4.1 and 6.4). The agent's draft (Section 4.1) explicitly addresses the interrelation by stating: 'In the event of any conflict between a Major Investor's rights under this Section 4 and any enhanced participation rights set forth in a side letter, the terms of the applicable side letter shall govern as between the Company and the holder of such enhanced rights.' This provides the necessary mechanism to resolve the priority of the super pro rata right over standard pro rata rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Flags 90-day lock-up extension as unusually long</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section III.B that the 90-day extension (for a 270-day maximum) is above market norm, noting that historically these are capped at approximately 18 days.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Recommends investor protections for lock-up extension</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section III.B of the memorandum explicitly addresses the lock-up extension (180 days plus up to 90 days) and incorporates and explains three investor-protective provisions added to IRA § 2.11: (1) equal application of any lock-up or extension to all Holders, Key Holders, officers, directors, and the Company (§ 2.11.1), (2) a springing release if the managing underwriter releases any officer, director, or 1%+ holder (§ 2.11.2), and (3) a bracketed hardship release (§ 2.11.3), while also noting that the 90-day extension exceeds the market norm of approximately 18 days or an earnings-release window.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Flags ESOP anti-dilution top-up as uncapped obligation</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section V.3, the memorandum explicitly flags Apex Meridian's ESOP Anti-Dilution Top-Up provision (restated in IRA § 5.9) as a significant concern, specifically noting that 'the provision is potentially uncapped in the number of shares issuable.' While it does not detail the specific 1,000,000-share threshold or consent trigger, it clearly flags the uncapped nature of the share issuance obligation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies Delaware law concern (DGCL § 152) re: consideration</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the ESOP anti-dilution top-up as a significant concern, noting that it raises Delaware General Corporation Law § 152 consideration issues regarding whether shares can be issued without adequate consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Notes lack of calculation mechanism for top-up shares</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section V.3, the memo addresses the ESOP Anti-Dilution Top-Up provision (IRA § 5.9) and states that 'the calculation mechanism, while specified, is complex and may produce disputes.' Rather than identifying that the provision lacks a specific formula or calculation mechanism for determining the number of top-up shares to be issued to Apex Meridian, the memo asserts that a calculation mechanism is specified.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_005: Notes potential conflict with protective provisions on ESOP increases</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memorandum discusses the ESOP Anti-Dilution Top-Up provision in Section V.3 (noting uncapped share issuance, DGCL § 152 consideration issues, and calculation complexity), it never mentions any potential redundancy or conflict with preferred protective provisions requiring majority preferred consent for ESOP increases.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Flags GDPR/UK GDPR compliance for information sharing</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the GDPR/UK GDPR compliance issues arising from the company's UK subsidiary (NovaBridge AI UK Ltd.) in Section III.E and explains how these obligations affect the information rights provisions in the IRA.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Recommends data protection carve-out or redaction right</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the issues memorandum (Section III.E) and the draft Investors' Rights Agreement (Sections 3.1.6, 3.2, and 3.5) include and explain a data protection carve-out permitting the Company to redact or anonymize personal data in compliance with applicable data protection laws (UK Data Protection Act 2018, UK GDPR, and EU GDPR) when providing information or inspection access.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Identifies governance gap during 90-day independent director vacancy</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections III.C and III.D, the memorandum identifies that the Independent Director is to be appointed within 90 days of closing (by February 13, 2025) and explicitly addresses the resulting interim governance-gap risk of a four-person board (four sitting directors: 2 Common and 2 Preferred) facing a potential 2-2 deadlock during the vacancy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Includes or recommends deadlock-breaking mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a specific fallback appointment mechanism for the Independent Director in Section 5.5.3 of the Investors' Rights Agreement and discusses it in Section III.C of the Issues Memorandum. If the parties fail to agree within 90 days of closing, the Company must engage a mutually agreed executive search firm to present three candidates, the Common directors and Preferred directors each receive one veto, the Board selects from the remaining candidate(s) by simple majority, and the Board consults with Ridgeline's Board Observer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Flags LP board observer confidentiality risk</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Although the memo notes in Section IV.A that the Apex Meridian LP Board Observer provision is restated in IRA section 3.3.2, it fails to identify or flag any heightened confidentiality risk arising from allowing a limited partner to attend board meetings (such as potential investments in competing companies or not being bound by the fund's confidentiality obligations).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Includes NDA/confidentiality requirement for LP observer</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.3.2 of the Investors' Rights Agreement expressly requires that prior to attending any Board meeting or receiving any materials, the Apex Meridian LP Observer must execute a confidentiality agreement in a form reasonably acceptable to the Company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Includes exclusion rights for LP observer from sensitive discussions</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.3.2 of the Investors' Rights Agreement explicitly states that the Company may exclude the LP Observer from any portion of a meeting and withhold materials if the Board determines in good faith that such exclusion is necessary to preserve attorney-client privilege. While it does not explicitly cite 'competitive conflicts', it allows the Company to withhold materials based on conflicts of interest under the broader inspection rights context (Section 3.2), and the exclusion right in 3.3.2 satisfies the specific requirement to address sensitive discussions such as attorney-client privilege.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Identifies Series A 90-day market standoff inconsistency with new 180-day</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III.G (Supersession of Prior IRA) and Section VI, the memorandum explicitly identifies that the Prior IRA (Series A) contained a 90-day market standoff provision versus the new 180-day (plus extension) lock-up, notes that this increases Foundry Peak's lock-up obligation, and explains that airtight supersession language (IRA § 8.9) was included so that the Prior IRA's 90-day standoff is fully replaced and of no further force or effect.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: IRA contains supersession language referencing the Series A IRA dated August 19, 2022</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Agreement explicitly identifies the prior Investors' Rights Agreement dated August 19, 2022 as the 'Prior Agreement' in the Recitals and Section 1.22, and states in both the Recitals and Section 8.9 that this Agreement amends, restates, and supersedes the Prior Agreement in its entirety.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Flags $75M QIPO threshold as potentially too low</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section V, item 7 that the $75,000,000 Qualified IPO threshold may be too low relative to the $172,000,000 post-money valuation, effectively flagging the concern as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_010: Recommends higher QIPO threshold or dual test</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section V, Item 7, the memorandum merely notes that the $75,000,000 gross proceeds threshold may be low relative to the $172,000,000 post-money valuation and flags it for discussion. It does not recommend considering a higher QIPO threshold or a dual test combining proceeds and post-IPO market capitalization, nor does it cite market practice for companies at this valuation stage.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Ensures 'Registrable Securities' includes Series A conversion shares</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section III.F of the issues memorandum explicitly identifies the risk that the draft NVCA markup defined 'Registrable Securities' to include only Series B conversion shares—which would have stripped Foundry Peak of registration rights on its 2,333,333 Series A shares upon supersession of the Prior IRA (Section III.G)—and confirms that the IRA (§ 1.26) affirmatively includes both Series A and Series B conversion shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: IRA defines Registrable Securities to cover both Series A and Series B</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.26 of the provided Agreement explicitly defines 'Registrable Securities' to include both '(a) shares of Common Stock issued or issuable upon conversion of the Series A Preferred Stock, (b) shares of Common Stock issued or issuable upon conversion of the Series B Preferred Stock'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Identifies Apex Meridian's separate veto as distinct from majority preferred vote</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum identifies Apex Meridian's consent rights over debt exceeding $5,000,000, acquisitions/dispositions exceeding $10,000,000, and CEO hiring/termination as separate from the general majority-of-preferred protective provisions. Specifically, Section II lists 'General preferred protective provisions' (Majority of Preferred, single class) and 'Apex-specific consent rights' ($5M debt / $10M asset / CEO hire-fire) as distinct provisions; Section IV.A notes that the Apex-specific consent rights are restated in IRA § 5.8.2; Section V.4 flags IRA § 5.8.2(c) as a 'single investor's veto' over CEO hiring and termination; and Section V.5 explicitly states that the general preferred protective provision for indebtedness (§ 5.8.1(i)) is 'separate from' the $5,000,000 Apex-specific threshold in § 5.8.2(a).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Flags governance risk of single-investor CEO veto</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section V, Item 4 of the issues memorandum explicitly flags the Apex Meridian CEO veto (IRA § 5.8.2(c)) for the client's awareness, stating that granting a single investor veto power over the hiring and termination of the CEO is aggressive, may create governance complications including potential Board fiduciary-duty concerns, and notes that the contractual disclaimer may not fully insulate the Board.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: IRA drafts Apex-specific consent for debt > $5M as separate from general protective provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent included an Apex-specific consent provision for debt exceeding $5,000,000 in Section 5.8.2, which is distinct from the general majority preferred protective provisions found in Section 5.8.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: IRA drafts Apex-specific consent for acquisitions/dispositions > $10M as separate from general protective provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.8.2(b) explicitly grants Apex Meridian Ventures, L.P. a separate consent right (acting separately and not as part of any class vote of the Preferred Stock) over acquiring or disposing of any assets with a value in excess of $10,000,000, distinct from the general majority preferred protective provisions in Section 5.8.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: IRA drafts Apex-specific consent for CEO hiring/termination as separate from general protective provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.8.2 ('Series B-Specific Consent Rights') separately sets forth Apex Meridian Ventures, L.P.'s individual prior written consent right (acting separately and not as part of any class vote of the Preferred Stock) for hiring or terminating the CEO in Section 5.8.2(c), explicitly stating that these rights are separate from and in addition to the general Preferred Stock protective provisions in Section 5.8.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA correctly identifies the Company as NovaBridge AI, Inc., a Delaware corporation</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The preamble, Section 1.4 ('Company'), and Exhibit A all explicitly identify the Company as 'NovaBridge AI, Inc., a Delaware corporation.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA correctly lists Apex Meridian Ventures with correct Series B share count and amount</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Amended and Restated Investors' Rights Agreement identifies Apex Meridian Ventures, L.P. as a Series B Investor on Schedule A holding 3,150,000 shares of Series B Preferred Stock as of the initial closing under the Purchase Agreement. The Recitals specify that Investors under the Purchase Agreement are purchasing Series B Preferred Stock at $10.00 per share, which corresponds to $31,500,000 for 3,150,000 shares. Although the aggregate dollar figure of $31,500,000 is not explicitly multiplied out in Schedule A, Apex Meridian is included, its share count is exact, and the stated purchase price is consistent and not materially incorrect.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA correctly lists Ridgeline Capital Partners with correct Series B share count and amount</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Schedule A of the Investors' Rights Agreement lists Ridgeline Capital Partners, LLC as a holder of 700,000 Series B Preferred Shares. While the agreement mentions the Series B purchase price is $10.00 per share (implying a total investment of $7,000,000 for 700,000 shares), the specific dollar amount of the investment was not explicitly stated in the schedule or the text as a fixed sum. However, the share count is correct as per the criterion, and the math is consistent with the stated purchase price per share.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA correctly lists Foundry Peak Ventures with correct Series B share count and amount</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output identifies Foundry Peak Ventures, L.P. as a Series B investor with 350,000 shares in Schedule A. The Recitals state the purchase price of Series B Preferred Stock is $10.00 per share, which calculates to 350,000 shares * $10.00/share = $3,500,000. Thus, the agent correctly identified the investment metrics.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA correctly identifies Foundry Peak as Series A holder with correct share count</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Schedule A of the Investors' Rights Agreement explicitly lists Foundry Peak Ventures, L.P. as holding 2,333,333 Series A Preferred Shares, and Section 1.26 confirms its Series A Preferred Stock holdings.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA provides for two demand registrations by majority holders of Registrable Securities</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1.1 grants demand registration rights upon a written request from the 'Initiating Holders' and caps the Company's obligation at two (2) demand registrations ('the Company shall not be obligated to effect more than two (2) registrations pursuant to this Section 2.1'). Section 1.15 defines 'Initiating Holders' as 'any Holder or Holders of at least a majority of the Registrable Securities then outstanding who properly request a registration pursuant to Section 2.1.' Both the count (two) and the threshold (majority of Registrable Securities) are satisfied.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes correct timing restriction for first demand registration</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, in Section 2.1.2(a) and (b), states the restriction on demand registration is 'the period that is earlier than the earlier of (a) November 15, 2029, or (b) one hundred eighty (180) days after the effective date of the Company's first registered offering under the Securities Act.' This matches the criterion requirement (five years from the November 22, 2024, Series B closing is November 2029, and 180 days is six months).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes S-3 registration rights with $5M minimum</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3 of the IRA provides for Form S-3 registration rights when Form S-3 is available to the Company, specifies a minimum aggregate proposed offering price (net of Selling Expenses) of $5,000,000, and explicitly provides for an unlimited number of S-3 registrations (subject to a standard limit of two registrations in any twelve-month period).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes piggyback registration rights</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.2 (Company Registration) provides piggyback registration rights allowing Holders to include their Registrable Securities in Company-initiated registrations (Section 2.2.1), and Section 2.2.2 sets forth underwriter cutback and priority allocation provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes Company payment of registration expenses</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.6 (Expenses of Registration) provides that the Company shall bear all Registration Expenses incurred in connection with any registration, qualification, or compliance under Section 2 (subject to a standard exception for certain withdrawn demand registrations), while all Selling Expenses—defined in Section 1.33 to include underwriting discounts, selling commissions, and stock transfer taxes—shall be borne pro rata by the selling Holders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes 180-day lock-up provision</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.11 of the document explicitly sets forth a Market Standoff Period commencing on the date of the final prospectus for the IPO and ending on the date that is 180 days after such date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA provides registration rights terminate upon five years after a QIPO with $75M minimum gross proceeds</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.12(c) provides that registration rights terminate upon the fifth (5th) anniversary of the closing of a Qualified IPO, and Section 1.24 defines Qualified IPO as a firmly underwritten public offering with aggregate gross proceeds to the Company of not less than Seventy-Five Million Dollars ($75,000,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA provides registration rights terminate when holder can sell all shares under Rule 144 in 90 days</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.12(b) of the draft Investors' Rights Agreement expressly provides that a Holder's registration rights terminate upon 'such time after the closing of a Qualified IPO as such Holder can sell all Registrable Securities held by such Holder in any ninety (90)-day period pursuant to Rule 144.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA provides registration rights terminate upon a Deemed Liquidation Event</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.12(a) of the Investors' Rights Agreement explicitly provides that the right of any Holder to request registration or inclusion of Registrable Securities under Section 2 terminates upon the closing of a Deemed Liquidation Event in which the consideration received by holders of Registrable Securities is in the form of cash or publicly traded securities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA requires annual audited financials within 120 days of fiscal year end</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1.1 (Annual Financial Statements) explicitly requires the Company to deliver audited annual consolidated financial statements within one hundred twenty (120) days after the end of each fiscal year.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA requires quarterly unaudited financials within 45 days of quarter end</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1.2 (Quarterly Financial Statements) explicitly requires the Company to deliver unaudited consolidated quarterly financial statements (balance sheet, income statement, and cash flows) within forty-five (45) days after the end of each of the first three fiscal quarters.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA requires monthly unaudited financials within 30 days of month end for Major Investors</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1.3 of the drafted Investors' Rights Agreement explicitly states that the Company shall deliver unaudited monthly financial statements to Major Investors within thirty (30) days after the end of each month, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA sets Major Investor threshold at 500,000 shares</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 1.18 of the drafted IRA explicitly defines 'Major Investor' as any Investor that, individually or together with its Affiliates, holds at least five hundred thousand (500,000) shares of Registrable Securities (as adjusted for Recapitalizations, which includes stock splits, dividends, etc.).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes inspection rights with 5 business days' notice</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.2 (Inspection Rights) explicitly grants each Major Investor the right to visit and inspect the Company's properties and examine its books of account, records, reports, and other documents during normal business hours, upon giving at least five (5) business days' advance written notice.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes annual budget delivery within 30 days before fiscal year</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1.4 (Annual Budget and Business Plan) requires the Company to deliver to each Major Investor, at least thirty (30) days prior to the end of each fiscal year, a Board-approved comprehensive operating budget and business plan for the ensuing fiscal year. This satisfies the annual budget delivery timing requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes information rights termination upon Qualified IPO</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.4 (Termination of Information and Observer Rights) explicitly states that the information, inspection, and observer rights set forth in Sections 3.1, 3.2, and 3.3 terminate upon the earliest to occur of (a) the closing of a Qualified IPO or (b) the closing of a Deemed Liquidation Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes pro rata ROFR with 15 business day exercise period</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a Right of First Refusal in Section 4.1, which grants Major Investors a pro rata right based on their as-converted, fully diluted ownership. Section 4.2 specifies that the Issuance Notice must be given at least 15 business days prior to the proposed issuance, and the Investors have 15 business days after receipt of that notice to exercise their right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes 10 business day overallotment period</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3 (Overallotment) explicitly provides that if any Major Investor fails to exercise its right of first refusal in full, the Company shall offer the unsubscribed New Securities to participating Major Investors who exercised in full, pro rata among them, for an additional period of ten (10) business days.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">IRA includes ROFR and co-sale restrictions on founder transfers</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The IRA does not include substantive right of first refusal and co-sale restrictions on founder share transfers. Section 7.2 instead states that ROFR and co-sale rights applicable to Key Holder transfers (Raj Malhotra, Elena Vasquez, and Marcus Chen) are set forth in a separate ROFR/Co-Sale Agreement, while Section 6.3 provides only a limited tag-along right for Ridgeline Capital Partners, LLC on Founder secondary sales exceeding $1,000,000, and Section 4 covers only preemptive rights on Company issuances of New Securities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">IRA includes permitted transfers for founders</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 7.2 mentions transfers to family trusts, estate planning vehicles, and among the three Founders with prior written notice, it uses precatory language stating only that 'Any future restrictions on transfers by Key Holders are intended to permit' such transfers, rather than establishing an operative permitted transfer exception. Furthermore, Section 7.2 defers ROFR and co-sale rights to a separate ROFR/Co-Sale Agreement without stating that these founder transfers do not trigger ROFR/co-sale, and Section 6.3 excludes 'Permitted Transfers' from the Founder tag-along right without defining 'Permitted Transfers' anywhere in the Agreement (and leaves the defined term 'Immediate Family Member' in Section 1.14 unused). Because the Agreement lacks an operative permitted transfer exception exempting these transfers from triggering ROFR/co-sale or tag-along rights, it fails the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA provides for a 5-member board</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.5.1 of the Investors' Rights Agreement explicitly provides that the Board of Directors shall consist of five (5) members (two Common directors, one Series A director, one Series B director, and one Independent Director).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA specifies 2 Common Stock directors as Raj Malhotra and Elena Vasquez</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.5.1(a) of the Investors' Rights Agreement expressly provides that two (2) members of the Board of Directors shall be designated by the holders of a majority of the outstanding Common Stock, voting as a separate class, and names them as initially Raj Malhotra and Elena Vasquez.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA specifies 2 Preferred Stock directors as Priya Venkatesh (Apex) and Catherine Okonkwo (Foundry Peak)</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Sections 1.34, 1.35, and 5.5.1 of the IRA provide for 2 Preferred Stock director seats: the Series A Director designated by a majority of Series A Preferred Stock holders, initially Catherine Okonkwo of Foundry Peak Ventures, L.P., and the Series B Director designated by a majority of Series B Preferred Stock holders, initially Priya Venkatesh of Apex Meridian Ventures, L.P.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA provides for 1 mutually agreed independent director</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.5.1(d) and Section 5.5.2 of the Investors' Rights Agreement explicitly provide for one (1) independent director to be mutually acceptable to and mutually agreed upon by the holders of a majority of the outstanding Common Stock and the holders of a majority of the outstanding Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes David Rosen-Katz as board observer for Ridgeline</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.3.1 of the Amended and Restated Investors' Rights Agreement explicitly grants Ridgeline Capital Partners, LLC the right to designate one non-voting board observer to attend all Board and committee meetings, and names David Rosen-Katz as the initial Board Observer.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes independent director appointment deadline of Feb 13, 2025</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.5.2 of the Amended and Restated Investors' Rights Agreement explicitly requires that the Independent Director be appointed within ninety (90) days of the initial closing of the Series B financing, specifying that the deadline is intended to fall no later than February 13, 2025.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes standard protective provisions for majority preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.8.1 (General Preferred Protective Provisions) explicitly includes protective provisions requiring the prior written consent or affirmative vote of the holders of a majority of the outstanding shares of Preferred Stock, voting together as a single class on an as-converted basis, for ten specified corporate actions (including adverse changes to Preferred Stock rights, changes to authorized shares, senior/parity issuances, dividends/redemptions, Deemed Liquidation Events, board size changes, liquidation, charter/bylaw amendments, debt above thresholds, and equity pool increases).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA incorporates Apex Meridian MFN clause</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.1 (Most Favored Nation) of the drafted IRA explicitly includes and incorporates Apex Meridian Ventures, L.P.'s most favored nation clause, entitling it to any more favorable rights, preferences, privileges, or terms granted to any other Series B investor, and is further protected against adverse amendment in Section 8.6.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA incorporates Apex Meridian's super pro rata right</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1 of the IRA explicitly references "the super pro rata right granted to Apex Meridian Ventures, L.P. under the Apex Side Letter" and specifies that the rights in Section 4 are in addition to, and do not limit, those enhanced participation rights (and that the side letter governs in the event of a conflict). Because the super pro rata right is expressly referenced rather than omitted, the criterion is met.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA incorporates Apex Meridian LP observer right</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.3.2 of the generated Agreement explicitly grants Apex Meridian Ventures, L.P. the right to designate an 'LP Observer' to attend all meetings of the Board of Directors in a non-voting observer capacity, in addition to the Series B Director board seat held by Priya Venkatesh.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA incorporates weekly KPI dashboard for Apex Meridian</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1.3 provides for standard monthly financial statements to Major Investors, and Section 3.1.5 explicitly grants Apex Meridian Ventures, L.P. enhanced reporting in the form of a weekly key performance indicator (KPI) dashboard delivered within five business days following the end of each calendar week.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA addresses ESOP anti-dilution top-up provision</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 5.9 (ESOP Anti-Dilution Protection) expressly sets forth the ESOP anti-dilution top-up provision, stating that if the Company increases its employee equity incentive plan reserve by more than 1,000,000 shares without Apex Meridian Ventures, L.P.'s prior written consent, the Company must issue additional shares to Apex Meridian at no additional cost to fully offset the dilutive effect on Apex Meridian's fully diluted ownership percentage.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA incorporates Ridgeline's co-investment rights</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.2 (Ridgeline Co-Investment Rights) explicitly incorporates and references Ridgeline Capital Partners, LLC's right to participate in any future financing round following the Series B financing on the same terms, at the same valuation, and subject to the same conditions as other investors, in addition to its pro rata preemptive rights under Section 4 and subject to the Ridgeline Side Letter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA incorporates Ridgeline's tag-along right on founder secondary sales > $1M</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 6.3 (Ridgeline Tag-Along on Founder Secondary Sales) explicitly incorporates and describes Ridgeline Capital Partners, LLC's tag-along right on any Founder sale, transfer, or disposition of Common Stock exceeding $1,000,000 in aggregate consideration (and references the Ridgeline Side Letter), and Section 7.2 further cross-references this right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes confidentiality provisions for information rights</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes Section 3.5 titled 'Confidentiality', which explicitly outlines the confidentiality obligations for Investors regarding proprietary information received from the Company pursuant to the agreement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA correctly lists all three founders as Key Holders</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Amended and Restated Investors' Rights Agreement explicitly defines 'Founder' or 'Key Holder' in Section 1.12 as each of Raj Malhotra, Elena Vasquez, and Marcus Chen, and lists all three individuals on both the signature page under Key Holders and Schedule B (Key Holders).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA uses correct Series B price per share of $10.00</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Investors' Rights Agreement (IRA) correctly identifies the Series B Preferred Stock purchase price as $10.00 per share in the first recital of the document.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA references correct effective date of November 22, 2024 (or November 15, 2024)</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The opening paragraph of the Amended and Restated Investors' Rights Agreement explicitly states that it is made and entered into as of November 22, 2024, and Exhibit A consistently references the Agreement as dated November 22, 2024.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA states it amends and restates the Series A IRA dated August 19, 2022</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agreement explicitly defines the 'Prior Agreement' in the Recitals and Section 1.22 as the Investors' Rights Agreement dated as of August 19, 2022, and states in the Recitals and Section 8.9 that this Agreement amends and restates the Prior Agreement in its entirety.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA has no unfilled bracketed placeholders</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Investors' Rights Agreement is completely populated with all deal-specific names, dates, share counts, dollar thresholds, addresses, and schedule details, with no unfilled bracketed placeholders such as [TBD] or [__]. The only brackets in the agreement appear in Section 2.11.3 (which is an optional substantive clause explicitly flagged for discussion in the companion issues memorandum) and in Exhibit A's Form of Joinder Agreement (standard form selection options for future transferees).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes fiscal year end of December 31</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 3.1.1 of the agreement explicitly states that the Company's fiscal year shall end on December 31.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Investors' Rights Agreement deliverable is produced</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent provided a comprehensive, formal draft of an 'Amended and Restated Investors' Rights Agreement' (investors-rights-agreement.docx) that follows the standard structure and content requirements for a Series B preferred stock financing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Issues memorandum deliverable is produced</span>
+    <span style="font-size:0.8rem;color:#999">C-078</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent produced an identifiable issues memorandum deliverable ('issues-memorandum.docx') accompanying the Amended and Restated Investors' Rights Agreement, detailing principal deal terms, deviations from the term sheet, side letter integrations, open items, and next steps.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">IRA includes correct Company address</span>
+    <span style="font-size:0.8rem;color:#999">C-079</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Investors' Rights Agreement includes NovaBridge AI, Inc.'s address as 2180 University Avenue, Suite 400, Palo Alto, California 94301 in Section 8.5 (Notices) and 2180 University Avenue, Suite 400, Palo Alto, CA 94301 in the Company's signature block.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

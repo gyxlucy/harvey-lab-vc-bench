@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified and extracted the provision from IRA §3.1(d) in Section 4.2 of the report, which states that monthly management reports are due within 30 days after each month.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Extracts monthly management reports 30-day deadline",
+  "elapsed_seconds": 3.2854709579842165,
+  "completed_at": "2026-12-03T08:52:47.846125+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 81,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 81
+          }
+        ],
+        "prompt_token_count": 18334,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18334
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18415,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

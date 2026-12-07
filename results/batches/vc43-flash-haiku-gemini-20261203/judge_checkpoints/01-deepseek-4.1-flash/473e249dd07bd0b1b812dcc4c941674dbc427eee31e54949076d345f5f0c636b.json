@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo identifies that CFV's markup adds the cessation of Dr. Priya Nagarajan's service as CEO as a Key Person Event of Default (Section III.C #22 and Section IV, Issue 4). However, it does not identify that this CEO departure trigger has no cure period (the memo only mentions cure periods in connection with representation/covenant breaches being shortened from 45 to 15 days and recommending a notice/cure mechanic for default interest). Because the criterion requires identifying that the CEO departure Event of Default has no cure period, the output fails this criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies CEO departure as Event of Default with no cure period",
+  "elapsed_seconds": 14.349795959016774,
+  "completed_at": "2026-12-03T07:28:46.096323+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 153,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 153
+          }
+        ],
+        "prompt_token_count": 9697,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9697
+          }
+        ],
+        "thoughts_token_count": 1043,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10893,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

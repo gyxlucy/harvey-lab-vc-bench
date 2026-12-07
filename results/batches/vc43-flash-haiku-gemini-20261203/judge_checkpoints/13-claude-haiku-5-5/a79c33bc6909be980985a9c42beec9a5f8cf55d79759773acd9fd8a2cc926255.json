@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The Investors' Rights Agreement lists Ridgeline Capital Partners, LLC in Schedule A as holding 700,000 shares of Series B Preferred Stock. Based on the purchase price of $10.00 per share stated in Recital A, 700,000 shares correspond to an investment of $7,000,000, which satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "IRA correctly lists Ridgeline Capital Partners with correct Series B share count and amount",
+  "elapsed_seconds": 4.327248417015653,
+  "completed_at": "2026-12-03T07:58:18.657557+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 16384
+          }
+        ],
+        "cached_content_token_count": 16384,
+        "candidates_token_count": 121,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 121
+          }
+        ],
+        "prompt_token_count": 19565,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 19565
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19686,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

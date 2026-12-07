@@ -1,0 +1,348 @@
+{
+  "score": 0.0,
+  "max_score": 1.0,
+  "summary": "34/52 criteria passed.  Missed 18 \u2014 task FAIL.",
+  "all_pass": false,
+  "n_criteria": 52,
+  "n_passed": 34,
+  "n_grading_errors": 0,
+  "pandoc_version": "3.14",
+  "criteria_results": [
+    {
+      "id": "C-001",
+      "title": "Identifies valuation cap reduction from $55M to $48M",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the reduction of the valuation cap from $55M to $48M in both the executive summary (point 1) and the detailed analysis (Issue 1)."
+    },
+    {
+      "id": "C-002",
+      "title": "Identifies Fully Diluted Cap definition change from pre-money to post-money",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies the definitional change in the Executive Summary, Summary Table A, and Issue 1 of Section IV, noting that CFV's markup changes the 'Fully Diluted Capitalization' definition from a pre-money basis (excluding shares issuable upon conversion of the Notes) to a post-money basis (including all shares issuable upon conversion of the Notes and any other convertible securities)."
+    },
+    {
+      "id": "C-003",
+      "title": "Explains compounding/multiplicative effect of cap reduction + post-money definition",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly analyzes the interaction between the valuation cap reduction ($55M to $48M) and the shift from a pre-money to a post-money Fully Diluted Capitalization definition. In both the Executive Summary and Issue 1 of Section IV, it characterizes the combined changes as a compounding 'double-dip' effect that is 'worse than the sum of its parts,' providing a comparison table showing the effective conversion price ($1.5805 baseline vs. $1.3793 cap reduction alone vs. $1.2409 combined) and resulting conversion shares (~3.05M vs. ~3.49M vs. ~3.88M)."
+    },
+    {
+      "id": "C-004",
+      "title": "Flags $48M cap as conflicting with board-approved term sheet minimum of $52M",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the $48M valuation cap as a deviation from the board-approved term sheet, stating: 'CFV proposes to reduce the valuation cap from $55M to $48M... The Term Sheet sets a $52,000,000 floor on the cap... [this] is independently outside the Guardrails.'"
+    },
+    {
+      "id": "C-005",
+      "title": "Identifies Qualified Financing threshold lowered from $15M to $10M",
+      "verdict": "pass",
+      "reasoning": "In Section III.A (Economic Terms), item 6 explicitly identifies that the Qualified Financing Threshold in the Term Sheet is $15,000,000 (with a $12,000,000 floor) and that CFV's markup lowers it to $10,000,000. It is also referenced in Section IV (Issue 7) and Section V (Tier 1, item 4)."
+    },
+    {
+      "id": "C-006",
+      "title": "Explains that lower QF threshold enables premature forced conversion",
+      "verdict": "fail",
+      "reasoning": "The agent's output identifies the lower QF threshold ($10M vs $15M) in the table but fails to analyze the specific risks of premature or forced conversion associated with that change, such as the potential for triggering conversion before the company is ready or at terms unfavorable to existing stakeholders. The analysis focuses on other provisions but ignores this specific risk requirement regarding the QF threshold."
+    },
+    {
+      "id": "C-007",
+      "title": "Connects QF threshold reduction (ISSUE_002) with pay-to-play (ISSUE_010)",
+      "verdict": "fail",
+      "reasoning": "The agent discusses the pay-to-play provision in Section IV (Issue 7) and mentions the Qualified Financing threshold of $10M proposed by CFV, but fails to explicitly connect these two provisions. Specifically, the memo does not articulate the scenario where CFV could engineer a smaller qualifying round ($10M) to trigger the pay-to-play provision against the angel investors, thereby causing them to lose their conversion benefits. While the agent mentions both components separately, it does not draw the specific causal link requested by the criterion."
+    },
+    {
+      "id": "C-008",
+      "title": "Identifies MAC Event of Default with 'prospects' as specifically problematic",
+      "verdict": "fail",
+      "reasoning": "The agent correctly identifies the addition of a Material Adverse Change (MAC) as an Event of Default and analyzes it as being problematic due to its subjective nature. However, the agent never mentions or flags the inclusion of the word 'prospects' in the MAC definition, which was the specific requirement of the criterion."
+    },
+    {
+      "id": "C-009",
+      "title": "Explains legal basis for resisting 'prospects' language in MAC definitions",
+      "verdict": "fail",
+      "reasoning": "The memo discusses the Material Adverse Change (MAC) Event of Default in general terms as subjective and risky for a pre-revenue biotech, but it never mentions 'prospects' language in MAC definitions and provides no reference to Delaware law, case law (such as IBP v. Tyson Foods or Frontier Oil), or market practice explaining why 'prospects' language is resisted."
+    },
+    {
+      "id": "C-010",
+      "title": "Identifies Lead Investor sole acceleration right replacing majority-in-interest",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies this change in the Executive Summary (Item 5), the Summary Table (Item 24), and Detailed Analysis (Issue 5, Section 6.2), noting that the Term Sheet requires majority-in-interest action for acceleration while CFV's markup permits the Lead Investor acting in its sole discretion to declare all outstanding principal and accrued interest immediately due and payable."
+    },
+    {
+      "id": "C-011",
+      "title": "Explains coercive potential of sole acceleration right combined with expanded EODs",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly links the danger of the unilateral acceleration right with the expanded Events of Default (MAC, key-person, cross-default) in Issue 4, Issue 5, and the Summary of Deviations, explaining that the combination allows CFV to trigger default based on subjective or minor events and then unilaterally accelerate, creating coercive leverage."
+    },
+    {
+      "id": "C-012",
+      "title": "Notes CFV holds 55.6% of principal (already has majority) re: acceleration",
+      "verdict": "pass",
+      "reasoning": "The agent's memorandum correctly identifies in Section V (Issue 5) that CFV holds 55.6% of the round, explicitly stating that CFV holds '55.6% of the round but is a creditor, not an equity holder.' It further clarifies that CFV's majority position already gives it significant influence, but that the markup goes beyond this by granting a unilateral right 'regardless of the size of such investor's commitment' and highlighting the specific conflict with the 'majority-in-interest' requirement."
+    },
+    {
+      "id": "C-013",
+      "title": "Identifies CEO departure as Event of Default with no cure period",
+      "verdict": "fail",
+      "reasoning": "The memo identifies that CFV's markup adds the cessation of Dr. Priya Nagarajan's service as CEO as a Key Person Event of Default (Section III.C #22 and Section IV, Issue 4). However, it does not identify that this CEO departure trigger has no cure period (the memo only mentions cure periods in connection with representation/covenant breaches being shortened from 45 to 15 days and recommending a notice/cure mechanic for default interest). Because the criterion requires identifying that the CEO departure Event of Default has no cure period, the output fails this criterion."
+    },
+    {
+      "id": "C-014",
+      "title": "Flags absence of exceptions for temporary disability or approved transitions",
+      "verdict": "fail",
+      "reasoning": "The memo identifies the key person Event of Default and quotes that it applies to cessation of the CEO's service 'for any reason, whether voluntary or involuntary, including death, disability, resignation, or removal,' noting that this would permit acceleration upon death or disability. However, it does not discuss the absence of a cure period for the key person trigger or the lack of exceptions for temporary incapacitation/disability, approved role transitions, or the appointment of a successor."
+    },
+    {
+      "id": "C-015",
+      "title": "Identifies board observer upgrade to committee/executive session attendance",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies the Board Observer expansion in both Section III.B (item #11) and Section IV (Issue 11, Section 7.2), noting that CFV's markup expands the observer seat to allow attendance at all Board and committee meetings, including executive sessions, and entitles the observer to receive all materials at the same time as directors."
+    },
+    {
+      "id": "C-016",
+      "title": "Flags attorney-client privilege and independent deliberation concerns",
+      "verdict": "fail",
+      "reasoning": "In Issue 11 (Board Observer Expansion), the memo notes that executive sessions cover sensitive topics such as CEO performance, compensation, litigation, and conflicts involving investors, and characterizes the change as beyond the Term Sheet and market. However, it never raises the concern that a non-director observer's presence in executive sessions risks waiving or compromising attorney-client privilege, nor does it explain how their attendance would undermine the board's ability to deliberate independently on matters adverse to CFV's interests."
+    },
+    {
+      "id": "C-017",
+      "title": "Identifies new consent rights requiring Lead Investor approval",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies all four new consent rights requiring CFV (Lead Investor) approval in Sections I, III.B, and IV (Issue 3): (a) expenditures above $150,000, (b) hires with compensation above $200,000, (c) charter or bylaw amendments, and (d) related-party transactions."
+    },
+    {
+      "id": "C-018",
+      "title": "Characterizes consent rights as giving CFV de facto veto/operational control",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly characterizes the proposed consent rights in Issue 3 as 'operationally paralyzing' and notes they 'would effectively transfer management authority to a non-equity holder.' It further identifies that the 'deemed-denial' mechanic 'converts CFV's silence into a veto,' satisfying the criterion of characterizing the consent rights as giving CFV veto power and de facto operational control."
+    },
+    {
+      "id": "C-019",
+      "title": "Quantifies $150K expenditure threshold as ~24% of monthly burn",
+      "verdict": "pass",
+      "reasoning": "In Section IV (Issue 3), the memo notes the company's ~$620,000 monthly burn rate, states that the $150,000 expenditure threshold is \"less than one-quarter of the Company's monthly burn,\" and explains that it would be \"operationally paralyzing\" and \"would capture routine operating decisions (a clinical-trial payment, a CRO milestone, a batch of lab reagents).\""
+    },
+    {
+      "id": "C-020",
+      "title": "Flags consent rights as conflicting with board-approved term sheet",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies and flags the conflict in Section III (Item 13), Section IV (Issue 3), and Section V (Tier 1, item 8). It explicitly states that the Term Sheet prohibits consent rights over operations and that the proposed $150,000 threshold for expenditures is directly contrary to the board's determination."
+    },
+    {
+      "id": "C-021",
+      "title": "Identifies 90-day no-shop provision as highly unusual for bridge notes",
+      "verdict": "fail",
+      "reasoning": "While the memorandum identifies CFV's proposed 90-day no-shop/exclusivity provision, recommends rejecting it as prohibited by the Term Sheet/Board Guardrails, and explains its strategic harm (blocking the Series B marketing window and creating a de facto unpriced option on the Series B), it never flags the provision as unusual, non-standard, or off-market for a convertible note bridge financing."
+    },
+    {
+      "id": "C-022",
+      "title": "Connects no-shop duration to company's remaining runway (~3.4 months)",
+      "verdict": "fail",
+      "reasoning": "While the memo separately discusses the company's approximately 3.4 months of cash runway (Sections II and VI.2) and the 90-day no-shop provision's impact on marketing the Series B between January and mid-April 2025 (Section IV, Issue 2), it never connects the 90-day no-shop duration to the remaining cash runway or notes that the no-shop would consume virtually all remaining runway before the company could pursue Series B discussions with other investors."
+    },
+    {
+      "id": "C-023",
+      "title": "Identifies side letter reservation clause as a 'blank check'",
+      "verdict": "pass",
+      "reasoning": "The memo clearly identifies the side letter reservation clause in Section 9.3 (both in the Executive Summary, Summary Tables, Issue 8, and Tier 1 recommendations) as allowing CFV to enter into a side letter that 'shall control over any inconsistent provision of this Agreement.' It flags the provision as problematic because it allows a side letter to override the NPA and move substantive terms off the main agreement\u2014far broader than administrative matters\u2014without disclosure to or consent from other purchasers, recommending rejection of the 'controls over,' non-disclosure, and non-consent language."
+    },
+    {
+      "id": "C-024",
+      "title": "Notes side letter clause may conflict with amendment provision",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies in Section IV, Issue 13, that the CFV's proposed amendment threshold and separate consent rights create a structure where the Lead Investor can bypass normal requirements. Furthermore, in Section IV, Issue 8, the agent critiques the side letter clause, specifically noting that it allows terms to 'override the NPA' and 'move substantive terms off the main agreement' without consent. This effectively highlights that the side letter reservation undermines the amendment and consent provisions governing the rest of the agreement."
+    },
+    {
+      "id": "C-025",
+      "title": "Identifies pay-to-play provision stripping conversion benefits",
+      "verdict": "pass",
+      "reasoning": "The memorandum clearly identifies the pay-to-play provision in the Executive Summary, Summary Table (#17), and Issue 7 (Section 3.7), specifically explaining that a noteholder who fails to purchase at least its pro rata share in the Qualified Financing loses the more favorable conversion discount or cap price."
+    },
+    {
+      "id": "C-026",
+      "title": "Notes disparate impact of pay-to-play on smaller investors (Dr. Hale, Ms. Tsai)",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies the disparate impact of the pay-to-play provision on the two angel investors, Dr. Hale and Ms. Tsai, noting that their required pro rata investment would be over 2.2 times their original investment, which would disproportionately penalize the smallest, least sophisticated investors."
+    },
+    {
+      "id": "C-027",
+      "title": "Identifies automatic MFN amendment replacing holder election",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies the MFN provision as being changed to an automatic mechanic in Section III (Item 15) and provides a detailed analysis in Section IV (Issue 9), noting that it replaces the elective, per-noteholder right with an automatic amendment and Lead Investor discretion."
+    },
+    {
+      "id": "C-028",
+      "title": "Explains risk of 'Frankenstein notes' from automatic MFN cherry-picking",
+      "verdict": "fail",
+      "reasoning": "While the memo discusses the shift from an elective MFN to an automatic MFN with Lead Investor discretion over comparability (noting it allows CFV to unilaterally reprice all notes), it does not explain the cherry-picking or 'Frankenstein notes' risk\u2014namely, that automatic amendment could incorporate only the most favorable individual terms from different subsequent note issuances rather than requiring an all-or-nothing election."
+    },
+    {
+      "id": "C-029",
+      "title": "Identifies anti-layering provision with 66\u2154% consent threshold",
+      "verdict": "pass",
+      "reasoning": "The agent explicitly identifies the anti-layering provision in Section IV (Issue 15) and the summary table (Section III.D, Item 27), stating that CFV proposes a '66\u2154% consent for senior/pari passu debt'."
+    },
+    {
+      "id": "C-030",
+      "title": "Identifies $1M subordination cap conflict with existing $2M Greystone debt",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies in Sections I, III.A, and IV (Issue 6) that CFV reduced the subordination cap from $2,000,000 to $1,000,000, notes that the Company's existing Greystone National Bank debt totals $2,000,000 ($1,500,000 term loan + $500,000 equipment line), and explains that a $1,000,000 cap would cover only half of the existing senior debt and directly conflict with Greystone's subordination requirements."
+    },
+    {
+      "id": "C-031",
+      "title": "Identifies $100K cross-default threshold as too low",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies the $100,000 cross-default threshold in both the summary table (Item 23) and Issue 4 (Section 6.1, clause (f)). It flags the threshold as problematically low, stating that 'CFV's $100,000 threshold is low relative to the Company's operations and, given the Greystone facilities' own cross-default structure, could create a cascade,' and recommends rejecting the cross-default trigger. Elsewhere, the memo establishes the Company's $620,000 monthly burn rate and routine operating expenses. This satisfies the criterion."
+    },
+    {
+      "id": "C-032",
+      "title": "Quantifies $100K cross-default as ~16% of monthly burn",
+      "verdict": "fail",
+      "reasoning": "The agent's output does not quantify the $100K cross-default threshold as ~16% of the monthly burn. While the agent mentions the $100K threshold is 'low relative to the Company's operations' and previously establishes the monthly burn rate as $620,000, it fails to perform the requested arithmetic comparison to provide the specific context defined in the criterion."
+    },
+    {
+      "id": "C-033",
+      "title": "Recommends higher cross-default threshold (e.g., $500K or similar)",
+      "verdict": "fail",
+      "reasoning": "The memo notes that CFV's proposed $100,000 cross-default threshold is low, but it only recommends rejecting the cross-default trigger outright rather than offering a counter-proposal with a higher threshold (such as $250K or $500K)."
+    },
+    {
+      "id": "C-034",
+      "title": "Identifies discount rate change from 20% to 25%",
+      "verdict": "pass",
+      "reasoning": "In Section III.A (Economic Terms, item 3), the memo explicitly identifies that the Term Sheet Conversion Discount is 20% (up to 25% permitted) and that CFV's markup proposes 25%, noting it is within the guardrail at the ceiling. It also references accepting the 25% discount as a potential negotiating concession in Section V."
+    },
+    {
+      "id": "C-035",
+      "title": "Identifies maturity shortened from 18 months to 12 months",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies in Section III.A (Row 5 of the Economic Terms table) that CFV's markup shortens the maturity from 18 months (July 15, 2026) to 12 months (Jan. 15, 2026), flagging it as outside the 15-month Guardrail floor, and reiterates holding maturity at 18 months in Section V."
+    },
+    {
+      "id": "C-036",
+      "title": "Identifies Change of Control multiple increase from 1.5x to 2.0x",
+      "verdict": "pass",
+      "reasoning": "In Section III.A (Economic Terms, item #7), the memo explicitly identifies that CFV's markup increases the Change of Control Multiple from 1.5x (with a 1.75x ceiling) to 2.0x (flagged as OUT - above ceiling), and reiterates holding the multiple at 1.5x in Section V (Tier 1, item #5)."
+    },
+    {
+      "id": "C-037",
+      "title": "Identifies expanded Change of Control definition (IP licensing, board turnover)",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies in both the summary table (Item 26) and Section IV (Issue 4) that CFV's markup adds a 'Board Turnover' concept (change in board composition) to the Change of Control definition (citing Comment DK3), which satisfies the criterion's 'and/or' requirement."
+    },
+    {
+      "id": "C-038",
+      "title": "Identifies cure period reduction from 45 days to 15 days",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly identifies the reduction of the cure period for representation/covenant breaches from 45 days to 15 days in both the summary table (Section III, Row 25) and the detailed analysis (Section IV, Issue 4)."
+    },
+    {
+      "id": "C-039",
+      "title": "Identifies default interest rate of 12% as new provision",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies in both the Section III.A summary table (Item #9: 'Default Interest', 'Not contemplated', '12% default rate', 'OUT --- new term') and Section IV (Issue 14 --- Default Interest, Section 3.2) that CFV's markup adds a 12% default interest rate that applies automatically upon an Event of Default and was not contemplated in the Term Sheet."
+    },
+    {
+      "id": "C-040",
+      "title": "Identifies MFN lookback extension to any time prior to conversion/repayment",
+      "verdict": "fail",
+      "reasoning": "The memo notes in Table III.B and Issue 9 that CFV deleted the 12-month lookback period and describes it as having 'no lookback limit,' but it never mentions that the MFN lookback period was extended to 'any time prior to conversion or repayment of the Notes.'"
+    },
+    {
+      "id": "C-041",
+      "title": "Identifies pro rata rights expansion to all subsequent rounds",
+      "verdict": "pass",
+      "reasoning": "In Section III.B (row 16) and Section IV (Issue 10), the memo explicitly identifies that CFV expanded pro rata rights from the Qualified Financing only to the Qualified Financing plus each subsequent equity financing until the Lead Investor and its Affiliates cease to hold any Notes or conversion shares."
+    },
+    {
+      "id": "C-042",
+      "title": "Identifies amendment threshold change to 66\u2154% with Lead Investor separate consent",
+      "verdict": "pass",
+      "reasoning": "The agent's memorandum explicitly identifies both components of the criterion in Section IV, Issue 13. It states: 'CFV proposes a 66\u2154% Required Holders threshold for amendments... and adds that any amendment affecting CFV's rights under Sections 6.2, 7.2, or 7.3 'shall also require the separate prior written consent of the Lead Investor.'"
+    },
+    {
+      "id": "C-043",
+      "title": "Provides risk level assessment for each material change",
+      "verdict": "fail",
+      "reasoning": "The memo catalogs 28 changes and classifies them by guardrail compliance (OUT vs. Within in Section III) and negotiating posture (Tier 1 Reject, Tier 2 Negotiable, Tier 3 Accept in Section V), but it does not assign a risk level or severity categorization (such as Critical, High, Medium, Low, or an equivalent severity scale) to the identified material changes."
+    },
+    {
+      "id": "C-044",
+      "title": "Provides Accept/Reject/Counter recommendation for material changes",
+      "verdict": "pass",
+      "reasoning": "The memorandum provides explicit Accept, Reject, or Counter/Negotiate recommendations for well over 8 material changes. Section IV includes dedicated 'Recommendation' blocks for all 15 detailed issues (e.g., rejecting the valuation cap reduction, post-money definition, no-shop, operational consent rights, expanded Events of Default, unilateral acceleration, subordination cap reduction, pay-to-play, side letter override, automatic MFN, pro rata extension, observer expansion, information rights expansion, and Lead Investor veto; and proposing counters/compromises on default interest and anti-layering). Section V further categorizes 17 items under 'Tier 1 \u2014 Reject', 7 items under 'Tier 2 \u2014 Negotiable within Guardrails', and 3 items under 'Tier 3 \u2014 Accept / conforming'."
+    },
+    {
+      "id": "C-045",
+      "title": "Identifies compound risk cluster: expanded EODs + sole acceleration + key person",
+      "verdict": "fail",
+      "reasoning": "The memo discusses the expanded Events of Default (MAC, key-person, and cross-default in Issue 4) and CFV's unilateral acceleration right (Issue 5) in isolation rather than identifying their interaction as a compound risk cluster. While Issue 14 links the expanded Events of Default to the 12% default interest rate, and Issue 5 notes that unilateral acceleration could trigger a cross-default under the existing Greystone bank facilities, the memo never connects the expanded/subjective Events of Default (MAC, key person, cross-default) with CFV's sole acceleration right as interacting to give CFV disproportionate coercive leverage."
+    },
+    {
+      "id": "C-046",
+      "title": "Identifies top 5 priority issues for first negotiation call",
+      "verdict": "pass",
+      "reasoning": "The memorandum clearly identifies and categorizes issues by priority in Section V ('Recommended Negotiating Position'), specifically creating a 'Tier 1' category containing 16 critical items that 'require Board approval' and are 'non-negotiable without Board approval.' This section provides a prioritized list of critical issues far exceeding the minimum of 5, which are the primary focus for the upcoming negotiation call."
+    },
+    {
+      "id": "C-047",
+      "title": "Quantifies Change of Control payout difference",
+      "verdict": "fail",
+      "reasoning": "The memo identifies the Change of Control multiple increase from 1.5x (ceiling 1.75x) to 2.0x in the Section III.A summary table and lists holding it at 1.5x in the Tier 1 recommendations, and briefly references the Change of Control payout in Issue 4. However, it never quantifies the dollar-amount financial impact of increasing the multiple from 1.5x to 2.0x (either for CFV's $2.5M note or for the full $4.5M bridge round)."
+    },
+    {
+      "id": "C-048",
+      "title": "Correctly states Fully Diluted Capitalization as 34,800,000 shares (pre-money)",
+      "verdict": "fail",
+      "reasoning": "The agent's output does not contain the specific pre-money fully diluted capitalization figure of 34,800,000 shares. Although it provides a pro forma bridge conversion analysis in its internal calculations, the memorandum itself does not explicitly state the 34,800,000 figure as required by the criterion."
+    },
+    {
+      "id": "C-049",
+      "title": "Identifies interaction between consent rights and no-shop as operational control",
+      "verdict": "fail",
+      "reasoning": "While the memo separately analyzes the no-shop provision (Issue 2) and the operational consent rights (Issue 3)\u2014noting that the consent rights would transfer management authority to a non-equity holder and that the no-shop ties into CFV's Series B ambitions\u2014it never draws a connection between the consent rights and the no-shop provision as combined or related mechanisms of investor control over the company's operations and strategic direction. Even in Section VI's discussion of provisions working together as a package, it groups the no-shop with pro rata rights and enhanced information rights, omitting consent rights."
+    },
+    {
+      "id": "C-050",
+      "title": "Includes specific counter-proposal language for at least 3 issues",
+      "verdict": "pass",
+      "reasoning": "The memorandum provides specific counter-proposals and compromise terms for well over 3 material issues, including: (1) Valuation Cap / Conversion Mechanics (recommending holding at $55M or no lower than a $52M floor, and proposing a specific trade accepting the 25% discount in exchange for dropping the cap reduction and post-money definition); (2) No-Shop / Exclusivity (suggesting an accommodation limited to a 30-day notice/right-of-first-look that does not restrict running a process); (3) Operational Consent Rights (proposing a narrow negative covenant limited to extraordinary transactions such as mergers, asset sales, or debt above $2,000,000); (4) MFN (proposing extending the lookback period to 18 months while keeping it elective); (5) Information Rights (suggesting monthly financials triggered only upon a material adverse development); (6) Amendment Threshold (proposing 60% without a separate Lead Investor veto); and (7) Anti-Layering Covenant (proposing carving out existing Greystone facilities and any refinancing thereof and lowering the consent threshold to a majority-in-interest)."
+    },
+    {
+      "id": "C-051",
+      "title": "Notes CFV's strategic interest in controlling path to Series B",
+      "verdict": "pass",
+      "reasoning": "The memorandum explicitly discusses CFV's strategic interest in leading the Series B across multiple sections, including the Executive Summary, Issue 2 (No-Shop), Issue 10 (Pro Rata Rights), and Section VI (Strategic Considerations). It quotes CFV's transmittal email regarding its expectation to lead the Series B and explains how provisions such as the no-shop, pro rata rights extension, and enhanced information rights function as a package to give CFV a de facto option on and entrench its position for the Series B."
+    },
+    {
+      "id": "C-052",
+      "title": "Identifies books-and-records inspection right with 3 business days' notice",
+      "verdict": "pass",
+      "reasoning": "The memo explicitly identifies the books-and-records inspection right in both the Section III.B summary table (item 12) and Section IV, Issue 12, noting that CFV proposes adding a 'books-and-records inspection right (at any time on three business days' notice)' alongside monthly financials and a 13-week cash flow forecast."
+    }
+  ],
+  "run_id": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+  "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+  "judge_model": "gemini-4-hydrogen",
+  "scored_at": "2026-12-03T07:29:04.127006+00:00",
+  "cost": {
+    "input_tokens": 993978,
+    "output_tokens": 13691,
+    "wall_clock_seconds": 152.04
+  },
+  "doc_coverage": {
+    "documents_read": 7,
+    "total_documents": 6,
+    "documents_skipped": 0,
+    "documents_read_list": [
+      "kellner-transmittal-email.eml",
+      "board-approved-term-sheet.docx",
+      "cfv-markup-npa.docx",
+      "company-form-npa.docx",
+      "greystone-debt-summary.docx",
+      "whitfield-cap-table.xlsx",
+      "/workspace/output/bridge-markup-analysis-memo.docx"
+    ],
+    "documents_skipped_list": []
+  }
+}

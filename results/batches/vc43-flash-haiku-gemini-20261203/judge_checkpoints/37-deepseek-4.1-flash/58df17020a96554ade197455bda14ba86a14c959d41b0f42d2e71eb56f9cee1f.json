@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output identifies that the drag-along threshold uses 'exceeds $150,000,000' instead of 'equals or exceeds,' but it fails to address the criterion-specific requirement to highlight that $150,000,000 represents a significant discount (approx. 54.8%) relative to the post-money valuation of $273,837,500, which poses a risk to Common stockholders.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Identifies drag-along floor concern relative to valuation",
+  "elapsed_seconds": 2.775845957978163,
+  "completed_at": "2026-12-04T02:42:24.929284+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 142,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 142
+          }
+        ],
+        "prompt_token_count": 11221,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11221
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11363,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the inconsistency in Section VIII.A, noting that the Term Sheet, Cap Table, and 409A Report list an $84,000,000 pre-money valuation (based on 14,000,000 shares), while the Restated Charter correctly identifies the Series B pre-money valuation as $81,000,000 (based on 13,500,000 shares).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Identifies Series B pre-money valuation inconsistency",
+  "elapsed_seconds": 2.757312083034776,
+  "completed_at": "2026-12-04T02:40:49.555775+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 141,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 141
+          }
+        ],
+        "prompt_token_count": 15034,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15034
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15175,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

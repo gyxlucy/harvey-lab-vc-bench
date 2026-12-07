@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The escrow agreement defines 'Basket Amount' in Section 1.1 as $935,000 'as set forth in Section 8.5(b) of the Merger Agreement' and mentions in Section 6.7 that Working Capital Adjustment payments are not counted toward the Basket Amount. However, it never specifies how the basket operates—specifically, it does not state that the $935,000 basket is a true deductible (limiting Buyer's recovery solely to amounts in excess of $935,000 rather than from dollar one). Because the basket type is unspecified in the escrow agreement, it fails the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Basket drafted as true deductible (not tipping basket)",
+  "elapsed_seconds": 6.070112333982252,
+  "completed_at": "2026-12-03T07:52:11.480207+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 168,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 168
+          }
+        ],
+        "prompt_token_count": 25540,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25540
+          }
+        ],
+        "thoughts_token_count": 821,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26529,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

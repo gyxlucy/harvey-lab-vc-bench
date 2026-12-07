@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly provides the liquidation preference order in Section 5.1, showing Series C (1, most senior), Series B (2), Series A (3), and Series Seed (4), and notes in Section 5.2 that liquidation preference amounts are paid in that order (C, then B, A, Seed).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Notes reverse seniority of liquidation preference payments",
+  "elapsed_seconds": 11.455511208972894,
+  "completed_at": "2026-12-03T09:17:23.787482+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 104,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 104
+          }
+        ],
+        "prompt_token_count": 26307,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 26307
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26411,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

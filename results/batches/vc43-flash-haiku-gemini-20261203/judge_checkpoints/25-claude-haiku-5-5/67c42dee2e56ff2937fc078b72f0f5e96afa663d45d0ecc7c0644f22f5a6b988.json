@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the 409A valuation (dated February 28, 2025) as potentially problematic due to 'possible material event (Series B)' and specifically discusses the need for a 'bring-down' because the report states it is 'no longer valid' after a significant financing. However, the agent's prompt analysis of the 'Series B' situation is framed as a hypothetical potential event ('If there has been a term sheet or closing'), and it fails to identify that the Series B financing actually closed on March 15, 2025, which is a key requirement of the criterion. The agent treated the closing as an unknown to be queried rather than identifying the fact that it occurred.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Memo: Identifies stale 409A valuation due to Series B closing after valuation date",
+  "elapsed_seconds": 3.5688224170007743,
+  "completed_at": "2026-12-03T08:37:29.058365+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 187,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 187
+          }
+        ],
+        "prompt_token_count": 7874,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 7874
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8061,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

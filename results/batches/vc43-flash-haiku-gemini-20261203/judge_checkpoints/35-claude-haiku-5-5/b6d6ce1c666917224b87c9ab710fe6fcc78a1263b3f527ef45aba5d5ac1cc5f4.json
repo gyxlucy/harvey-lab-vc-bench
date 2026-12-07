@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly flags in Priority Issue #4, Section 4.1, and Section 6 that the board has seven seats but six individuals because Dr. Priya Ramanathan holds both the Common Director seat and the CEO Director seat.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Dr. Ramanathan holds 2 of 7 board seats (dual role flagged)",
+  "elapsed_seconds": 3.847345333022531,
+  "completed_at": "2026-12-03T08:53:51.113871+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 81,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 81
+          }
+        ],
+        "prompt_token_count": 15668,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15668
+          }
+        ],
+        "thoughts_token_count": 261,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 16010,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

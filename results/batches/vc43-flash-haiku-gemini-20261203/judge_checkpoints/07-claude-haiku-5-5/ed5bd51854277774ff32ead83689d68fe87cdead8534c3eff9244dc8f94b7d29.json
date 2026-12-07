@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.2(a) explicitly excludes 'all shares of Common Stock issuable upon conversion of the Notes' from the definition of Fully Diluted Capitalization, and Section 4.2(b) further confirms that 'The Notes are excluded from the Fully Diluted Capitalization, so that no circular calculation arises.' Exhibit G also reflects this exclusion in the Cap Price methodology and capitalization table.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Addresses circularity of including converting notes in cap denominator",
+  "elapsed_seconds": 4.2155827499809675,
+  "completed_at": "2026-12-03T07:40:46.247757+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 110,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 110
+          }
+        ],
+        "prompt_token_count": 29415,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 29415
+          }
+        ],
+        "thoughts_token_count": 237,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 29762,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

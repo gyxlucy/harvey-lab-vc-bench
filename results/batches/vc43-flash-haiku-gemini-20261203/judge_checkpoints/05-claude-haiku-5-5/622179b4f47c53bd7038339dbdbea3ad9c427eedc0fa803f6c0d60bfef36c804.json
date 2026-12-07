@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 4.3.3(a)-(c) and Section 4.3.1(a) establish the exact liquidation preference waterfall: Series B Preferred Stock is paid first ($4.00/share), followed second by Series A Preferred Stock receiving its Series A Original Issue Price of $2.00 per share (plus declared but unpaid dividends), before any remaining assets are distributed ratably to holders of Common Stock.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Liquidation waterfall: Series A receives $2.00/share second (after Series B, before Common)",
+  "elapsed_seconds": 3.9920598749886267,
+  "completed_at": "2026-12-03T07:28:26.324120+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 119,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 119
+          }
+        ],
+        "prompt_token_count": 21185,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21185
+          }
+        ],
+        "thoughts_token_count": 425,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21729,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

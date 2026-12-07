@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The NPA does not use or rely on the erroneous 8,850,000 figure as the fully-diluted share count. Section 1.1 defines Fully-Diluted Capitalization without duplication, and Schedule 2, Part A explicitly flags and rejects the 8,850,000 cap table figure, calculating the pre-SAFE base at 7,500,000 shares (6,375,000 issued Common Stock plus 1,125,000 Equity Plan reserve) and 9,375,000 shares including SAFE Conversion Shares.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: NPA uses correct fully-diluted figure, not 8,850,000",
+  "elapsed_seconds": 9.804441792017315,
+  "completed_at": "2026-12-03T07:40:58.613938+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 165,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 165
+          }
+        ],
+        "prompt_token_count": 25245,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25245
+          }
+        ],
+        "thoughts_token_count": 1562,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26972,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

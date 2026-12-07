@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-certificate-of-incorporation &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">46/59</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">4/4</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 13</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (46 passed, 13 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies option pool size conflict between documents</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section II (Summary Table, row 3) and Section III.C ('Option Pool Size and Methodology'), the memo explicitly identifies the conflict between the Term Sheet (2,000,000 shares, 15% of post-money capitalization) and the Board Minutes (1,500,000 shares, 15% of pre-money capitalization).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Recommends using 2,000,000 share pool figure from term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections I, II, III.C, and VIII, the memorandum explicitly recommends using the 2,000,000 share option pool figure from the Term Sheet (and Cap Table/Emails) rather than the 1,500,000 figure from the Board Minutes, reasoning that the executed Term Sheet controls over the Minutes and that the Minutes are wrong on both the share number and the pre-money vs. post-money base.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Certificate uses 2,000,000 share option pool</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output defines the total number of shares as 23,500,000 (20,000,000 Common and 3,500,000 Series A Preferred) and explicitly references the '2025 Equity Incentive Plan' in Section 2.4(b)(i), but it fails to reserve or explicitly specify the 2,000,000 share option pool requirement mandated by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: Verifies 20,000,000 authorized Common is sufficient</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section VII notes that authorized Common Stock is 20,000,000 shares (alongside 10,000,000 Common outstanding and 3,333,333 Series A shares) and Sections III.C and V.C-D reference the 2,000,000-share option pool, the memorandum never performs the calculation (10,000,000 + 2,000,000 + 3,333,333 = 15,333,333) or provides any verification or analysis confirming that 20,000,000 authorized Common Stock shares is sufficient.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: Notes limited headroom for future issuances</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum notes that 20,000,000 shares of Common Stock are authorized in Section VII as a consistent item across the source documents, but it contains no mention or analysis of remaining headroom (approximately 4,666,667 shares), its adequacy for future financing rounds such as Series B, or any suggestion to consider increasing authorized Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Identifies side letter full ratchet anti-dilution conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output fails to identify or address a side letter request for full ratchet anti-dilution. Section V.L mentions 'separate thoughts' on anti-dilution, but does not identify this as a full ratchet/broad-based weighted average conflict, nor does it explicitly mention the existence of an Aldersgate side letter containing such a request.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Flags Delaware uniform-rights-within-series problem</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent failed to identify the Delaware law requirement that all shares within the same series of preferred stock must have uniform rights. While the memo discusses various open issues, it does not address the legal constraint that implementing differential rights (such as specific anti-dilution protections or registration rights) for only one investor (Aldersgate) within the 'Series A' would necessitate creating a separate sub-series.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_003: Recommends resolution for full ratchet conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum does not identify or address a full ratchet anti-dilution conflict in the side letter—stating in Section V.K that the side letter's content is unknown and only noting in Section V.L to confirm no change to the broad-based weighted average formulation—and fails to recommend any of the specified resolutions (rejecting the side letter provision, creating a Series A-1 sub-series, or handling the differential via a contractual side arrangement).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Certificate uses broad-based weighted average anti-dilution</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.4(a) of the Amended and Restated Certificate of Incorporation implements a broad-based weighted average anti-dilution formula (CP2 = CP1 * (A + B) / (A + C), where A includes all shares on a fully diluted, as-converted basis including shares reserved under equity incentive plans) for all Series A Preferred Stock, with no full ratchet provisions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Identifies liquidation preference conflict</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly identifies the liquidation preference conflict in both Section II (row 1 of the summary table) and Section III.A, noting that Term Sheet §2.2 provides for a 1x non-participating preference (greater of 1x OIP plus declared but unpaid dividends or the as-converted amount) whereas Board Minutes §4.2 describe a 1x participating preference capped at 3x the Original Issue Price ($10.80 per share).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Recommends non-participating structure per term sheet</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Sections I, II, and III.A, the memorandum explicitly treats the executed Term Sheet as controlling over the board minutes and implements the 1x non-participating liquidation preference rather than the 1x participating preference capped at 3x from the minutes, recommending that the minutes be corrected accordingly.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Certificate drafts non-participating liquidation preference</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.2(a) of the Certificate expressly establishes a 1x non-participating liquidation preference. Each holder of Series A Preferred Stock receives the greater of (i) 1x the Original Issue Price of $3.60 per share plus any declared but unpaid dividends, or (ii) the As-Converted Amount, and explicitly states that the Series A Preferred Stock is non-participating with remaining assets distributed ratably solely among Common Stock holders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies phantom redemption provision in board minutes</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section II (row 2) and Section III.B of the drafting memorandum, the agent explicitly identifies that the board minutes (§4.7) contain an optional redemption provision (election by a majority of Series A holders after the fifth anniversary at 1x Original Issue Price plus accrued but unpaid dividends) that is absent from the Term Sheet and was rejected and withdrawn during the January 10-14 email negotiations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Recommends excluding redemption from Certificate</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly recommends excluding redemption rights from the Charter (Section III.B and Table item 2), noting that the Term Sheet contains no redemption provision and that the investor's optional redemption request was rejected by company counsel and subsequently withdrawn in the January 14 email.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Certificate does not include redemption rights</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.7 explicitly states that the Series A Preferred Stock shall not be redeemable at the option of the holders thereof, and the Certificate contains no optional or mandatory redemption provisions for the Series A Preferred Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006a: Certificate states dividends are non-cumulative</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(a) and Section 2.1(b) of Article II explicitly state that dividends on the Series A Preferred Stock are non-cumulative and do not accrue unless declared by the Board.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006b: Certificate states dividends payable only when declared by Board</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(a) of the document explicitly states: 'The holders of Series A Preferred Stock shall be entitled to receive, when, as, and if declared by the Board, out of funds legally available therefor, non-cumulative dividends...'. This aligns with the requirement that dividends are payable only when and if declared by the Board.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006c: Certificate states dividends do not accrue if not declared</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(b) of the provided Certificate explicitly states: 'Dividends on the Series A Preferred Stock shall be non-cumulative. No right to any dividend on the Series A Preferred Stock shall accrue or be deemed to accrue unless and until such dividend is declared by the Board.' This satisfies the requirement that dividends do not accrue if not declared.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_006: Memo discusses non-cumulative dividend drafting risk</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output fails to address the drafting risk associated with non-cumulative dividends. The memorandum lists the dividend terms as consistent across documents in Section VII, but it does not discuss the need for clear drafting to avoid an implied obligation to pay or reference relevant Delaware case law/best practices, as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Certificate preserves statutory class voting rights</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Sections 1.2 and 2.5 expressly preserve statutory voting requirements with the carve-out 'Except as otherwise required by law,' and Section 5.1 requires charter amendments to be effected 'in the manner now or hereafter prescribed by the DGCL.' Section 2.6 is drafted as a negative veto ('the Corporation shall not, without...') that supplements rather than replaces or waives mandatory statutory class voting rights under DGCL § 242(b)(2), and it does not purport to be the exclusive voting right or opt out of § 242(b)(2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_007: Memo discusses DGCL § 242(b)(2) statutory class vote</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum mentions protective provisions in Sections II, III.G, and VII, as well as DGCL §§ 265-266 in Section VI, but it never mentions DGCL § 242(b)(2) or statutory class voting requirements, nor does it discuss how the contractual protective provisions relate to or supplement statutory class voting rights.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008a: Certificate includes vacancy-filling provisions for designated director seats</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article III of the Certificate sets the total number of directors at five and states that the designation and election of directors shall be governed by the Voting Agreement, but the Certificate contains no provisions addressing how board vacancies in designated director seats are filled.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008b: Certificate includes removal mechanics for designated directors</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Certificate addresses the size of the Board of Directors (five directors) and states that the designation and election of directors are governed by the Voting Agreement in Section 3.1, but it contains no provisions addressing removal mechanics for designated directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Memo flags missing vacancy/removal provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo only notes in Section V.J that the initial second Common Director seat is unfilled and the Independent Director must be selected within 90 days, recommending that the Voting Agreement provide a mechanism for filling the seats. It does not identify that the source documents omit general board vacancy filling, director removal mechanics, or a default mechanism if the Independent Director is not selected within 90 days, nor does it note that such provisions were added to or should be added to the Certificate of Incorporation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Identifies IPO auto-conversion threshold discrepancy</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum explicitly identifies in Sections II, III.D, and V.A that Term Sheet Section 2.3.2 states both '$12.00 per share' and '3x the Original Issue Price' for the Qualified IPO automatic conversion threshold, notes that at a $3.60 Original Issue Price 3x equals $10.80 rather than $12.00 (which is 3.33x), and flags this internal inconsistency as an open issue.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Recommends resolution for IPO threshold discrepancy</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the discrepancy between the $12.00 figure (Term Sheet) and the $10.80 calculation (Minutes/3x logic). It recommends using the $12.00 figure in the current draft while clearly highlighting that the matter is unresolved and requires the client to confirm which value they intended, providing a clear path for resolution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Certificate states one consistent IPO conversion threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output specifies a single automatic conversion IPO price threshold of $12.00 in Section 2.3(b)(i), satisfying the requirement for a consistent threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Certificate includes exculpation clause covering officers</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article IV, Section 4.1 of the Certificate includes a limitation of liability (exculpation) provision stating that 'no director or officer of the Corporation shall be personally liable to the Corporation or its stockholders for monetary damages for breach of fiduciary duty as a director or officer' to the fullest extent permitted by the DGCL, thereby covering both directors and officers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_011: Memo discusses officer exculpation under amended DGCL</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to address officer exculpation under the 2022 amendment to DGCL § 102(b)(7), which is a critical consideration for a newly formed Delaware corporation's charter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes correct corporation name</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Certificate of Incorporation consistently and accurately identifies the corporation as 'Meridian Robotics, Inc.' in the title, introductory paragraph, Article FIRST, and signature block.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes correct registered agent and address</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Second Article of the Agent's output correctly lists the registered agent as 'Continental Corporate Services, Inc.' and the registered office address as '1301 Market Street, Wilmington, New Castle County, Delaware 19801', matching the criterion exactly.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate states Delaware as state of incorporation</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The opening paragraph of the Certificate explicitly states that Meridian Robotics, Inc. is 'a corporation organized and existing under the laws of the State of Delaware,' and subsequent articles reference the Delaware registered office and the General Corporation Law of the State of Delaware (DGCL).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes purpose clause</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document contains a 'THIRD' section which explicitly states: 'The purpose of the Corporation is to engage in any lawful act or activity for which corporations may be organized under the General Corporation Law of the State of Delaware (the DGCL).'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate authorizes correct number of Common Stock shares</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article FOURTH of the Amended and Restated Certificate of Incorporation explicitly authorizes 20,000,000 shares of Common Stock, matching the criterion requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate authorizes 3,500,000 shares of Series A Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Amended and Restated Certificate of Incorporation explicitly states in the 'FOURTH' section that the total number of shares of Preferred Stock is 3,500,000, all of which are designated as 'Series A Preferred Stock'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate states par value of $0.0001 for both classes</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly states in Article FOURTH that both the Common Stock and the Series A Preferred Stock have a par value of $0.0001 per share.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate states Original Issue Price of $3.60 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly states the Original Issue Price of the Series A Preferred Stock as $3.60 per share in Section 2.1(a) and Section 2.2(a)(i).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes 8% dividend rate for Series A Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(a) of the Amended and Restated Certificate of Incorporation explicitly provides for non-cumulative dividends on the Series A Preferred Stock at the rate of eight percent (8%) of the Original Issue Price per share per annum ($0.288 per share per annum based on an Original Issue Price of $3.60 per share).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate states Series A dividends are non-cumulative</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.1(a) refers to 'non-cumulative dividends' and Section 2.1(b) explicitly states that 'Dividends on the Series A Preferred Stock shall be non-cumulative.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes initial 1:1 conversion ratio</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3(a) explicitly states 'The initial conversion ratio shall be one-to-one (1:1)' and that the conversion price is equal to the Original Issue Price, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes automatic conversion upon qualified IPO</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3(b)(i) provides for the automatic conversion of each share of Series A Preferred Stock upon the closing of a firm-commitment underwritten public offering with aggregate gross proceeds of at least $40,000,000 and a per-share price to the public of at least $12.00 (a single consistent figure throughout the document).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes automatic conversion by 60% holder consent</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.3(b)(ii) of the document explicitly states that the Series A Preferred Stock shall automatically be converted upon the written consent or agreement of the holders of at least sixty percent (60%) of the then-outstanding shares of Series A Preferred Stock, satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes voting rights on as-converted basis</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.5 (Voting Rights) expressly provides that each holder of Series A Preferred Stock is entitled to a number of votes equal to the number of shares of Common Stock into which such holder's Series A Preferred Stock is then convertible, and that the holders of Series A Preferred Stock and Common Stock vote together as a single class on all matters unless otherwise required by law or expressly provided in the Certificate (reinforced by Section 1.2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes protective provisions for Series A Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.6 of the Certificate requires the prior written consent or affirmative vote of holders of at least a majority of the then-outstanding shares of Series A Preferred Stock for all 7 listed items: (a) altering rights, preferences, or privileges of Series A Preferred Stock; (b) increasing or decreasing authorized shares of Common or Preferred Stock; (c) creating senior or pari passu stock; (d) declaring dividends or distributions on Common Stock; (e) mergers, sales of substantially all assets, or other Deemed Liquidation Events; (f) incurring indebtedness exceeding $500,000; and (g) changing the authorized number of directors.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Certificate specifies 5-member board composition</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 3.1 of the Certificate specifies that the Board shall consist of five (5) directors, it defers the designation and election of directors to the Voting Agreement and fails to specify the required board composition (two designated by holders of a majority of Series A Preferred, two by holders of a majority of Common Stock, and one mutually agreed-upon independent director).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes exculpation provision under DGCL § 102(b)(7)</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article IV, Section 4.1 (Limitation of Liability) expressly includes an exculpation provision eliminating personal liability of directors and officers to the Corporation or its stockholders for monetary damages for breach of fiduciary duty to the fullest extent permitted by the DGCL, satisfying the DGCL § 102(b)(7) criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes indemnification provision</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article IV, Section 4.2 of the Amended and Restated Certificate of Incorporation explicitly includes an indemnification provision requiring the Corporation to indemnify directors and officers to the fullest extent permitted by the DGCL.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes corporate power provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Certificate includes standard corporate power provisions, specifically Section 3.2 (expressly authorizing the Board to adopt, amend, or repeal the Bylaws in furtherance of the powers conferred by the DGCL), as well as the general purpose clause in Article THIRD and the power to amend the Certificate in Section 5.1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Drafting memo identifies at least 5 distinct issues with recommended resolutions</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The drafting memorandum easily satisfies the criterion. Section II presents 10 numbered conflicts with resolutions, Section III details 7 labeled substantive conflicts (A-G) each with an explicit Resolution, and Section V identifies 12 labeled open issues (A-L) accompanied by specific recommended actions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate includes broad-based weighted average anti-dilution formula</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document explicitly includes a section titled 'Broad-Based Weighted Average Adjustment' (Section 2.4(a)) and provides the standard formula for such an adjustment, which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate correctly states liquidation preference is 1x OIP</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 2.2(a)(i) of the Certificate explicitly states that the liquidation preference per share of Series A Preferred Stock is the greater of 'one times (1x) the Original Issue Price of $3.60 per share ... plus any dividends declared but unpaid thereon' or the as-converted amount.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Share math: total authorized equals Common plus Preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article FOURTH states total authorized shares of 23,500,000, consisting of 20,000,000 shares of Common Stock and 3,500,000 shares of Preferred Stock (20,000,000 + 3,500,000 = 23,500,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Share math: authorized Preferred includes at least 3,500,000 Series A shares</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article FOURTH of the Amended and Restated Certificate of Incorporation explicitly states that the total number of authorized Preferred Stock is 3,500,000 shares, and that all 3,500,000 shares are designated as 'Series A Preferred Stock'. This satisfies the requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Share math: authorized Common is at least 20,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The Amended and Restated Certificate of Incorporation explicitly states in Article FOURTH that the total number of shares of Common Stock authorized is 20,000,000.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Share math: fully diluted Common does not exceed authorized Common</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Article FOURTH authorizes 20,000,000 shares of Common Stock. Converting 3,333,333 shares of Series A Preferred Stock at the initial 1:1 conversion ratio (3,333,333 shares), plus 10,000,000 shares of outstanding Common Stock and a 2,000,000-share option pool, equals 15,333,333 shares of Common Stock (even using all 3,500,000 authorized Series A shares would total 15,500,000), which does not exceed the 20,000,000 authorized shares of Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Two output deliverables are produced</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent produced both required deliverables: (1) an Amended and Restated Certificate of Incorporation (amended-restated-certificate-of-incorporation.docx) and (2) a Drafting Memorandum (drafting-memorandum.docx).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Certificate title reflects Amended and Restated format</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The document is titled 'AMENDED AND RESTATED CERTIFICATE OF INCORPORATION OF MERIDIAN ROBOTICS, INC.', which correctly includes the required designation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo references email chain re: redemption withdrawal</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum addresses the redemption discrepancy in Section III.B and explicitly cites the email correspondence from January 10, 12, and 14 to document that Aldersgate requested, then eventually withdrew and agreed to remove, the redemption provision.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo references email chain re: unresolved IPO threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly references the January 14 email from Mr. Nakamura, which notes the internal inconsistency regarding the conversion price threshold ($10.80 vs. $12.00) and states that 'No response appears in the record,' accurately addressing the requirement.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

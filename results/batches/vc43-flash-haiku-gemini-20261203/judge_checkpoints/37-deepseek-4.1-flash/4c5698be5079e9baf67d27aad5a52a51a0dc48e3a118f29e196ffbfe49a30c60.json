@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the arithmetic root cause in Issue 1, stating that the 22.4% figure was derived by excluding both the Series C shares and the 1,500,000-share ESOP expansion from the denominator, resulting in the use of 22,325,000 instead of the correct fully diluted count of 28,825,000.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Explains ESOP expansion omission caused the error",
+  "elapsed_seconds": 2.4201318330015056,
+  "completed_at": "2026-12-04T02:42:21.987798+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 125,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 125
+          }
+        ],
+        "prompt_token_count": 11200,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11200
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11325,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

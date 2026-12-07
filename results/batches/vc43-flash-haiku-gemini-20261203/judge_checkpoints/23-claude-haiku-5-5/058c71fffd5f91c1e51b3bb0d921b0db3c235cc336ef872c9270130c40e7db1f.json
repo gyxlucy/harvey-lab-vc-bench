@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's draft includes Section 1(b)(ii)(B), which allows the Investor to elect to receive 'a number of shares of Common Stock equal to the Purchase Amount divided by the Liquidity Price'. The Liquidity Price is defined in Section 2 as 'the Post-Money Valuation Cap divided by the Liquidity Capitalization' (which is the Company Capitalization determined as of immediately prior to the Liquidity Event). This satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "SAFE: Liquidity Event option — conversion into Common Stock at cap price",
+  "elapsed_seconds": 3.829515707970131,
+  "completed_at": "2026-12-03T08:41:53.555625+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 131,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 131
+          }
+        ],
+        "prompt_token_count": 8698,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8698
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8829,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

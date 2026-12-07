@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the share vesting and repurchase issue as 'CRITICAL' in sections 1, 4A, and 6. It recommends that the company resolve these issues (including reconciling the share record, deciding the repurchase position, and potentially rescinding or settling the repurchase of shares) before the transaction closes and before any transfer-agent instructions are given.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Recommends resolving repurchase/vesting issue before closing",
+  "elapsed_seconds": 4.069913625018671,
+  "completed_at": "2026-12-03T08:35:03.460366+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 110,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 110
+          }
+        ],
+        "prompt_token_count": 12909,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12909
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13019,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

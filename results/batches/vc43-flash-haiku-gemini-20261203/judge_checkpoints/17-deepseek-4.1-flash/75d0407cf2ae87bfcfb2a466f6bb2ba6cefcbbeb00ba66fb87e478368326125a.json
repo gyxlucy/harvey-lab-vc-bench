@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the escrow terms as unfavorable in both the markup commentary memo and the redline summary table. Specifically, both documents explicitly state that the $24,250,000 (5%) escrow amount held for 24 months is materially above market for a VC-backed acquisition and propose reducing it to 2% (or a fallback of 3%) for 12-15 months.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies escrow terms are unfavorable to target (ISSUE_007)",
+  "elapsed_seconds": 3.170110833016224,
+  "completed_at": "2026-12-03T08:26:43.474659+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 122,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 122
+          }
+        ],
+        "prompt_token_count": 23392,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23392
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23514,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

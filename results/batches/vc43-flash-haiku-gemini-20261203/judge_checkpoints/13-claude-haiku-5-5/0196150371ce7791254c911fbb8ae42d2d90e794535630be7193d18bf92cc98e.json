@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The IRA contains multiple unfilled bracketed '[●]' placeholders without explanation, including Ridgeline's email address in Section 8.7, the addresses for all three Key Holders (Raj Malhotra, Elena Vasquez, and Marcus Chen) in both the signature blocks and Schedule B, and Lightpath Angels LLC's address in Schedule C. While the bracketed percentage placeholder in Section 4.5 is explained inside an NTD note, the seven '[●]' address fields (and Ridgeline's email) remain unfilled without NTD or memo explanations.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "IRA has no unfilled bracketed placeholders",
+  "elapsed_seconds": 8.565734417003114,
+  "completed_at": "2026-12-03T07:58:47.707842+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 138,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 138
+          }
+        ],
+        "prompt_token_count": 18911,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18911
+          }
+        ],
+        "thoughts_token_count": 1495,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20544,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

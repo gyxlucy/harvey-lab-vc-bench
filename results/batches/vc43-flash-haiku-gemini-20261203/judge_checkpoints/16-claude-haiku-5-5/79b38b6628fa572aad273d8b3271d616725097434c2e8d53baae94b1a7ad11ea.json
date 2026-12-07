@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent addresses Series A IRA Section 6.8 (noting that Series B rights would automatically flow to Series A holders at closing) and draft Series B IRA Section 7.4 (noting the cascade risk to future financing rights) separately, but it never identifies the compounding daisy-chain/ratchet interaction between Section 6.8 and Section 7.4 whereby concessions granted to a future Series C would flow to Series B via Section 7.4 and then automatically flow to Series A via Section 6.8.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_007: Identifies compounding MNFN ratchet between Series A and Series B",
+  "elapsed_seconds": 7.431622457981575,
+  "completed_at": "2026-12-03T08:15:14.961473+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 138,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 138
+          }
+        ],
+        "prompt_token_count": 18814,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18814
+          }
+        ],
+        "thoughts_token_count": 850,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 19802,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

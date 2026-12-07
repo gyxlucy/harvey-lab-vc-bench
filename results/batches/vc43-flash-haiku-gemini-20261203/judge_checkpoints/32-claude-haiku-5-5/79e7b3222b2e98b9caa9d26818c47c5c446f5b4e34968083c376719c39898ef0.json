@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo explicitly states and calculates the Series A aggregate liquidation preference on the issued share count (3,820,616 shares x $3.00) as $11.46M in Section 5.3 and Appendix A (Item 4), while noting and rejecting the $10.5M figure implied by the 3,500,000-share count and also modeling $11.64M on its recomputed note-cap base count.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct Series A aggregate liquidation preference (~$11.46M)",
+  "elapsed_seconds": 6.187501042033546,
+  "completed_at": "2026-12-03T09:00:24.403102+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 136,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 136
+          }
+        ],
+        "prompt_token_count": 20700,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20700
+          }
+        ],
+        "thoughts_token_count": 593,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21429,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

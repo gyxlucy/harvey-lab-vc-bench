@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The escrow agreement explicitly references and uses a fully diluted share count of 23,300,000 shares for escrow allocation purposes. Section 1.1 calculates the Per Share Escrow Contribution at approximately $0.8026 ($18,700,000 / 23,300,000), Section 2.4(d) references the Merger Agreement's 23,300,000 Fully Diluted Company Shares, and Schedule A computes every holder's Pro Rata Share and Escrow Holdback by dividing as-converted shares by 23,300,000 (while properly flagging the underlying cap table reconciliation discrepancy in the NTD).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Correct fully diluted share count: 23,300,000",
+  "elapsed_seconds": 4.948273583024275,
+  "completed_at": "2026-12-03T07:52:25.223670+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 183,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 183
+          }
+        ],
+        "prompt_token_count": 25574,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 25574
+          }
+        ],
+        "thoughts_token_count": 600,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26357,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

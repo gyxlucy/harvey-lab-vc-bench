@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly flags the California non-compete enforceability issue in Section 9.2 of the memo. It correctly identifies that four key employees are California-based, notes that California has a strong public policy against non-compete agreements under Business and Professions Code §16600, and discusses the downstream implications for the transaction.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_005: Flags California non-compete enforceability concern",
+  "elapsed_seconds": 3.1347770840511657,
+  "completed_at": "2026-12-04T02:33:25.206066+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10240
+          }
+        ],
+        "cached_content_token_count": 10240,
+        "candidates_token_count": 107,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 107
+          }
+        ],
+        "prompt_token_count": 13240,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13240
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 13347,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

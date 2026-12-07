@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies in Section 1 (Bottom Line) and Section 4 (Table 4.1) that the Term Sheet's Series C price of $8.18 is based on an incorrect fully diluted count of 22,004,000 shares. It correctly calculates the discrepancy and provides the supported, higher share count (23,170,616 before the pool top-up) as the basis for the error.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: Identifies term sheet price per share based on wrong share count",
+  "elapsed_seconds": 4.265576292003971,
+  "completed_at": "2026-12-03T09:00:03.681257+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 133,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 133
+          }
+        ],
+        "prompt_token_count": 21102,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21102
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 21235,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

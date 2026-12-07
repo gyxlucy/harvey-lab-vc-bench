@@ -1,0 +1,72 @@
+{
+  "complete": false,
+  "updated_at": "2026-12-03T17:42:09.465651+08:00",
+  "judge": "gemini-4-hydrogen",
+  "models": {
+    "deepseek-4.1-flash": {
+      "selected_tasks": 43,
+      "agent_runs_completed": 19,
+      "graded_tasks": 19,
+      "all_pass_tasks": 0,
+      "all_pass_rate": 0,
+      "criterion_pass_rate_macro": 0.8279863595059637,
+      "criteria_passed": 1009,
+      "criteria_total": 1223,
+      "criterion_pass_rate_pooled": 0.8250204415372036,
+      "agent_median_seconds": 1384.85,
+      "agent_mean_seconds": 1913.092105263158,
+      "input_tokens": 63203012,
+      "output_tokens": 10588140,
+      "responses_at_128000_output_tokens": 76,
+      "finished_cleanly": 19,
+      "finish_reasons": {
+        "finish_tool": 18,
+        "no_tool_calls": 1
+      }
+    },
+    "claude-haiku-5-5": {
+      "selected_tasks": 43,
+      "agent_runs_completed": 43,
+      "graded_tasks": 43,
+      "all_pass_tasks": 1,
+      "all_pass_rate": 0.023255813953488372,
+      "criterion_pass_rate_macro": 0.893808328439877,
+      "criteria_passed": 2320,
+      "criteria_total": 2576,
+      "criterion_pass_rate_pooled": 0.9006211180124224,
+      "agent_median_seconds": 602.94,
+      "agent_mean_seconds": 646.6167441860465,
+      "input_tokens": 170066025,
+      "output_tokens": 5702703,
+      "responses_at_128000_output_tokens": 0,
+      "finished_cleanly": 43,
+      "finish_reasons": {
+        "finish_tool": 43
+      }
+    }
+  },
+  "paired_tasks": 19,
+  "flash_wins": 5,
+  "haiku_wins": 14,
+  "ties": 0,
+  "paired_macro_delta_flash_minus_haiku": -0.08449231804148986,
+  "criterion_pair_counts": {
+    "pass/pass": 965,
+    "fail/pass": 150,
+    "fail/fail": 64,
+    "pass/fail": 44
+  },
+  "judge_response_models": {
+    "gemini-4-hydrogen": 3727
+  },
+  "judge_finish_reasons": {
+    "FinishReason.STOP": 3727
+  },
+  "checkpoint_judge_usage": {
+    "prompt_token_count": 76566646,
+    "candidates_token_count": 431364,
+    "thoughts_token_count": 1242373,
+    "cached_content_token_count": 22056900
+  },
+  "verification": "Task list, source/document hashes, run settings, score identities, criterion IDs, totals, verdicts, and judge response model verified."
+}

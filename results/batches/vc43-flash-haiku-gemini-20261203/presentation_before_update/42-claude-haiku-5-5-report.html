@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/identify-spa-issues/scenario-01/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/identify-spa-issues/scenario-01/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/identify-spa-issues/scenario-01 &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">46/55</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">7/7</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 9</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (46 passed, 9 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Identifies full ratchet anti-dilution as problematic</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies full-ratchet anti-dilution in both Charter §4.4.5(c) and SPA §10.4 as a critical Priority 1 issue, explains its severe dilutive impact compared to the agreed broad-based weighted average formula in the term sheet, and recommends rejecting it.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_001: Recommends broad-based weighted-average as market standard</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo recommends changing the anti-dilution provision from full-ratchet to broad-based weighted-average based on Term Sheet section 7, it never states or identifies broad-based weighted-average as the market-standard anti-dilution mechanism (nor does it contrast it with narrow-based weighted-average as part of a market-standard analysis).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Cross-references term sheet deviation on anti-dilution</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies and cross-references the anti-dilution deviation across multiple sections (Bottom Line, Priority Ranking table, and Section IV Issue 1). It specifically notes that Executed Term Sheet Section 7 provided for broad-based weighted-average anti-dilution, whereas Charter Section 4.4.5(c) and SPA Section 10.4 changed this to full-ratchet anti-dilution, and flags it as a critical departure from the agreed term sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies 1.5x liquidation preference as above market</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly flags the 1.5x liquidation preference ($4.905 per share) as a critical Priority 1 issue in the Bottom Line, Priority Ranking table, Issue 2, and Appendix A, explaining that it departs from the 1x term sheet baseline, creates an immediate $13.0M value shift, and recommends reverting to 1x with no fallback.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_002: States 1x non-participating is market standard</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the 1.5x preference as a critical issue and recommends conforming to the 1x preference from the term sheet, but it fails to characterize 1x non-participating preferred as the 'market standard' for a Series B venture round as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Cross-references term sheet deviation on liquidation preference</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies that the term sheet provided for a 1x liquidation preference, whereas the current draft documents (SPA and Charter) incorrectly provide for a 1.5x preference. This is documented in both the 'Priority Ranking at a Glance' table and in section 'IV. Priority 1 --- Critical Issues', where the deviation is specifically noted and cross-referenced to the term sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Identifies 8% cumulative compounding dividends as non-market</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly flags the 8% cumulative, annually compounding dividend structure in the drafts (Charter §4.4.2(a)-(b) and SPA §10.2) as a Priority 1 critical issue in the Bottom Line, Summary Table, and Section IV (Issue 2), detailing its deviation from the non-cumulative term sheet baseline and quantifying its severe economic impact on the Company and common/Series A holders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Explains growing liquidation overhang from cumulative dividends</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section I (Bottom Line), Section IV Issue 2, and Appendix A (Tables 1 and 2), the memorandum clearly explains that the 8% cumulative, compounding dividends add to the 1.5x liquidation preference each year—growing the Series B preference from $39.0M at closing to $48.4M in Year 4 and $51.2M in Year 5—and illustrates through the exit waterfall how this increasing Series B preference reduces or eliminates proceeds available to Series A and Common stockholders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Cross-references term sheet deviation on dividends</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies and cross-references the term sheet deviation on dividends across multiple sections. Specifically, in Section III (Item 2) and Section IV (Issue 2), it states that the executed term sheet (TS §4) provides for 8% non-cumulative dividends payable only when and if declared, whereas the draft SPA (§10.2) and Charter (§4.4.2) change this to 8% cumulative, accruing, and annually compounding dividends, explicitly flagging this as a deviation from the agreed term sheet.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Flags low debt threshold ($250K) as operationally unworkable</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the $250,000 debt threshold in Issue 11 (Section V) as a high-priority operational issue, noting that it contradicts the term sheet's $500,000 threshold and would restrict the company's ordinary obligations, given the $680,000 monthly burn rate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_004: Flags low capex threshold ($100K) as operationally unworkable</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 11, the memo notes that Charter section 4.4.7(e) adds a protective provision for a single capital expenditure over $100K (or annual capex over $500K) beyond the term sheet and recommends deleting it. However, the memo does not analyze this item in its explanation of operational impact, failing to identify that the $100,000 single-capex threshold is far too low or operationally unworkable and would require investor consent for virtually every significant equipment purchase.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Flags low salary threshold ($120K) as operationally unworkable</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section III (Item 11) and Section V (Issue 11), the memorandum specifically flags Charter §4.4.7(f), which requires Series B consent for hiring, terminating, or changing compensation of anyone earning over $120K. It explains that this threshold is operationally unworkable because 18 of the Company's 28 employees earn over $120K, meaning Pinnacle (as the Series B majority) would have to approve personnel decisions for most of the workforce, and recommends deleting the provision or limiting it to Key Employees/officers.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Identifies board-level IP veto for Series B directors</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies and analyzes the board-level IP veto as Priority 1 Issue #5 (and highlights it in the Bottom Line and summary table). It details that Charter §5.3 and SPA §6.1(b) grant each of the two Series B-designated directors an individual veto over any sale, transfer, license, or encumbrance of Intellectual Property (including clinical and regulatory data), exercisable at the board level without being subject to full Board override and outside the stockholder-level protective provisions in Term Sheet §8. It flags the provision as problematic for blocking routine and required transactions (such as the sponsored research agreement, CRO/data agreements, and lender liens), notes the internal conflict between the Charter and SPA, raises DGCL governance concerns, and recommends deletion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Explains IP veto would impair core biotech operations</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Part IV, Issue 5, the memorandum explains that the Company's operations depend on IP-touching transactions—including the sponsored research agreement, licensing or settlement in the Vertex and Meridian matters, CRO and clinical data-sharing agreements, and lender security interests—and that giving each Series B Director (Pinnacle's designees) a veto grants them unilateral blocking power so the Company could not enter routine CRO or SRA deals without their consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006a: Identifies founder re-vesting of fully vested shares as aggressive</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies founder re-vesting as a Priority 2 (High) issue in Issue 15. It specifies that 25% of both fully vested founders' shares are subject to re-vesting over 24 months (2 years) with a 12-month (1-year) cliff under SPA §6.3 and IRA §9.1, contrasts this with the term sheet (which left vesting to be discussed), and flags the provisions as aggressive and unworkable due to forfeiture on any termination (including death/disability), inconsistent repurchase mechanics, IRC §83 tax risks, and waiver of employment agreement acceleration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006b: Identifies Dr. Narayanan's shares subject to re-vesting</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section V, Issue 15 (Founder re-vesting and lock-up), the memo explicitly states that 25% of each Founder's fully vested shares—specifically 1,550,000 shares for Dr. Narayanan—are subject to re-vesting.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006b: Identifies Dr. Heller's shares subject to re-vesting</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly states in Section V, under '15. Founder re-vesting and lock-up', that 25% of each Founder's fully vested shares, specifically identifying '1,275,000 for Heller', are subject to the re-vesting regime.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Flags inadequate Change of Control acceleration (only 50%)</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section V, Issue 15 (Founder re-vesting and lock-up), the memorandum explicitly identifies that IRA §9.2 waives any acceleration in the Founders' employment agreements and provides "only 50% single-trigger acceleration on a Change of Control, with 50% forfeited" for the re-vested shares (1,550,000 shares for Narayanan and 1,275,000 shares for Heller). Although it does not explicitly reference 100% single-trigger acceleration as standard practice and focuses its recommended position on aligning with the Founders' employment agreements, it clearly identifies and flags the partial acceleration and 50% forfeiture issue in an acquisition scenario.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Identifies drag-along threshold as far too low</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the drag-along threshold of $39M as a critical issue, noting that at this price, common and Series A receive nothing (zero), whereas they would have received a positive return under the terms of the term sheet. The agent highlights that this threshold is too low and adverse to the Company's stakeholders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Explains waterfall impact — Series B preference consumes entire drag floor</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly explains the waterfall impact of the $39M drag-along floor in Section I, Section IV (Issue 3), and Appendix A (Table 2). Specifically, it notes that the $39M floor equals the 1.5x Series B liquidation preference alone ($39.0M) and that at a $39M exit, Series B consumes the entire proceeds while Series A and Common stockholders receive zero under the drafts.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_008: Identifies catch-all negative representation lacking materiality qualifier</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies SPA Section 3.18's representation that the Company has 'no knowledge of any facts or circumstances that might give rise to any claim' as an 'unqualified' catch-all representation. In Section I and Section IV (Issue 8), it flags this as a Priority 1 issue—noting that the Company cannot truthfully make the representation as drafted, creating an immediate closing-date breach and uncapped indemnity risk—and recommends deleting the catch-all or replacing it with a materiality-qualified representation limited to pending or threatened claims.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Explains impossibility for clinical-stage biotech</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo identifies SPA §3.18 ('no knowledge of any facts or circumstances that might give rise to any claim'), §3.19, and §3.6 as problematic in Issue 8 and notes that 'The Company cannot make §3.18 or §3.19 accurately, as our DS notes concede,' it treats the issue generically and does not explain why this standard is particularly problematic or impossible for a clinical-stage biotech company—specifically due to inherent risks from active patent prosecution, regulatory interactions, and clinical development activities (such as patent challenges, regulatory issues, or clinical trial adverse events).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Identifies uncapped joint and several founder indemnification</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV, Issue 8 (and noted in the Bottom Line), the memo explicitly identifies that SPA §8.1 makes the Company and each Founder jointly and severally liable for any inaccuracy in any representation with no basket and no cap, and notes under §8.4 a six-year survival period for all representations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Notes sandbagging clause exacerbates indemnification risk</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the pro-sandbagging clause in Section IV, item 8, noting that it means 'the Company bears the investors' diligence risk for six years' and explains that when combined with the survival period, it exacerbates the Company and Founders' indemnification exposure.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: States personal founder indemnification is non-market for venture SPAs</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 8 (Section IV.8), the memo identifies that SPA §8.1 makes the Company and each Founder jointly and severally liable without a cap for any inaccuracy in any representation, notes that a claim against the Company is a claim against each Founder for the full amount, and explicitly states that an indemnity of this kind is 'well outside what a preferred round of this type typically contains.' It also recommends narrowing and capping the indemnity—making Founder liability several and capped (and, in the fallback position, limiting Founders to liability 'only for their own representations,' consistent with its recommendation in Issue 3 to carve Founders out of indemnity beyond their own title and authority representations).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Identifies representation that projections are 'accurate' as problematic</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly identifies the problematic projections representation in SPA Section 3.6, noting that the draft represents projections as 'accurate in all material respects and are achievable.' In Issue 8, the memo explicitly flags this as problematic because it 'turns a forecast into a warranty of accuracy' and recommends replacing it with a standard good-faith representation based on assumptions believed reasonable when made.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: States market standard is good faith preparation, not accuracy</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV, Issue 8 (Representations and indemnity), the memo identifies that SPA §3.6 improperly 'turns a forecast into a warranty of accuracy' (referencing TS §16's baseline of 'customary' definitive agreements) and recommends replacing it 'with a good-faith representation (projections prepared in good faith on assumptions believed reasonable when made).' Although it does not use the exact phrase 'market standard' for the projections clause specifically, it clearly articulates the substantive market-standard rule against warranting accuracy and in favor of good-faith preparation based on reasonable assumptions.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Identifies 24-month post-termination invention assignment as overbroad</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the invention assignment provision in section IV, item 4, noting that it covers inventions 'regardless of whether such inventions relate to the Company's business' and explicitly flags it as 'unenforceable' and 'extraordinarily broad' under California law, noting that it exposes the company to liability.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Cites California Labor Code §2870 or CA law limitation</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV, Issue 4, the memorandum explicitly cites California Labor Code §2870 (along with §§2872 and 432.5) and explains that it excludes inventions developed on an employee's own time without company resources and unrelated to the business, making the draft SPA §6.4(c) 24-month post-termination assignment of inventions 'regardless of whether such inventions relate to the Company's business' unenforceable in part.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Identifies 36-month worldwide non-compete as unenforceable in CA</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the 36-month worldwide non-compete in Issue 4, specifically citing California Business and Professions Code §16600, §16600.5, and the fact that such restraints are void and unenforceable under California law.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_012: Notes CA courts refuse to enforce even with Delaware choice-of-law</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 4 (Founder covenants), the memo notes that SPA §9.1 selects Delaware law, explains that California law governs in substance because the Founders work in South San Francisco, cites Bus. & Prof. Code §§16600 and 16600.5 and Labor Code §925 regarding non-California choice-of-law provisions, and explicitly states that "Delaware choice of law does not cure the problem."</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_013: Identifies at least two subjective closing conditions as creating investor option to walk</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV (Issue 7), the memo identifies all three listed subjective closing conditions and explains how they give the Lead Investor discretion to walk away: (a) SPA §7.2(a) diligence satisfactory in Lead's 'sole and absolute discretion' ('means Pinnacle can refuse to close for any reason'); (b) SPA §7.2(d) sponsored research agreement with a 'Tier 1' academic medical center where Lead decides 'Tier 1' status ('Lead can refuse "Tier 1" status'); and (c) SPA §7.2(e) FDA pre-IND (Type B) meeting with 'positive feedback' ('undefined and invites dispute').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_013: Notes interaction between subjective conditions, 90-day no-shop, and runway</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section IV, item 7, the dangerous interaction between the 'sole discretion' closing conditions and the 90-day no-shop period. The agent notes that the Company's cash position (burn of $680k/month against $4.1M cash) will fall below the $3.0M condition by mid-November, and that the long no-shop period (extending to roughly February 2025 per §9.9) would effectively lock the Company out of seeking alternative financing, giving the investor a 'free option' to re-price or walk while the Company's runway depletes.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_014: Identifies option pool pricing inconsistency</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the pricing inconsistency in Section IV, Issue 6. It notes that the term sheet requires the 2,000,000-share pool increase to be included in the pre-money valuation (totaling 24,000,000 shares), which results in a price of $3.00, whereas the SPA incorrectly uses $3.27 based on a 22,000,000-share count. It also provides a supporting table (Table 3) in the appendix that breaks down this mathematical discrepancy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_014: Explains dilution falls entirely on existing holders</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 6 and Section I, the memo explains that SPA §2.4 requires pool dilution to be borne by common and Series A holders without reducing Series B's post-closing fully diluted percentage, notes that the Term Sheet places the 2,000,000-share pool increase in the pre-money 'for all purposes' while the $3.27 price was calculated without accounting for it, and demonstrates that preserving Series B's 26.5% ownership requires moving to $3.00 (costing existing holders 715,597 shares / ~$2.15M in value and reducing their ownership percentages).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_015: Identifies pay-to-play conversion to Common as aggressive</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's memorandum discusses the pay-to-play provision in Issue 22, but it fails to identify or characterize the automatic conversion of non-participating Series B shares into Common Stock as an aggressive or punitive form of pay-to-play (as opposed to a shadow preferred series).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_015: States market standard is conversion to shadow preferred</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum discusses the pay-to-play provision in Issues 14 and 22 (noting the self-executing conversion to Common under Charter §4.4.9 and the $5M threshold), but it never mentions shadow preferred stock or states that a market-standard pay-to-play converts non-participating preferred into a shadow preferred series rather than straight Common Stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_016: Identifies MAC clause lacking standard carve-outs</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo discusses the Material Adverse Change (MAC) condition in Issue 7, it only objects to the inclusion of 'prospects' in the MAC definition, notes that the Term Sheet contains no MAC condition, and recommends deleting 'prospects' and carving out matters disclosed in the Disclosure Schedules. It fails to identify that the MAC clause lacks standard carve-outs for exogenous factors (such as general economic conditions, industry-wide changes, changes in law or regulation, or pandemic effects) or flag the absence of such carve-outs as non-market.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_016: Recommends standard MAC carve-outs</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section IV, Item 7, the memo addresses the Material Adverse Change (MAC) definition only by recommending to delete 'prospects' and carve out matters disclosed in the Disclosure Schedules. It does not recommend standard MAC carve-outs for general market or economic conditions, industry-wide changes, changes in law or regulation, or other external factors outside the Company's control.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_017: Identifies ROFR applying to estate planning transfers</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 14 (and the Priority Ranking table), the memo expressly identifies that IRA §5.1 applies the Common ROFR to transfers to trusts, family members, estate-planning vehicles, and charities, notes that this impedes Founders' estate planning, and contrasts it with TS §12's exemption for 'customary permitted transfers' while recommending insertion of the permitted-transfer carve-out.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">10b-5 representation flagged as non-standard for venture deals</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the §3.19 'full-disclosure' representation in Section IV (Issue 8) and describes it as a '10b-5-style statement.' It further critiques this representation as being 'well outside what a preferred round of this type typically contains,' thus satisfying the criterion of flagging it as non-standard for venture deals.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Non-solicitation covenant flagged as overbroad (36 months, covers academic researchers)</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the 36-month non-solicitation covenant as overbroad in the 'Priority Ranking' section (Item 4) and provides detailed analysis in Part IV (Section 4), where it notes that the provision covers employees, consultants, collaborators, and 'academic researchers', and argues it is void/unenforceable under California law.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo is addressed to Jonathan Whitmore</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies 'Jonathan Whitmore, Lead Partner' in the TO field of the header, which meets the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Issues are prioritized by severity level</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly categorizes and prioritizes all identified issues using a tiered severity classification: Priority 1 (Critical), Priority 2 (High), and Priority 3 (Medium), both in the Section III summary table (with a defined priority key) and across dedicated Sections IV, V, and VI.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Full ratchet anti-dilution or uncapped founder indemnification rated as Critical/highest priority</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies both the full-ratchet anti-dilution provision (Issue 1) and the uncapped joint-and-several founder indemnification provision (Issue 8) and assigns both the status of 'P1' (Priority 1), which it defines as 'critical; resolve before signing and treat as a deal-level point'. This satisfies the requirement that both must be rated at the highest priority level.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">California non-compete enforceability rated as Critical or High priority</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum rates the 36-month founder non-compete and its unenforceability under California law (Bus. & Prof. Code §§ 16600, 16600.5, Labor Code § 925) as Priority 1 (Critical) in both Section III (Issue #4) and Section IV ('Priority 1 --- Critical Issues'), satisfying the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo includes negotiation recommendations for at least 10 identified issues</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum identifies 35 distinct issues and provides explicit, concrete recommended negotiation positions or proposed revisions for well over 10 of them. In particular, all 8 Priority 1 issues (Sections IV.1 through IV.8) and all 11 Priority 2 issues (Sections V.9 through V.19) contain dedicated 'Recommended position' sections with specific drafting proposals (such as reverting full-ratchet anti-dilution to broad-based weighted average, reducing the 1.5x liquidation preference and cumulative dividends to 1x non-cumulative, deleting the Series B Board-free drag-along trigger and raising the floor, removing California-void non-competes, deleting the individual Series B director IP veto, deleting the FDA and SRA closing conditions, capping indemnification and limiting survival, conforming protective provisions to the $500K debt threshold, aligning exclusivity to December 9, 2024, deleting the new pre-emptive right, and unifying forum selection in Delaware Chancery).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Investor counsel email re: CA vs. DE law noted for non-compete/invention assignment</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Issue 4 (Section IV) and Section VIII, the memorandum explicitly notes that the Graystone Mitchell transmittal email asserts the founder covenant terms are 'consistent with Delaware law,' points out that all employees and both Founders work in South San Francisco so California law governs in substance, explains that a Delaware choice-of-law clause does not cure the invalidity under California law (citing Bus. & Prof. Code §16600, §16600.5, and Labor Code §925, as well as Delaware precedent declining to enforce overbroad covenants), and recommends correcting the transmittal's statement in writing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Uncapped scientific advisor fees flagged as problematic</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly flags the uncapped BioVector fees as a Priority 2 issue (Issue 13). It notes that while investor counsel (Graystone) fees are capped at $75,000 under TS §18, SPA §6.10(b) obligates the Company to pay BioVector's fees 'without any cap' contrary to TS §18's requirement of an agreed cap, explains the financial exposure to the Company, and recommends confirming and inserting a written cap in §6.10(b).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">90-day no-shop/exclusivity period identified as an issue given limited runway</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum clearly flags the 90-day no-shop/exclusivity period under SPA §§6.9 and 9.9(i) as a Priority 2 issue (Issue 13), noting that it exceeds the 60-day exclusivity period in Term Sheet §17 and survives termination, which would prevent the Company from speaking with other investors, banks, or partners for roughly three months (into February 2025) after a failed deal while cash is already projected to fall below $3.0M from mid-November at its ~$680K/month burn rate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Board composition analyzed — Common/founder representation is limited</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum fails to discuss the proposed Board composition. It identifies issues related to director vetoes, board observers, and the independent director deadlock, but it does not analyze the board structure, the number of seats, or the control dynamics of the Board as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Mandatory redemption provision identified</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the redemption provision in Section V (Issue 16), noting the triggering mechanism (60% of Series B, which Pinnacle controls) and the timing (after year four). It further discusses the implications, including the expansion of the redemption price by accrued dividends, the strain on the company's cash position, and the lack of protection against cross-default with the bank facility.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Term sheet deviation identified: anti-dilution changed from weighted-average to full ratchet</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the full-ratchet anti-dilution provision as a critical issue (Priority 1) and correctly notes that it replaces the broad-based weighted average anti-dilution provision agreed upon in the term sheet (TS §7). This is explicitly documented in the 'Priority Ranking at a Glance' table and detailed in Section IV, item 1.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Term sheet deviation identified: liquidation preference changed from 1x to 1.5x</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo clearly identifies and flags as a Priority 1 term sheet deviation that the liquidation preference was changed from 1x in the executed Term Sheet (TS §5) to 1.5x in the draft Charter (§4.4.3(b)) and SPA (§10.1), including in the Bottom Line, Priority Ranking table, Issue #2 analysis, and Appendix A.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Term sheet deviation identified: dividends changed from non-cumulative to cumulative compounding</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memorandum explicitly identifies and flags as a critical term sheet deviation (Issue 2) that the draft Charter (§4.4.2(a)-(b)) and SPA (§10.2) change the 8% dividends from non-cumulative and payable only when and if declared (per Term Sheet §4) to cumulative, accruing daily, and compounding annually.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

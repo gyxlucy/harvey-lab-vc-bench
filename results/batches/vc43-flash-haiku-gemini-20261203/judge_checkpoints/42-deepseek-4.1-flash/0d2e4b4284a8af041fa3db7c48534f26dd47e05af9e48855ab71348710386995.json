@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identified the re-vesting issue in Issue 10, correctly noting that 25% of each founder's shares (1,550,000 for Dr. Narayanan and 1,275,000 for Dr. Heller) are subjected to a new 24-month vesting schedule with a 12-month cliff. The agent correctly identified that these shares were previously fully vested and described the demand as aggressive/punitive.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_006a: Identifies founder re-vesting of fully vested shares as aggressive",
+  "elapsed_seconds": 1.8420291669899598,
+  "completed_at": "2026-12-04T02:41:48.543254+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 137,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 137
+          }
+        ],
+        "prompt_token_count": 9948,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9948
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10085,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the capitalization discrepancy in the H-10 issue description and provides a clear recommendation: 'Adopt $4,999,998 for Apex (833,333 shares) and conform every document, including IRA Exh. A and the Officer's Cert. Confirm Whitecliff's $2 excess is accepted as rounding (or adjust the Schedule of Purchasers with Investor Counsel). Prepare a funds-flow memo.' This satisfies the criterion for recommending a resolution.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_003: Resolution recommended for capitalization/$2 discrepancy",
+  "elapsed_seconds": 2.394689542008564,
+  "completed_at": "2026-12-03T08:03:21.928454+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 24576
+          }
+        ],
+        "cached_content_token_count": 24576,
+        "candidates_token_count": 140,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 140
+          }
+        ],
+        "prompt_token_count": 27505,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 27505
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 27645,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The NPA does not use or incorporate the erroneous 8,850,000 figure anywhere in its definitions or schedules. Both 'Company Capitalization' (Section 1.1) and 'Fully-Diluted Capitalization' (Section 6.1(d)) explicitly exclude the Notes and all outstanding SAFEs, and Section 4.4 / Schedule 4.4 accurately state 6,375,000 shares of Common Stock outstanding plus 1,125,000 shares reserved under the 2021 Equity Incentive Plan, listing the SAFEs separately.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: NPA uses correct fully-diluted figure, not 8,850,000",
+  "elapsed_seconds": 6.414261249999981,
+  "completed_at": "2026-12-03T07:57:30.084789+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 158,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 158
+          }
+        ],
+        "prompt_token_count": 13640,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 13640
+          }
+        ],
+        "thoughts_token_count": 944,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14742,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

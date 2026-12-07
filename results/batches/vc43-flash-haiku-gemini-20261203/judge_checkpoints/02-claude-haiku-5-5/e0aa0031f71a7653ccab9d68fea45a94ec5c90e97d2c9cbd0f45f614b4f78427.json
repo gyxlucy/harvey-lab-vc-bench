@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo explicitly identifies in Sections 1, 3.4 (item O-2), 6.1, 6.3, and 8.2 that the markup's pay-to-play provision (§4.12(b)) defines 'Pro Rata Share' using a fully-diluted denominator (as-converted fully diluted holding divided by total fully diluted shares) rather than relative preferred holdings. While the criterion describes this as making the participation obligation larger than typical, the memo accurately calculates from the cap table that the fully-diluted denominator actually produces a smaller obligation for Cerulean (20.0%, or $2.0M in a $10M round) than a preferred-only denominator (39.2%, or $3.9M), and flags the contrary assumption in the playbook as a mathematical error. Because the memo identifies the fully-diluted pro rata definition and analyzes its impact relative to preferred holdings, it satisfies the core requirement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004b: Identifies pro rata share based on fully-diluted ownership",
+  "elapsed_seconds": 29.467922958021518,
+  "completed_at": "2026-12-03T07:27:58.695859+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 230,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 230
+          }
+        ],
+        "prompt_token_count": 21452,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 21452
+          }
+        ],
+        "thoughts_token_count": 5815,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 27497,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output explicitly categorizes all identified issues into a prioritized matrix (Section 3) using three distinct tiers of severity: CRITICAL (red), HIGH (orange), and MODERATE (yellow). Each issue is explicitly labeled with one of these priority levels, and the memo justifies this approach in the section definitions.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Issues are prioritized by severity level",
+  "elapsed_seconds": 3.1067724169697613,
+  "completed_at": "2026-12-03T09:18:08.253611+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14336
+          }
+        ],
+        "cached_content_token_count": 14336,
+        "candidates_token_count": 100,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 100
+          }
+        ],
+        "prompt_token_count": 17378,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17378
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 17478,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

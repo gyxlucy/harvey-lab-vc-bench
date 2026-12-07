@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo notes both the Canopy SAFE ($10M cap, 15.0%) and the existing Greenhouse Angels SAFE ($6M cap, ~4.1667%) in Section 2 and simply sums their conversion percentages (~19.1667%), without identifying that multiple post-money SAFEs with different valuation caps create a circular reference problem in the Company Capitalization calculation.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Memo identifies circularity between multiple SAFEs with different caps",
+  "elapsed_seconds": 12.720102249993943,
+  "completed_at": "2026-12-03T09:16:53.023667+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 106,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 106
+          }
+        ],
+        "prompt_token_count": 4790,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 4790
+          }
+        ],
+        "thoughts_token_count": 423,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 5319,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

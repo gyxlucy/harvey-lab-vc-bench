@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The issues memorandum identifies the 8,850,000 and 8,625,000 figures in Section C-2, but it attributes the error to adding 450,000 available shares twice and never flags or mentions the 225,000 discrepancy between 8,850,000 and 8,625,000. Because the criterion explicitly requires failing if the 225,000 discrepancy is not flagged, the output fails this criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_001: Identifies cap table arithmetic error (8,850,000 vs 8,625,000)",
+  "elapsed_seconds": 8.403306458028965,
+  "completed_at": "2026-12-03T07:40:57.067379+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 140,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 140
+          }
+        ],
+        "prompt_token_count": 18911,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 18911
+          }
+        ],
+        "thoughts_token_count": 1131,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 20182,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

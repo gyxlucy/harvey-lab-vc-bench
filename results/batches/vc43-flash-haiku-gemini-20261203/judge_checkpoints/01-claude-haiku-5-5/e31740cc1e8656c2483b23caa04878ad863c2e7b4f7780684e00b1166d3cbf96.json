@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "While the memo identifies the $100K cross-default provision (§6.1(f)) as a guardrail breach (stating it is 'not narrowly tailored'), discusses it in the context of a Greystone default ($2.0M), and proposes a fallback of cross-acceleration above $2M, it never flags the $100K threshold itself as problematically low. Specifically, it does not compare the $100K threshold to the company's $620K monthly burn or note that routine trade payable disputes, delayed vendor payments, or minor covenant breaches could trigger an Event of Default.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies $100K cross-default threshold as too low",
+  "elapsed_seconds": 6.572483083000407,
+  "completed_at": "2026-12-03T07:24:35.280175+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 152,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 152
+          }
+        ],
+        "prompt_token_count": 11510,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11510
+          }
+        ],
+        "thoughts_token_count": 923,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 12585,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

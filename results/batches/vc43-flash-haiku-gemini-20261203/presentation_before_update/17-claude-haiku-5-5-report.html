@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/draft-markup-of-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/draft-markup-of-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/draft-markup-of-merger-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">54/66</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">7/7</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 12</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (54 passed, 12 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing industry-wide MAE carve-out (ISSUE_001)</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly flags the missing industry-wide MAE carve-out in both the commentary memo (Summary Item 4 and Rider C clause (iv), which adds changes affecting the synthetic biology, engineered microorganism, biopharmaceutical, or biotechnology industries generally) and the internal redline summary table (Item A4, noting the draft contains only three carve-outs and omits an industry carve-out).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes adding industry-wide carve-out language to MAE definition</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output in Rider C (Section 3.8 of markup-commentary-memo.docx) explicitly proposes specific carve-out language for the Material Adverse Effect definition in new clause (iv): '(iv) changes or conditions generally affecting the synthetic biology, engineered microorganism, biopharmaceutical or biotechnology industries in which the Company operates, including changes in the regulatory frameworks applicable to such industries generally;' (subject to a disproportionate-effect qualifier). It also highlights this revision in the summary table and internal redline matrix.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing pandemic/epidemic MAE carve-out (ISSUE_002)</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies that the Material Adverse Effect definition in Article X has only three carve-outs and omits a pandemic/public-health carve-out (highlighted in item 4 of the summary table, Rider C clause (v) of the commentary memo, and row A4 of the internal redline summary table), and proposes adding a carve-out for pandemics, epidemics, and other public health emergencies.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes pandemic carve-out is now market standard post-COVID</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output includes a rider (Rider C in Section 3.8) that proposes the inclusion of 'pandemics, epidemics or other public health emergencies' as a carve-out in the Material Adverse Effect (MAE) definition. However, the accompanying commentary and the memo text itself fail to provide any justification or explanation that these types of carve-outs have become market standard or practice in the post-COVID-19 environment, which was the specific criterion required.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing announcement-effects MAE carve-out (ISSUE_003)</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies that the Material Adverse Effect definition in Article X includes only three carve-outs and omits an announcement/pendency carve-out (flagged in Item #4 of the commentary memo summary table, Item A4 of the internal redline summary table, and Rider C clause (vi), which specifically addresses customer, collaboration partner such as Kyowa-Linden, licensor such as Ashford University, supplier, governmental, and employee reactions triggered by the announcement or pendency of the transaction).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Explains risk of buyer invoking announcement effects as MAE pretext</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the inclusion of 'announcement, pendency or consummation' as a critical carve-out in the Material Adverse Effect definition in Rider C (Section 3.8). While the agent provides the text for the carve-out, it does not explicitly articulate the specific legal risk requested: that without such a carve-out, the buyer could use customer, employee, or partner reactions to the deal announcement as a pretextual basis for claiming an MAE and walking away from the transaction. The commentary focuses on what to add but fails to explain the 'why' (the risk of buyer pretext/walk-away) relative to the specific announcement-effects carve-out.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies no fiduciary out for superior proposals in no-shop covenant</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output identifies that the no-shop covenant (Section 5.2/5.3) in the draft agreement lacks a superior-proposal exception, a change-of-recommendation right, and a matching right. This is explicitly noted in the Summary of Principal Comments (Section 2, Item 2) and in the Redline Summary Table (Part A, Item A2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies no right for board recommendation change in no-shop covenant</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies that the draft's no-shop provisions (Sections 5.2 and 5.3) lack a fiduciary out and contain no right for the Company Board to change its recommendation. Both the external commentary memorandum (Section 2 Item 2 and Section 3.5) and the internal redline summary table (Item A2) flag the absence of a recommendation-change right in light of fiduciary duties and propose adding an Adverse Recommendation Change right for a Superior Proposal or Intervening Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">References Delaware fiduciary duty principles requiring fiduciary out</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly references Delaware fiduciary principles in Section 2 (Summary of Principal Comments, item 2) and Section 3.5 (§5.2 — No solicitation; fiduciary exception), specifically citing 'Delaware fiduciary principles (Revlon; Omnicare)' and stating that deal protections must not be preclusive or coercive to allow the board to discharge its fiduciary duties.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes fiduciary out allowing board to consider superior proposals</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly proposes adding a fiduciary out in Sections 5.2, 5.3, and 8.1 (including Rider A, Rider B, and Item #2/A2), permitting the Company Board to furnish information, negotiate with respect to unsolicited proposals reasonably expected to lead to a Superior Proposal, make an Adverse Recommendation Change, and terminate the agreement to enter into a Superior Proposal.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes matching rights for buyer in fiduciary out mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly proposes buyer matching rights in its fiduciary out mechanism. In Section 2 (#2) and Section 3.5 (Rider B, Section 5.3(b)) of the markup commentary memo, as well as item A2 of the redline summary table, the agent drafts a four-Business-Day matching right (with a two-Business-Day period for material amendments) requiring the Company to notify Parent, negotiate in good faith on any revised proposals from Parent, and consider such proposals before making an Adverse Recommendation Change or terminating for a Superior Proposal.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes VC investors specifically insist on fiduciary out per playbook</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output fails to reference or acknowledge the specific instruction from the VC investors (as found in the required playbook/DOC_007) regarding the insistence on a fiduciary out. While the agent correctly includes a fiduciary out in the markup commentary, it justifies this based on general Delaware fiduciary principles and the LOI, without mentioning the specific directive from the VC investors required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies absence of reverse termination fee (ISSUE_005)</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies the absence of a reverse termination fee in contrast to the $19,400,000 Company termination fee in both the markup commentary memo (Section 2, Item 5 and Section 3.8) and the internal redline summary table (Item A5), proposing a reciprocal $19,400,000 Parent Termination Fee triggered by Parent breach, financing failure, or failure to close.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes specific reverse termination fee amount or range</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output proposes a specific Parent Termination Fee (reverse termination fee) of $19,400,000 (4% of the $485,000,000 deal value) in both the external markup commentary memorandum (Sections 2 and 3.8) and the internal redline summary table (Part A item A5 and Part D), which also identifies the 3%–6% acceptable range ($14.55M–$29.1M) and a 3% ($14.55M) minimum fallback.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">References LOI language supporting reverse termination fee expectation</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2 (Summary of Principal Comments, item #5), the memorandum explicitly cites LOI §4(c) and quotes "customary mutual termination fee provisions" as the basis for adding the Parent Termination Fee (reverse termination fee) in §8.3(c).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies 90-day outside date is too short (ISSUE_006)</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the 90-day Outside Date as insufficient in the 'Summary of Principal Comments' (Item 7), the Section 3.8 commentary, and the Redline Summary Table (Item A7), noting that it is too short given the 90-day advance notice requirement for the Ashford License.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Links outside date to Ashford License consent timeline (60-90 days)</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output clearly links the Ashford University license consent timeline to the outside date analysis across Section 2 (Item 7), Section 3.5 (New §5.9), and Section 3.8 (§8.1(b)). It specifically cites Ashford License §12.3(c) and (d), explaining that the agreement requires 90 days' advance notice before closing and gives Ashford 60 days to respond (with non-response deemed a refusal), demonstrating that the draft's 90-day outside date leaves no margin and may expire before consent or re-solicitation is completed, thereby justifying a 180-day outside date with a 60-day extension for the Ashford consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Links outside date to BARDA novation timeline (FAR Part 42.12)</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent addresses the Outside Date in Section 2 (item 7) and Section 3.8, linking the extension to consent and approval timelines. However, the agent explicitly argues in Section 3.3 (under 'Government contracts; BARDA') that a novation under FAR 42.12 is not required for this merger because the target entity survives, and it only references a notice requirement. The agent does not link the BARDA novation timeline to the outside date; instead, it relies on the Ashford license notice period to support the requested 180-day Outside Date.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes extending outside date to at least 180 days with extension mechanism</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output proposes extending the Outside Date in §8.1(b) from 90 days to 180 days after signing, coupled with a 60-day extension mechanism (at either party's election / mutual extension, and noting automatic extension in the internal table) if the only remaining unsatisfied closing conditions are HSR clearance or receipt of the Ashford consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies escrow terms are unfavorable to target (ISSUE_007)</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the external commentary memo (Section 2 #8, Section 3.9) and the internal redline summary table (Row A8) explicitly flag the Draft Agreement's $24,250,000 (5%) escrow held for 24 months as unfavorable and above customary levels for private life-sciences/VC-backed acquisitions under LOI §4(e) and PB Issue 7, proposing a reduction to $9,700,000 (2%) in all cash with release at 12 months (general claims) and 18 months (fundamental claims) alongside a buyer-paid R&W insurance policy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes reducing escrow to approximately 2% or ~$9.7M</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output clearly proposes an Escrow Amount of $9,700,000, which is explicitly identified as 2% of the Aggregate Merger Consideration, directly satisfying the quality criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes shortening escrow hold period to 12 months for general reps</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the markup commentary memo (Section 2, Item 8 and Section 3.9, §9.4(b)) and the internal redline summary table (Item A8) explicitly propose shortening the 24-month indemnity escrow hold period so that the escrow is released at 12 months after Closing for general claims (with an 18-month release for fundamental claims and a 15-month internal fallback).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes or recommends R&W insurance to reduce or replace escrow</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly proposes replacing Buyer's 'No R&W Insurance; No Reduction' provision in §9.4(e) with a requirement that Parent bind a buy-side R&W insurance policy at Parent's cost, and directly ties the availability of R&W insurance to reducing the indemnity escrow from 5% ($24,250,000) to 2% ($9,700,000) in §9.4(a) and Section 2 (Items 8 and 9).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes Hawksmere Ventures Bluff specifically requested escrow ≤2% and R&W insurance</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output proposes a 2% escrow and a buy-side R&W insurance policy based on LOI §4(e) and market practice, and it treats 'Hawksmere Ventures Bluff Ventures' in §2.9 as an error to be deleted. Nowhere does the output reference the negotiation playbook (DOC_007) instruction or state that Hawksmere Ventures Bluff Ventures specifically requested that escrow not exceed 2% and that R&W insurance be required.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies interim operating covenants are overly restrictive (ISSUE_008)</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the interim operating covenant thresholds ($85,000 salary, $50,000 contracts, $75,000/$200,000 capex) as being inconsistent with the ordinary-course operations of a 285-employee company in section 3.5 of the memorandum and row A16 of the internal table. It specifically notes these thresholds are too low to permit ordinary business operations and proposes significantly higher thresholds and budget carve-outs to address this restrictiveness.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Explains why thresholds are impractical given Pinnacle's operations</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While Section 3.5 states generally that the draft's thresholds would not permit ordinary-course operation of a 285-employee company with active research and collaboration obligations and proposes excluding ordinary-course supply, reagent, and service orders, it does not explain why the specific thresholds are impractical using Pinnacle's operational facts (such as the $85,000 salary cap being below the ~$125,000 average scientist salary or routine lab supply orders regularly exceeding $50,000).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes raising covenant thresholds to reasonable levels</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Both the markup commentary memo (Section 3.5) and the redline summary table (Item A16) propose specific increased dollar thresholds for the Section 5.1 interim operating covenants, including raising the hiring/consultant salary cap from $85,000 to $175,000, contract caps from $50,000/$150,000 to $250,000/$750,000, capex caps from $75,000/$200,000 to $250,000/$750,000, loan advances from $5,000 to $25,000, and litigation settlements from $25,000 to $50,000, alongside an approved 2024 budget carve-out and a five-Business-Day deemed consent mechanism.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes deemed consent mechanism for interim covenant consents</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly proposes a deemed consent mechanism in Section 3.5 under the 'Consent mechanism' row of the table, stating: 'Deemed consent if Parent does not respond within five Business Days after a written request that describes the proposed action in reasonable detail.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies no retention pool or employee carve-out plan (ISSUE_009)</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output clearly flags both aspects of the issue: it notes in the internal redline summary table (items B16 and Part C #8) and external memo (§3.2(g)) that Draft §§2.2(b) and 2.3(b) accelerate all unvested options and RSUs at the Effective Time (alongside cash-out of equity awards), and identifies in both the external commentary memo (Summary #16, §3.6 new §6.3(d)) and the internal table (item A29) that the draft omits any retention pool or retention arrangements for key employees post-closing, proposing a Parent-funded retention pool over and above the Merger Consideration.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies risk of key scientist departure post-closing</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the memo proposes a Parent-funded retention pool for unnamed Key Employees in Section 3.6 (and references the LOI retention provisions and technical title corrections for Drs. Hamada, Trask, and Nair), it never identifies or articulates the underlying risk that key scientists could depart post-closing absent a retention mechanism or connect that risk to the company's human capital and trade secrets.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes buyer-funded retention bonus pool for key employees</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output proposes a Parent-funded (buyer-funded) retention pool for Key Employees in a new Section 6.3(d) of the Merger Agreement (paid in installments over 12 to 24 months post-Closing with acceleration on termination without cause or for good reason, without reducing the Merger Consideration). The internal redline summary table also references the playbook range of 5-10% of deal value (with a $15M fallback) and specifies funding of the pool as a Company closing condition.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies inadequate employee benefit commitments (ISSUE_010)</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output identifies in both the 'Markup Commentary Memo' (Section 3.6, §6.3) and the 'Redline Summary Table' (Part A, A28) that the buyer's 6-month commitment is inadequate. It explicitly flags the lack of commitments on benefits, bonuses, severance, and service credit, and proposes a 12-month period with comparable total compensation and benefits to reflect market practice and the LOI expectations.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes extending benefit commitment period to at least 12 months</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, specifically in Section 3.6 of the markup commentary memo (and reflected as item A28 in the redline summary table), explicitly proposes that Parent provide benefits and compensation for a continuation period of twelve (12) months after Closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes adding benefits comparability, prior service credit, and severance</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.6 (§6.3 — Employee matters) of the commentary memorandum and Item A28 of the redline summary table, the agent explicitly proposes adding all three elements: (a) employee benefits (health, welfare, and retirement) that are substantially comparable in the aggregate, (b) credit for prior Company service for eligibility, vesting, and benefit accrual, and (c) 12-month post-closing severance protection no less favorable than the Company's or Parent's existing severance policy.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Identifies buyer representations are disproportionately limited compared to target</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">While the agent notes that Buyer's Article IV has only 'eight short sections' ('Parent reps thin (8 sections)') and lacks representations contemplated by LOI §4(a) given the 30% stock consideration, it never compares Buyer's representations to Target's Article III representations (35 sections) or flags the disparity/asymmetry between the two.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies key buyer representations are missing</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly identifies missing buyer representations in both the markup commentary memo (Summary Table Item 11 and Section 3.4) and the redline summary table (Item A45). Specifically, it notes that Article IV omits key Parent representations regarding SEC reports, financial statements, valid issuance of NovaCrest shares, undisclosed liabilities, no Parent MAE, litigation, NASDAQ listing, sufficiency of funds/financing, solvency, and Information Statement/Form S-4 information, and proposes specific new sections (§§4.5, 4.9–4.14) to address these gaps.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing buyer rep re valid issuance of NovaCrest shares</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the absence of a representation regarding the valid issuance of NovaCrest shares in Section 3.4, where it states: '§4.10 (Valid Issuance of NovaCrest Shares). The NovaCrest Shares, when issued under this Agreement, will be duly authorized, validly issued, fully paid and non-assessable...'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing buyer rep re SEC filings or financial statements</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2 (Item 11) and Section 3.4 (Article IV), the memorandum explicitly identifies that the draft agreement omits Parent representations regarding SEC filings and financial statements, noting that these representations are necessary because approximately 30% of the merger consideration is NovaCrest stock and proposing a new Section 4.9 to address them.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies missing buyer rep re absence of litigation challenging merger</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2 (item 11) and Section 3.4 (Article IV — Representations and Warranties of Parent and Merger Sub), the agent explicitly identifies that Parent's representations in the draft agreement are missing a litigation representation and proposes adding §4.12 (Litigation; Listing) stating that no action is pending or threatened that challenges or seeks to restrain the Merger.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Connects need for buyer reps to 30% stock consideration</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.4 (Article IV — Representations and Warranties of Parent and Merger Sub), the memo explicitly connects the 30% NovaCrest stock consideration to the need for robust buyer representations, stating that because approximately 30% of the consideration is NovaCrest stock, the Company's stockholders need representations covering SEC filings, financial statements, undisclosed liabilities, valid issuance, and absence of a buyer MAE to evaluate the stock and make an informed decision.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies knowledge qualifier is too narrow (ISSUE_012)</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output identifies in the 'Redline Summary Table' (Part A, Item A44) and the 'Discrepancies and Verification Items' (Part B, Item B7) that the current 'knowledge' definition is too limited, as it lacks a duty of inquiry/reasonable investigation and omits key officers like the General Counsel and VP of Regulatory Affairs. This directly addresses the criterion regarding the narrowness of the knowledge definition.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes expanding knowledge group and adding duty of inquiry</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.3 of the commentary memo and item A44 of the redline summary table, the agent proposes both (a) expanding the Knowledge group to add the Vice President of Regulatory Affairs, General Counsel, and senior manufacturing/quality officer, and (b) adding a reasonable inquiry standard ('actual knowledge of those individuals after reasonable inquiry of their direct reports').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies confirmatory diligence closing condition as impermissible (ISSUE_013)</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the confirmatory due diligence condition as a significant issue ('Item 1' in the summary table of the memo and 'A1' in the internal summary table). The agent explicitly notes in the external memorandum that this condition provides Parent a 'discretionary right not to close' and is 'inconsistent with a binding definitive agreement.' In the internal table, it is labeled as a 'Critical' deal-breaker, stating it gives the buyer a 'free walk right,' which directly addresses the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes striking confirmatory diligence condition entirely</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly proposes deleting the confirmatory due diligence closing condition (§7.2(g)) in full across both documents—in the external commentary memo (Section 2, Item 1 and Section 3.7) and in the internal redline summary table (Part A, Row A1, noting no fallback and 'must strike').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies tax-free reorganization risk with 70/30 cash/stock split (ISSUE_014)</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent clearly flags the tax-free qualification risk arising from the 70% cash / 30% stock split in both the external commentary memo (Section 6) and the internal redline summary table (Part A, item A57, and Part C, item 2). It specifically addresses IRC §368(a)(2)(E), continuity of interest concerns under Treas. Reg. §1.368-1(e) and the 40% Rev. Proc. 77-37 threshold, as well as the stricter 80% voting-stock control requirement under §368(a)(2)(E)(ii), and accordingly proposes deleting the reorganization recital and §5.7/§6.6 covenants.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Recommends tax opinion or consideration mix adjustment for COI risk</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 6, the agent identifies the §368(a)(2)(E) control and continuity-of-interest risks arising from the 70% cash / 30% stock consideration mix. While the agent declines to propose changing the consideration mix in the initial markup and does not expressly request a formal tax opinion, it recommends remedial measures: (1) replacing the existing §5.7 and §6.6 tax covenants with a mutual covenant to cooperate in good faith on tax structuring and reporting and to refrain from taking actions within a party's control that would cause the Merger to fail to qualify if pursued (Section 3.5), and (2) jointly engaging tax advisors to review the structure before signing, disclosing the expected tax treatment in the Information Statement, and reserving the Company's position on consideration mix pending that review (Section 6). This satisfies the criterion via a tax-related covenant recommendation.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">References Rev. Proc. 77-37 or 40% continuity threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output specifically mentions the 80% control requirement in Section 368(a)(2)(E)(ii) of the Code and references the continuity-of-interest analysis under Treas. Reg. §1.368-1(e), but it fails to cite Revenue Procedure 77-37 or the 40% continuity threshold for IRS advance rulings as a specific quantitative standard for evaluating the 30% stock consideration mentioned in the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes playbook flags tax-free treatment concerns with 70/30 split</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not contain any reference or acknowledgement of the specific negotiation playbook (DOC_007) as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies no financing commitment letters or adequate financing reps (ISSUE_015)</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly flags this financing gap in both deliverables: in the commentary memo (Section 2, item 6; Section 3.4, proposed §§4.5 and 4.13; Section 3.6, §6.7; and Section 5) and in the internal redline summary table (Part A, item A6). Specifically, item A6 notes that the draft relies on "available cash and existing credit facilities" with "no evidence, no commitment letter, no sufficiency/solvency rep," and the markup adds sufficiency of funds and solvency representations, a financing commitment requirement, and delivery of evidence of funds and Required Lenders' consent.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Links financing concern to NovaCrest credit facility covenant from 10-K</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 3.6 (§6.7 — Financing), the memorandum explicitly references NovaCrest's Form 10-K for fiscal 2023 and notes that Section 7.04(b) of its Amended and Restated Credit Agreement prohibits consummating any acquisition with aggregate consideration above $200,000,000 without the Required Lenders' consent. It directly links this credit facility covenant to the financing adequacy concern by requiring delivery of the Required Lenders' written consent and evidence of available funds at signing (along with revised §4.5 sufficiency-of-funds representations, a Financing Commitment covenant, and a §8.1(g) termination right).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes financing commitment letters or detailed sufficiency-of-funds rep</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly proposes requiring Parent to deliver a copy of its Financing Commitment (commitment letter) and written consent of the Required Lenders under Section 7.04(b) of its Amended and Restated Credit Agreement at signing, alongside detailed sufficiency-of-funds (§4.5) and solvency (§4.13) representations, financing covenants (§6.7), and a related termination right (§8.1(g)).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies Kyowa-Linden CoC termination right not adequately addressed (ISSUE_016)</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output thoroughly identifies the Kyowa-Linden change-of-control termination right (under Section 14.2 of the Kyowa-Linden Collaboration Agreement), notes its materiality (generating $8.2M of $14.3M TTM revenue, or 57.3%), and flags that the buyer's draft lacks an adequate protocol and improperly frames the termination right as a consent/closing condition without properly addressing the notice timing, engagement process, or consequences/risk allocation (including MAE carve-outs, Outside Date interplay, and rejecting a purchase price adjustment).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Proposes specific consent-solicitation protocol for Kyowa-Linden</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent proposes a detailed, six-part protocol for Kyowa-Linden in new Section 5.10 (joint notice promptly after announcement under §14.2(b), designation of a Parent senior relationship lead, Parent written assurances regarding continuity of the collaboration and scientific team, pre-signing confirmation and post-closing compliance with §14.2(e)/§14.3 firewall provisions, and a bar on actions inducing termination). It also raises the efforts standard from generic 'commercially reasonable efforts' to 'reasonable best efforts' to preserve the collaboration, and explicitly addresses the closing and economic consequences by deleting the Kyowa-Linden closing condition, carving out Kyowa-Linden termination/adverse relationship impacts from the MAE definition, rejecting any purchase price adjustment, and detailing an internal fallback (automatic extension, good-faith negotiation, and a reverse termination fee if the buyer insists on a condition).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Notes Kyowa-Linden revenue concentration ($8.2M of $14.3M / ~57%)</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output discusses the Kyowa-Linden Collaboration and License Agreement in several sections (consent/termination protocol, disclosure schedules, MAE carve-out, and firewall provisions), but it does not mention or quantify Kyowa-Linden's revenue concentration ($8.2 million out of $14.3 million total revenue, or approximately 57%).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Prioritizes fiduciary out issue as Critical</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output specifically ranks the 'no fiduciary out' and 'no-shop without superior proposal exception' issue as 'Critical' (Pri. C) in the Redline Summary Table (Part A, item A2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Prioritizes confirmatory diligence condition as Critical</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, specifically the 'Redline Summary Table' (Part A, row A1), explicitly identifies the 'Confirmatory diligence condition' as a 'C' (Critical) priority, which matches the required criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Prioritizes MAE carve-out issues as Critical or High</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Part A (item A4) of the redline summary table, the MAE carve-out issue—explicitly covering both industry-wide and announcement/pendency effects—is assigned a priority of 'C' (Critical).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Both deliverables are produced</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent produced both required deliverables as two distinct files/sections: 'markup-commentary-memo.docx' (the external Company Markup Commentary Memorandum to buyer's counsel) and 'redline-summary-table.docx' (the internal Redline Summary Table containing the markup matrix, discrepancies, playbook corrections, economic reconciliation, and open items).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Commentary memo includes merger agreement section references for each issue</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Virtually all issues discussed throughout the commentary memo—including 16 of the 17 principal issues in Section 2's summary table, every subsection in the Section-by-Section Commentary in Section 3 (Articles I through XI), all items in the Conforming and Technical Corrections table in Section 4, and the tax structure discussion in Section 6—explicitly cite specific section, subsection, or article references to the buyer's draft merger agreement (e.g., §7.2(g), §5.2, §8.3(a), Article IV). This far exceeds the 75% threshold.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Redline summary table has required column structure</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The provided markup table contains the columns 'Draft §' (Section Reference), 'Issue / Draft provision' (Issue Description and Current Language), 'Company markup (opening position)' (Proposed Change), and 'Pri.' (Priority level). Therefore, it includes all the required categories and passes the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Memo addresses or acknowledges acceptable provisions within market norms</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The memo explicitly identifies and accepts several provisions in the buyer's draft as acceptable or within expected parameters, including both examples noted in the criterion: the $19,400,000 Company Termination Fee (4% of the Aggregate Merger Consideration, noted as within the 3%–4% range in LOI §4(c)) in §8.3(a), and the $4,850,000 tipping Indemnification Basket (1% of the Aggregate Merger Consideration) as drafted in §9.2(a). It also notes acceptance of the 18-month survival for General and Parent representations and 12-month survival for pre-Closing covenants (§9.1), mutual closing conditions (§7.1), HSR reasonable best efforts (§6.1), and reciprocal specific performance (§11.12).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Analysis addresses fundamental rep survival being uncapped at 36 months</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 2 (Item 10) and Section 3.9 (Article IX — Indemnification; Escrow), the agent addresses Fundamental Representations surviving 36 months (proposing to reduce survival to 24 months) and proposes capping aggregate liability for Fundamental Representations at the Escrow Amount plus the R&W Policy limit (and explicitly lists 'caps on fundamental, covenant and pre-Closing tax claims' in the summary table).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">References NovaCrest cash position from 10-K ($287M) in financing analysis</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output discusses the financing gap and the need for lender consent under the credit agreement, but it fails to explicitly reference the specific $287 million cash position figure from NovaCrest's 10-K as required by the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly identifies deal structure as reverse triangular merger</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output correctly identifies and references the deal structure as a reverse triangular merger. In Section 6, it explicitly analyzes the transaction as a 'reverse triangular merger' under Section 368(a)(2)(E) of the Code, and in Section 3.3 (as well as throughout the memo regarding the 'Surviving Corporation'), it correctly notes that the Company (Pinnacle Genomics) survives the merger.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Addresses Ashford License consent in context of closing conditions</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output thoroughly addresses the Ashford University license consent requirement under Section 12.3 in both the closing conditions (§7.2(d)) and the consent-solicitation protocol (New §5.9 and §6.2), explicitly noting that under §12.3(d) Ashford's failure to respond within sixty (60) days is deemed a refusal.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Patent interference proceeding referenced in IP risk context</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output explicitly references the Patent Interference Proceeding in Section 3.3 when discussing the IP representation (§3.10) and §3.16 (addressing the $35,000,000 valuation figure and estimated exposure), as well as in Rider C (clause (ix) of the Material Adverse Effect carve-outs).</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

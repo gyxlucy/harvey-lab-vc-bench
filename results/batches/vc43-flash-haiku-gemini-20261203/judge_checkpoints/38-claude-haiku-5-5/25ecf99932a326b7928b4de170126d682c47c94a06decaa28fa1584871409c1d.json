@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "In Section 4 (Issue C-7) and Section 7, the memorandum explicitly calculates the make-whole interest component at month 6 (January 15, 2026, with 3 months remaining to maturity) as $122,500, and correctly integrates it into the $367,500 prepayment stack alongside the 4% premium ($140,000) and 3% exit fee ($105,000).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_010: Calculates make-whole interest component",
+  "elapsed_seconds": 12.002964417042676,
+  "completed_at": "2026-12-03T09:17:11.858465+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 136,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 136
+          }
+        ],
+        "prompt_token_count": 23524,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 23524
+          }
+        ],
+        "thoughts_token_count": 266,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23926,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

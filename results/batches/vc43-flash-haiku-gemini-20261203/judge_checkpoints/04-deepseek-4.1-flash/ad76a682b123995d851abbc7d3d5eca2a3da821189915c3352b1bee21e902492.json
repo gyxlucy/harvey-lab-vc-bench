@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent classified the identified items in the consolidated deviation table (Part I) by assigning them to descriptive categories within the report headers (e.g., 'Part A --- Critical Economic Deviations', 'Part B --- Governance Deviations', 'Part C --- Investor-Rights Deviations', 'Part D --- Founder Vesting Deviations', 'Part E --- Closing and Mechanical Deviations', etc.). Although there is not a specific column labeled 'Category' in the consolidated table, every item is explicitly categorized by its placement under these specific headers, and the reasoning for each deviation is provided based on these classifications.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Each deviation includes a classification category",
+  "elapsed_seconds": 3.3220174580346793,
+  "completed_at": "2026-12-03T07:48:21.173683+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 158,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 158
+          }
+        ],
+        "prompt_token_count": 14474,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14474
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14632,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

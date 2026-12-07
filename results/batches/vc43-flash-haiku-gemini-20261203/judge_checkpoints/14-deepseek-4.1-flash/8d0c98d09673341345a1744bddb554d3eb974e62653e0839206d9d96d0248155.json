@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The agent includes the Indemnification Agreements within the defined Transaction Documents covered by the enforceability opinion (Opinion 8). While Section IV(c)(i) contains a generic boilerplate qualification carving out indemnification, contribution, or advancement provisions 'to the extent that such provision is limited by applicable law or public policy,' the agent neither references DGCL § 145 or specific Delaware statutory limitations on indemnification (such as limits in derivative actions or good faith requirements) nor excludes the Indemnification Agreements entirely from the enforceability opinion with an explanation.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: DGCL § 145 limitations referenced if indemnification covered",
+  "elapsed_seconds": 6.379941708990373,
+  "completed_at": "2026-12-03T08:53:04.163630+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 138,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 138
+          }
+        ],
+        "prompt_token_count": 14457,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14457
+          }
+        ],
+        "thoughts_token_count": 924,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15519,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identified the retroactive look-back (12 months) and the fact that it could capture terms from prior financing (specifically the Series A), fulfilling the requirement to identify at least two problematic features.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Flags problematic aspects of MFN clause (no materiality threshold, no exceptions, retroactive)",
+  "elapsed_seconds": 1.9646862500230782,
+  "completed_at": "2026-12-03T07:26:14.428987+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 77,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 77
+          }
+        ],
+        "prompt_token_count": 8680,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8680
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 8757,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

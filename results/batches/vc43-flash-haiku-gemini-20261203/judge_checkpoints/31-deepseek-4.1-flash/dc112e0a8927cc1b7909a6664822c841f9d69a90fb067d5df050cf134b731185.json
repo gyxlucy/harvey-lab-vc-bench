@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent identifies that Northstar has information rights under Section 2.3 of its output, but fails to extract the specific details required by the criterion (i.e., that the rights include quarterly financial statements within 45 days and an annual budget within 30 days of the fiscal year start). The report only describes them generally as 'quarterly + annual budget'.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Northstar information rights extracted",
+  "elapsed_seconds": 2.360780499991961,
+  "completed_at": "2026-12-04T02:51:52.313308+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 112,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 112
+          }
+        ],
+        "prompt_token_count": 10070,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10070
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10182,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

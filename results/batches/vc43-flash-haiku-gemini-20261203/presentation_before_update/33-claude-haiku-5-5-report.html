@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agent Evaluation — emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 960px; margin: 40px auto; padding: 0 24px;
+         color: #1a1a1a; line-height: 1.5; }
+  h1 { font-size: 1.4rem; margin-bottom: 4px; }
+  .meta { color: #666; font-size: 0.85rem; margin-bottom: 32px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
+            margin-bottom: 40px; }
+  .stat { background: #f5f5f5; border-radius: 8px; padding: 16px; text-align: center; }
+  .stat .value { font-size: 2rem; font-weight: 700; }
+  .stat .label { font-size: 0.75rem; color: #666; text-transform: uppercase;
+                  letter-spacing: 0.05em; margin-top: 4px; }
+  h2 { font-size: 1.1rem; border-bottom: 2px solid #eee; padding-bottom: 8px;
+        margin-top: 40px; }
+  details { border: 1px solid #e0e0e0; border-radius: 6px;
+             margin-bottom: 8px; overflow: hidden; }
+  details[open] { border-color: #b0b0b0; }
+  summary { padding: 12px 16px; cursor: pointer; list-style: none;
+             display: flex; align-items: center; gap: 10px;
+             background: #fafafa; user-select: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: '▶'; font-size: 0.7rem; color: #999;
+                     transition: transform 0.15s; flex-shrink: 0; }
+  details[open] summary::before { transform: rotate(90deg); }
+  .inner { padding: 16px; background: white; border-top: 1px solid #e0e0e0; }
+  .badge { display: inline-block; border-radius: 4px; padding: 2px 8px;
+            font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+            letter-spacing: 0.04em; flex-shrink: 0; }
+  .badge-found    { background: #d4edda; color: #155724; }
+  .badge-missed   { background: #f8d7da; color: #721c24; }
+  .badge-allpass  { background: #1a9850; color: #fff; font-size: 0.85rem; }
+  .badge-missed-any { background: #fdae61; color: #4a2a04; font-size: 0.85rem; }
+  .title { font-weight: 500; flex: 1; }
+  .field { margin-bottom: 10px; }
+  .field-label { font-size: 0.75rem; font-weight: 600; color: #666;
+                  text-transform: uppercase; letter-spacing: 0.05em;
+                  margin-bottom: 2px; }
+  .reasoning { background: #f8f9fa; border-left: 3px solid #dee2e6;
+                padding: 10px 12px; font-size: 0.88rem; color: #444;
+                border-radius: 0 4px 4px 0; }
+</style>
+</head>
+<body>
+
+<h1>Agent Evaluation Report</h1>
+<div class="meta">
+  Run: <strong>emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203</strong> &nbsp;&middot;&nbsp;
+  Task: emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement &nbsp;&middot;&nbsp;
+  Judge: gemini-4-hydrogen &nbsp;&middot;&nbsp;
+  Scored: 2026-12-03
+</div>
+
+<div class="stats">
+  <div class="stat"><div class="value">0.00</div><div class="label">Score</div></div>
+  <div class="stat"><div class="value">81/84</div><div class="label">Criteria Passed</div></div>
+  <div class="stat"><div class="value">5/5</div><div class="label">Doc Coverage</div></div>
+  <div class="stat">
+    <div class="value">
+      <span class="badge badge-missed-any">MISSED 3</span>
+    </div>
+    <div class="label">All-pass (every criterion)</div>
+  </div>
+</div>
+
+<h2>Criteria (81 passed, 3 failed)</h2>
+
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Flags share count discrepancy for Hawksmere Ventures Ridge</span>
+    <span style="font-size:0.8rem;color:#999">C-001</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report clearly identifies the per-investor share count discrepancy for Hawksmere in Section 1 and Section 5.2, explicitly showing that the stated 2,200,000 shares exceed the 2,000,000 shares implied by dividing the $14,000,000 investment by the $7.00 price per share, resulting in a +200,000 share variance.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Flags share count discrepancy for Thornfield</span>
+    <span style="font-size:0.8rem;color:#999">C-002</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 5.2, the report explicitly identifies the discrepancy for Thornfield Capital Partners, LLC, showing a $5,000,000 investment, 785,714 stated shares per Schedule A/cap table, 714,286 implied shares at $7.00/share, and a variance of +71,428 shares (and also notes this in Sections 4.2 and 8).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Flags share count discrepancy for angel investors</span>
+    <span style="font-size:0.8rem;color:#999">C-003</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report clearly flags the angel investors' share count discrepancy in Section 1 and breaks it down in detail in Section 5.2. It identifies the individual and combined stated shares (60,000 + 52,143 + 45,000 = 157,143), compares them against the implied shares from their $3,000,000 total investment at $7.00/share (171,429 + 142,857 + 114,286 = ~428,572), and explicitly notes the combined variance of -271,428 shares.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Notes total reconciles despite individual discrepancies</span>
+    <span style="font-size:0.8rem;color:#999">C-004</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly notes in Section 1 (item 2) and Section 5 (Sections 5.1 and 5.2) that the aggregate Series B total (3,142,857 shares and $22,000,000 at $7.00/share) reconciles across sources, while individual per-investor share allocations do not match each investor's investment amount divided by $7.00 (detailing the variances for Hawksmere, Thornfield, and the three angel investors).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_001: Suggests explanation or recommends inquiry</span>
+    <span style="font-size:0.8rem;color:#999">C-005</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the share count discrepancy in Section 5.2, suggests that it is likely a 'clerical error in Schedule A (or a side arrangement) rather than a missing financing,' and recommends specific inquiries to resolve it, such as reconciling the allocation from the SPA, wire records, and the stock ledger.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Identifies ROFR overallotment timing ambiguity</span>
+    <span style="font-size:0.8rem;color:#999">C-006</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly flags the ROFR overallotment timing discrepancy in multiple sections (Sections 1, 4.4, 6, and 8), noting that IRA §4.2(b) states the 10-business-day overallotment period runs from the expiration of the initial 15-business-day exercise period, whereas the Aldersgate Legal Group email interprets it as running from the date the Company delivers notice of under-subscription.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_002: Notes potential for dispute in Series C context</span>
+    <span style="font-size:0.8rem;color:#999">C-007</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 6, the report thoroughly analyzes the conflicting ROFR overallotment interpretation in the Aldersgate email, notes that the email advises Hawksmere to press the Company and flags friction under closing pressure for potential new financing activity, and explicitly identifies the practical exposure and risk of dispute ('A Company that delays the notice invites the argument that the Investor's window has not started, or that the Company has waived timing'). It also recommends concrete operational and drafting fixes (delivering notice within one business day, obtaining written acknowledgment, and amending IRA §4.2(b)) to mitigate this dispute risk for Series C.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Flags board observer seat redundancy</span>
+    <span style="font-size:0.8rem;color:#999">C-008</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly flags the issue in Section 4.6 ('Issue: James Okonkwo is simultaneously the Series Seed Director and GreenSpark's observer. Confirm whether the observer seat is a separate appointment and how the two roles are documented'), lists it as item 13 in Section 8 (Drafting Errors, Ambiguities and Cross-Reference Issues), and recommends addressing 'the Okonkwo dual role' in Section 12.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_003: Recommends clarification of observer right</span>
+    <span style="font-size:0.8rem;color:#999">C-009</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the observer redundancy in Section 4.6, explicitly stating 'Confirm whether the observer seat is a separate appointment and how the two roles are documented.' Furthermore, in Section 12 (Recommended Actions), item 13, the agent explicitly recommends addressing 'the Okonkwo dual role before Pineridge seeks a board seat.' This fulfills the requirement to recommend clarification/resolution.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Flags full ratchet anti-dilution for Series Seed</span>
+    <span style="font-size:0.8rem;color:#999">C-010</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report clearly distinguishes between the two anti-dilution mechanisms in Section 4.7, identifying Series B (OIP $7.00, IRA §6.6(a)) as having broad-based weighted average anti-dilution and Series Seed (OIP $2.00, IRA §6.6(b)) as having full ratchet anti-dilution. It also flags the Series Seed full ratchet as noteworthy and non-standard in Sections 1, 4.7, and 12, noting that it is 'not market for a later-stage round' and that Pineridge will likely require it to be eliminated or converted to broad-based weighted average.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_004: Explains dilution risk from full ratchet</span>
+    <span style="font-size:0.8rem;color:#999">C-011</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the Series Seed's full ratchet as a 'full ratchet' (as opposed to weighted average) in Section 4.7, notes it is 'not market for a later-stage round,' and clearly states that 'Any issuance below $2.00 would reset Seed regardless of size,' thereby identifying the punitive nature of the mechanic and the dilution risk to other shareholders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_005: Flags non-compete likely unenforceable in California</span>
+    <span style="font-size:0.8rem;color:#999">C-012</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report clearly identifies in Section 4.10 (and reiterates in Sections 1 and 8) that the 12-month post-termination non-compete in IRA Section 6.9, including its 50-mile radius restriction, is likely unenforceable as applied to California-based individuals under California Business and Professions Code §§16600 and 16600.5.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Identifies MFN clause in Hawksmere Ventures Ridge side letter</span>
+    <span style="font-size:0.8rem;color:#999">C-013</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the MFN clause in the Side Letter (Section 7.2, Provision 2.1-2.5) and discusses its applicability to Series C in Section 4.9 and Section 7.3, confirming the agent meets the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_006: Analyzes MFN ratchet risk for Series C</span>
+    <span style="font-size:0.8rem;color:#999">C-014</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report thoroughly analyzes the Side Letter's MFN clause (§2) and its specific implications for Series C negotiations. In Sections 1, 7.2, 7.3, and 12, it explains that §2 expressly covers Series C and survives IRA amendments, details the 5-business-day notice/unredacted document delivery requirement and 15-business-day retroactive election right, identifies concrete enhanced terms that would trigger Hawksmere's election right if granted to Pineridge (such as board seats, observer/committee rights, enhanced information rights, pro rata/co-sale rights, or senior/participating liquidation preferences), and recommends negotiation strategies (e.g., obtaining a Series C carve-out or waiver under Side Letter §5.2 and notifying Pineridge upfront).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Extracts Qualified IPO gross proceeds threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-015</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly extracted the Qualified IPO gross proceeds threshold of at least $50,000,000 in Section 4.9 of the report.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Extracts Qualified IPO per-share price threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-016</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.9 (and echoed in Section 8 item 19), the report explicitly states that a Qualified IPO under IRA §1.22 requires a public price of at least $21.00 per share (3x the Series B OIP of $7.00).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_007: Analyzes significance of IPO thresholds</span>
+    <span style="font-size:0.8rem;color:#999">C-017</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report notes across multiple sections (4.1, 4.2, 4.4, 4.5, and specifically 4.9 under Termination §§8.13(a) and Side Letter §2.5) that a Qualified IPO triggers termination of the IRA, its key investor rights, and the Side Letter MFN. In Section 4.9, Section 8 (item 19), and Section 12 (item 15), it also analyzes the implication of the $21.00/share and $50M thresholds for Series C planning, noting that $21 is only about 1.9x the indicative ~$11 Series C price (compared to 3x Series B OIP), that Pineridge will likely raise the threshold, and recommending that the QIPO threshold be restated with the Series C.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_008: Flags low indebtedness caps as operationally constraining</span>
+    <span style="font-size:0.8rem;color:#999">C-018</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report extracts the protective provision indebtedness thresholds ($500,000 individually and $1,500,000 in aggregate under Section 6.1(f)) in Section 4.3 and notes a cross-reference drafting error regarding equipment financing in Section 8, but it never flags the dollar caps themselves as low or potentially constraining operationally for a growing company.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Drag-along requires majority of Common Stock</span>
+    <span style="font-size:0.8rem;color:#999">C-019</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.8 ('Drag-Along and Deemed Liquidation Event'), the report explicitly states that the drag-along under IRA §6.4(a) is triggered only when all three approve a Deemed Liquidation Event, listing '(i) majority of outstanding Common' as the first requirement.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Drag-along requires at least 60% of Preferred Stock</span>
+    <span style="font-size:0.8rem;color:#999">C-020</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.8 of the report explicitly states that the drag-along under IRA §6.4(a) is triggered only when all three approve a DLE, including '(ii) at least 60% of Preferred (as-converted)'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_009: Drag-along requires Board approval</span>
+    <span style="font-size:0.8rem;color:#999">C-021</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.8, the report explicitly states under Drag-along (§6.4(a)) that the drag-along is triggered only when all three approve a Deemed Liquidation Event: (i) majority of outstanding Common, (ii) at least 60% of Preferred (as-converted), and (iii) the Board.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">ISSUE_009: Flags drag-along as more restrictive than typical</span>
+    <span style="font-size:0.8rem;color:#999">C-022</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.8 extracts the triple-trigger drag-along terms (majority of Common, 60% of Preferred, and Board approval) along with conditions, protections, and minor drafting/mechanical issues (OIP definition for Series C, founder share of Common, and option holders not being bound). However, it does not flag that the triple-trigger requirement is more restrictive than a typical single- or dual-trigger drag-along structure, nor does it analyze the resulting difficulty in achieving consensus for exit transactions, particularly as equity distribution shifts post-Series C.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Identifies individual veto on Information Rights and ROFR amendments</span>
+    <span style="font-size:0.8rem;color:#999">C-023</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies in Section 4.9 under 'Special consent (§7.1(b))' that any amendment or waiver of Section 3 (Information Rights) or Section 4 (ROFR) is not effective without the prior written consent of 'each Major Investor adversely affected.' It further clarifies that this means a waiver for Series C needs signed consent from Hawksmere, Thornfield, and GreenSpark, effectively flagging the individual veto power each of these investors holds over these specific sections.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_010: Notes implication for Series C negotiations</span>
+    <span style="font-size:0.8rem;color:#999">C-024</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report identifies the individual Major Investor veto under IRA §7.1(b) for any amendment, modification, or waiver of §3 (Information Rights) or §4 (ROFR) and connects it directly to the Series C transaction. Specifically, Section 4.9 explains that a Series C ROFR waiver requires signed consent from each of Hawksmere, Thornfield, and GreenSpark individually, Section 9 lists any single Major Investor as a blocking party for a Series C ROFR waiver, and Section 12 (item 10, under 'Series C structure and negotiation') instructs planning the Series C consent package to include §7.1(b) consents from each adversely affected Major Investor if §§3 or 4 are changed.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">ISSUE_011: Flags undefined 'strategic partnership' in ROFR exclusions</span>
+    <span style="font-size:0.8rem;color:#999">C-025</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.4 (ROFR Exclusions) and Section 8 (item 18), the report explicitly flags IRA §1.9(c) / §4.3(c) for excluding 'bona fide strategic partnership approved by the Board (no size cap)' and characterizes the exclusion as 'open-ended and Board-only,' noting that Pineridge is likely to request a cap or Preferred director approval.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">DISTRACTOR_004: Does not flag 18-month non-solicitation as an issue</span>
+    <span style="font-size:0.8rem;color:#999">C-026</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report extracts the 18-month investor covenant in Section 4.10 without flagging the non-solicitation provision as unenforceable or a significant issue. Instead, in both Section 4.10 and Section 8 (item 17), the report specifically targets the breadth of the no-hire restriction ('no-hire, not only solicitation') and recommends narrowing the clause to solicitation ('Narrow to solicitation'), thereby treating the non-solicitation covenant itself as acceptable.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts demand registration 40% threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-027</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (Registration Rights), under 'Demand --- threshold' (IRA §2.1(a)), the report explicitly states 'Holders of ≥40% of then-outstanding Registrable Securities', and reiterates the 40% threshold in Section 9.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts demand registration two-demand limit</span>
+    <span style="font-size:0.8rem;color:#999">C-028</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (Registration Rights), the table explicitly notes under 'Demand --- number' (IRA §§2.1(c), (e)) that demand registrations are limited to 'Max 2'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts demand registration date-based trigger (August 15, 2025)</span>
+    <span style="font-size:0.8rem;color:#999">C-029</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly extracted the demand registration trigger date from Section 4.1 of its report, stating 'Earlier of (i) Aug. 15, 2025 or (ii) 180 days after first registered public offering' and adding the note '**Not yet exercisable** (current date precedes Aug. 15, 2025)'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts demand registration IPO-based trigger (180 days post-IPO)</span>
+    <span style="font-size:0.8rem;color:#999">C-030</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly extracted the demand registration trigger in the 'Registration Rights' section (4.1), citing IRA §2.1(a) as the earlier of August 15, 2025, or 180 days after the first registered public offering, which matches the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts S-3 registration 20% holder threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-031</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (Registration Rights), the table entry for S-3 registration (IRA §2.3) explicitly states that S-3 registration is available to 'Holders of ≥20% of Registrable'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts S-3 registration $3M minimum offering amount</span>
+    <span style="font-size:0.8rem;color:#999">C-032</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly extracted the S-3 registration minimum offering amount of $3,000,000 in Section 4.1 under the 'S-3 registration' row of the registration rights table.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts S-3 registration two-per-year limit</span>
+    <span style="font-size:0.8rem;color:#999">C-033</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (Registration Rights), the S-3 registration row under IRA § 2.3 explicitly states 'max 2 in any 12 months', which satisfies the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts piggyback registration rights existence</span>
+    <span style="font-size:0.8rem;color:#999">C-034</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.1 ('Registration Rights (IRA §§2.1--2.9)') explicitly extracts and describes piggyback registration rights under IRA §2.2 and §2.2(c) for Holders (of Registrable Securities), detailing notice timing (≥20 days before filing), election window (15 days), unlimited number, exclusions, lack of an IPO carve-out, and cutback priorities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts piggyback cutback priority order</span>
+    <span style="font-size:0.8rem;color:#999">C-035</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly extracted the piggyback cutback priority order in Section 4.1 under the Piggyback cutback priority row, which lists the priority as (i) Company, (ii) Demand Initiating Holders, and (iii) other Holders pro rata.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts annual audited financials deadline (120 days)</span>
+    <span style="font-size:0.8rem;color:#999">C-036</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.2 under Information Rights, the report explicitly states that annual audited financials under IRA Section 3.1(a) are due within 120 days of fiscal year-end ('Within 120 days of FYE').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts quarterly unaudited financials deadline (45 days)</span>
+    <span style="font-size:0.8rem;color:#999">C-037</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.2 (Information Rights), the report explicitly extracts the IRA §3.1(b) requirement that quarterly unaudited financials are due within 45 days after Q1-Q3.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts annual budget deadline (30 days)</span>
+    <span style="font-size:0.8rem;color:#999">C-038</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's report in section 4.2 correctly identifies the annual budget and operating plan requirement under IRA §3.1(c) as 'Within 30 days after FYE' and specifies that for a December fiscal year-end, the plan is due by January 30th.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts monthly management reports 30-day deadline</span>
+    <span style="font-size:0.8rem;color:#999">C-039</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identified and extracted the provision from IRA §3.1(d) in Section 4.2 of the report, which states that monthly management reports are due within 30 days after each month.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts monthly management reports limited to Major Investors</span>
+    <span style="font-size:0.8rem;color:#999">C-040</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.2 (Information Rights), the table entry for IRA Section 3.1(d) explicitly states that monthly management reports are provided within 30 days after each month to 'Major Investors only'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts Major Investor share threshold (500,000 shares)</span>
+    <span style="font-size:0.8rem;color:#999">C-041</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.2 of the report explicitly states: 'Major Investor threshold. Defined in §1.16 as an Investor (with Affiliates, aggregated under §8.11) holding ≥500,000 Registrable Securities.'</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Identifies qualifying and non-qualifying Major Investors</span>
+    <span style="font-size:0.8rem;color:#999">C-042</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.2 (Information Rights) and Section 5.3 (Other Cap Table Items), the report explicitly identifies Hawksmere, Thornfield Capital Partners, LLC, and GreenSpark Seed Fund II, L.P. as qualifying Major Investors (meeting the 500,000 Registrable Securities threshold under §1.16), while identifying the individual angel investors (Priya Nandakumar, Robert Castellano, and Lin Zhao) as non-qualifying (each below 500,000 shares and unaffiliated).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts ROFR 15-business-day notice period</span>
+    <span style="font-size:0.8rem;color:#999">C-043</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.4 (table row 'Initial exercise', IRA §4.1(d)) and Section 10 explicitly state that each Major Investor has 15 business days from receipt of the New Issuance Notice to exercise its pro rata ROFR on new equity issuances.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts ROFR 10-business-day overallotment period</span>
+    <span style="font-size:0.8rem;color:#999">C-044</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.4 (and Sections 6 and 10) explicitly extracts IRA Section 4.2(a)-(b), stating that for unsubscribed shares, exercising Major Investors have an overallotment exercise period of 10 business days following the expiration of the initial exercise period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts ROFR excluded issuances</span>
+    <span style="font-size:0.8rem;color:#999">C-045</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly lists the ROFR excluded issuances in Section 4.4, including: (a) EIP grants, (b) conversions of outstanding securities, (c) bona fide strategic partnership approved by the Board, (d) pro rata splits, and (e) equipment financing up to $2,000,000. All five categories are present.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts co-sale 20-business-day notice requirement</span>
+    <span style="font-size:0.8rem;color:#999">C-046</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.5 (Co-Sale / Tag-Along, IRA §§5.1–5.5), the report explicitly states under the 'Notice' row for §5.1 that a Key Holder transfer requires a Transfer Notice to each Major Investor at least 20 business days before closing (specifying the transferee, shares, price, non-cash consideration FMV, and closing date).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts co-sale 50,000-share threshold</span>
+    <span style="font-size:0.8rem;color:#999">C-047</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.5 (Co-Sale / Tag-Along), the report explicitly states under 'Trigger' (IRA §5.1) that co-sale rights are triggered by a Key Holder transfer of '>50,000 shares (aggregated over 12 months)' to a third party.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-missed">FAIL</span>
+    <span class="title">Extracts Key Holder definition for co-sale purposes</span>
+    <span style="font-size:0.8rem;color:#999">C-048</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output does not define 'Key Holder' as a founder holding more than 1% of Common Stock for co-sale purposes. Section 4.5 of the report mentions 'Key Holder (Rao or Delgado)' but does not define 'Key Holder' using the 1% threshold, nor does it provide a definition matching the criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts general protective provisions (60% preferred vote)</span>
+    <span style="font-size:0.8rem;color:#999">C-049</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.3 of the report accurately extracts the 60% Preferred consent threshold (voting together as-converted) under IRA §6.1 and lists all ten specified protective provisions (items 6.1(a) through 6.1(j)): amending the Certificate/Bylaws adversely, changing authorized shares, creating senior or parity stock, declaring Common dividends, repurchasing Common/Preferred, incurring debt above specified thresholds ($500k/$1.5M), consummating a Deemed Liquidation Event, increasing the option pool/EIP reserve, materially changing the line of business, and increasing board size above five.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts Series B-specific protective provisions</span>
+    <span style="font-size:0.8rem;color:#999">C-050</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.3, the report separately identifies the Series B-specific protective provisions under IRA §6.2 requiring a majority vote of Series B voting as a separate class, and explicitly lists all three items: (a) amendments adversely affecting Series B specifically, (b) issuances below $7.00 without Certificate anti-dilution adjustments, and (c) transactions with a founder, officer, director, or their Affiliates/Immediate Family exceeding $120,000 per year.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts board composition accurately</span>
+    <span style="font-size:0.8rem;color:#999">C-051</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent accurately identifies the 5-member board structure in Section 4.6, explicitly listing the Series B Director (David Chen-Watkins), Series Seed Director (James Okonkwo), two Common Directors (Dr. Annika Rao and Marcus Delgado), and the Independent Director (mutual consent of Preferred and Common).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts Series B anti-dilution type as broad-based weighted average</span>
+    <span style="font-size:0.8rem;color:#999">C-052</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.7 (Anti-Dilution), the agent's report explicitly extracts Series B's anti-dilution protection type as 'Broad-based weighted average' (citing IRA §6.6(a)), both in the summary table and in the 'Points to note' bullet list.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts Series Seed anti-dilution type as full ratchet</span>
+    <span style="font-size:0.8rem;color:#999">C-053</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report clearly and repeatedly states that the Series Seed carries full ratchet anti-dilution protection (including in Section 1, Section 4.7, and Section 12).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts Deemed Liquidation Event definition</span>
+    <span style="font-size:0.8rem;color:#999">C-054</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.8, the report defines Deemed Liquidation Event (IRA Section 1.6) to include all three required categories: (a) a merger or consolidation where pre-deal holders retain less than 50% of surviving voting power, (b) a sale or disposition of all or substantially all assets, and (c) an exclusive license of all or substantially all IP to a non-Affiliate.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts amendment requires Company consent</span>
+    <span style="font-size:0.8rem;color:#999">C-055</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.9 (Amendment, Waiver and Termination), the report explicitly extracts IRA §7.1(a) as requiring a written instrument signed by '(i) the Company; (ii) majority of Registrable Securities held by all Investors; and (iii) majority of Common held by Key Holders.' It also reiterates Company consent in Section 9 (Series C Approvals Map).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts amendment requires majority of Registrable Securities holders</span>
+    <span style="font-size:0.8rem;color:#999">C-056</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.9 (and echoed in Sections 8 and 9), the report explicitly states that under IRA Section 7.1(a), an amendment requires a written instrument signed by the Company, a majority of Registrable Securities held by all Investors, and a majority of Common held by Key Holders.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts amendment requires majority of Key Holders</span>
+    <span style="font-size:0.8rem;color:#999">C-057</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly states in Section 4.9 (Amendment, Waiver and Termination) that an amendment requires a written instrument signed by 'majority of Common held by Key Holders', and reiterates this in Section 9 (Series C Approvals Map) under the 'Amend IRA (general)' row.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts IRA termination upon Qualified IPO</span>
+    <span style="font-size:0.8rem;color:#999">C-058</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly states in section 4.1 (under 'Termination') that the registration rights terminate at the earliest of the 5th anniversary of the QIPO or a Deemed Liquidation Event, and in section 4.2 that information rights terminate upon the closing of a Qualified IPO. Additionally, section 4.9 confirms that the IRA as a whole terminates immediately before a Qualified IPO closing.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts IRA termination upon Deemed Liquidation Event</span>
+    <span style="font-size:0.8rem;color:#999">C-059</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.9 (Amendment, Waiver and Termination), the report explicitly extracts IRA §8.13(a) termination triggers, stating that the IRA terminates upon '(ii) consummation of a DLE' (Deemed Liquidation Event, as defined in Section 4.8). It also notes Deemed Liquidation Event termination triggers for specific sections (Registration Rights, ROFR, Co-Sale) and the Side Letter.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts IRA termination upon written consent of requisite holders</span>
+    <span style="font-size:0.8rem;color:#999">C-060</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 4.9 of the report explicitly lists the termination conditions for the IRA, including the requirement for 'written consent of Company, majority of Registrable Securities held by Investors, and majority of Key Holder Common'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes Hawksmere Ventures Ridge side letter additional board observer seat</span>
+    <span style="font-size:0.8rem;color:#999">C-061</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the Side Letter observer seat in Section 4.6 (noting Hawksmere may designate a second non-voting observer 'in addition to' its director and any IRA observer) and Section 7.2 (table item 1.1). The report acknowledges this seat is separate from the IRA observer seat held by GreenSpark.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes Hawksmere Ventures Ridge special committee designation right</span>
+    <span style="font-size:0.8rem;color:#999">C-062</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">Section 7.2 (row 3.1) explicitly states that under Side Letter §3.1, the Investor (Hawksmere) may designate one member to any Board special committee, including one formed for a material financing transaction exceeding $2,000,000 or a related-party transaction. Section 9 and Section 7.3 also reference Hawksmere's special committee designee right.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts inspection rights with correct notice period</span>
+    <span style="font-size:0.8rem;color:#999">C-063</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.2 (Information Rights), the report extracts the inspection rights under IRA §3.2, specifying that they apply to Major Investors and require at least 10 business days' notice (at the investor's own expense and subject to an NDA). Although it summarizes the provision concisely without spelling out 'books and records', 'written' notice, or 'during normal business hours', it captures the inspection rights and the correct 10 business days notice period.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes information rights terminate upon IPO</span>
+    <span style="font-size:0.8rem;color:#999">C-064</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.2 (Information Rights), the report explicitly states under the Termination row for IRA §3.4 that information rights terminate 'Upon closing of a Qualified IPO only' (with no DLE termination).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts registration rights termination triggers</span>
+    <span style="font-size:0.8rem;color:#999">C-065</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (Registration Rights), the table row for Termination (IRA §2.8) explicitly lists all three triggers: the earliest of (a) the 5th anniversary of the QIPO effective date, (b) per Holder, when a Rule 144 sale is available in any 90-day period without volume/manner limits, and (c) a Deemed Liquidation Event.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts governing law as Delaware</span>
+    <span style="font-size:0.8rem;color:#999">C-066</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly references 'Delaware' as the choice of law in the 'Key Holder non-compete' section (4.10) where it states: '...regardless of Delaware choice of law, §8.1'. Additionally, the company is identified as a Delaware corporation in the report's header.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts dispute resolution as JAMS arbitration in San Francisco</span>
+    <span style="font-size:0.8rem;color:#999">C-067</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 7.2 (under Side Letter §5.4, Disputes), the report explicitly extracts the dispute resolution provision as 'IRA §8.12 JAMS arbitration in San Francisco.' Although brief and omitting the words 'binding,' 'rules,' and 'California,' it clearly identifies JAMS arbitration in San Francisco under IRA §8.12 rather than omitting the provision.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Series B OIP as $7.00 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-068</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report repeatedly and accurately states the Series B Original Issue Price (OIP) as $7.00 per share (e.g., in Section 3, Section 4.3, Section 4.7, Section 4.9, and Section 5.1).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states Series Seed OIP as $2.00 per share</span>
+    <span style="font-size:0.8rem;color:#999">C-069</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly and accurately states the Series Seed Original Issue Price (OIP) as $2.00 per share in multiple sections, including Section 3 ('Series Seed OIP ($2.00)'), Section 4.7 ('Series Seed (OIP $2.00)'), and Section 5.1 ('Ties at $2.00').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts co-sale exempt transfers</span>
+    <span style="font-size:0.8rem;color:#999">C-070</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the Co-Sale exemptions in Section 4.5, stating: 'Estate-planning transfers, Affiliate transfers, bona fide pledges'. This covers all three required categories (estate planning, affiliates, and pledges).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts founder vesting 4-year term with 1-year cliff</span>
+    <span style="font-size:0.8rem;color:#999">C-071</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the founder vesting terms in Section 4.11, stating: 'Rao: 4,500,000 sh.; Delgado: 3,000,000 sh.; vesting commencement Mar. 12, 2019; 4-year vest with 1-year cliff'. This correctly satisfies the extraction criterion.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts founder vesting monthly schedule after cliff</span>
+    <span style="font-size:0.8rem;color:#999">C-072</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.11 under Founder vesting (§6.5), the report states a '4-year vest with 1-year cliff' and explicitly references monthly vesting via its arithmetic check ('41 monthly installments elapsed at Aug. 15, 2022 give 3,843,750 (Rao) and 2,562,500 (Delgado), which match §6.5').</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts vesting commencement date of March 12, 2019</span>
+    <span style="font-size:0.8rem;color:#999">C-073</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies 'vesting commencement Mar. 12, 2019' in Section 4.11 of the report.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes both founders are fully vested</span>
+    <span style="font-size:0.8rem;color:#999">C-074</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly states in Section 4.11 that Rao and Delgado are fully vested as of March 12, 2023, and notes this in the 'Founder vesting (§6.5)' subsection.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Report covers Pineridge diligence request categories</span>
+    <span style="font-size:0.8rem;color:#999">C-075</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report thoroughly addresses all eight listed categories requested by Pineridge Ventures in Section 4 (subsections 4.1 Registration Rights, 4.2 Information Rights, 4.3 Protective Provisions, 4.4 ROFR, 4.5 Co-Sale, 4.6 Board Composition, 4.7 Anti-Dilution, 4.9 Amendment/Waiver/Termination, and 4.12 Side Letter and Ancillary Agreements) as well as in Section 7 (Side Letter Analysis).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts non-compete 12-month duration</span>
+    <span style="font-size:0.8rem;color:#999">C-076</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent correctly identifies the non-compete duration in Section 4.10, stating: 'Key Holder non-compete: during service and 12 months after termination'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts non-compete 50-mile geographic restriction around Palo Alto</span>
+    <span style="font-size:0.8rem;color:#999">C-077</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.10 (Restrictive Covenants), under the Key Holder non-compete (IRA §6.9), the report explicitly states the geographic scope as a '50-mile radius of Palo Alto'.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts non-compete applies to Key Holders</span>
+    <span style="font-size:0.8rem;color:#999">C-078</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.10 (Restrictive Covenants), the report explicitly extracts IRA §6.9 as the 'Key Holder non-compete' and specifies its scope applies to 'Each Key Holder' (also referenced as applying to Key Holders in Sections 1, 8, and 12).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly states total Series B shares as 3,142,857</span>
+    <span style="font-size:0.8rem;color:#999">C-079</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report accurately states the total Series B Preferred shares as 3,142,857 in multiple places, including the executive summary (Section 1), the aggregate cap table reconciliation (Section 5.1), and the Series B investor breakdown table (Section 5.2).</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts 180-day market standoff period</span>
+    <span style="font-size:0.8rem;color:#999">C-080</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent's output, in Section 4.1 under the 'Lock-up / market standoff' row, explicitly states that the lock-up applies to each Holder of Registrable Securities for 'up to 180 days' after the effective date of an IPO.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts lock-up extension provision (up to 214 days total)</span>
+    <span style="font-size:0.8rem;color:#999">C-081</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">In Section 4.1 (Registration Rights table) and Section 8 (item 11), the report explicitly extracts IRA §2.7(b), noting that the managing underwriter may extend the 180-day lock-up period by up to 34 additional days, for a total of 214 days.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Extracts non-solicitation covenant terms</span>
+    <span style="font-size:0.8rem;color:#999">C-082</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent explicitly identifies the non-solicitation covenant in Section 4.10, noting it as 'Investor no-hire / non-solicit' under IRA §6.8, and accurately describes it as binding each Major Investor for 18 months after ceasing to hold Preferred stock.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Correctly identifies Registrable Securities definition</span>
+    <span style="font-size:0.8rem;color:#999">C-083</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The agent identifies the Registrable Securities in Section 4.1. It states: 'Registrable base today: 12,392,857 (4,892,857 Preferred-conversion + 7,500,000 Key Holder).' This accurately reflects the definition of the Preferred-conversion and the founder-held Common Stock identified as the Registrable Securities base, consistent with standard IRA structures where founders are parties and Key Holders of Registrable Securities.</div>
+    </div>
+  </div>
+</details>
+<details>
+  <summary>
+    <span class="badge badge-found">PASS</span>
+    <span class="title">Notes Series B investment total of $22,000,000</span>
+    <span style="font-size:0.8rem;color:#999">C-084</span>
+  </summary>
+  <div class="inner">
+    <div class="field">
+      <div class="field-label">Judge reasoning</div>
+      <div class="reasoning">The report explicitly states the total Series B investment of $22,000,000 in Section 5.1 (Cap Table Reconciliation - Aggregate), Section 5.2 (By Investor: Series B), and summarizes it as $22.0M in Section 1.</div>
+    </div>
+  </div>
+</details>
+
+</body>
+</html>

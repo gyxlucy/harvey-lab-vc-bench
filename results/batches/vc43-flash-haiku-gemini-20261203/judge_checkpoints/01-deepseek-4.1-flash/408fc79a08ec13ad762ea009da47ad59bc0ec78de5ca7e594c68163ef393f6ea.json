@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output does not quantify the $100K cross-default threshold as ~16% of the monthly burn. While the agent mentions the $100K threshold is 'low relative to the Company's operations' and previously establishes the monthly burn rate as $620,000, it fails to perform the requested arithmetic comparison to provide the specific context defined in the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Quantifies $100K cross-default as ~16% of monthly burn",
+  "elapsed_seconds": 3.3130674160202034,
+  "completed_at": "2026-12-03T07:28:48.716691+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 123,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 123
+          }
+        ],
+        "prompt_token_count": 9865,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9865
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9988,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The escrow agreement uses 23,300,000 as the denominator for both the Escrow Percentage (Section 1.1 and Exhibit A) and the Per Share Escrow Contribution ($18,700,000 / 23,300,000 = $0.8026, Section 1.1), and expressly excludes shares reserved but unissued under the Company's 2019 Equity Incentive Plan from the definition of Former Stockholders (Section 1.1) and from any interest in the Escrow Fund (Section 2.4).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "DISTRACTOR_003: Unallocated option pool shares not included in escrow",
+  "elapsed_seconds": 4.24297583400039,
+  "completed_at": "2026-12-03T07:48:08.238619+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 157,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 157
+          }
+        ],
+        "prompt_token_count": 17592,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 17592
+          }
+        ],
+        "thoughts_token_count": 498,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 18247,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

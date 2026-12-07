@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The issues memorandum explicitly flags that the Cap Table's fully-diluted count omits the SAFE conversion shares (Issue 10: stating that 'the SAFE conversion shares ... are not reflected in the Cap Table's fully-diluted count, which understates total dilution'). It also identifies the $1,200,000 in outstanding SAFEs (Issue 6) and their $6,000,000 post-money valuation cap (Issue 10), and quotes the Cap Table note's '10,349,828 including SAFEs' figure in Issue 4 while providing an independent SAFE conversion share estimate (~1,875,000 shares) based on the corrected 7,500,000 ex-SAFE denominator. Because the omission of SAFE conversion shares from the fully-diluted count is clearly flagged and analyzed, the output satisfies the criterion.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Identifies SAFE conversion shares omitted from cap table",
+  "elapsed_seconds": 22.216826124989893,
+  "completed_at": "2026-12-03T07:57:45.796009+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 226,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 226
+          }
+        ],
+        "prompt_token_count": 10381,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10381
+          }
+        ],
+        "thoughts_token_count": 4275,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 14882,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

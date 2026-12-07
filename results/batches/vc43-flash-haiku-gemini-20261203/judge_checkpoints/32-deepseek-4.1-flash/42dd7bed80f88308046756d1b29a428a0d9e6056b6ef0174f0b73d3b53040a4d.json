@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo never states the fully diluted share count of 23,170,616. In its main capitalization and reconciliation tables (Sections III.C and V), the memo omits the 450,000 shares of exercised common stock, listing only 10,000,000 founders' common shares and arriving at 22,570,616 pre-pool-increase (25,220,616 post-increase with the warrant). Even in Section VIII.F.1 where it notes the 10,450,000 common shares from the 409A Report, it miscalculates the corrected total as 23,070,616 or 23,220,616 rather than 23,170,616.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_004: States correct fully diluted share count of 23,170,616",
+  "elapsed_seconds": 5.998997333983425,
+  "completed_at": "2026-12-04T02:40:55.738660+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 219,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 219
+          }
+        ],
+        "prompt_token_count": 14722,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 14722
+          }
+        ],
+        "thoughts_token_count": 980,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15921,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

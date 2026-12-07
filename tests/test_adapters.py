@@ -1,0 +1,1094 @@
+"""Tests for adapter message format translation — no API calls needed.
+
+Each adapter translates between the harness's canonical tool format and
+the provider's native API format. These tests verify that translation
+without making any network requests.
+"""
+
+import json
+from unittest.mock import MagicMock, patch
+
+import httpx
+import openai
+import pytest
+from google.genai import types as genai_types
+from openai.types.responses import (
+    ResponseCompletedEvent,
+    ResponseCreatedEvent,
+    ResponseErrorEvent,
+    ResponseFailedEvent,
+    ResponseIncompleteEvent,
+)
+from openai.types.responses.response import IncompleteDetails as OpenAIIncompleteDetails
+
+from lab_core.harness.adapters.anthropic import AnthropicAdapter
+from lab_core.harness.adapters.base import IncompleteDetails
+from lab_core.harness.adapters.mistral import MistralAdapter
+from lab_core.harness.adapters.openai import accepts_temperature as openai_accepts_temperature
+from lab_core.harness.tools import get_all_tool_definitions
+
+
+class ProviderString(str):
+    """Represents an SDK-defined open-ended string value."""
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Anthropic Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestAnthropicAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        with patch("lab_core.harness.adapters.anthropic.anthropic.Anthropic"):
+            self.adapter = AnthropicAdapter("claude-sonnet-4-6")
+            yield
+
+    def test_make_system_message(self):
+        msg = self.adapter.make_system_message("You are a helpful assistant.")
+        assert msg == {"role": "system", "content": "You are a helpful assistant."}
+
+    def test_make_user_message(self):
+        msg = self.adapter.make_user_message("Hello")
+        assert msg == {"role": "user", "content": "Hello"}
+
+    def test_make_tool_result_single(self):
+        results = self.adapter.make_tool_result_messages([("tc1", "file list")])
+        assert len(results) == 1
+        assert results[0]["role"] == "user"
+        block = results[0]["content"][0]
+        assert block["type"] == "tool_result"
+        assert block["tool_use_id"] == "tc1"
+        assert block["content"] == "file list"
+
+    def test_make_tool_result_batches_in_single_message(self):
+        """Anthropic requires all tool results in one user message."""
+        results = self.adapter.make_tool_result_messages([
+            ("tc1", "result 1"),
+            ("tc2", "result 2"),
+            ("tc3", "result 3"),
+        ])
+        assert len(results) == 1
+        assert len(results[0]["content"]) == 3
+
+    def test_translate_tool_uses_input_schema(self):
+        tool = {
+            "name": "test_tool",
+            "description": "A test",
+            "parameters": {"type": "object", "properties": {}},
+        }
+        translated = self.adapter._translate_tool(tool)
+        assert translated["name"] == "test_tool"
+        assert "input_schema" in translated
+        assert translated["input_schema"] == {"type": "object", "properties": {}}
+        assert "parameters" not in translated
+
+    def test_translate_all_tool_definitions(self):
+        tools = get_all_tool_definitions()
+        for tool in tools:
+            translated = self.adapter._translate_tool(tool)
+            assert "name" in translated
+            assert "description" in translated
+            assert "input_schema" in translated
+
+    @pytest.mark.parametrize(
+        ("model", "sends_temperature"),
+        [
+            ("claude-sonnet-4-6", True),
+            ("claude-haiku-4-5-20251001", True),
+            ("claude-sonnet-5", False),
+            ("claude-opus-5-5", False),
+            ("claude-sonnet-5-5", False),
+            ("claude-fable-5-1", False),
+        ],
+    )
+    def test_chat_records_stop_reason(self, model: str, sends_temperature: bool):
+        self.adapter = AnthropicAdapter(model)
+        block = MagicMock()
+        block.type = "text"
+        block.text = "Done."
+
+        response = MagicMock()
+        response.content = [block]
+        response.stop_reason = "max_tokens"
+        response.usage.input_tokens = 10
+        response.usage.output_tokens = 5
+
+        stream = MagicMock()
+        stream.__enter__.return_value.get_final_message.return_value = response
+        self.adapter.client.messages.stream.return_value = stream
+
+        result = self.adapter.chat([
+            self.adapter.make_system_message("system"),
+            self.adapter.make_user_message("user"),
+        ], [])
+
+        assert result.finish_reason == "max_tokens"
+        assert result.stop_reason == "max_tokens"
+        kwargs = self.adapter.client.messages.stream.call_args.kwargs
+        assert "temperature" not in kwargs
+        assert ("temperature" in kwargs.get("extra_body", {})) == sends_temperature
+
+    def _request_kwargs(self, adapter: AnthropicAdapter) -> dict:
+        """Run one `chat` call against a stubbed client and return the streamed request's kwargs."""
+        response = MagicMock(content=[], stop_reason="end_turn")
+        response.usage.input_tokens = 1
+        response.usage.output_tokens = 1
+        adapter.client.messages.stream.return_value.__enter__.return_value.get_final_message.return_value = response
+        adapter.chat([adapter.make_user_message("user")], [])
+        return adapter.client.messages.stream.call_args.kwargs
+
+    @pytest.mark.parametrize("model", ["claude-sonnet-5", "claude-opus-5-5", "claude-model-from-the-future"])
+    def test_models_after_opus_4_6_use_adaptive_thinking_without_temperature(self, model: str):
+        kwargs = self._request_kwargs(AnthropicAdapter(model, reasoning_effort="xhigh"))
+
+        assert kwargs["max_tokens"] == 128000
+        assert kwargs["thinking"] == {"type": "adaptive"}
+        assert kwargs["extra_body"] == {"output_config": {"effort": "xhigh"}}
+        assert "temperature" not in kwargs
+
+    def test_4_6_models_use_adaptive_thinking_with_temperature_one(self):
+        kwargs = self._request_kwargs(AnthropicAdapter("claude-sonnet-4-6", reasoning_effort="high"))
+
+        assert kwargs["max_tokens"] == 64000
+        assert kwargs["thinking"] == {"type": "adaptive"}
+        assert kwargs["extra_body"] == {"temperature": 1, "output_config": {"effort": "high"}}
+
+    @pytest.mark.parametrize("model", ["claude-haiku-4-5-20251001", "claude-opus-4-5", "claude-sonnet-4-5"])
+    def test_models_without_adaptive_thinking_ignore_reasoning_effort(self, model: str):
+        kwargs = self._request_kwargs(AnthropicAdapter(model, reasoning_effort="high"))
+
+        assert kwargs["max_tokens"] == 64000
+        assert "thinking" not in kwargs
+        assert kwargs["extra_body"] == {"temperature": 0.0}
+
+
+# ══════════════════════════════════════════════════════════════════════
+# OpenAI Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestOpenAIAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        with patch("lab_core.harness.adapters.openai.openai.OpenAI"):
+            from lab_core.harness.adapters.openai import OpenAIAdapter
+
+            self.adapter = OpenAIAdapter("gpt-5.4")
+            yield
+
+    def test_make_system_message_stores_instructions(self):
+        msg = self.adapter.make_system_message("System instructions here")
+        assert msg["role"] == "system"
+        assert self.adapter._system_instructions == "System instructions here"
+
+    def test_make_user_message(self):
+        msg = self.adapter.make_user_message("Hello")
+        assert msg == {"role": "user", "content": "Hello"}
+
+    def test_make_tool_result_returns_separate_items(self):
+        """OpenAI returns one function_call_output item per result."""
+        results = self.adapter.make_tool_result_messages([
+            ("call_1", "result 1"),
+            ("call_2", "result 2"),
+        ])
+        assert len(results) == 2
+        assert results[0]["type"] == "function_call_output"
+        assert results[0]["call_id"] == "call_1"
+        assert results[0]["output"] == "result 1"
+        assert results[1]["call_id"] == "call_2"
+
+    def test_make_tool_result_appends_to_context(self):
+        initial_len = len(self.adapter._context)
+        self.adapter.make_tool_result_messages([("c1", "r1"), ("c2", "r2")])
+        assert len(self.adapter._context) == initial_len + 2
+
+    def test_translate_tool_adds_type_function(self):
+        tool = {
+            "name": "test",
+            "description": "Test",
+            "parameters": {"type": "object"},
+        }
+        translated = self.adapter._translate_tool(tool)
+        assert translated["type"] == "function"
+        assert translated["name"] == "test"
+        assert "parameters" in translated
+
+    def test_translate_all_tool_definitions(self):
+        tools = get_all_tool_definitions()
+        for tool in tools:
+            translated = self.adapter._translate_tool(tool)
+            assert translated["type"] == "function"
+            assert "name" in translated
+            assert "description" in translated
+
+    @pytest.mark.parametrize(
+        ("status", "details", "expected_details"),
+        [
+            ("incomplete", OpenAIIncompleteDetails(reason="max_output_tokens"), {"reason": "max_output_tokens"}),
+            ("incomplete", OpenAIIncompleteDetails(reason="content_filter"), {"reason": "content_filter"}),
+            ("incomplete", OpenAIIncompleteDetails(), {}),
+            ("completed", None, None),
+        ],
+    )
+    def test_chat_records_response_status_and_incomplete_details(
+        self,
+        status: str,
+        details: OpenAIIncompleteDetails | None,
+        expected_details: IncompleteDetails | None,
+    ):
+        content = MagicMock()
+        content.text = "Done."
+
+        item = MagicMock()
+        item.type = "message"
+        item.content = [content]
+
+        response = MagicMock()
+        response.output = [item]
+        response.status = status
+        response.incomplete_details = details
+        response.usage.input_tokens = 10
+        response.usage.output_tokens = 5
+        self.adapter.client.responses.create.return_value = response
+
+        result = self.adapter.chat([
+            self.adapter.make_system_message("system"),
+            self.adapter.make_user_message("user"),
+        ], [])
+
+        assert result.finish_reason == status
+        assert result.incomplete_details == expected_details
+        assert json.loads(json.dumps(result.incomplete_details)) == expected_details
+
+
+    def _request_kwargs(self, adapter) -> dict:
+        """Run one `chat` call against a stubbed client and return the Responses API request's kwargs."""
+        response = MagicMock(output=[], status="completed", incomplete_details=None)
+        adapter.client.responses.create.return_value = response
+        adapter.chat([adapter.make_user_message("user")], [])
+        return adapter.client.responses.create.call_args.kwargs
+
+    @pytest.mark.parametrize(
+        ("model", "sends_temperature"),
+        [
+            ("gpt-4.1", True),
+            ("gpt-5.4", True),
+            ("gpt-5.4-2026-03-05", True),
+            ("gpt-5.5", False),
+            ("gpt-5.6-sol", False),
+            ("gpt-6-sol", False),
+            ("gpt-6.1-sol", False),
+            ("gpt-6-astra", False),
+            ("gpt-6-luna", False),
+            ("o4-mini", False),
+        ],
+    )
+    def test_sends_temperature_without_effort_only_to_models_that_accept_it(self, model: str, sends_temperature: bool):
+        with patch("lab_core.harness.adapters.openai.openai.OpenAI"):
+            from lab_core.harness.adapters.openai import OpenAIAdapter
+
+            kwargs = self._request_kwargs(OpenAIAdapter(model))
+
+        assert ("temperature" in kwargs) == sends_temperature
+
+    def test_reasoning_effort_replaces_temperature(self):
+        with patch("lab_core.harness.adapters.openai.openai.OpenAI"):
+            from lab_core.harness.adapters.openai import OpenAIAdapter
+
+            kwargs = self._request_kwargs(OpenAIAdapter("gpt-4.1", reasoning_effort="high"))
+
+        assert kwargs["reasoning"] == {"effort": "high", "summary": "auto"}
+        assert "temperature" not in kwargs
+
+    def test_openai_compatible_server_receives_temperature_for_any_model(self):
+        with patch("lab_core.harness.adapters.openai.openai.OpenAI"):
+            from lab_core.harness.adapters.openai import OpenAIAdapter
+
+            kwargs = self._request_kwargs(OpenAIAdapter("Qwen/Qwen3-32B", openai_hosted=False))
+
+        assert kwargs["temperature"] == 0.0
+
+    def test_dated_snapshots_match_their_base_model(self):
+        assert openai_accepts_temperature("gpt-4.1-2025-04-14")
+        assert not openai_accepts_temperature("gpt-5.5-2026-07-01")
+
+
+# ══════════════════════════════════════════════════════════════════════
+# xAI Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestXAIAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self, monkeypatch):
+        monkeypatch.setenv("XAI_API_KEY", "test-key")
+        with patch("lab_core.harness.adapters.xai.openai.OpenAI") as client_cls:
+            from lab_core.harness.adapters.xai import XAIAdapter
+
+            self.client_cls = client_cls
+            self.adapter = XAIAdapter("grok-4.7")
+            yield
+
+    def test_client_uses_xai_key_endpoint_and_long_timeout(self):
+        kwargs = self.client_cls.call_args.kwargs
+        assert kwargs["api_key"] == "test-key"
+        assert kwargs["base_url"] == "https://api.x.ai/v1"
+        assert kwargs["timeout"].read == 3600
+        assert kwargs["max_retries"] == 0
+
+    def test_missing_api_key_raises(self, monkeypatch):
+        from lab_core.harness.adapters.xai import XAIAdapter
+
+        monkeypatch.delenv("XAI_API_KEY", raising=False)
+        with pytest.raises(ValueError, match="XAI_API_KEY"):
+            XAIAdapter("grok-4.7")
+
+    def test_reasoning_effort_uses_xai_request_shape(self):
+        from lab_core.harness.adapters.xai import XAIAdapter
+
+        adapter = XAIAdapter("grok-4.7", reasoning_effort="high")
+        assert adapter._request_kwargs() == {
+            "reasoning": {"effort": "high"},
+        }
+
+    def test_temperature_is_used_without_reasoning_effort(self):
+        from lab_core.harness.adapters.xai import XAIAdapter
+
+        assert XAIAdapter("grok-4.7", temperature=0.3)._request_kwargs() == {
+            "temperature": 0.3,
+        }
+
+    def test_response_request_has_stable_prompt_cache_key(self):
+        self.adapter._create_response({"model": "grok-4.7", "input": []})
+        kwargs = self.adapter.client.responses.create.call_args.kwargs
+        assert kwargs["prompt_cache_key"] == self.adapter.prompt_cache_key
+        assert kwargs["prompt_cache_key"].startswith("harvey-labs-")
+
+    def test_retries_server_error_using_xai_retry_after(self):
+        request = httpx.Request("POST", "https://api.x.ai/v1/responses")
+        error = openai.InternalServerError(
+            "bad gateway",
+            response=httpx.Response(502, request=request),
+            body={"retry_after": 60},
+        )
+        expected = MagicMock()
+        self.adapter.client.responses.create.side_effect = [error, expected]
+
+        with patch("lab_core.harness.adapters.xai.time.sleep") as sleep:
+            response = self.adapter._create_response({"model": "grok-4.7", "input": []})
+
+        assert response is expected
+        assert self.adapter.client.responses.create.call_count == 2
+        sleep.assert_called_once_with(60)
+
+    def test_retries_rate_limit_using_header(self):
+        request = httpx.Request("POST", "https://api.x.ai/v1/responses")
+        error = openai.RateLimitError(
+            "rate limited",
+            response=httpx.Response(
+                429,
+                request=request,
+                headers={"retry-after": "12"},
+            ),
+            body=None,
+        )
+        self.adapter.client.responses.create.side_effect = [error, MagicMock()]
+
+        with patch("lab_core.harness.adapters.xai.time.sleep") as sleep:
+            self.adapter._create_response({"model": "grok-4.7", "input": []})
+
+        sleep.assert_called_once_with(12)
+
+    def test_connection_error_without_response_uses_backoff(self):
+        request = httpx.Request("POST", "https://api.x.ai/v1/responses")
+        error = openai.APIConnectionError(request=request)
+        self.adapter.client.responses.create.side_effect = [error, MagicMock()]
+
+        with patch("lab_core.harness.adapters.xai.time.sleep") as sleep:
+            self.adapter._create_response({"model": "grok-4.7", "input": []})
+
+        sleep.assert_called_once_with(1)
+
+    def test_does_not_retry_bad_request(self):
+        request = httpx.Request("POST", "https://api.x.ai/v1/responses")
+        error = openai.BadRequestError(
+            "bad request",
+            response=httpx.Response(400, request=request),
+            body=None,
+        )
+        self.adapter.client.responses.create.side_effect = error
+
+        with patch("lab_core.harness.adapters.xai.time.sleep") as sleep, \
+             pytest.raises(openai.BadRequestError):
+            self.adapter._create_response({"model": "grok-4.7", "input": []})
+
+        assert self.adapter.client.responses.create.call_count == 1
+        sleep.assert_not_called()
+
+    def test_raises_after_five_retryable_failures(self):
+        request = httpx.Request("POST", "https://api.x.ai/v1/responses")
+        error = openai.InternalServerError(
+            "bad gateway",
+            response=httpx.Response(502, request=request),
+            body={},
+        )
+        self.adapter.client.responses.create.side_effect = error
+
+        with patch("lab_core.harness.adapters.xai.time.sleep") as sleep, \
+             pytest.raises(openai.InternalServerError):
+            self.adapter._create_response({"model": "grok-4.7", "input": []})
+
+        assert self.adapter.client.responses.create.call_count == 5
+        assert [call.args[0] for call in sleep.call_args_list] == [1, 2, 4, 8]
+
+    def test_inherits_openai_message_and_tool_translation(self):
+        assert self.adapter.make_system_message("system") == {
+            "role": "system",
+            "content": "system",
+        }
+        translated = self.adapter._translate_tool({
+            "name": "test",
+            "description": "Test",
+            "parameters": {"type": "object"},
+        })
+        assert translated == {
+            "type": "function",
+            "name": "test",
+            "description": "Test",
+            "parameters": {"type": "object"},
+        }
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Google Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestGoogleAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        with patch("lab_core.harness.adapters.google.genai.Client"):
+            from lab_core.harness.adapters.google import GoogleAdapter
+
+            self.adapter = GoogleAdapter("gemini-3.1-pro")
+            yield
+
+    def test_make_user_message_uses_parts_format(self):
+        msg = self.adapter.make_user_message("Hello from Google")
+        assert msg["role"] == "user"
+        assert "parts" in msg
+        assert msg["parts"][0]["text"] == "Hello from Google"
+
+    def test_make_system_message(self):
+        msg = self.adapter.make_system_message("System prompt")
+        assert msg["role"] == "system"
+        assert msg["content"] == "System prompt"
+
+    @pytest.mark.parametrize(
+        ("model", "requested", "expected"),
+        [
+            ("gemini-4-argon", 0.0, None),
+            ("gemini-4-argon", 0.7, None),
+            ("google/gemini-4-argon", 0.0, None),
+            ("gemini-3.1-pro-preview", 0.0, 1.0),
+            ("gemini-3.5-flash", 0.0, 1.0),
+            ("gemini-3.1-flash-lite", 0.7, 1.0),
+            ("gemini-2.5-flash", 0.0, 0.0),
+            ("gemini-2.5-pro", 0.7, 0.7),
+        ],
+    )
+    def test_resolve_temperature_pins_gemini_3_and_omits_gemini_4(self, model, requested, expected):
+        from lab_core.harness.adapters.google import resolve_temperature
+
+        assert resolve_temperature(model, requested) == expected
+
+    @pytest.mark.parametrize(
+        ("candidates", "thoughts", "expected"),
+        [
+            (5, 120, 125),
+            (5, 0, 5),
+            (5, None, 5),
+            (None, None, 0),
+        ],
+    )
+    def test_chat_counts_thinking_tokens_as_output(self, candidates, thoughts, expected):
+        """Gemini reports thoughts separately, but Google bills them as output tokens."""
+        part = MagicMock()
+        part.function_call = None
+        part.text = "Done."
+        part.thought = False
+
+        candidate = MagicMock()
+        candidate.content.parts = [part]
+        candidate.finish_reason = None
+
+        response = MagicMock()
+        response.candidates = [candidate]
+        response.usage_metadata.prompt_token_count = 10
+        response.usage_metadata.candidates_token_count = candidates
+        response.usage_metadata.thoughts_token_count = thoughts
+
+        self.adapter._chat = MagicMock()
+        self.adapter._chat.send_message.return_value = response
+
+        result = self.adapter.chat([{"role": "user", "content": "continue"}], [])
+
+        assert result.output_tokens == expected
+        assert result.input_tokens == 10
+
+    def test_chat_reports_no_tokens_without_usage_metadata(self):
+        part = MagicMock()
+        part.function_call = None
+        part.text = "Done."
+        part.thought = False
+
+        candidate = MagicMock()
+        candidate.content.parts = [part]
+        candidate.finish_reason = None
+
+        response = MagicMock()
+        response.candidates = [candidate]
+        response.usage_metadata = None
+
+        self.adapter._chat = MagicMock()
+        self.adapter._chat.send_message.return_value = response
+
+        result = self.adapter.chat([{"role": "user", "content": "continue"}], [])
+
+        assert (result.input_tokens, result.output_tokens) == (0, 0)
+
+    @pytest.mark.parametrize(
+        ("model", "expected"),
+        [
+            ("gemini-4-argon", None),
+            ("gemini-3.1-pro-preview", 1.0),
+            ("gemini-2.5-flash", 0.0),
+        ],
+    )
+    def test_chat_sends_the_resolved_temperature(self, model, expected):
+        """Gemini 4 omits temperature, Gemini 3.x pins to 1.0, and Gemini 2.x uses requested."""
+        with patch("lab_core.harness.adapters.google.genai.Client"):
+            from lab_core.harness.adapters.google import GoogleAdapter
+
+            adapter = GoogleAdapter(model, temperature=0.0)
+
+        captured = {}
+
+        def fake_create(model, config):
+            captured["config"] = config
+            raise RuntimeError("stop after config")
+
+        adapter.client.chats.create = fake_create
+
+        with pytest.raises(RuntimeError, match="stop after config"):
+            adapter.chat([{"role": "user", "content": "Begin."}], [])
+
+        assert captured["config"].temperature == expected
+        assert ("temperature" in captured["config"].model_dump(exclude_none=True)) == (expected is not None)
+
+    def test_make_tool_result_wraps_in_function_response(self):
+        results = self.adapter.make_tool_result_messages([
+            ("list_files", "file listing here"),
+        ])
+        assert len(results) == 1
+        msg = results[0]
+        assert msg["role"] == "user"
+        assert "parts" in msg
+        fr = msg["parts"][0]["function_response"]
+        assert fr["name"] == "list_files"
+        assert fr["response"]["result"] == "file listing here"
+
+    def test_make_tool_result_multiple_in_one_message(self):
+        """Google batches function responses in one user message."""
+        results = self.adapter.make_tool_result_messages([
+            ("func_a", "result a"),
+            ("func_b", "result b"),
+        ])
+        assert len(results) == 1
+        assert len(results[0]["parts"]) == 2
+        assert results[0]["parts"][0]["function_response"]["name"] == "func_a"
+        assert results[0]["parts"][1]["function_response"]["name"] == "func_b"
+
+    def test_translate_tools_creates_function_declarations(self):
+        """_translate_tools should create FunctionDeclaration for each tool."""
+        from lab_core.harness.adapters.google import types
+
+        tools = get_all_tool_definitions()
+        # Patch types to avoid needing real genai types
+        with patch.object(types, "FunctionDeclaration") as mock_fd, \
+             patch.object(types, "Tool") as mock_tool:
+            mock_fd.return_value = MagicMock()
+            mock_tool.return_value = MagicMock()
+            self.adapter._translate_tools(tools)
+            assert mock_fd.call_count == len(tools)
+            mock_tool.assert_called_once()
+
+    @pytest.mark.parametrize("finish_reason", [*genai_types.FinishReason, None])
+    def test_chat_records_candidate_finish_reason(
+        self, finish_reason: genai_types.FinishReason | None
+    ):
+        part = MagicMock()
+        part.function_call = None
+        part.text = "Done."
+        part.thought = False
+
+        candidate = MagicMock()
+        candidate.content.parts = [part]
+        candidate.finish_reason = finish_reason
+
+        response = MagicMock()
+        response.candidates = [candidate]
+        response.usage_metadata.prompt_token_count = 10
+        response.usage_metadata.candidates_token_count = 5
+        response.usage_metadata.thoughts_token_count = 0
+
+        self.adapter._chat = MagicMock()
+        self.adapter._chat.send_message.return_value = response
+
+        result = self.adapter.chat([
+            {"role": "user", "content": "continue"},
+        ], [])
+
+        expected_reason = finish_reason.value if finish_reason is not None else None
+        assert result.finish_reason == expected_reason
+        assert json.loads(json.dumps(result.finish_reason)) == expected_reason
+
+    def test_chat_without_candidates_has_no_finish_reason(self):
+        response = genai_types.GenerateContentResponse(candidates=[])
+        self.adapter._chat = MagicMock()
+        self.adapter._chat.send_message.return_value = response
+
+        result = self.adapter.chat([{"role": "user", "content": "continue"}], [])
+
+        assert result.finish_reason is None
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Baseten Adapter (OpenAI-compatible chat/completions)
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestBasetenAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        with patch("lab_core.harness.adapters.baseten.openai.OpenAI"):
+            from lab_core.harness.adapters.baseten import BasetenAdapter
+
+            self.adapter = BasetenAdapter(
+                "test-model", base_url="https://example/sync/v1", api_key="k"
+            )
+            yield
+
+    def test_requires_api_key(self, monkeypatch):
+        from lab_core.harness.adapters.baseten import BasetenAdapter
+
+        monkeypatch.delenv("BASETEN_API_KEY", raising=False)
+        with patch("lab_core.harness.adapters.baseten.openai.OpenAI"), pytest.raises(ValueError):
+            BasetenAdapter("test-model", base_url="https://example/sync/v1", api_key=None)
+
+    def test_make_system_message(self):
+        assert self.adapter.make_system_message("sys") == {"role": "system", "content": "sys"}
+
+    def test_make_user_message(self):
+        assert self.adapter.make_user_message("hi") == {"role": "user", "content": "hi"}
+
+    def test_make_tool_result_one_message_per_result(self):
+        results = self.adapter.make_tool_result_messages([("tc1", "r1"), ("tc2", "r2")])
+        assert len(results) == 2
+        assert results[0] == {"role": "tool", "tool_call_id": "tc1", "content": "r1"}
+
+    def test_translate_tool_uses_function_envelope(self):
+        tool = {"name": "t", "description": "d", "parameters": {"type": "object", "properties": {}}}
+        out = self.adapter._translate_tool(tool)
+        assert out["type"] == "function"
+        assert out["function"]["name"] == "t"
+        assert out["function"]["parameters"] == {"type": "object", "properties": {}}
+
+    def test_translate_all_real_tools(self):
+        tools = get_all_tool_definitions()
+        translated = [self.adapter._translate_tool(t) for t in tools]
+        assert len(translated) == len(tools)
+        assert all(t["type"] == "function" for t in translated)
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Fireworks Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestFireworksAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        with patch.dict("os.environ", {"FIREWORKS_API_KEY": "test-key"}), \
+             patch("lab_core.harness.adapters.fireworks.openai.OpenAI"):
+            from lab_core.harness.adapters.fireworks import FireworksAdapter
+
+            self.adapter = FireworksAdapter("accounts/fireworks/models/kimi-k2p6")
+            yield
+
+    def test_bare_name_expands_to_resource_path(self):
+        """A bare model name is expanded to the serverless resource path."""
+        with patch.dict("os.environ", {"FIREWORKS_API_KEY": "test-key"}), \
+             patch("lab_core.harness.adapters.fireworks.openai.OpenAI"):
+            from lab_core.harness.adapters.fireworks import FireworksAdapter
+
+            assert FireworksAdapter("kimi-k2p6").model == "accounts/fireworks/models/kimi-k2p6"
+            # An explicit full path is left intact.
+            full = "accounts/fireworks/models/glm-5p2"
+            assert FireworksAdapter(full).model == full
+
+    def test_make_system_message(self):
+        msg = self.adapter.make_system_message("You are a helpful assistant.")
+        assert msg == {"role": "system", "content": "You are a helpful assistant."}
+
+    def test_make_user_message(self):
+        msg = self.adapter.make_user_message("Hello")
+        assert msg == {"role": "user", "content": "Hello"}
+
+    def test_make_tool_result_returns_separate_messages(self):
+        """Fireworks (OpenAI-style) returns one tool message per result."""
+        results = self.adapter.make_tool_result_messages([
+            ("call_1", "result 1"),
+            ("call_2", "result 2"),
+        ])
+        assert len(results) == 2
+        assert results[0] == {"role": "tool", "tool_call_id": "call_1", "content": "result 1"}
+        assert results[1]["tool_call_id"] == "call_2"
+
+    def test_translate_tool_wraps_in_function(self):
+        tool = {
+            "name": "test",
+            "description": "Test",
+            "parameters": {"type": "object", "properties": {}},
+        }
+        translated = self.adapter._translate_tool(tool)
+        assert translated["type"] == "function"
+        assert translated["function"]["name"] == "test"
+        assert translated["function"]["parameters"] == {"type": "object", "properties": {}}
+
+    def test_translate_all_tool_definitions(self):
+        tools = get_all_tool_definitions()
+        for tool in tools:
+            translated = self.adapter._translate_tool(tool)
+            assert translated["type"] == "function"
+            assert "name" in translated["function"]
+            assert "description" in translated["function"]
+
+    def test_chat_records_finish_reason(self):
+        message_obj = MagicMock()
+        message_obj.content = "Done."
+        message_obj.tool_calls = None
+        message_obj.model_dump.return_value = {
+            "role": "assistant",
+            "content": "Done.",
+        }
+
+        choice = MagicMock()
+        choice.message = message_obj
+        choice.finish_reason = "length"
+
+        response = MagicMock()
+        response.choices = [choice]
+        response.usage.prompt_tokens = 10
+        response.usage.completion_tokens = 5
+        self.adapter.client.chat.completions.create.return_value = response
+
+        result = self.adapter.chat([
+            self.adapter.make_system_message("system"),
+            self.adapter.make_user_message("user"),
+        ], [])
+
+        assert result.finish_reason == "length"
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Meta Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+def _meta_error(cls):
+    """Build an openai SDK error of type `cls` for a request to Meta's Responses endpoint."""
+    request = httpx.Request("POST", "https://api.meta.ai/v1/responses")
+    if cls is openai.APIConnectionError:
+        return cls(request=request)
+    if cls is openai.APIError:
+        return cls("backend_unavailable", request=request, body=None)
+    status = {openai.BadRequestError: 400, openai.AuthenticationError: 401}.get(cls, 500)
+    return cls("error", response=httpx.Response(status, request=request), body=None)
+
+
+class _FakeStream:
+    """Yield Responses API stream events, then raise `error` if given, and record `close()`."""
+
+    def __init__(self, events, error=None):
+        self._events = events
+        self._error = error
+        self.closed = False
+
+    def __iter__(self):
+        yield from self._events
+        if self._error is not None:
+            raise self._error
+
+    def close(self):
+        self.closed = True
+
+
+def _event(kind, response=None):
+    """Build a Responses API stream event of type `kind`, carrying `response` when `kind` is a final event."""
+    if kind == "error":
+        return ResponseErrorEvent.model_construct(type="error", code="server_error", message="m", sequence_number=0)
+    final_classes = {
+        "response.completed": ResponseCompletedEvent,
+        "response.incomplete": ResponseIncompleteEvent,
+        "response.failed": ResponseFailedEvent,
+    }
+    if kind in final_classes:
+        return final_classes[kind].model_construct(type=kind, response=response, sequence_number=0)
+    return ResponseCreatedEvent.model_construct(type=kind, sequence_number=0)
+
+
+def _final(response, kind="response.completed"):
+    """Build a stream whose last event carries the final `response`."""
+    return _FakeStream([_event("response.created"), _event("response.output_item.added"), _event(kind, response)])
+
+
+class TestMetaAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        env = {"META_API_KEY": "meta-key", "OPENAI_API_KEY": "openai-key"}
+        with patch.dict("os.environ", env), \
+             patch("lab_core.harness.adapters.meta.openai.OpenAI") as client_cls:
+            from lab_core.harness.adapters.meta import MetaAdapter
+
+            self.client_cls = client_cls
+            self.adapter = MetaAdapter("test-model", temperature=1.0, reasoning_effort="high")
+            yield
+
+    def _mock_response(self):
+        response = MagicMock()
+        response.output = []
+        response.status = "completed"
+        response.incomplete_details = None
+        response.usage.input_tokens = 1000
+        response.usage.output_tokens = 200
+        return response
+
+    def _failed_response(self):
+        failed = MagicMock()
+        failed.status = "failed"
+        failed.error.code = "server_error"
+        return failed
+
+    def _chat(self):
+        return self.adapter.chat([self.adapter.make_user_message("hi")], [])
+
+    def test_client_sends_meta_key_to_meta_endpoint(self):
+        kwargs = self.client_cls.call_args.kwargs
+        assert kwargs["api_key"] == "meta-key"
+        assert kwargs["base_url"] == "https://api.meta.ai/v1"
+        assert kwargs["max_retries"] == 0
+
+    def test_client_bounds_the_gap_between_stream_events(self):
+        timeout = self.client_cls.call_args.kwargs["timeout"]
+        assert isinstance(timeout, httpx.Timeout)
+        assert timeout.read == 300
+
+    def test_missing_meta_key_raises(self):
+        from lab_core.harness.adapters.meta import MetaAdapter
+
+        with patch.dict("os.environ", {"META_API_KEY": ""}), \
+             patch("lab_core.harness.adapters.meta.openai.OpenAI"), \
+             pytest.raises(ValueError, match="META_API_KEY"):
+            MetaAdapter("test-model")
+
+    def test_temperature_is_sent_with_and_without_effort(self):
+        from lab_core.harness.adapters.meta import MetaAdapter
+
+        assert self.adapter._request_kwargs() == {
+            "reasoning": {"effort": "high", "summary": "auto"},
+            "temperature": 1.0,
+        }
+        assert MetaAdapter("test-model")._request_kwargs() == {"temperature": 0.0}
+
+    def test_chat_streams_one_request_and_closes_the_stream(self):
+        stream = _final(self._mock_response())
+        self.adapter.client.responses.create.return_value = stream
+
+        out = self._chat()
+
+        sent = self.adapter.client.responses.create.call_args.kwargs
+        assert sent["stream"] is True
+        assert sent["model"] == "test-model"
+        assert sent["max_output_tokens"] == 128000
+        assert sent["reasoning"] == {"effort": "high", "summary": "auto"}
+        assert sent["temperature"] == 1.0
+        assert stream.closed
+        assert (out.input_tokens, out.output_tokens) == (1000, 200)
+        assert out.finish_reason == "completed"
+
+    def test_chat_returns_incomplete_response(self):
+        incomplete = self._mock_response()
+        incomplete.status = "incomplete"
+        self.adapter.client.responses.create.return_value = _final(incomplete, "response.incomplete")
+
+        assert self._chat().finish_reason == "incomplete"
+
+    @pytest.mark.parametrize(
+        "error_cls",
+        [openai.InternalServerError, openai.APIConnectionError, openai.AuthenticationError],
+    )
+    def test_chat_retries_transient_errors(self, error_cls):
+        self.adapter.client.responses.create.side_effect = [_meta_error(error_cls), _final(self._mock_response())]
+
+        with patch("lab_core.harness.adapters.meta.time.sleep") as sleep:
+            out = self._chat()
+
+        assert self.adapter.client.responses.create.call_count == 2
+        sleep.assert_called_once()
+        assert out.input_tokens == 1000
+
+    @pytest.mark.parametrize(
+        "broken_stream",
+        [
+            lambda: _FakeStream([_event("response.created")]),
+            lambda: _FakeStream([_event("response.created")], error=httpx.ReadTimeout("no event for 300 s")),
+            lambda: _FakeStream([_event("response.created")], error=_meta_error(openai.APIError)),
+            lambda: _FakeStream([_event("response.created"), _event("error")]),
+        ],
+        ids=["ends-without-final-event", "read-timeout", "error-payload", "error-event"],
+    )
+    def test_chat_retries_broken_streams(self, broken_stream):
+        first = broken_stream()
+        self.adapter.client.responses.create.side_effect = [first, _final(self._mock_response())]
+
+        with patch("lab_core.harness.adapters.meta.time.sleep") as sleep:
+            out = self._chat()
+
+        assert self.adapter.client.responses.create.call_count == 2
+        sleep.assert_called_once()
+        assert first.closed
+        assert out.input_tokens == 1000
+
+    def test_chat_raises_after_last_retry(self):
+        self.adapter.client.responses.create.side_effect = _meta_error(openai.InternalServerError)
+
+        with patch("lab_core.harness.adapters.meta.time.sleep"), pytest.raises(openai.InternalServerError):
+            self._chat()
+
+        assert self.adapter.client.responses.create.call_count == 16
+
+    def test_chat_retries_failed_response_status(self):
+        self.adapter.client.responses.create.side_effect = [
+            _final(self._failed_response(), "response.failed"),
+            _final(self._mock_response()),
+        ]
+
+        with patch("lab_core.harness.adapters.meta.time.sleep") as sleep:
+            out = self._chat()
+
+        assert self.adapter.client.responses.create.call_count == 2
+        sleep.assert_called_once()
+        assert out.finish_reason == "completed"
+
+    def test_chat_raises_when_every_response_fails(self):
+        from lab_core.harness.adapters.meta import MetaResponseFailedError
+
+        self.adapter.client.responses.create.side_effect = (
+            lambda **kwargs: _final(self._failed_response(), "response.failed")
+        )
+
+        with patch("lab_core.harness.adapters.meta.time.sleep"), pytest.raises(MetaResponseFailedError):
+            self._chat()
+
+        assert self.adapter.client.responses.create.call_count == 16
+
+    def test_chat_does_not_retry_bad_request(self):
+        self.adapter.client.responses.create.side_effect = _meta_error(openai.BadRequestError)
+
+        with patch("lab_core.harness.adapters.meta.time.sleep") as sleep, pytest.raises(openai.BadRequestError):
+            self._chat()
+
+        assert self.adapter.client.responses.create.call_count == 1
+        sleep.assert_not_called()
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Mistral Adapter
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestMistralAdapter:
+    @pytest.fixture(autouse=True)
+    def _setup(self):
+        with patch("lab_core.harness.adapters.mistral.make_mistral_client"):
+            self.adapter = MistralAdapter("mistral-medium-3.5")
+            yield
+
+    @pytest.mark.parametrize(
+        "finish_reason", ["length", "error", ProviderString("future_provider_reason")]
+    )
+    def test_chat_records_finish_reason(self, finish_reason: str):
+        msg = MagicMock()
+        msg.content = "Done."
+        msg.tool_calls = None
+
+        choice = MagicMock()
+        choice.message = msg
+        choice.finish_reason = finish_reason
+
+        response = MagicMock()
+        response.choices = [choice]
+        response.usage.prompt_tokens = 10
+        response.usage.completion_tokens = 5
+        self.adapter.client.chat.complete.return_value = response
+
+        result = self.adapter.chat([
+            self.adapter.make_system_message("system"),
+            self.adapter.make_user_message("user"),
+        ], [])
+
+        assert result.finish_reason == finish_reason
+        assert json.loads(json.dumps(result.finish_reason)) == finish_reason
+
+
+# ══════════════════════════════════════════════════════════════════════
+# Cross-Adapter Interop
+# ══════════════════════════════════════════════════════════════════════
+
+
+class TestAdapterInterop:
+    def test_all_adapters_accept_canonical_tool_definitions(self):
+        """All adapters should translate get_all_tool_definitions() without error."""
+        tools = get_all_tool_definitions()
+
+        with patch("lab_core.harness.adapters.anthropic.anthropic.Anthropic"):
+            translated = [AnthropicAdapter("test")._translate_tool(t) for t in tools]
+            assert len(translated) == len(tools)
+
+        with patch("lab_core.harness.adapters.openai.openai.OpenAI"):
+            from lab_core.harness.adapters.openai import OpenAIAdapter
+
+            translated = [OpenAIAdapter("test")._translate_tool(t) for t in tools]
+            assert len(translated) == len(tools)
+
+    def test_all_adapters_produce_tool_result_messages(self):
+        """Tool result formatting should produce non-empty messages."""
+        test_results = [("tc_1", "test result")]
+
+        with patch("lab_core.harness.adapters.anthropic.anthropic.Anthropic"):
+            msgs = AnthropicAdapter("test").make_tool_result_messages(test_results)
+            assert len(msgs) > 0
+
+        with patch("lab_core.harness.adapters.openai.openai.OpenAI"):
+            from lab_core.harness.adapters.openai import OpenAIAdapter
+
+            msgs = OpenAIAdapter("test").make_tool_result_messages(test_results)
+            assert len(msgs) > 0
+
+        with patch("lab_core.harness.adapters.google.genai.Client"):
+            from lab_core.harness.adapters.google import GoogleAdapter
+
+            msgs = GoogleAdapter("test").make_tool_result_messages(test_results)
+            assert len(msgs) > 0

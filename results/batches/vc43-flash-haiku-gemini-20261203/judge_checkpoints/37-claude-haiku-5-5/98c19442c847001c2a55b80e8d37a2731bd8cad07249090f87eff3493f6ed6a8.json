@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identified the incorrect ownership percentage (22.4% vs. 17.35%) as a 'Tier 1 --- Critical' issue in section 1.1 of the memo, which aligns with the criterion for Critical or High severity.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Severity: ISSUE_001 rated Critical or High",
+  "elapsed_seconds": 8.170049167005345,
+  "completed_at": "2026-12-03T08:58:30.869083+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 12288
+          }
+        ],
+        "cached_content_token_count": 12288,
+        "candidates_token_count": 89,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 89
+          }
+        ],
+        "prompt_token_count": 15334,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 15334
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 15423,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

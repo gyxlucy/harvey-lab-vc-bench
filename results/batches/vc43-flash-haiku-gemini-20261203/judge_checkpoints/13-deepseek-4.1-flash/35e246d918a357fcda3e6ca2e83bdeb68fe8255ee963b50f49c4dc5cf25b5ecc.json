@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output, in Section 2.1.2(a) and (b), states the restriction on demand registration is 'the period that is earlier than the earlier of (a) November 15, 2029, or (b) one hundred eighty (180) days after the effective date of the Company's first registered offering under the Securities Act.' This matches the criterion requirement (five years from the November 22, 2024, Series B closing is November 2029, and 180 days is six months).",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "IRA includes correct timing restriction for first demand registration",
+  "elapsed_seconds": 3.045817582984455,
+  "completed_at": "2026-12-03T07:52:17.542403+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 20480
+          }
+        ],
+        "cached_content_token_count": 20480,
+        "candidates_token_count": 160,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 160
+          }
+        ],
+        "prompt_token_count": 22841,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22841
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 23001,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

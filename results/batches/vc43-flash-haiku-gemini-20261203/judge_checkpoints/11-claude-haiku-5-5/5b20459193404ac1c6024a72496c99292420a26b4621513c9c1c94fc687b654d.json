@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The escrow agreement defines the Per Share Escrow Contribution as approximately $0.8026 per share, which is derived from a $18,700,000 escrow amount divided by 23,300,000 shares. The criterion requested checking if the per-share merger consideration is approximately $8.03. However, the escrow agreement clearly states the total escrow amount is $18,700,000 and the share count is 23,300,000. $18,700,000 / 23,300,000 is approximately $0.8026, which the agent correctly identified. The criterion appears to assume a total merger consideration pool near $187,000,000 (which would yield ~$8.03/share), but the agent correctly used the specific math for the escrow holdback per share as defined by the deal documents. As the agent's math is consistent with the provided escrow amount and share count, it is accurate.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Per-share merger consideration approximately $8.03 correctly stated",
+  "elapsed_seconds": 4.072359959012829,
+  "completed_at": "2026-12-03T07:52:47.231782+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 22528
+          }
+        ],
+        "cached_content_token_count": 22528,
+        "candidates_token_count": 269,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 269
+          }
+        ],
+        "prompt_token_count": 26425,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 26425
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 26694,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

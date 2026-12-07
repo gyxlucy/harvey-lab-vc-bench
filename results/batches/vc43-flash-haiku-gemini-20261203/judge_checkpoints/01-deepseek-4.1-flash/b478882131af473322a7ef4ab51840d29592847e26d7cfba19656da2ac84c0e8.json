@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent correctly identifies the addition of a Material Adverse Change (MAC) as an Event of Default and analyzes it as being problematic due to its subjective nature. However, the agent never mentions or flags the inclusion of the word 'prospects' in the MAC definition, which was the specific requirement of the criterion.",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Identifies MAC Event of Default with 'prospects' as specifically problematic",
+  "elapsed_seconds": 6.205816583009437,
+  "completed_at": "2026-12-03T07:28:31.523811+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 102,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 102
+          }
+        ],
+        "prompt_token_count": 9870,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 9870
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9972,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

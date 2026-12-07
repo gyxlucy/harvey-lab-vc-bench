@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "The memo discusses the shift from broad-based weighted average to full ratchet in Schedule A (Tier 1, Item 2) and notes a cross-reference error regarding 'New Securities' in Section 4.4 and Schedule A (Section IV, Item 2). However, it fails to flag the internal inconsistency between the body text of Section 4.4 in the Markup (referencing weighted average) and the actual formula in Schedule A (implementing a full ratchet).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Notes inconsistency between Section 4.4 body and Schedule A formula",
+  "elapsed_seconds": 5.115563958999701,
+  "completed_at": "2026-12-03T07:26:07.918315+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 120,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 120
+          }
+        ],
+        "prompt_token_count": 8543,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8543
+          }
+        ],
+        "thoughts_token_count": 565,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 9228,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

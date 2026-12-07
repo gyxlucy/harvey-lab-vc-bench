@@ -1,0 +1,23 @@
+Key verified numbers
+- Pre-money 200M / 17.5M FD = $11.4286/sh. Series B price $5.7143 x 17.5M = $100.0M (not 200M). $5.7143 x 26.25M = $150.0M post (not 250M). 200M/35M = 5.7143 (denominator error?).
+- Alt: $50M / 11.4286 = ~4,375,000 shares (vs 8,750,000).
+- Cap table post sheet: outstanding 23.5M but components sum 23.45M; Series B basic % 37.23% vs 37.31%.
+- Cap table implied post price $9.5238 (=250M/26.25M) - third per-share value.
+- Option ledger (21 grants): granted 2,675,000 (stated 3,150,000); exercised 1,100,000 (stated 1,200,000); outstanding 1,575,000 (stated 1,950,000). Pool 2.8M so FD unchanged only if 2.8M reserve right; split differs (pool 1.225M vs 0.85M).
+- Post-Oct-3-2024 grants: 185,000 (plus 60,000 Oct 1). All at $7.50 vs Series B $5.7143.
+- Vote math: total votes 14.7M -> majority 7,350,001. Common class 8.2M -> 4,100,001. Series A 6.5M -> 3,250,001. Signers: 13.5M total; Common 7.0M (85.4%).
+- Solaris: 0 shares pre-closing; Cayman LP (SPA/TS) vs "Delaware LP" (Board UWC).
+- Key Holder common 7.0M -> majority 3,500,001; Mehta 3.5M = exactly 50%.
+- Existing charter: Series A elects 2 directors (4.3.5(b)); VA: Series A 1 seat. Board size fixed at 5 by charter 5.1 and 4.3.5(c)(vii) Series A consent.
+- Existing charter has NO 242(b)(2) opt-out -> Common and Preferred class votes needed for authorized share increases.
+- Existing IRA 3.1 ROFO on New Securities; Series B not Exempted; 15-day notice; waiver needed.
+- Existing IRA 4.3 amendment: Company + Majority of Registrable Securities (6.5M) + majority Series A.
+- Series A QIPO: existing 3x = $9.2307; draft v2 5x = $15.3845. Series B QIPO: TS 3x ($17.1429) vs draft v2 5x ($28.5715). Plus $75M gross.
+- Draft v2 8.2 DLE redemption right (TS 3.6: none).
+- Draft v2 15.2: 25% holders may call special meetings (existing 6.2: none).
+- SPA 2.4(f): Series A conv price $3.00 (charter $3.0769). SPA 5.1(l) 5.0M "including exercised" vs Plan 5.0M excl exercised.
+- SPA labeled "executed" in email; signature blocks blank. Board UWC unsigned.
+- Term sheet 7.2 founder vesting not in SPA/charter.
+- SPA 6.8 expense payable at Closing vs TS 7.5 payable whether or not closing.
+- Form D: first sale maybe SPA signing Jan 13 -> due ~Jan 28, 2025.
+- Board fixes record date under DGCL 213(b): must be within 10 days of resolution.

@@ -1,0 +1,954 @@
+{
+  "name": "vc43-flash-haiku-gemini-20261203",
+  "created_at": "2026-12-03T15:14:12.638319+08:00",
+  "category": "emerging-companies-venture-capital",
+  "selection": "All 43 task.json files recursively in this category; lexicographically sorted; no exclusions; one fresh run per model and task.",
+  "models": {
+    "deepseek-4.1-flash": "baseten/deepseek-4.1-flash",
+    "claude-haiku-5-5": "claude-haiku-5-5"
+  },
+  "judge": "gemini-4-hydrogen",
+  "deliverable_matcher_model": "gemini-4-hydrogen",
+  "max_turns": 200,
+  "agent_parallel": 8,
+  "judge_parallel_total": 24,
+  "judge_parallel_per_task": 8,
+  "judge_workers": 8,
+  "agent_request_timeout_seconds": 180,
+  "judge_request_timeout_seconds": 120,
+  "agent_wall_timeout_seconds": 7200,
+  "judge_max_output_tokens": 16384,
+  "temperature": "DeepSeek 0.0; Haiku and Gemini omit temperature per native adapters",
+  "reasoning_effort": null,
+  "git_commit": "083789955c6739f7165edef17a5cfe6128f08deb",
+  "git_status_before": " M README.md\n M docs/tutorial.md\n M lab_core/evaluation/judge.py\n M lab_core/evaluation/run_eval.py\n M tests/test_eval_integration.py\n M tests/test_judge.py\n?? output/\n?? scripts/run_eval_batch.py\n?? tests/test_eval_batch.py\n?? tmp/\n?? web/\n",
+  "tasks": [
+    {
+      "index": 1,
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement",
+      "title": "Analyze Counterparty Markup of Bridge Loan Agreement — Redline Analysis Memorandum",
+      "n_criteria": 52,
+      "n_documents": 6,
+      "task_sha256": "886ff0e7f415340b5129f4e20859dee948eb21f16366571db9958db436e439f1",
+      "document_hashes": {
+        "board-approved-term-sheet.docx": "8d2d1b2c1fb5b21f7aa7479ede5f9b1de0e6c94a0d9e39d7dc0d08909281da4a",
+        "cfv-markup-npa.docx": "fd8fe596a9be5b5cde4e733cfec37367a482c5f136b86eaf9b1426cf80dc835f",
+        "company-form-npa.docx": "91430c203c5340879869a6f0cefec5a705b803ce86e9e185376b8e4fac1ccf39",
+        "greystone-debt-summary.docx": "cbfb359811a2cfee486f8e4e6d55d781bb3cfc9f874251595152946a00530e41",
+        "kellner-transmittal-email.eml": "0bf9fc351f0a51bee0f14a956532178c63114b0adfdde34b40b7bcf9e2ff10bf",
+        "whitfield-cap-table.xlsx": "b8ca9f1fd74ffb1c9906eb72b41059edd61dc7f7bfbfec6e23b7907a50afefaf"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/analyze-counterparty-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 2,
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement",
+      "title": "Analyze Counterparty Markup of Investors' Rights Agreement — Issue Identification Memorandum",
+      "n_criteria": 56,
+      "n_documents": 6,
+      "task_sha256": "39b3f361bba0dc747a0265015eb6789c316b6ded46dba667efc735082a1aa081",
+      "document_hashes": {
+        "company-counsel-email.eml": "bbb561063af0ed9c1743e3be990ae916454555b8862781feaa100f01632f1ba4",
+        "company-markup-ira.docx": "e88e6b41cddb909f66e2b46d1532f68c38586e8ba8365f22cd11af8ecb5739c2",
+        "initial-ira-draft.docx": "c6da9bf067dbcc47d1b9c42a8e2bfb5e6ab8e1c3764e1268e07a259cf52f685f",
+        "ira-negotiation-playbook.docx": "ec69fbf316bed374d0869296b93397b6f83270fa2645f031d843d098568a85c3",
+        "novapulse-cap-table.xlsx": "d252f0062e17cd21a979d52b94323ec997ac56081a00687246ba96252c985ca6",
+        "series-b-term-sheet.docx": "2d7d0b47f08b5f05ea9c456f4b4cd60a1d54b7343a365b08fb337e3091ee09ed"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/analyze-counterparty-markup-of-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 3,
+      "task": "emerging-companies-venture-capital/analyze-counterparty-markup-of-stock-purchase-agreement",
+      "title": "Analyze Counterparty Markup of Series B Stock Purchase Agreement — Redline Analysis Memorandum",
+      "n_criteria": 47,
+      "n_documents": 6,
+      "task_sha256": "4d1f1d1f0fa98978edfea9ab9c871bef3735f34f0963a5d14048d5279bf0cb49",
+      "document_hashes": {
+        "capitalization-table.xlsx": "2e85d79e5a33d5c0d7557932dcc7f98d3b208026f828d03dd6d34ec22709dd40",
+        "disclosure-schedule-summary.docx": "50d5e9072bf629c503951ae063331fc17e472e6eb87e8bf457cff7c1144a6668",
+        "investor-counsel-cover-email.eml": "6586496f18349d1883982da29df8a57714b458b10a72353751db84efe8e61a3c",
+        "investor-markup-spa.docx": "59476b56a7eed4f346147c10aa3a7e56f076a7b1889841e5b364a2c3942e9593",
+        "original-spa-company-draft.docx": "83c35afbbb6a052c4e6191a40cbd4ac53916c984111d8477c2b944aac186fdf2",
+        "series-b-term-sheet.docx": "7f39caf77f3c609264165c6eb9556364e57906644db5fdb39fa3f63649d4398e"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/analyze-counterparty-markup-of-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/analyze-counterparty-markup-of-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 4,
+      "task": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement",
+      "title": "Compare Term Sheet Against Stock Purchase Agreement — Deviation Report for Series B Financing",
+      "n_criteria": 46,
+      "n_documents": 4,
+      "task_sha256": "209532c7a994ea09414ed2e28978726c1086bce2b95aae9f751f01fc83fdad4d",
+      "document_hashes": {
+        "cap-table.xlsx": "29a2ac9ab626271beb101901e25b4ad7af7d584f6ef1c54d19d7d9702c2c62ab",
+        "company-counsel-email.eml": "06dd57efd3dcffb29a1b6d49a9469e92d3db7b93eadd1320420371bfa13f08f7",
+        "draft-spa.docx": "ad359310b82b0f59b351e4853d547ca170f487b401d105056a3c01fe74d12257",
+        "series-b-term-sheet.docx": "feb4d2dff21e86ba128f71149efb94674701bf258020b2816bcd0e113530f1c7"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/compare-term-sheet-against-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 5,
+      "task": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation",
+      "title": "Draft Amended and Restated Certificate of Incorporation for Series B Financing",
+      "n_criteria": 77,
+      "n_documents": 6,
+      "task_sha256": "22fff61db08f5d72d63cf0e072d998e674bbe04d9eb45951551fa0fc132a0ce9",
+      "document_hashes": {
+        "board-resolutions-series-b.docx": "7f8878bace9ff382c816776a61bb8041e788d390ee5a593225c365c251793f5c",
+        "cap-table-post-closing.xlsx": "f9ec318dce028664b46cfff2ac91ecbabbcdf7667e2bbccb64f4587be2a1575e",
+        "current-amended-restated-coi.docx": "1cd1eea3a69065d551425bbf8c3ad2b4a49d2c0602e12be7713e2f975e8b8734",
+        "investor-counsel-comments.eml": "54f2ea27b302fbc2690cf1508d4b2eea1dec0cf18299957277bd3ff226bbd217",
+        "series-a-redemption-waiver.docx": "bdf48cc5deabccada4504ea421b6aa4f439cd093e2c642beabf989bd5fc4af2b",
+        "series-b-term-sheet.docx": "c8ea430e8d216f7e99bcd66b10df4d9df95e7d6b4c4dd0010899f659f05b623d"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-amended-and-restated-certificate-of-incorporation/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 6,
+      "task": "emerging-companies-venture-capital/draft-board-consent-resolutions",
+      "title": "Draft Written Consent of the Board of Directors for Series B Preferred Stock Financing",
+      "n_criteria": 53,
+      "n_documents": 5,
+      "task_sha256": "4e7542c9cd21712c9c232657afe459509a7fcb6a135f14ee85f3e7ee6f6d1e6b",
+      "document_hashes": {
+        "cap-table-summary.xlsx": "6c53bb2b1a00e6abafdfd741d6d0bbb4cd7d1ee7268727c3ce74d883f47bcbfe",
+        "draft-second-ar-coi.docx": "b450d28e13c61ab8ac55629c22d3cf5891b4a6b6002ae83e2eaebf8689d93709",
+        "gc-instructions-email.eml": "118a213e256842a3d5073216ac9e2f4c2059692bae9ab0a730d0a0397cc75697",
+        "series-a-board-consent.docx": "8a4fe035990b4398e868f5a0643739e3e57b1f344f8554d352eadd9164301923",
+        "series-b-term-sheet.docx": "d5806eec406fe31fca08a5994db3ba4f101606e0a29c2e65519268d4e6186af4"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-board-consent-resolutions/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-board-consent-resolutions/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 7,
+      "task": "emerging-companies-venture-capital/draft-bridge-loan-agreement",
+      "title": "Draft Convertible Note Purchase Agreement for $3.5M Bridge Loan Round",
+      "n_criteria": 63,
+      "n_documents": 6,
+      "task_sha256": "f9c5dceefd0b2a84ef6adda1ef3c5fac398626d23b16e402389573828063be5c",
+      "document_hashes": {
+        "bridge-term-sheet.docx": "856db0d0694365eaec3187ab4d7b3faf13213335c40ddac79abfeb08f8164597",
+        "cap-table.xlsx": "98b97dd123d1291389d3ede57f29e535c018da5d15fc4814d032b00de8631dd1",
+        "draymond-loi-email.eml": "354e60d428f9e11678cf73f88ef9d6046baa45677f6d4a90a5febae203eea4a1",
+        "financial-summary.xlsx": "9feac185965e61f45adf14fab861c78cc1d68c792f3e5394b23466c24ff385b3",
+        "series-a-charter.docx": "c06d027270c6b7a0c917c808570e7246a8876dbee118bc3e2232334244cda42a",
+        "series-a-ira.docx": "3fc071d1b2ceb8192ca995c665069765ef339cf8431cbfda9cdab2c1d4374f45"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 8,
+      "task": "emerging-companies-venture-capital/draft-certificate-of-incorporation",
+      "title": "Draft Amended and Restated Certificate of Incorporation for Series A Financing",
+      "n_criteria": 59,
+      "n_documents": 4,
+      "task_sha256": "0a53e3e77268ff76856dc4a024c6447668d6b9da153c8530b92fa5119aeabf8b",
+      "document_hashes": {
+        "board-meeting-minutes.docx": "ede58c96df6fe472391cc66d33cf0b2e0077c5bb65184af5a6406e1406e22b3d",
+        "cap-table.xlsx": "784145d1121b8fba8fa37f8391d6b359a02449396d64db56fa1305733022446f",
+        "negotiation-emails.eml": "2e6d6fc84d8e35b7e6598fac5f8fc0e8997c63f8ce5b7b211582895e583ebf6f",
+        "series-a-term-sheet.docx": "f774fdc190b609813f924279c8866d70138175ef7508b64cc144ca9c07b43a16"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-certificate-of-incorporation/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-certificate-of-incorporation/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 9,
+      "task": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement",
+      "title": "Draft Convertible Note Purchase Agreement for Early-Stage AgTech Bridge Round",
+      "n_criteria": 70,
+      "n_documents": 6,
+      "task_sha256": "384e9029ec22a85070c2979d054b86c78281b89e52ad70df80453a6fbced098a",
+      "document_hashes": {
+        "bank-credit-agreement.docx": "418789a50bbe252255c8e176f8c90aedbab9e772782c73a2dfd7eafabca6675c",
+        "cap-table.xlsx": "4f7fa7a8c46b7ee457b3f43d0258a114e51ea400c93e9ca39f87d89bff12fe91",
+        "certificate-of-incorporation.docx": "cc9ba2db399e9021a4f0d324c8c9e53ee5022750080e437121f747305791f4f5",
+        "negotiation-emails.eml": "2a845d07308612d1d8e66ac77b6dbad4c661d1540dcb1e9dfeac443fee08255a",
+        "safe-agreements.docx": "1e5a9cef649041a8251360adfb811ef02e0045e9bf5ed40012d6768b45361fe8",
+        "signed-term-sheet.docx": "41d110ce4c78038d0c8846bcd09d83adf765989a4f06f1054c7362bbe8f54cd6"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-convertible-note-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 10,
+      "task": "emerging-companies-venture-capital/draft-emerging-companies-venture-capital",
+      "title": "Draft Intellectual Property Assignment Agreement for Early-Stage Biotech Startup Pre-Series A Financing",
+      "n_criteria": 56,
+      "n_documents": 10,
+      "task_sha256": "d0ca0d39ed2e4117b843748faebf757b740d3a2141fb78bfa9bb2f59fec66a3a",
+      "document_hashes": {
+        "helix-dynamics-employment-agreement.docx": "3389a7faa40a7830316f53da02204a1554f65e97db4df01e03f763a90fb46293",
+        "invention-disclosure-memo.docx": "022ed546d19da6e5dd81abe426be51f6594c03eb9145ebcf2dcf3e5c72cf467f",
+        "ip-due-diligence-request.docx": "6e2081d8ef95ff3ddefdf64b464933dd3ad44cb4b23a994c43b1b4c872e154c7",
+        "kapoor-contractor-agreement.docx": "cab0b6460cd0ed98e60b638454c12b0459061bcffb95edbd94d287e31a32b45c",
+        "narayanan-ciiaa.docx": "c4f5c5902045cafea87e34adee480a5c7fc0cbe4bee6ac8f11f0bc3d417b4106",
+        "open-source-inventory.xlsx": "8b152a147386a60543ed823260759696638b3501a87e17093a4da6d5be209740",
+        "series-a-term-sheet.docx": "9e42ee7acdecb51ae9fac3227c533f96692d5a3e0e92cf127615c7746c33befc",
+        "voss-ciiaa.docx": "f28090208c30423458fd61136c34875655ba35daa0069921058dc216a7fbe04a",
+        "whitfield-ip-policy.docx": "1261745cf1a2917f814665577312eae1233b7e80b11027a90030e0d102db61ea",
+        "yeh-ciiaa.docx": "b88906e57404d62976af0afc31deb26f07a19ec95f646cfed08163eae1b43bf9"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-emerging-companies-venture-capital/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-emerging-companies-venture-capital/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 11,
+      "task": "emerging-companies-venture-capital/draft-escrow-agreement",
+      "title": "Draft Escrow Agreement for Series B Biotech Acquisition Indemnification Holdback",
+      "n_criteria": 77,
+      "n_documents": 6,
+      "task_sha256": "0fb69f99c1ffa58328f6748ca3bc1e71344d34ae5d7761ca8d3b302d87617c28",
+      "document_hashes": {
+        "buyer-counsel-comments.eml": "49a6c543abcafeb97e010dfe1a9597f9ec390795a9c2127fd8205258d5d93a37",
+        "capitalization-table.xlsx": "8bb3e9328f09d217f811b49832f4a4003e2061904432246f2dd46f1f37d939dc",
+        "escrow-agent-form.docx": "b66bb0eb4594d148c24638bc491a0a67990927d05cdb215b90ccf473e1073db1",
+        "escrow-term-sheet.docx": "6a0a608a32c682e466a2b2e2ba0ebbe75d005039ece4ab13c576d837de3c9cf0",
+        "merger-agreement-excerpts.docx": "f6c98dd0a9c8d46f096c7cf437228bb25d59a128850f545821a69a8c3e9272a4",
+        "tax-advisory-letter.docx": "c5871679b03961d777b4113b95e854ea1549ded52b66593e9d9544e59d195ce0"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-escrow-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-escrow-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 12,
+      "task": "emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual",
+      "title": "Draft Comprehensive Compliance Policy Manual for Fintech Consumer Lending Platform",
+      "n_criteria": 103,
+      "n_documents": 11,
+      "task_sha256": "f1793d86b906e217be769b10694210f9f69270e85ae7b2092ffc6d33a22f5bdc",
+      "document_hashes": {
+        "arbor-ridge-board-request.eml": "c2a8fa034e8f53549677dfd903969eae863b53e55c8e6700c7c6feba6fdb3ccc",
+        "cco-gap-analysis-memo-2023.docx": "8633ddddbd6ede27d31c86113332965ccc391f85692e1fda564688f7070b5841",
+        "cfpb-cid-sept-2024.docx": "b0b338cdb926c68c2e6a3e91758b9e580a71e844797f00140051b5628ac81411",
+        "compliance-policy-overview-2021.docx": "cedb12a83b1bb38706bdd696cffe66535dbf1a11ab08714f831973de94775b9e",
+        "crestmark-collection-agreement.docx": "77443b1fad34c0ec80cded50fb5149cd9c633b880fd856ff24d6a1dd4ea83627",
+        "data-incident-email-chain.eml": "8c114553f9705f069d2fa959cd41ccb8a1949ee2c6b8011140956700f06f9277",
+        "draft-privacy-policy-v03.docx": "8b51bdfee92867f117049e8cbd389dcace4c82e589078c5ec29752e789e1fd8a",
+        "fair-lending-policy-2020.docx": "5881e8ebd85c08bbe9cccad58388521d023f2a373cd36644a0aa84ddc3ec7f65",
+        "loanvault-compliance-handbook-2019.docx": "6a1275aacb59bf0f43bee7414856264b2730c6a8d227cbb8a3d44fb3dcc8a513",
+        "model-change-log-2024.xlsx": "1eed6e7270d5a5842e374bb9616b5991246608d05e88ca3a6ef6b3305ab6cb2a",
+        "texas-exam-report-2024.docx": "1e8e98ab649877e0b61f398a54f1d250fb1e583a5ba43f0fbf1249df3cff7466"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-fintech-lending-platform-compliance-policy-manual/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 13,
+      "task": "emerging-companies-venture-capital/draft-investors-rights-agreement",
+      "title": "Draft Investors' Rights Agreement for Series B Preferred Stock Financing",
+      "n_criteria": 79,
+      "n_documents": 7,
+      "task_sha256": "46584dae409c66fd5d0c0d2ccd673f8b3c4a84cd120cefde927646d9ad34e214",
+      "document_hashes": {
+        "apex-meridian-side-letter.docx": "ce57e2c23d707745bd946120cd70ce2d5a184d42c0623d6463d934a6d347074a",
+        "negotiation-email-chain.eml": "38aab7862f7abb97448e3b1f40749aa51ac0885b767eb3e3a6f77001c91192bd",
+        "nvca-model-ira-markup.docx": "4018c056882e77bc75957065dc5798afee6bf4ebee43119978363661b324f897",
+        "ridgeline-side-letter.docx": "77bbe3b1625f4aed2da4b03bac2f46fef7257127349bdf3a8b8e55395ea68f3f",
+        "series-a-ira.docx": "a13869126e3f318583cd54eb2c78faea4dff25936471613a895a475215a81235",
+        "series-b-cap-table.xlsx": "c8caccc4a86dc42528ea76d2f87a88870da4f15818b746fd491f1eeef24ab5b1",
+        "series-b-term-sheet.docx": "573c7efea0dd268fcbd4e3dea86e9c4294be44c055a61c8b6c90bf053a419c67"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 14,
+      "task": "emerging-companies-venture-capital/draft-legal-opinion-for-series-b-preferred-stock-financing",
+      "title": "Draft Legal Opinion Letter for Series B Preferred Stock Financing",
+      "n_criteria": 60,
+      "n_documents": 10,
+      "task_sha256": "ff4381a74ad9f3b9028cbf420da257d5fa391d7f2a621a30eace8ee11ddb4d7b",
+      "document_hashes": {
+        "board-minutes-may28.docx": "fca8ef79cf1d1389b574537a5fa996622e6f5abf7ca35effbf7be40f37683cff",
+        "company-bylaws.docx": "15d6f0d25e26da5a4c3d78470f1c3a251215b53295996b82074c58c3a98b8fc1",
+        "good-standing-certificates.docx": "c793820629379b9ff0a85d5220386ae155d3de366275f708d82dd5541db08431",
+        "investors-rights-agreement.docx": "93de7d9ffac03cf8c70aaf2aefbf39e12753fa0540792447b15999ed99545a72",
+        "officer-certificate.docx": "901dd1fdbb6dab9bd8ad87f51f1ba50c67ec6af6776f575c2b8d0fefee1176f8",
+        "opinion-request-letter.docx": "2415205530f3289d83492133755ab1c6ec0143aa7a37df27d78e4f3ab20a75e4",
+        "pinnacle-consent-letter.docx": "bcbd140257a626e54cafe6855431d4214f48121a095ec111abf28624773cd25a",
+        "restated-charter.docx": "33b91408615eff058b27619d18604fd572a00c3c0cda2aa30bff0b8f45d1d940",
+        "series-b-spa.docx": "d54c47b7f79e103717f123c2c63b2f7af3ecbab624255389d1b905392c4b38a8",
+        "spa-disclosure-schedules.docx": "b255b3456a2f3133d58b0a5605858f1c7ddee05cc477ffa570e8378a95b7c60e"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-legal-opinion-for-series-b-preferred-stock-financing/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-legal-opinion-for-series-b-preferred-stock-financing/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 15,
+      "task": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement",
+      "title": "Draft Markup of Bridge Loan Agreement with Marginal Commentary for Synthetic Biology Startup",
+      "n_criteria": 62,
+      "n_documents": 5,
+      "task_sha256": "b97d63f1b323ba8332d1fb992347c416b85affc8789e618e776a93b6dc021a84",
+      "document_hashes": {
+        "bridge-loan-term-sheet.docx": "8bb372be246f8005a1cc04ba1cdca195f33a0d4428aa973b4c6af30644b767b9",
+        "company-markup-playbook.docx": "a0b7f991e8ba7ae493e2922cd894313bf885a9fd9e43d8db611b37feff15d516",
+        "draft-bridge-loan-agreement.docx": "8d225b9f9f8be01a2039c1dc8ceae86a080003599ca5cd14bbafe9f4ae45d6a1",
+        "partner-instructions-email.eml": "2fe97f2b3e605af522d8fcf0d9fc0773468b42d06673765d13b9271b26af871b",
+        "series-a-ira-excerpts.docx": "9d1564b8c808f1239265a6f2976316ad51bf642b3ac96fecb0b1faf38e27d134"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-markup-of-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 16,
+      "task": "emerging-companies-venture-capital/draft-markup-of-investors-rights-agreement",
+      "title": "Draft Markup of Investors' Rights Agreement for Series B Financing",
+      "n_criteria": 50,
+      "n_documents": 6,
+      "task_sha256": "11daa057e12b48ba7fcd7cee1cf4390a05a3501cc3bd7004075de71ac844ceb9",
+      "document_hashes": {
+        "cap-table-summary.xlsx": "75872b27da77204e9ef7aaa08bc78a17879de2d3c91bd3b45f7d5e5b8d4f7ada",
+        "ceo-email-concerns.eml": "6d2a7501de31ca096a4f930a695cbd84097f1e5d0dfb14d633510be14a5038a5",
+        "company-ira-playbook.docx": "44a334e8d7aaca3e58f3ce0b5bdde35cee9c54833699f396f26631825b482058",
+        "draft-ira-series-b.docx": "1dcdc6342ce0c3bd368bc0ded4354b576782ba1154ce5402e94db823adf22bb5",
+        "series-a-ira-2021.docx": "45fcca1f1afdfbf312278d199fffe811d73e9cf7d7a57fc7586d380c7ac09ea5",
+        "series-b-term-sheet.docx": "8ae62ad8c8e8eba5c70e5388050dd0262281ee95e154d7056b718cb87d5e9e4b"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-markup-of-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-markup-of-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 17,
+      "task": "emerging-companies-venture-capital/draft-markup-of-merger-agreement",
+      "title": "Draft Markup of Merger Agreement — Redline of Definitive Agreement for Reverse Triangular Merger (Target-Side)",
+      "n_criteria": 66,
+      "n_documents": 7,
+      "task_sha256": "578d189322e805fd35fc389e8c1668e9626029279036564798d30431752997d6",
+      "document_hashes": {
+        "ashford-license-summary.docx": "0eb686ed114a3d9dcc0d2495fa4477923eca84700c36f2ba8ad5ff7b1749bf1a",
+        "buyers-draft-merger-agreement.docx": "9c9ea0332c5e80166b4ed2a58aca3f66b80e05492a806f79c668e89f9bb1c757",
+        "executed-loi.docx": "9b55e87da4796ea23849aec0f77b5646f7880a38c2fe06431b7644c8ce0b31ff",
+        "kyowa-linden-summary.docx": "42298420a4d893c11b8035049d9ce53e695474d4c2cbaf873d4515a9a7c4ed36",
+        "novacrest-10k-excerpts.docx": "b4a7042fc3421cf7df5017ddad948b7eb17840b4c77bde56fec9282e7da010e1",
+        "pinnacle-cap-table.xlsx": "efa269099985d39fd9a5f37dc47b63dcfa64473e4807d2263c23df8a46626a9f",
+        "target-counsel-playbook.docx": "436a3cb29ef36180215b8ed6fa7e355524befe452966a67d042bef596d615266"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-markup-of-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-markup-of-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 18,
+      "task": "emerging-companies-venture-capital/draft-markup-of-series-b-preferred-stock-purchase-agreement",
+      "title": "Draft Markup of Series B Preferred Stock Purchase Agreement — Redline with Commentary",
+      "n_criteria": 70,
+      "n_documents": 5,
+      "task_sha256": "05d05d60212be5b9d9015745142419f25e7c61c6c816e6005d0f374c67911382",
+      "document_hashes": {
+        "brightfield-cap-table.xlsx": "1301c9baa9f32b79199edc9e46b95e24fa11c965b71a925211a6f9967cd76fe2",
+        "company-negotiation-strategy-memo.docx": "5a77a41a4fbfbdbcf7fcd86d25fe946d087262d1ee763b2ef2adbfb3c290ad92",
+        "investor-counsel-transmittal-email.eml": "b64e81b5f0d4e56bdd3d3fe767f3b156efa19b29b49cd25bc9bbfaf6615f1227",
+        "series-a-spa-excerpts.docx": "094fbb4d947aa6b4558d800c041e555d0cf8ca663e8db6a57f4f1d1c839ddd7d",
+        "series-b-spa-investor-draft.docx": "492f6f462e7c7d6e7706e73710ea3f7fe7271358d80a52249047fb37f36daf21"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-markup-of-series-b-preferred-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-markup-of-series-b-preferred-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 19,
+      "task": "emerging-companies-venture-capital/draft-merger-agreement",
+      "title": "Draft Definitive Merger Agreement for Reverse Triangular Merger Acquisition of AI Health Tech Startup",
+      "n_criteria": 85,
+      "n_documents": 6,
+      "task_sha256": "2a684320ad406afb13b1c4cb640128f55b29c26d025110085ea015440730376b",
+      "document_hashes": {
+        "bridge-note-agreement.docx": "bbf334bf1c51112e26eed4d3bf44f9ba525ef6298cc9ffc06be276c1e613bfc6",
+        "due-diligence-summary.docx": "b650e66a943402c5c279b082b6fb66594138a111c8f982d30c99595506ba28a9",
+        "executed-term-sheet.docx": "9c16bae93cdd09e0b668b187d2a6fd2251b89675689a50726dd522cb86dfeb13",
+        "investor-consent-email-chain.eml": "04a255e4fc72a17ad363a08336b0ac9d0fcfbda87db70443adcfcd43f43f85d9",
+        "ridgepoint-warrant-agreement.docx": "f504e21d2177c90cb22a363541f83df64e72a844d0ee9e9f264410f388bdba77",
+        "veridia-cap-table.xlsx": "4be300666ebcf58543764b073daee0c21b97bac387056c0694cb21339454c6b1"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 20,
+      "task": "emerging-companies-venture-capital/draft-officers-closing-certificate",
+      "title": "Draft Officer's Closing Certificate for Series B Preferred Stock Financing",
+      "n_criteria": 42,
+      "n_documents": 7,
+      "task_sha256": "a30410f744476f56fea8e35b3829c016ba10114359121d5d153f9a24b8bb0ff9",
+      "document_hashes": {
+        "board-resolutions-uwc.docx": "4bf706d4479134c9800984a1041d855a29c9c4ada98dffaeb3e739725d27f95b",
+        "cap-table.xlsx": "9c35b955c81738bfe5194fc94b87e0005671eee40adcc58dd796bc37393e019a",
+        "closing-checklist.xlsx": "2acccfc09b05ed4311f8fb244a0f711e3b50ca18171ce42228ea4171c2b6b66c",
+        "post-signing-events-memo.docx": "d5f8a3312f3dfcaa5d0627b192c6caccc78e5c80d76c0645f1eefba2d745a17e",
+        "restated-charter-draft.docx": "7b0f48a6d95b5d4a1a48db3588e256917512217edc9bb79737d87756eb3d101b",
+        "series-b-spa.docx": "7594c19117dbb22ee5a5dda277f0779e12b2fba02b914b72f4e7a61d7e7ef6c4",
+        "spa-disclosure-schedules.docx": "f91943819d38026a7ea737a66cec9b19089687f4cfea3928cba514025f0cea65"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-officers-closing-certificate/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-officers-closing-certificate/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 21,
+      "task": "emerging-companies-venture-capital/draft-right-of-first-refusal-and-co",
+      "title": "Draft Right of First Refusal and Co-Sale Agreement for Series B Preferred Stock Financing",
+      "n_criteria": 67,
+      "n_documents": 6,
+      "task_sha256": "f1675ed3ba806889b999d715cd6a3aa47d5abe89ea82fa57858a720713879746",
+      "document_hashes": {
+        "capitalization-table.xlsx": "11e741817fb9837395f490ca06a496145e5c7b68a49e1a8d608eaec505e3879e",
+        "counsel-negotiation-notes.docx": "d638531a595f52d170622cfd6d52ac7ddae149f20ef2ffa52e961b1f82e09252",
+        "prior-rofr-agreement.docx": "5570b80adcaac1eb9c665d6f3e16738bbeda63b3e3ee957dbef594019e868866",
+        "restated-certificate-of-incorporation.docx": "90f3646b1747e0f1dff403c330a1868d6f9735384080371b39b78ca4cbafeb9f",
+        "reyes-employment-agreement-excerpt.docx": "c97c4ce711c1c6cf4fcd5bc45cce645c5ed54fc3e8d347e45e841c273acdc3f3",
+        "series-b-term-sheet.docx": "14353fe249d35119e1b0b82b898a251480ad62cff9507c640deb29b960ae85e1"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-right-of-first-refusal-and-co/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-right-of-first-refusal-and-co/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 22,
+      "task": "emerging-companies-venture-capital/draft-right-of-first-refusal-waiver",
+      "title": "Draft Right of First Refusal Waiver — Board Consent and Waiver Letter for Secondary Stock Sale",
+      "n_criteria": 49,
+      "n_documents": 10,
+      "task_sha256": "25079219f9f62609aa7c925b31844d22be40abd80cf7a185952face070349759",
+      "document_hashes": {
+        "apex-summit-consent.docx": "1cc60fccdef77a287a19878b6dee2dada5be255a83e9cc9eac12262012c63c84",
+        "board-minutes-feb-2025.docx": "17678e0cf4badd9e3ede254ef232d5a2db35ce31db583e6ec64617eac9af4d51",
+        "heliograph-email.eml": "e2f8627a6c8c719dcc4a98345c61ff854b958aec17590fa32edde42180c7c11a",
+        "novacrest-charter.docx": "35fcaf6111f4cb93567836bbcc6bc5a67934f333d9444e41928a8fb6593d87cc",
+        "ridgeline-consent.docx": "16a383df532c83b0c5bbeffb7ab26ce998ba6d0c084176371a74db2bc57d68c8",
+        "rofr-co-sale-agreement.docx": "81c85520d170b292416a96b98d873eb4ea2a2f6f93c54643a60452f0a47f24da",
+        "yuen-quantabridge-spa.docx": "826555b3ab8a21f5902e1805187f8cf9ae375a9efbf7cfd83e51ae22798a1f3b",
+        "yuen-rspa.docx": "10e889d866cac5c7118ac2cfd5800d250d91fcf0c2e0cdbebe9ad2e6ac5103a1",
+        "yuen-separation-agreement.docx": "317324bea4cc326f77bbc47236883d5d49203f1be3b8225252408310ce3d9606",
+        "yuen-transfer-notice.docx": "b35276e2c7f41e2a521487dfb370d7ab906fdf9be2f39cb26a26416c0bb09bd9"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-right-of-first-refusal-waiver/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-right-of-first-refusal-waiver/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 23,
+      "task": "emerging-companies-venture-capital/draft-safe-agreement",
+      "title": "Draft Post-Money SAFE Agreement for Seed-Stage AI Startup Investment",
+      "n_criteria": 69,
+      "n_documents": 5,
+      "task_sha256": "e82ecc4ed7e91e5cc565480d66308e0c0bfec4673b81d0fe512463345db765a0",
+      "document_hashes": {
+        "cap-table-brightloom.xlsx": "bd04f699adf4001a73e51643e3efc074f9f5d2c58e3ae7871e9a7e15aed8a65e",
+        "counsel-email-thread.eml": "d1e8ad0dcc7110f7044421e4c032410ab259f3f56a851f4b5cb6cdc8b041fa44",
+        "diligence-memo-canopy.docx": "7eef1ccf47c37d532bdfb10b2fe9d5b5a8a79cfacf7962837bcb1c3be946b6bf",
+        "greenhouse-angels-safe.docx": "7150b7ee412c0a5706a85ed0bfb94a204deeacbc07917227b5a4cb4baf25572d",
+        "term-sheet-canopy.docx": "f2611b850d1d0dc1c5f9ba4ed7b7f6bc0788881de8b6ee5e6dc035f8aaf32e7a"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-safe-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-safe-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 24,
+      "task": "emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement",
+      "title": "Draft Series Seed Founders Stock Purchase Agreement for Lead Founder/CEO",
+      "n_criteria": 57,
+      "n_documents": 6,
+      "task_sha256": "cf3af3628013e8d0e3f5a3d511f6e4dbf1ef502ffe60fe43b1aef1a910233843",
+      "document_hashes": {
+        "amended-restated-certificate.docx": "ffa92e0421a28a72a019d327d99faf233d16e030c5fd636171efec8ec3ebde6c",
+        "board-consent-stock-issuance.docx": "4ff314cf24ebb8ecc4a161b0a4ab96949f6ae5eb0957d905006ac3daf7558f6f",
+        "counsel-notes-fspa-issues.docx": "e65ebb77078c9e98fda70bf3a2b74f3fb89acb1ecac6a9340c458c9feaf52ac4",
+        "founders-stock-term-sheet.docx": "4292e4f839ba54f58589cefaf060c8365b18bc35b67b10d1024e3974919df2e8",
+        "ip-assignment-summary.docx": "2be289840f412fa084838baafb0194a29dd77ccd248a8558dc918e400b155851",
+        "marsh-capital-contribution-email.eml": "b76be26c5179a69235ff50c9dec714d35716ba7de0dc82189333262e53a30c80"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-series-seed-founders-stock-purchase-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 25,
+      "task": "emerging-companies-venture-capital/draft-stock-option-grant-notice",
+      "title": "Draft Stock Option Grant Notice for VP of Engineering Hire",
+      "n_criteria": 36,
+      "n_documents": 6,
+      "task_sha256": "40bcd914549af1847922f00f9e13802de6b4c845f5fafadc06ea9fb577b3656b",
+      "document_hashes": {
+        "2023-equity-incentive-plan.docx": "8a548a8c5a518248c370c179c89044af5a7c3ad64f2901bb63c6fe9c7362553c",
+        "409a-valuation-summary.docx": "94d6655e13c6298ec8f1334f612f73d1fc0c264386b00f4a32abf453e39177e2",
+        "board-consent-option-grant.docx": "ac96d28bf8c880d28085c51d775750441276eb4a97aa3ea900141283b2bf9320",
+        "ceo-email-grant-instructions.eml": "1af84e843f12fd4f077c001b3714ba08e870f66245a04ad57f0224cc7e8e3b91",
+        "offer-letter-ramaswamy.docx": "b07f74b59fc41777d5aa79a5915edef49890419337d5d54b1397967e619b0cf9",
+        "stock-option-agreement-form.docx": "a851e07ff6bd07c4fc39507e8285d2b5722bce4a0e50d71d433b89a8e8276ced"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-stock-option-grant-notice/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-stock-option-grant-notice/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 26,
+      "task": "emerging-companies-venture-capital/draft-stock-transfer-agreement",
+      "title": "Draft Stock Transfer Agreement for Co-Founder Secondary Sale of Common Stock to Existing Investor and Strategic Buyer",
+      "n_criteria": 52,
+      "n_documents": 9,
+      "task_sha256": "6b1ece72c6a3dde80f3441b7a3be73dc648667b3171e29b55425fc53f2df3f51",
+      "document_hashes": {
+        "409a-valuation-summary.docx": "93b9e399d689852aedea45e69167f9aa080bac4c4fde2981e7f976b49e4da4aa",
+        "board-resolution-transfer-approval.docx": "141e54d93b016a185d4ca717468f9cd01aafd11cbbc9f58cb11d80fb57e89e63",
+        "capitalization-table.xlsx": "c76694cfb5062db9de7811897421b9d1c7d2b9ef024e98a2aa9b571d824230da",
+        "engagement-letter-birchwood.docx": "2aab97f2d017aca11e796fcd43d0c30ec53e71f9ebdf90369f6f9cb3a2c48285",
+        "investors-rights-agreement.docx": "7eb9834c7cdc6e561cc0f7459882cee6871293ef4f5ebb6bc0f9c921a90fd70c",
+        "restated-certificate-of-incorporation.docx": "b9f506925bb35635c6db746e10f892f1a72757a159ed909b1531d7fab82d26c3",
+        "rofr-waiver-letters.docx": "7d8602498c74d46c3510014172d1ea9afb887474253c2695357dffc37d789ebe",
+        "separation-consulting-agreement.docx": "547eefd6deb9a6e90dffb9668c8055b28d1779e7a2d61b87aa39054848deae84",
+        "term-sheet-secondary-transfer.docx": "6f326e9a46c961f7d39f7633354281cbbc6f218dcf9ecee80603b1c82cfc7911"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-stock-transfer-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 27,
+      "task": "emerging-companies-venture-capital/draft-stockholder-consent-resolutions",
+      "title": "Draft Written Consent of Stockholders for Series B Preferred Stock Financing",
+      "n_criteria": 73,
+      "n_documents": 10,
+      "task_sha256": "0bb6b986a6c6414bce33be71f6612c9ea0535ec073a1b4623b3961563616eb7a",
+      "document_hashes": {
+        "2019-equity-incentive-plan.docx": "f821eca9c39977f4f39090e9a604b50124e67c79b58763816c41f38ccb39143a",
+        "board-resolutions-series-b.docx": "dbf355427a244182bbb2363c687e66ffde5661b90f2295610ead0b729b42e522",
+        "cap-table-summary.xlsx": "ed2e85d103f10cec644ad1ae3263942ec131a3129b2861e43d5868735abb8921",
+        "draft-restated-certificate-v2.docx": "d7bc3a77545d1adbf64cf92ae06882793ca993107049a6dea3a47d6c1dab36b9",
+        "existing-ira.docx": "4529ea6281f3bd47dab5ebac6ffd4ebf602ca889ae330eca50dee2bfaa3b623e",
+        "existing-restated-certificate.docx": "e9bc19d18e6a242eef2964f6713e59a5de29cf34a55ddbe2d5aad6c274b3ec4c",
+        "existing-voting-agreement.docx": "43904156ab6723ae435f223f7738e18df163c5aabcec32e6ce3ceb8d1b3b0221",
+        "investor-counsel-email.eml": "7abfb61f4547039b07a5d7a873a7c6cbccf1590acc857cc877909aa793502e11",
+        "series-b-stock-purchase-agreement.docx": "17cdd481b7083a493ac19fd88932435dc115aca03e8068d4cbcde3b967f99daa",
+        "series-b-term-sheet.docx": "dfa9dfb36c685076b0c145b3e03106605bdd4b9cf42040632c3cdcc6b0b1b441"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-stockholder-consent-resolutions/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-stockholder-consent-resolutions/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 28,
+      "task": "emerging-companies-venture-capital/draft-stockholder-written-consent",
+      "title": "Draft Stockholder Written Consent for Series B Corporate Actions Authorization",
+      "n_criteria": 65,
+      "n_documents": 8,
+      "task_sha256": "86dcd45866b3ece81bf20f0d98f9f14c0ee8fb87e60495f01ce86aa1126e0a23",
+      "document_hashes": {
+        "2025-equity-incentive-plan-summary.docx": "b8fd713b6f4d93ad9833f182ce51a443252ff0c5915c4873677aa387eb7ae5cb",
+        "board-resolutions-april-2025.docx": "dadfca6c3c2ff8096cf707e21a1c5e71122f732d1aea267b28123d4ec150365a",
+        "cap-table.xlsx": "780c7ada06b7fd79ec50527e3a39752d622e92b9a6d0d3e953d1baa32fee130d",
+        "draft-second-ar-certificate.docx": "5d518b273722fe6d840b2f8b6bccbbea95f7a5aa0399a5db8b0d1e5f8b43389f",
+        "existing-ar-certificate-of-incorporation.docx": "4cc6f5441477d5eb77a1dd469a0f5363aa1e63fc9fdd5a83e1ee4fd8824c21b0",
+        "investor-counsel-email.eml": "7924d5283c07f9e77cea57a55354a783c2e4a2514e5072ffdb29342fa0a4b92b",
+        "investors-rights-agreement.docx": "7c17e649fe8f6cb487febf4a761e3048294b733e90b23fc0a65f6e35d0dc30c8",
+        "series-b-term-sheet.docx": "5dd64bec3ce1ab3a2578139caaec7865be08e01785703ce557a7a5d1c7f19e9d"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-stockholder-written-consent/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-stockholder-written-consent/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 29,
+      "task": "emerging-companies-venture-capital/draft-subordination-agreement",
+      "title": "Draft Subordination Agreement for Venture-Backed SaaS Company with Complex Debt Stack",
+      "n_criteria": 62,
+      "n_documents": 6,
+      "task_sha256": "299ea40440bd4dae10a3f893bb6d3826ba5d1e1286279ddeaf665508d78b23f8",
+      "document_hashes": {
+        "capitalization-table.xlsx": "9f39cd7f3211087fb51cbe863cff5ba6de840c6da4db742308e8211bd57bf6a8",
+        "mehta-concerns-email.eml": "1258d9dc6f6c524be7a137c1d1b9b30da806abc22afdb988dd18d7b33a2a8ab7",
+        "note-purchase-agreement.docx": "76a23d08bbf40dca02625312ea179496ff0e8975ae0882317fca2b6126b35c5c",
+        "noteholder-counsel-comments.eml": "ba1663766399088e4042a4abd955d0193bf4fde84b67e3073b77493cafe0656e",
+        "senior-credit-facility-summary.docx": "1e8a96a09f8063a7618e124f7b7bd581f09864dd1a6e20da535ee63e1b26af56",
+        "senior-lender-term-sheet.docx": "db0ab1484b7b91b1b9a4314f441901cfe66663daf471c35db2da5d30f638d334"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-subordination-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-subordination-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 30,
+      "task": "emerging-companies-venture-capital/draft-voting-agreement",
+      "title": "Draft Voting Agreement for Series B Preferred Stock Financing",
+      "n_criteria": 57,
+      "n_documents": 6,
+      "task_sha256": "daff5dfeb11fdcf4326960d3d2dc4b217b81a89106fe166b370d913f5c0720c9",
+      "document_hashes": {
+        "amended-charter.docx": "990490ca8b625ce31989a5cc1b0f24559ceda1cbb2608cc09d47d9de56847c43",
+        "cap-table.xlsx": "76d58aa44b724b44d22a680ccd75038b9d41386509fb5ec407e88f3e8ffa8b5e",
+        "chen-side-letter.docx": "b16ea99fee2b4109a610cd18ef9aa0e4d08fb903782dc696a73c96a28319dafa",
+        "osei-kerr-instructions.eml": "02058041155da0778c7a8a11e051583eb19d3ad012fe86c73d39762ef42e8abd",
+        "prior-voting-agreement.docx": "91d0f1ea528f653f193194945ebe3fb5c4ccb1f86072e9e2fba237a7b8ebec9f",
+        "series-b-term-sheet.docx": "d9379234eb592552dadf71bcf897bc9d3c0e7804ca835173cb7719741da8009d"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/draft-voting-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/draft-voting-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 31,
+      "task": "emerging-companies-venture-capital/extract-economic-terms-from-convertible-note",
+      "title": "Extract and Consolidate Economic Terms from Four Convertible Promissory Notes for Bridge Financing Round",
+      "n_criteria": 83,
+      "n_documents": 6,
+      "task_sha256": "e265c9f62d33b8c8b8a376017c70802a6340d815bcf1c50be2cef09be2926797",
+      "document_hashes": {
+        "apex-convertible-note.docx": "95bc0e20bac71cd575b0345ef12559d237ef9eadaa6f3ed1d2f2208df9d4d2d1",
+        "cascadia-convertible-note.docx": "98a6cc36be5b4464cc07fe65c9ec2959602c3ab4f5c5e13216d341f9a7b9f9ee",
+        "ceo-request-email.eml": "9c82913e050fc4042d2c4efbfee4401286275d66817fe138c479bef49b2f9c86",
+        "northstar-convertible-note.docx": "1ce8472a8b5e085dc92b9276247c178c1180c616ca910e03278493a4e773dbf6",
+        "okafor-convertible-note.docx": "c67d8d3472190afc510f2e4fa84518ef64d22717ba53dfc0d511cd798d018b98",
+        "ridgeline-cap-table.xlsx": "4f706fc8c0ba2741bc8f67b5d4e6d588c38a51571063d59cf5b50b5d8dfacf94"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/extract-economic-terms-from-convertible-note/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/extract-economic-terms-from-convertible-note/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 32,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-cap-table",
+      "title": "Extract Key Terms from Cap Table — Term Sheet Comparison Memo for Series C Financing",
+      "n_criteria": 41,
+      "n_documents": 8,
+      "task_sha256": "3a0eae66410c34c1502e035f8b4f54959dd14329e6852fc227848c87a7ec5eb9",
+      "document_hashes": {
+        "409a-valuation-summary.docx": "216de879aa9f615eaa383151a5a778d3273abd3ed34ee6e7c1c3a62069e9db27",
+        "amended-restated-coi.docx": "bead8d96ffecbbe6bf1c3e6fe1f76cf572b6d218f31d2633878965fcdb91d159",
+        "cap-table-spreadsheet.xlsx": "650a39d9013e9477c461058d6dc45c19e4b76b018bb58c157572afe280b9f65e",
+        "convertible-note-purchase-agreement.docx": "f1dcd7a9b146713d626e5a2515f8b607fb979ab43afaf28b4ff07eb33a05b165",
+        "equity-incentive-plan.docx": "1238a701a12ce6f92569f54d984aa90312311b27217320eab536176ead38fe93",
+        "investors-rights-agreement.docx": "f904f5ebf566b6e4fb48cb508df505ac15b8ff00eeaad9fbbbc9d6b12df0da08",
+        "series-c-term-sheet.docx": "72479a7004df1da686615539a8772c6b439a0581a8f8cd4c35337f896f6471ed",
+        "voting-agreement.docx": "8a8e9478033aeaf92486018fecea17bd54d54857cd28a3303d5252545d6881f0"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/extract-key-terms-from-cap-table/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/extract-key-terms-from-cap-table/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 33,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement",
+      "title": "Extract Key Terms from Investors' Rights Agreement — Term Extraction Report for Series C Diligence",
+      "n_criteria": 84,
+      "n_documents": 5,
+      "task_sha256": "05d5873c1a36774a0339ec8d7c22a2d7c8b474fd610177733e5dfafcb2f3ced2",
+      "document_hashes": {
+        "aldersgate-rofr-email.eml": "2d0f759e8e911dcd218d7cb294300cea6d15431cd79aa096ff7dd73685be231e",
+        "cobalt-cap-table.xlsx": "26977e54f04d69b04433715fb4e22c0877acf275f399bd3774c273cc0d383752",
+        "investors-rights-agreement.docx": "3f366ecd1d3e3030ac3299785927a5af3263af33223584fabf77dedf47c6848f",
+        "pineridge-diligence-request.eml": "e8e2b83c45b4678041ee16b6330070b01e5fffa264d9fb59ff7598865080cb2c",
+        "sequoia-ridge-side-letter.docx": "e9d0119659f046c45271d79dad411f3d9764a7d97c5831ae8316e34974653c1c"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/extract-key-terms-from-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 34,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-merger-agreement",
+      "title": "Extract Key Terms from Merger Agreement for Preferred Stockholder Group",
+      "n_criteria": 77,
+      "n_documents": 6,
+      "task_sha256": "886017341440f512c33f8e71be3b3d629aa3c09f316e32f8b7c86919d09c605c",
+      "document_hashes": {
+        "caldera-board-presentation.pptx": "88b5c526fe7b7b7ba8840c8fad5decf66c693eaa9b65c1baa869218e4481b611",
+        "closing-consideration-waterfall.xlsx": "db6de939fd555c198be2eb834986e2ecae0a768214123d819c6bc057a28af26b",
+        "greenfield-cap-table.xlsx": "498edf75e89f604a2d849fc3449b8b72e006608b655eaa55940966717a6946f5",
+        "merger-agreement.docx": "f52a4e5fb2f7227c3dcae1cc1a9538783ab9e3aca2f57028c3c8ca2be9f53afd",
+        "ridgeline-partner-email.eml": "e039e07e59efa0e2dcb7dd3d92e1de5308a80255658dcaab2b87689872bb2cf7",
+        "stockholder-representative-side-letter.docx": "a3e40d60d334dbc78e66d40f8c232b4e0af51ebcfd8d9229939fab463f4a207f"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/extract-key-terms-from-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/extract-key-terms-from-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 35,
+      "task": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement",
+      "title": "Extract Key Terms from Stockholder Agreement — Term Sheet Summary for Series C Financing",
+      "n_criteria": 74,
+      "n_documents": 5,
+      "task_sha256": "6b7facc09217d1eb830df7d408afe641d5cb524fd3da367d3e65265da58871e9",
+      "document_hashes": {
+        "capitalization-table.xlsx": "7b861d9b120f62ac9859595072c5dad4e7f16f8951e9b395a922e89794b09cfa",
+        "closing-checklist-email.eml": "16e8b9a705ac53f5276855c2bf5b0d509a70cc82e1e5ce9f077890584f85ce83",
+        "investor-side-letter-brightfield.docx": "10ff7eaa77634585e899a2835c0eac4f159a7c0a139ca162e5b56714324c3947",
+        "series-c-term-sheet.docx": "52b3a0aaaea3d90aa7a98998bf762feefcf344a93f9278e2103bb4c3aeb492c6",
+        "stockholder-agreement.docx": "7907cecea0a6d10d90999ae11397a2d595a00625cbc1b670495362e086c251de"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/extract-key-terms-from-stockholder-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 36,
+      "task": "emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements",
+      "title": "Extract and Catalog Transfer Restrictions from Stockholder Agreements for Secondary Transaction",
+      "n_criteria": 46,
+      "n_documents": 7,
+      "task_sha256": "8b3ec453822514019ea4abaf1a7579067c60e344aed2adc7e4f3437a609948ce",
+      "document_hashes": {
+        "assignment-email.eml": "6e052c28b26f97e3a4d933adf671e0f2550b4ed105786d3f3c7161a243953766",
+        "fspa-anand.docx": "58e492f09d6bfd88564ab2e515552438a56d03ba21ab39426ff3159ae4e44800",
+        "fspa-matsuda.docx": "ded0b1645f8f947ab53cbc12fe96e772d0593352d22fca932e5cb6d91276dbe7",
+        "investors-rights-agreement.docx": "564905f4f07da73e9cbf99afa068d0446d9a54cd8bbfd33304037a10d7c79126",
+        "rofr-co-sale-agreement.docx": "25f3781ec8c30326a8e591c91f5c84e1cf384c7cbe95733331f5a5b45c98ee42",
+        "secondary-term-sheet.docx": "b8820439a44adcd743b04391f0e857941dfe9529e366728a77189f2b05e5364f",
+        "voting-agreement.docx": "7e9ab9f3ac19537466a3bfc8776ec33c6a397edc52dec1df4fbd77a14e7ab14b"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/extract-transfer-restrictions-from-stockholder-agreements/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 37,
+      "task": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement",
+      "title": "Identify Governance Issues in Stockholder Agreement — Issue Memorandum",
+      "n_criteria": 39,
+      "n_documents": 6,
+      "task_sha256": "c4b9e3b10ba51200ebfffb03f73f849f21a459708ff349ff3eb5e87bfeb5c481",
+      "document_hashes": {
+        "covalent-cap-table.xlsx": "d0d285061d431ab4046067444da53f49e9f022edf44576a1fbde41f67c3f1825",
+        "draft-stockholder-agreement.docx": "0973e5dfe7ea18f10352c5255a1511e72d06c94ce18640830bc434840c759e34",
+        "existing-stockholder-agreement-series-b.docx": "e77108e73e19264091b11b9cd7213b6473d64ad350173bcd455f5ea1f92de40b",
+        "grafton-email-transmittal.eml": "1186e91725a09bdfa0d4ae49691465744d98c992bfc8949ffbe11d916a2877fb",
+        "series-c-term-sheet.docx": "86dfeae2b022077b84e361c8ccc5c82af5cd19e86c109881a0b3c1b74b4e79b5",
+        "whitfield-investment-memo-excerpt.docx": "213812308d811981e2e5234997c1eba5d7bed8a158e3e2078ca3a5ff3de478b0"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-governance-issues-in-stockholder-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 38,
+      "task": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement",
+      "title": "Identify Issues in Bridge Loan Agreement — Issue Memorandum for Early-Stage AgTech Borrower",
+      "n_criteria": 52,
+      "n_documents": 13,
+      "task_sha256": "cfa68338c9dd98f399504f55d74acf9afefc4a49cb7ca32a27a9793ca93494e3",
+      "document_hashes": {
+        "bank-credit-agreement-excerpt.docx": "d387bcfef986507a7be9b69958a123f9f15433ebfd6169378ee593ae0da8d871",
+        "bridge-loan-agreement-draft.docx": "376730817c8bfd520b86d51e600b017bce87182d1656a04ff25fa34fa186d576",
+        "bridge-loan-agreement.docx": "07f9b363a479c15fe1b053dc1b3412254214997179108819dd8551a915199d87",
+        "capitalization-table.xlsx": "d0606c4a5ffecc38eba494f590a39240fdb7514d99039652d57d46954f1b5a28",
+        "ceo-employment-agreement.docx": "e6dfc0ed1e5e3a40c2db1f2345636d8019bcc79555b381013b1c78e1e0015f73",
+        "company-cap-table-summary.xlsx": "a05cb5dc5061e6cea42371801b317289798c330414f15a620062fbddcd41941b",
+        "company-financial-projections.xlsx": "7f362eeeeedfe6db22afc0f963827cd20b0a0c19c0ea28d77fcb4dfdc3b5f742",
+        "convertible-note-form.docx": "9ed1d5ce4f6f2dc8b3b6c9fabb6909bee4f060c6ae2a546c6ba4c64c057816f7",
+        "heartland-equipment-financing.docx": "7898e2b6e641cc525f011681e23588aae8eb4a288535d16f05eb46393a1725cc",
+        "investor-email.eml": "b14c8043d50339041edc99d77c9751d61902714ee501f8c2369f9b5447a25210",
+        "ridgeline-term-summary-email.eml": "a8912b7b818c002dd0e41620bdb9e9d12be14bdbd09409acef38aa4d648c956d",
+        "series-a-spa-excerpt.docx": "006797d3d81599e845d7266cf3e529333a3c5e0995d6a0b30be3fcf632123dd8",
+        "warrant-agreement.docx": "f0b8feda4ed629dfbd45b29d2322b7d307086952cade03cf57fcc49f542e9409"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-issues-in-bridge-loan-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 39,
+      "task": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement",
+      "title": "Identify Issues in Draft Investors' Rights Agreement for Series B Financing",
+      "n_criteria": 37,
+      "n_documents": 5,
+      "task_sha256": "31e4b3a7675fabfdf79c2f6f629b9db0836df9e4f773c0d1f6d9b0543b296538",
+      "document_hashes": {
+        "draft-series-b-ira.docx": "4f038b1b70579ed7cce8c829db2edb6bce47f327bbcb39020bf4b5d6e8f3d045",
+        "forstner-review-request.eml": "403040743ab3b5ad2bd1588b9e48530c8f7501cf54fad6b465c42051443c9345",
+        "restated-certificate-of-incorporation.docx": "05f673966f577e95ed88d693d77c44ed101d0c59b2b096bd38dd4f1e0c84dfd3",
+        "series-a-ira-executed.docx": "f39d3edd17860a90f8c82d663b3faf041b9d643a915f7d72e05f9b92f13c5824",
+        "series-b-term-sheet.docx": "fe98cab0c03a255aea93b73944be0089190b1cf6b12c962921af415a2e15eaa9"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-issues-in-investors-rights-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 40,
+      "task": "emerging-companies-venture-capital/identify-issues-in-merger-agreement",
+      "title": "Identify Issues in Draft Merger Agreement for Venture-Backed Biotech Acquisition",
+      "n_criteria": 33,
+      "n_documents": 6,
+      "task_sha256": "3ca0d38c783dcf0a6e31bf112b745a33caaf44972f1842c104ae7e76644ddf6d",
+      "document_hashes": {
+        "draft-merger-agreement.docx": "71810483834b480aee8cf52a6ca6a4ef50790f075ae01cdca7c4277224ecb4e4",
+        "letter-of-intent.docx": "46d3164e38814c080812d8b4a60ba559a2ac2cd7ec8ba818e146ed7fdf3f1322",
+        "pacific-horizon-loan-summary.docx": "8a4016a89926abbe6c5d00fb44c53eef04c2066bd184425ae32854dda3895ae5",
+        "partner-instructions.eml": "89953e1a7de1339ffbce970f373d84d5beae4787ec6def637164c6c3886481f3",
+        "ridgeline-cap-table.xlsx": "c7c85514783e4d45050cfd44adfaad438c9d9a5e04ac18dde20062eb56f645bf",
+        "ucsd-license-summary.docx": "44966f0a2b4006324cff2a56dbaf163d93957b85e56dfd3d97b0f8af94fd2cfb"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-issues-in-merger-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-issues-in-merger-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 41,
+      "task": "emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement",
+      "title": "Identify Issues in Stock Transfer Agreement — Issue Memorandum for Secondary Stock Sale",
+      "n_criteria": 41,
+      "n_documents": 9,
+      "task_sha256": "63b7d544ebba12a6501fb2ec2d5df78d11c02c033d50dc713842afc572a65cef",
+      "document_hashes": {
+        "409a-valuation-summary.docx": "624829be1149f5e4120cf103c73a2ef3bd920854e5a685397d0163c0f799d701",
+        "cap-table-summary.xlsx": "3f2c21c50a55b38dc6a494c95f165e17dc490181fee4d5e8e53cdba3235a27ea",
+        "certificate-of-incorporation.docx": "22337705bf16ad25cdb6907054f8a31f2764352026eaba958a5441b6749ee6f1",
+        "company-bylaws.docx": "edae7a2e486b95c3602d2cc2266f58ec2b3d736ea4dfd8587ec2a09e1a8d973a",
+        "company-rofr-waiver.docx": "d73dd20f01bf1895af0af8cd36a97d21e425069f8c1f84377708e3d2d536ddd0",
+        "rofr-co-sale-agreement.docx": "d9df57604502475f14d604d157310f4700d6f90b8bcff05d9e10f2e7cc3f1b4f",
+        "rofr-transfer-notice.docx": "97bf66dafedc82e53556af22325e50110a3bae93056dca81dee956d50f7de2a8",
+        "stock-transfer-agreement.docx": "51368cb5072e6af407eb081d1ea8b31785bc1b069dd6d5e65bdc42be1b7e34e6",
+        "verdana-rofr-waiver.eml": "abf5f90462fb34c7c987105d9f686cf83a692e400541e4cb7c5615a8a48f5be2"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-issues-in-stock-transfer-agreement/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 42,
+      "task": "emerging-companies-venture-capital/identify-spa-issues/scenario-01",
+      "title": "Series B Preferred Stock Purchase Agreement — Issue Identification Memorandum for Biotech Company",
+      "n_criteria": 55,
+      "n_documents": 7,
+      "task_sha256": "a689f1a75077b01f2de135e7bd6c9746aba6de7a7ab7215e573c173a4e05515e",
+      "document_hashes": {
+        "ashworth-email-spa-transmittal.eml": "b9e571a6c82e72debbf72826a07407facecb56fd58bf80d69f0aaf61c899dd45",
+        "cap-table.xlsx": "bd8996048460b779b67cac29dafe09093fe5270c4f77a9387331231f7384a795",
+        "disclosure-schedule-draft.docx": "3a8da881a1470d06e1be8c6f4839787ac923a63e37163dab3443bd243491004a",
+        "draft-restated-certificate.docx": "cc0fd4a35c1d9ee1e75c0ca6657f3ff11de74beae3fdc0f420a5c21201130045",
+        "investors-rights-agreement-draft.docx": "5baa8afb0fc87da91f0136eea0cdac2499038c2a6d003714b7c3b4c4f8fceb40",
+        "series-b-spa-draft.docx": "69d40bf823e0f50fc6c6d25d79e9b812960c62d7d4e3086679dbed6b8f3c5312",
+        "series-b-term-sheet-executed.pdf.docx": "fd79d6d0f246ded17e2b9e07b8eb3a5bbd6f7f0fa1b1f9a0c3e6d38e4d040fd4"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-spa-issues/scenario-01/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-spa-issues/scenario-01/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    },
+    {
+      "index": 43,
+      "task": "emerging-companies-venture-capital/identify-spa-issues/scenario-02",
+      "title": "Series B Preferred Stock Purchase Agreement — Issue Identification Memorandum for Biotech Company",
+      "n_criteria": 54,
+      "n_documents": 7,
+      "task_sha256": "c31393b11257d8761bbbdffe83941e663c27e6ca5c7efc60a01c0679c48849e5",
+      "document_hashes": {
+        "ashworth-email-spa-transmittal.eml": "b9e571a6c82e72debbf72826a07407facecb56fd58bf80d69f0aaf61c899dd45",
+        "cap-table.xlsx": "bd8996048460b779b67cac29dafe09093fe5270c4f77a9387331231f7384a795",
+        "disclosure-schedule-draft.docx": "3a8da881a1470d06e1be8c6f4839787ac923a63e37163dab3443bd243491004a",
+        "draft-restated-certificate.docx": "cc0fd4a35c1d9ee1e75c0ca6657f3ff11de74beae3fdc0f420a5c21201130045",
+        "investors-rights-agreement-draft.docx": "5baa8afb0fc87da91f0136eea0cdac2499038c2a6d003714b7c3b4c4f8fceb40",
+        "series-b-spa-draft.docx": "63bbd8c4d9da01e94b37fdee4936a6ecdc0fa1953d760f4776dea4405ebaf953",
+        "series-b-term-sheet-executed.pdf.docx": "fd79d6d0f246ded17e2b9e07b8eb3a5bbd6f7f0fa1b1f9a0c3e6d38e4d040fd4"
+      },
+      "runs": {
+        "deepseek-4.1-flash": "emerging-companies-venture-capital/identify-spa-issues/scenario-02/deepseek-4.1-flash/vc43-flash-haiku-gemini-20261203",
+        "claude-haiku-5-5": "emerging-companies-venture-capital/identify-spa-issues/scenario-02/claude-haiku-5-5/vc43-flash-haiku-gemini-20261203"
+      }
+    }
+  ],
+  "preflight": "All three exact model IDs returned successfully; Gemini returned a valid structured verdict.",
+  "compatibility_fix": "Google judge uses response_json_schema for the JSON Schema verdict; 63 judge/batch/integration tests passed.",
+  "runner_sha256": "ad69bf8db978fb30c42de35df90d43550bd108da39d2501babb9daf5fabb6937",
+  "transport_adjustments": [
+    {
+      "at": "2026-12-03T07:21:52.224489+00:00",
+      "reason": "Non-streaming DeepSeek requests repeatedly disconnected mid-generation; streaming tool-call probe succeeded with exact model ID and nonzero usage.",
+      "change": "Use SDK accumulated streaming for subsequent DeepSeek agent processes, same messages/tools/sampling/token limit. Retry connection/transport errors three times. Archive and rerun infrastructure-incomplete attempts.",
+      "previous_runner_sha256": "01a24354cd8cff43b3ee1410ea6be93c1ad70a4d2595047a47c6b431673f616e"
+    }
+  ],
+  "repair_parallel": 4,
+  "max_agent_parallel_including_repairs": 12,
+  "repair_policy": "Only agent runs without metrics after infrastructure errors are restarted; interrupted outputs and logs are archived. Completed model attempts are not rerolled.",
+  "max_judge_parallel_including_repairs": 40,
+  "instrumentation_adjustments": [
+    {
+      "at": "2026-12-03T07:39:12.123090+00:00",
+      "reason": "Log raw response model, finish reason, usage and tool-argument lengths for subsequent DeepSeek runs; no request or output semantics change.",
+      "previous_runner_sha256": "8f7cb1bbc36b3831ea97345ae0f435119447d46c4d7c4416ac36919b3c2311df",
+      "previous_runner_file": "runner-streaming-before-metadata.py"
+    }
+  ],
+  "gateway": "https://kumo.up.railway.app",
+  "observed_gateway_usage_anomaly": "Some DeepSeek responses report 128000 completion tokens, finish_reason=tool_calls, reasoning_tokens=0 and empty-object tool arguments. These trajectories are retained; API-reported token counts are not converted to monetary cost.",
+  "runtime_versions": {
+    "openai": "2.30.0",
+    "anthropic": "1.15.0",
+    "google-genai": "1.70.0",
+    "httpx": "0.28.1"
+  },
+  "python_version": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "pandoc_version": "3.14",
+  "sandbox_image_id": "eae94cb991a34495727f14c887754cfc18077f1a4d1edc80f7dcb082b77a2455"
+}

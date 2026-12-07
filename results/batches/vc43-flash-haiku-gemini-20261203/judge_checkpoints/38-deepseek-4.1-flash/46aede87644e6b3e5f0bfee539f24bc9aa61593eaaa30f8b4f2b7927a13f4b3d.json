@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent explicitly identifies the default conversion issue and performs a calculation. It identifies that the conversion would yield 2,934,268 shares and represents 30.49% of the post-conversion fully diluted capitalization, which exceeds the 20% threshold mentioned in the criteria.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_009: Calculates default conversion shares and dilutive impact",
+  "elapsed_seconds": 2.7115192920318805,
+  "completed_at": "2026-12-04T02:51:05.205864+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 6144
+          }
+        ],
+        "cached_content_token_count": 6144,
+        "candidates_token_count": 98,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 98
+          }
+        ],
+        "prompt_token_count": 10187,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10187
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10285,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output specifically addresses the $250,000 indebtedness threshold in Section 5.1(vi) of the Issues Table (Item #11) and the redline, correctly identifying it as too low for the company's needs and recommending an increase to $500,000, consistent with Series A precedent.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_011: Identifies $250K indebtedness threshold as too low",
+  "elapsed_seconds": 4.408153833996039,
+  "completed_at": "2026-12-03T08:37:25.232453+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 81920
+          }
+        ],
+        "cached_content_token_count": 81920,
+        "candidates_token_count": 109,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 109
+          }
+        ],
+        "prompt_token_count": 85994,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 85994
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 86103,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

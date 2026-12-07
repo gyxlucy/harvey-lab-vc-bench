@@ -1,0 +1,46 @@
+{
+  "result": {
+    "reasoning": "The agent's output identifies the California good standing certificate as being dated July 10, which is six business days before the July 18 closing date, and explicitly recommends in the 'Signing-Date Accuracy Problems' table that the Company 'Order a California bring-down dated July 11 or later' to meet the requirement.",
+    "verdict": "pass"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "ISSUE_002: Recommends refreshing California good standing certificate",
+  "elapsed_seconds": 2.643781500053592,
+  "completed_at": "2026-12-03T08:31:59.197149+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 8192
+          }
+        ],
+        "cached_content_token_count": 8192,
+        "candidates_token_count": 105,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 105
+          }
+        ],
+        "prompt_token_count": 11409,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 11409
+          }
+        ],
+        "thoughts_token_count": null,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 11514,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}

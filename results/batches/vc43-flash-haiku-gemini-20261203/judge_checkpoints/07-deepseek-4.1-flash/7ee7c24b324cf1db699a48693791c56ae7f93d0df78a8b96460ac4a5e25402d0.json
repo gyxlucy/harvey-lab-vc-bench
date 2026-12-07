@@ -1,0 +1,41 @@
+{
+  "result": {
+    "reasoning": "Section 8.1(d) incorporates Exhibit D for the Company's capitalization representation. While Exhibit D lists 25,000,000 total authorized shares and 15,000,000 authorized shares of Common Stock, it only lists 4,400,000 authorized shares of Series A Preferred Stock and completely omits the remaining 5,600,000 authorized shares of Preferred Stock (failing to state 10,000,000 total authorized preferred shares and leaving an arithmetic discrepancy where the listed authorized shares sum to 19,400,000 rather than 25,000,000).",
+    "verdict": "fail"
+  },
+  "model": "gemini-4-hydrogen",
+  "criterion_title": "Capitalization representation references correct authorized shares (25,000,000 total: 15,000,000 common, 10,000,000 preferred)",
+  "elapsed_seconds": 5.905495957995299,
+  "completed_at": "2026-12-03T07:58:49.592157+00:00",
+  "calls": [
+    {
+      "response_model": "gemini-4-hydrogen",
+      "usage": {
+        "cache_tokens_details": null,
+        "cached_content_token_count": null,
+        "candidates_token_count": 182,
+        "candidates_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 182
+          }
+        ],
+        "prompt_token_count": 10007,
+        "prompt_tokens_details": [
+          {
+            "modality": "TEXT",
+            "token_count": 10007
+          }
+        ],
+        "thoughts_token_count": 783,
+        "tool_use_prompt_token_count": null,
+        "tool_use_prompt_tokens_details": null,
+        "total_token_count": 10972,
+        "traffic_type": null
+      },
+      "finish_reasons": [
+        "FinishReason.STOP"
+      ]
+    }
+  ]
+}
